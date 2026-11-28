@@ -8610,5 +8610,24 @@
    "https://openai.com/index/apple-is-getting-this-wrong/"
   ],
   "draft_id": "20261129_072127_4"
+ },
+ {
+  "date": "2026-11-29",
+  "title": "🔒 스위스가 확인한 첫 AI 에이전트 공격: 우리 조직은 무엇부터 점검할까",
+  "topic": "Switzerland reports first AI-agent cyberattacks on critical infrastructure — BACS advisory (2026-11-24) / UK NCSC / CSIRT Italia",
+  "category": "AI 보안",
+  "source_url": "https://www.bacs.admin.ch/en/26-ki-agenten-1-en",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/11/ai_0469063509.html"
+  },
+  "sources": [
+   "https://www.bacs.admin.ch/en/26-ki-agenten-1-en",
+   "https://www.ncsc.gov.uk/blogs/familiar-weaknesses-exploited-faster-defending-against-agentic-cyber-attacks",
+   "https://csirt.regione.toscana.it/impiego-di-agenti-di-ia-in-campagne-di-compromissione-automatizzate-bl01-261123-csirt-ita/",
+   "https://www.swissinfo.ch/eng/swiss-ai/switzerland-reports-first-ai-based-cyberattacks-on-critical-infrastructure/92440400",
+   "https://thehackernews.com/2026/11/switzerland-confirms-ai-assisted.html",
+   "https://www.srf.ch/news/schweiz/fuenf-bestaetigte-faelle-erstmals-cyberangriffe-mit-ki-agenten-in-der-schweiz"
+  ],
+  "draft_id": "20261129_072800_5"
  }
 ]
