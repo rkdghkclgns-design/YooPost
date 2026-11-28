@@ -8592,5 +8592,23 @@
    "https://explainx.ai/blog/embo-harness-frontier-model-robot-policy-recipe-2026"
   ],
   "draft_id": "20261129_071549_3"
+ },
+ {
+  "date": "2026-11-29",
+  "title": "⚖ OpenAI가 애플에 반소를 냈다: 공급업체 압박·이직 제한 주장, 어디까지 확인됐나",
+  "topic": "OpenAI's new countersuit accuses Apple of 'unlawfully pressuring vendors' (TechCrunch, 2026-11-28) / Reuters·Bloomberg 보도 기반 Al Jazeera·Notebookcheck",
+  "category": "AI 뉴스 리뷰",
+  "source_url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/11/openai_0347967450.html"
+  },
+  "sources": [
+   "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+   "https://www.aljazeera.com/economy/2026/11/27/openai-countersues-apple-over-trade-secrets-as-ai-race-heats-up",
+   "https://www.notebookcheck.net/OpenAI-accuses-Apple-of-trying-to-sabotage-its-AI-hardware-push-and-steal-its-secrets.1462400.0.html",
+   "https://techcrunch.com/2026/07/10/apple-sues-openai-over-alleged-trade-secret-theft/",
+   "https://openai.com/index/apple-is-getting-this-wrong/"
+  ],
+  "draft_id": "20261129_072127_4"
  }
 ]
