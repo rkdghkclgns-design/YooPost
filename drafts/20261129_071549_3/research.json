@@ -1,0 +1,116 @@
+{
+ "topic": "Embo-Harness: Towards Understanding Frontier-Model-as-Policy Harness (arXiv 2611.31201, 2026-11-23) / Hugging Face Papers 등록",
+ "source_url": "https://arxiv.org/abs/2611.31201",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Embo-Harness: Towards Understanding Frontier-Model-as-Policy Harness (arXiv abs)",
+   "url": "https://arxiv.org/abs/2611.31201",
+   "publisher": "arXiv",
+   "published": "2026-11-23",
+   "official": true
+  },
+  {
+   "id": "S2",
+   "title": "Embo-Harness (Hugging Face Papers)",
+   "url": "https://huggingface.co/papers/2611.31201",
+   "publisher": "Hugging Face",
+   "published": "2026-11-23",
+   "official": false
+  },
+  {
+   "id": "S3",
+   "title": "Embo-Harness (arXiv HTML 전문)",
+   "url": "https://arxiv.org/html/2611.31201",
+   "publisher": "arXiv",
+   "published": "2026-11-23",
+   "official": true
+  },
+  {
+   "id": "S4",
+   "title": "Embo-Harness 프로젝트 페이지",
+   "url": "https://dravenalg.github.io/projects/Embo-Harness/",
+   "publisher": "S-Lab NTU · ACE Robotics",
+   "official": true
+  },
+  {
+   "id": "S5",
+   "title": "Embo-Harness Framework Achieves Breakthrough in Robotic Policy Design",
+   "url": "https://blockchain.news/news/embo-harness-robotic-policy-design",
+   "publisher": "Blockchain.News",
+   "published": "2026-11-24",
+   "official": false
+  },
+  {
+   "id": "S6",
+   "title": "Embo-Harness: Recipe for Using Frontier VLMs as Robot Policies",
+   "url": "https://explainx.ai/blog/embo-harness-frontier-model-robot-policy-recipe-2026",
+   "publisher": "explainx.ai",
+   "published": "2026-11-24",
+   "official": false
+  }
+ ],
+ "images": [
+  {
+   "id": "I1",
+   "image_url": "https://arxiv.org/html/2611.31201v1/harness_baselines.png",
+   "page_url": "https://arxiv.org/html/2611.31201",
+   "caption": "세 가지 로봇 하니스 방식: 도구·코드 정책, 모델 정책, 프런티어 모델 정책",
+   "credit": "Embo-Harness 저자 (arXiv 2611.31201, Figure 2)"
+  },
+  {
+   "id": "I2",
+   "image_url": "https://arxiv.org/html/2611.31201v1/embo-harness.png",
+   "page_url": "https://arxiv.org/html/2611.31201",
+   "caption": "선택 기준 — Embo-Harness 구성: 고해상도 영상, EEF 동작 묶음, 도구",
+   "credit": "Embo-Harness 저자 (arXiv 2611.31201, Figure 4)"
+  },
+  {
+   "id": "I3",
+   "image_url": "https://arxiv.org/html/2611.31201v1/real_world_setup.png",
+   "page_url": "https://arxiv.org/html/2611.31201",
+   "caption": "실물 로봇 결과 실험 환경: 프랑카 팔, 그리퍼, 손목·외부 카메라",
+   "credit": "Embo-Harness 저자 (arXiv 2611.31201, Figure 5)"
+  }
+ ],
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "범용 멀티모달 모델로 로봇 팔을 직접 몰 때 어떤 설계 선택이 성능을 올렸고, 내 상황에는 무엇을 먼저 시도해야 하는가",
+  "limitations": "모든 수치는 저자 보고이며 독립 재현을 확인하지 못했고, GitHub 저장소는 링크만 확인했다. 결과는 특정 프런티어 모델과 시뮬레이션 벤치마크에 의존하고 실물은 과제당 5회다.",
+  "contributions": [
+   {
+    "kind": "calculation",
+    "section": "🔬 왜 통하나: 동작 생성보다 공간 위치 추정",
+    "excerpt": "medium에서 xhigh로 바뀌며 평균 오차는 14.10 − 9.07 = 5.03cm 줄었습니다. 이는 14.10cm의 약 35.7%입니다.",
+    "source_ids": [
+     "S1",
+     "S3"
+    ],
+    "added_value": "논문 표의 오차 수치로 감소 폭과 비율을 직접 계산하고, 1회 실행이라는 한계를 붙였습니다."
+   },
+   {
+    "kind": "decision_guide",
+    "section": "🧭 우리 로봇 프로젝트에 적용한다면: 선택 기준",
+    "excerpt": "특히 **계획을 길게 쓰게 하거나 실패 알림을 덧붙이는 것은 먼저 시도할 이유가 약합니다.**",
+    "source_ids": [
+     "S1",
+     "S3"
+    ],
+    "added_value": "소거 결과를 독자의 상황(카메라 수·지연·기존 VLA·정밀도)별 선택 기준과 제외 조건으로 재구성했습니다."
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 62,
+  "confirmed": 62,
+  "removed": [],
+  "corrected": [
+   "'목록에서 107개 추천' → HF Papers 논문 페이지(S2)에서 확인한 107 upvote로 표기, 확인 날짜 명시",
+   "'약 60회 시도로 읽힙니다' → 논문 표 1 캡션 '20 tasks, 3 runs'(S3)·프로젝트 페이지 '20 tasks × 3 runs'(S4)로 20×3=60회 확정",
+   "'코드 저장소 링크 없음' → 프로젝트 페이지·HF에 GitHub 공식 저장소 링크가 있어 수정(저장소는 403으로 직접 확인 못 함)",
+   "'별도 매체 기사 없음' → Blockchain.News·explainx.ai(2026-11-24) 기사 확인해 출처 S5·S6 추가",
+   "'실패한 잡기 오차가 추정 오차와 같은 크기' → 논문 표현 'comparable in magnitude'에 맞춰 '비슷한 크기'"
+  ],
+  "note": "Opus 검증: arXiv abs·HTML 전문(표 1~6, 부록 실물 과제 설명)·프로젝트 페이지·HF Papers 페이지를 curl 로 다시 열어 수치·이름·날짜를 하나씩 대조. 발표일 확인: arXiv 'Submitted on 23 Nov 2026'=S1/S3, HF 'Published on Nov 23'=S2, Blockchain.News 'Nov 24, 2026'·explainx 'Nov 24, 2026'=S5/S6, 프로젝트 페이지(S4)는 날짜 표기 없어 published 비움. 프로젝트 페이지 표 1의 chunk 8=58.0은 논문 58.3과 달라 논문 값 유지. GitHub 저장소는 403으로 열지 못해 내용 주장 없음. 인용 이미지 3개는 HTTP 200 image/png, 가로 734/901/1018px 확인."
+ }
+}
