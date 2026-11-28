@@ -8573,5 +8573,24 @@
    "https://technews.tw/2025/03/10/hon-hai-research-institute-foxbrain/"
   ],
   "draft_id": "20261129_070511_1"
+ },
+ {
+  "date": "2026-11-29",
+  "title": "🤖 Embo-Harness: 범용 모델이 로봇 팔을 직접 몰 때, 성능을 올린 설계는 무엇이었나",
+  "topic": "Embo-Harness: Towards Understanding Frontier-Model-as-Policy Harness (arXiv 2611.31201, 2026-11-23) / Hugging Face Papers 등록",
+  "category": "AI 논문 분석",
+  "source_url": "https://arxiv.org/abs/2611.31201",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/11/embo-harness.html"
+  },
+  "sources": [
+   "https://arxiv.org/abs/2611.31201",
+   "https://huggingface.co/papers/2611.31201",
+   "https://arxiv.org/html/2611.31201",
+   "https://dravenalg.github.io/projects/Embo-Harness/",
+   "https://blockchain.news/news/embo-harness-robotic-policy-design",
+   "https://explainx.ai/blog/embo-harness-frontier-model-robot-policy-recipe-2026"
+  ],
+  "draft_id": "20261129_071549_3"
  }
 ]
