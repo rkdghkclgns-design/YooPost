@@ -1,0 +1,131 @@
+{
+ "topic": "FCC Space Bureau, Memorandum Opinion and Order and Authorization DA 26-1273 — SpaceX Orbital Data Center System (Starmind), 2026-11-25",
+ "source_url": "https://docs.fcc.gov/public/attachments/DA-26-1273A1.pdf",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Memorandum Opinion and Order and Authorization, DA 26-1273 (Space Exploration Holdings LLC, SpaceX Orbital Data Center System)",
+   "url": "https://docs.fcc.gov/public/attachments/DA-26-1273A1.pdf",
+   "publisher": "Federal Communications Commission (Space Bureau)",
+   "published": "2026-11-25",
+   "official": true
+  },
+  {
+   "id": "S2",
+   "title": "US authorizes SpaceX to deploy 1 million satellites for AI data centers in space",
+   "url": "https://abc17news.com/money/cnn-business-consumer/2026/11/26/us-authorizes-spacex-to-deploy-1-million-satellites-for-ai-data-centers-in-space/",
+   "publisher": "CNN (via ABC 17 News)",
+   "published": "2026-11-26",
+   "official": false
+  },
+  {
+   "id": "S3",
+   "title": "FCC gives SpaceX conditional approval for a million data center satellites",
+   "url": "https://startupfortune.com/fcc-gives-spacex-conditional-approval-for-a-million-data-center-satellites/",
+   "publisher": "Startup Fortune",
+   "published": "2026-11-25",
+   "official": false
+  },
+  {
+   "id": "S4",
+   "title": "FCC clears SpaceX to deploy up to 1 million Starmind satellites for orbital AI data centers by 2040",
+   "url": "https://the-decoder.com/fcc-clears-spacex-to-deploy-up-to-1-million-starmind-satellites-for-orbital-ai-data-centers-by-2040/",
+   "publisher": "The Decoder",
+   "published": "2026-11-26",
+   "official": false
+  },
+  {
+   "id": "S5",
+   "title": "FCC authorizes SpaceX's Starmind data-center satellites",
+   "url": "https://www.neoteo.com/en/fcc-authorizes-spacexs-starmind-data-center-satellites",
+   "publisher": "NEOTEO",
+   "published": "2026-11-28",
+   "official": false
+  },
+  {
+   "id": "S6",
+   "title": "51,600 more satellites? Blue Origin adds another twist to the data center space race with Project Sunrise",
+   "url": "https://www.geekwire.com/2026/blue-origin-data-center-space-race-project-sunrise/",
+   "publisher": "GeekWire",
+   "published": "2026-03-21",
+   "official": false
+  },
+  {
+   "id": "S7",
+   "title": "Starcloud wants 88,000 satellites",
+   "url": "https://www.advanced-television.com/2026/03/17/starcloud-wants-88000-satellites/",
+   "publisher": "Advanced Television",
+   "published": "2026-03-17",
+   "official": false
+  }
+ ],
+ "images": [],
+ "images_none_reason": "대표 원문은 글자 중심의 FCC 결정문 PDF(본문에 도표·그림 없음, 로고 1개뿐)이고, CNN 기사 본문에도 그림이 없으며 다른 보도의 그림은 대표 이미지·AI 생성 일러스트뿐이라 인용하지 않는다.",
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "FCC가 허가한 스타마인드 위성 100만 기는 무엇이 허가되고 무엇이 보류됐으며, 일정은 얼마나 빠듯한가?",
+  "limitations": "결정문 PDF와 보도 4건, 경쟁 신청을 다룬 3월 보도 2건을 읽고 정리했으며 직접 시험·실측은 없다. 연평균 배치 수와 규모 배수는 공개 숫자로 낸 이 글의 계산(마감일 기준 가정)이다. 신청서 원문에서 확인하지 못한 성능 목표 수치는 넣지 않았고, 경쟁 신청(블루 오리진·스타클라우드)의 이후 상태는 확인하지 못했다.",
+  "contributions": [
+   {
+    "kind": "calculation",
+    "section": "🧮 마일스톤 계산: 마감을 맞추려면 연평균 몇 기를 올려야 하나",
+    "excerpt": "계산 방식은 단순합니다. 각 단계의 누적 목표 차이를 단계 사이 기간(년)으로 나눕니다. 10%는 100,000기, 50%는 500,000기입니다.",
+    "source_ids": [
+     "S1"
+    ],
+    "added_value": "결정문의 네 단계 마감일과 10%·50% 조건을 구간별 연평균 배치 수로 환산해 일정이 뒤로 갈수록 가팔라짐을 보였다."
+   },
+   {
+    "kind": "comparison",
+    "section": "⚠ 600km 경계: 여섯 구간 중 네 개는 아직 열리지 않았다",
+    "excerpt": "그러나 600km 위에서 운영될 위성은 스페이스X가 최종 파편 완화 계획을 담은 허가 변경 신청을 내기 전에는 배치할 수 없다는 조건이 붙었습니다. 위 표처럼 686km 이상인 구간이 여섯 개 중 **네 개**입니다.",
+    "source_ids": [
+     "S1"
+    ],
+    "added_value": "여섯 궤도 구간을 600km 기준으로 나눠 즉시 배치 가능한 구간과 변경 신청이 필요한 구간을 비교했다."
+   },
+   {
+    "kind": "source_synthesis",
+    "section": "⚖ 반대와 결정: 문서와 보도를 겹쳐 읽기",
+    "excerpt": "정책의 낙관과 사업자 자신의 위험 고지가 한 기사 안에 함께 있는 셈입니다",
+    "source_ids": [
+     "S1",
+     "S2"
+    ],
+    "added_value": "결정문의 처리(환경·천문을 권한 밖으로 분류)와 CNN이 전한 반대 의견·IPO 서류 위험 고지를 연결해 해석했다."
+   },
+   {
+    "kind": "decision_guide",
+    "section": "🧭 독자 판단 기준: 이 승인을 어떻게 읽을까",
+    "excerpt": "투자·기업 분석 관점에서는 **허가가 곧 사업성 증명이 아니라는 점**을 기억해야 합니다",
+    "source_ids": [
+     "S1",
+     "S2",
+     "S5"
+    ],
+    "added_value": "독자 상황별로 먼저 볼 항목과 제외할 해석을 표로 정리했다."
+   },
+   {
+    "kind": "comparison",
+    "section": "🔭 규모 비교: 다른 궤도 데이터센터 구상과 나란히 놓으면",
+    "excerpt": "두 숫자는 지난 3월 보도에서도 같습니다. 긱와이어(GeekWire)는 2026년 3월 21일 블루 오리진이 FCC에 최대 51,600기를 신청했다고 전했고",
+    "source_ids": [
+     "S3",
+     "S6",
+     "S7"
+    ],
+    "added_value": "스타트업 포춘이 인용한 경쟁 신청 규모를 3월 신청 당시 보도로 교차 확인하고 상태 미확인을 표시했다."
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 52,
+  "confirmed": 49,
+  "removed": [
+   "비교 기준으로 스타트업 포춘은 오비탈 레이더(Orbital Radar) 집계로 2026년 11월 18일 기준 스타링크 활성 위성이 약 9,800기라고 전했고 … 10만 기는 스타링크 활성 위성의 약 10배 (오비탈 레이더 원 집계 미확인 — CNN의 전체 운영 위성 수 기준 배율로 교체)",
+   "또 같은 기사는 스페이스X의 1월 신청서 주장으로 연간 100만 톤의 위성, 톤당 100kW의 컴퓨트, 연간 100GW의 AI 용량 추가라는 수치를 노트북체크를 거쳐 인용했습니다. … (신청서 원문 미확인, 매체마다 수치가 엇갈림 — 결정문이 성능을 조건으로 정하지 않았다는 확인된 문장으로 교체)",
+   "한편 NEOTEO가 정리한 것처럼, 이 결정은 이미 구매 가능한 우주 컴퓨팅 서비스가 있다는 뜻이 아닙니다 (NEOTEO 기사에 해당 내용 없음 — 귀속 삭제, 결정문 구조에 근거한 이 글의 해석으로 표시)"
+  ],
+  "note": "Opus 검증: FCC DA 26-1273 PDF를 curl로 받아 pdftotext로 14쪽 전문 대조(채택·공개일, 서명, 궤도 6구간, 주파수, 조건 1~11, 마일스톤, 30일 거부 기한, 600km 조건, 폐기 면제 보류, NEPA·FAA·광학천문 처리, 청원 기각). 신청일은 허가서 각주 1·본문 2항 1월 30일, 명령 각주 1은 1월 20일로 문서 내 불일치를 그대로 서술. CNN(ABC17, 2026-11-26 6:20AM)·Startup Fortune(2026-11-25 11:57PM)·The Decoder(2026-11-26)·NEOTEO(2026-11-28, datePublished 메타) 재열람해 published 일치 확인. 블루 오리진 51,600기·스타클라우드 88,000기는 GeekWire(2026-03-21)·Advanced Television(2026-03-17)로 교차 확인해 출처 추가. 연평균 배치 수 재계산(99,999/2≈50,000, 400,000/3≈133,333, 500,000/2=250,000)과 배율(100,000/16,700≈6, 1,000,000/16,700≈60, ESA 15,800 기준 6.3·63)에 '이 글의 계산' 표시. 수정: 디코더 '지적' 귀속을 제목의 '최대'로, 파편 약속에 대한 FCC 판단(우려에 답한다고 판단), 18.8~19.3GHz '연방 1차 분배', 청원 기각 명시, 광학천문 처리(NSF 협의 약속), 카 위원장 인용 문구, NEOTEO 표 설명."
+ }
+}
