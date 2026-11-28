@@ -8555,5 +8555,23 @@
    "https://www.pointdaily.co.kr/news/articleView.html?idxno=327165"
   ],
   "draft_id": "20261128_074606_7"
+ },
+ {
+  "date": "2026-11-29",
+  "title": "🧠 FoxBrain v2.1 31B, 대만 주권 AI 평가 2위: V2.0 대비 오답 감소와 단일 서버 주장 점검",
+  "topic": "FoxBrain v2.1 Large Language Model Ranks Second Globally in Taiwan Sovereign AI Evaluation (Hon Hai Research Institute, 2026-11-27)",
+  "category": "AI 언어 모델",
+  "source_url": "https://www.foxconn.com/en-us/press-center/press-releases/latest-news/2164",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/11/foxbrain-v21-31b-ai-2-v20.html"
+  },
+  "sources": [
+   "https://www.foxconn.com/en-us/press-center/press-releases/latest-news/2164",
+   "https://ai.info/news/foxbrain-v21-single-server-taiwan-ai-benchmark",
+   "https://money.udn.com/money/story/5612/9905980",
+   "https://thetaiwantimes.com/en/finance/foxbrain-v2-1-large-language-model-ranks-second-globally-in--987990",
+   "https://technews.tw/2025/03/10/hon-hai-research-institute-foxbrain/"
+  ],
+  "draft_id": "20261129_070511_1"
  }
 ]
