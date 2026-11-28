@@ -1,0 +1,113 @@
+{
+ "topic": "FoxBrain v2.1 Large Language Model Ranks Second Globally in Taiwan Sovereign AI Evaluation (Hon Hai Research Institute, 2026-11-27)",
+ "source_url": "https://www.foxconn.com/en-us/press-center/press-releases/latest-news/2164",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "FoxBrain v2.1 Large Language Model Ranks Second Globally in Taiwan Sovereign AI Evaluation",
+   "url": "https://www.foxconn.com/en-us/press-center/press-releases/latest-news/2164",
+   "publisher": "Hon Hai Technology Group (Foxconn)",
+   "published": "2026-11-27",
+   "official": true
+  },
+  {
+   "id": "S2",
+   "title": "FoxBrain v2.1 can run on one AI server, Foxconn says",
+   "url": "https://ai.info/news/foxbrain-v21-single-server-taiwan-ai-benchmark",
+   "publisher": "ai.info",
+   "published": "2026-11-27",
+   "official": false
+  },
+  {
+   "id": "S3",
+   "title": "鴻海研究院FoxBrain 台灣主權AI評測居全球第2",
+   "url": "https://money.udn.com/money/story/5612/9905980",
+   "publisher": "經濟日報(UDN, 中央社 보도)",
+   "published": "2026-11-27",
+   "official": false
+  },
+  {
+   "id": "S4",
+   "title": "FoxBrain v2.1 Large Language Model Ranks Second Globally in Taiwan Sovereign AI Evaluation",
+   "url": "https://thetaiwantimes.com/en/finance/foxbrain-v2-1-large-language-model-ranks-second-globally-in--987990",
+   "publisher": "The Taiwan Times",
+   "published": "2026-11-27",
+   "official": false
+  },
+  {
+   "id": "S5",
+   "title": "輝達助攻,鴻海研究院推首版繁體中文 AI 大語言模型",
+   "url": "https://technews.tw/2025/03/10/hon-hai-research-institute-foxbrain/",
+   "publisher": "TechNews",
+   "published": "2025-03-10",
+   "official": false
+  }
+ ],
+ "images": [],
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "FoxBrain v2.1은 V2.0보다 얼마나 좋아졌고, '대만 주권 AI 평가 2위'와 '서버 한 대 배포' 주장은 어디까지 근거가 있는가",
+  "limitations": "직접 실행·측정한 결과 없음. V2.0 수치와 AIEC 종합 점수(2.5121→2.8559)는 홍하이 보도자료 상단의 표지 도표 한 장에만 있고, AIEC 결과 페이지(www.aiec.org.tw/result)는 결과가 동적으로 불러와져 읽지 못해 독립 확인 못 함. 사회 V2.1 정확도는 영문 본문 91.40%, 도표·중앙사 91.37%로 불일치, 국학도 96.20%/96.22%. The Taiwan Times 의 '네 영역' 설명은 다른 출처와 달라 근거로 쓰지 않음. 메모리 계산은 정밀도 가정에 따른 가중치 이론값이며 KV 캐시 제외. 순위·파라미터 비교는 홍하이 측 주장이고 라이선스·접근 방법은 미공개.",
+  "contributions": [
+   {
+    "kind": "calculation",
+    "section": "📊 V2.0에서 V2.1로: 점수가 아니라 오답이 얼마나 줄었나",
+    "excerpt": "정확도가 높아질수록 같은 %p 상승의 무게가 달라지므로, 틀린 비율로 바꿔 보면 변화가 더 잘 보입니다.",
+    "source_ids": [
+     "S1"
+    ],
+    "added_value": "도표의 정확도를 오답률로 환산해 지표별 개선 폭(82%·56%·75% 감소)과 남은 약점(사회 8.63%)을 보임"
+   },
+   {
+    "kind": "calculation",
+    "section": "🖥 31B를 서버 한 대에 올린다는 말, 메모리로 환산하면",
+    "excerpt": "이는 31 × 10^9 개에 바이트 수를 곱한 이론값이며, 추론 중 쌓이는 KV 캐시와 실행 엔진의 여유 메모리는",
+    "source_ids": [
+     "S1"
+    ],
+    "added_value": "정밀도별 가중치 용량 이론값을 가정과 함께 제시하고 KV 캐시 제외·사양 미공개 한계를 명시"
+   },
+   {
+    "kind": "source_synthesis",
+    "section": "🔎 매체별로 숫자가 달랐던 곳: 여러 원문을 맞춰 읽기",
+    "excerpt": "이 소식은 홍하이 영문 보도자료, 중앙사 보도를 실은 경제일보(UDN), ai.info, The Taiwan Times가 같은 날 다뤘습니다.",
+    "source_ids": [
+     "S1",
+     "S2",
+     "S3",
+     "S4",
+     "S5"
+    ],
+    "added_value": "홍하이 보도자료·ai.info·중앙사·Taiwan Times·2025년 첫 FoxBrain 보도를 대조해 수치 불일치와 평가 영역 설명 차이를 정리"
+   },
+   {
+    "kind": "decision_guide",
+    "section": "🧭 누구에게 어떤 판단 기준이 필요한가",
+    "excerpt": "이 발표는 한국 독자에게 직접 쓸 수 있는 모델 소식은 아닙니다. 평가가 **대만의 학력고사 문제와 대만 가치관**에 맞춘 것이기 때문입니다.",
+    "source_ids": [
+     "S1",
+     "S3"
+    ],
+    "added_value": "독자 상황별로 가져갈 판단과 제외 조건을 구분"
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 47,
+  "confirmed": 46,
+  "removed": [
+   "모델 규모를 비교한 보도는 없었고, (어느 출처로도 확인되지 않는 표현이라 삭제)",
+   "위 그림은 홍하이 보도자료 본문에 실린 도표로 ... (표지 이미지 I1 제거에 따라 문단을 '도표 한 장에만 근거' 한계 설명으로 교체)"
+  ],
+  "corrected": [
+   "'프런티어급 해외 모델' → '다른 회사들의 프런티어 모델'(원문 'frontier models from other providers')",
+   "Taiwan Times 네 영역을 '번역 기사의 표현'으로 단정한 부분 → 홍하이·중앙사가 세 지표로 적었다는 근거와 함께 '근거로 쓰지 않음'으로 수정",
+   "종합 1위 관련 문장을 제 추론임을 명시",
+   "첫 FoxBrain 70B 는 TechNews(S5)가 아니라 ai.info(S2) 근거로 명시(TechNews 에는 파라미터 수 없음)",
+   "요약·FAQ 에 V2.0 수치가 도표 한 장 근거이며 91.40/91.37 불일치임을 명시",
+   "I1(YT封面 표지 이미지) 제거, images_none_reason 기록"
+  ],
+  "note": "Opus 검증: S1 홍하이 영문 보도자료(페이지 날짜 2026/11/27)·S2 ai.info(27 Nov 2026)·S3 UDN/중앙사(2026-11-27 15:21)·S4 The Taiwan Times(2026-11-27)·S5 TechNews(2025-03-10)를 다시 열어 published 와 페이지 날짜가 모두 일치함을 확인. S1 이미지 원본을 내려받아 직접 보고 V2.0/V2.1 수치·종합 점수·출처 표기를 대조(도표는 표지 이미지라 원고 이미지로는 쓰지 않음). 오답률·평균·역산·메모리 계산은 다시 산술 확인. AIEC 결과 페이지와 홍하이 중문 보도자료는 읽지 못해 출처로 쓰지 않음(V2.0 수치의 한계로 본문에 명시)."
+ },
+ "images_none_reason": "홍하이 보도자료 페이지의 그림은 'YT封面'(유튜브 표지) 파일명의 표지 이미지 두 장(영문·중문)뿐이며 중문판은 og:image·관련 기사 썸네일로도 쓰인다. 본문에 별도 도표·스크린샷이 없고, 다른 출처(ai.info·UDN·Taiwan Times·TechNews)도 공식 본문 도표를 싣지 않아 인용 이미지를 넣지 않음."
+}
