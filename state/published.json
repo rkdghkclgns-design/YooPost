@@ -8629,5 +8629,25 @@
    "https://www.srf.ch/news/schweiz/fuenf-bestaetigte-faelle-erstmals-cyberangriffe-mit-ki-agenten-in-der-schweiz"
   ],
   "draft_id": "20261129_072800_5"
+ },
+ {
+  "date": "2026-11-29",
+  "title": "🛰 FCC가 허가한 스타마인드 위성 100만 기, '승인'과 '실제 서비스' 사이에 남은 조건 읽기",
+  "topic": "FCC Space Bureau, Memorandum Opinion and Order and Authorization DA 26-1273 — SpaceX Orbital Data Center System (Starmind), 2026-11-25",
+  "category": "AI 인사이트",
+  "source_url": "https://docs.fcc.gov/public/attachments/DA-26-1273A1.pdf",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/11/fcc-100.html"
+  },
+  "sources": [
+   "https://docs.fcc.gov/public/attachments/DA-26-1273A1.pdf",
+   "https://abc17news.com/money/cnn-business-consumer/2026/11/26/us-authorizes-spacex-to-deploy-1-million-satellites-for-ai-data-centers-in-space/",
+   "https://startupfortune.com/fcc-gives-spacex-conditional-approval-for-a-million-data-center-satellites/",
+   "https://the-decoder.com/fcc-clears-spacex-to-deploy-up-to-1-million-starmind-satellites-for-orbital-ai-data-centers-by-2040/",
+   "https://www.neoteo.com/en/fcc-authorizes-spacexs-starmind-data-center-satellites",
+   "https://www.geekwire.com/2026/blue-origin-data-center-space-race-project-sunrise/",
+   "https://www.advanced-television.com/2026/03/17/starcloud-wants-88000-satellites/"
+  ],
+  "draft_id": "20261129_074905_6"
  }
 ]
