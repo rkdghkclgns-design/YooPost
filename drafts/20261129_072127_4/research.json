@@ -1,0 +1,96 @@
+{
+ "topic": "OpenAI's new countersuit accuses Apple of 'unlawfully pressuring vendors' (TechCrunch, 2026-11-28) / Reuters·Bloomberg 보도 기반 Al Jazeera·Notebookcheck",
+ "source_url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "OpenAI's new countersuit accuses Apple of 'unlawfully pressuring vendors'",
+   "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+   "publisher": "TechCrunch",
+   "published": "2026-11-28",
+   "official": false
+  },
+  {
+   "id": "S2",
+   "title": "OpenAI countersues Apple over trade secrets as AI race heats up",
+   "url": "https://www.aljazeera.com/economy/2026/11/27/openai-countersues-apple-over-trade-secrets-as-ai-race-heats-up",
+   "publisher": "Al Jazeera (Reuters)",
+   "published": "2026-11-27",
+   "official": false
+  },
+  {
+   "id": "S3",
+   "title": "OpenAI accuses Apple of trying to sabotage its AI hardware push and steal its secrets",
+   "url": "https://www.notebookcheck.net/OpenAI-accuses-Apple-of-trying-to-sabotage-its-AI-hardware-push-and-steal-its-secrets.1462400.0.html",
+   "publisher": "Notebookcheck",
+   "published": "2026-11-28",
+   "official": false
+  },
+  {
+   "id": "S4",
+   "title": "Apple sues OpenAI over alleged trade secret theft",
+   "url": "https://techcrunch.com/2026/07/10/apple-sues-openai-over-alleged-trade-secret-theft/",
+   "publisher": "TechCrunch",
+   "published": "2026-07-10",
+   "official": false
+  },
+  {
+   "id": "S5",
+   "title": "Apple is getting this wrong",
+   "url": "https://openai.com/index/apple-is-getting-this-wrong/",
+   "publisher": "OpenAI",
+   "published": "2026-08-03",
+   "official": true
+  }
+ ],
+ "images": [],
+ "images_none_reason": "출처 기사 본문의 그림은 OpenAI 로고 사진·기사 대표 사진뿐이라 글 내용(소송 주장)을 보여 주는 도표나 화면이 없다.",
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "OpenAI가 애플에 낸 반소는 7월 소송과 무엇이 다르고, 보도된 주장 가운데 확인된 것은 어디까지인가?",
+  "limitations": "법원 서류 원문과 블룸버그·FT 기사를 직접 읽지 못했고 세 매체 보도에 적힌 내용만 사용했다. 모든 반소 내용은 한쪽 주장이며 직접 실행·검증한 증거가 없다.",
+  "contributions": [
+   {
+    "kind": "comparison",
+    "section": "⚖ 소송 주장 대조: 애플 소장과 OpenAI 반소",
+    "excerpt": "표에서 눈에 띄는 점은 **두 소송이 같은 사건의 양면**이라는 것입니다. 애플은 사람과 문서가 OpenAI로 흘러갔다고 주장하고",
+    "source_ids": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ],
+    "added_value": "애플의 7월 소송과 OpenAI의 11월 반소를 법원·주장·지목 인물·반응 기준으로 나란히 놓아 쟁점이 거울상임을 보였다."
+   },
+   {
+    "kind": "source_synthesis",
+    "section": "🔍 보도 출처별로 갈리는 부분 읽기",
+    "excerpt": "**세 기사가 같은 서류를 서로 다른 부분에서 인용했다**고 보는 것이 합리적이며",
+    "source_ids": [
+     "S1",
+     "S2",
+     "S3"
+    ],
+    "added_value": "로이터 계열과 블룸버그 계열 보도가 담은 세부를 대조해 어느 세부가 어느 출처에서만 나오는지, 애플 반응이 시점별로 다르게 보도된 점을 정리했다."
+   },
+   {
+    "kind": "decision_guide",
+    "section": "🧭 독자가 소송 보도를 읽는 판단 기준",
+    "excerpt": "이 기준은 보도에서 확인된 구조를 바탕으로 한 **해석**이며, 어느 편이 옳은지를 뜻하지 않습니다.",
+    "source_ids": [
+     "S1",
+     "S2",
+     "S3",
+     "S5"
+    ],
+    "added_value": "소송 보도의 주장·반박·수치·익명 사례를 읽는 기준과 확인처를 표로 제시했다."
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 46,
+  "confirmed": 46,
+  "removed": [],
+  "note": "Opus 검증 (claude-opus-5-5): S1~S5 모두 다시 열어 확인, 각 페이지 표기 날짜와 published 일치(TechCrunch 2026-11-28 9:46 AM PST, 알자지라 27 Nov 2026, 노트북체크 2026-11-28, TechCrunch 2026-07-10, OpenAI 2026-08-03). 고친 것: 법원 표기(알자지라=캘리포니아 연방법원, 노트북체크=새너제이)를 도입·요약·FAQ에서 매체별로 구분, 7월 소송의 '공급업체를 오도'→'한 협력업체를 오도'·'애플의 독자 금속 마감 기술', 창 리우를 '애플에서 8년 일한 엔지니어 출신'으로, 아이폰 문장을 로이터 원문('성공하면 가장 많이 팔리는 아이폰에서 소비자 관심을 돌림')에 맞춤, 400명 수치가 로이터에만 나오고 노트북체크는 관련 기사 제목에만 있음을 명시, 애플 반응의 매체별 차이(로이터=즉시 답 없음, 노트북체크=증거 없음, TechCrunch/FT=관심 돌리기+이미 사용 중지 명령)와 10월 '자발적 합의'(노트북체크) vs '명령'(TechCrunch 속 애플 입장) 표현 차이를 서술, 시차 추정 문장을 사실(다음 날 게재)로 교체. 모든 반소 내용은 '주장'·'보도'로 표기됨을 확인. EGRESS_BLOCKED/403 출처 없음(블룸버그·FT는 직접 읽지 않았고 출처에 넣지 않음)."
+ }
+}
