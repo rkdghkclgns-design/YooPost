@@ -5,10 +5,12 @@
  "activity_at": "2026-11-29T07:04:58+09:00",
  "fallback": {
   "provider": "codex",
-  "status": "writing",
+  "status": "waiting",
   "category": "AI 도구",
   "taken_over": "2026-11-29T09:01:03+09:00",
   "first_taken_over": "2026-11-29T09:01:03+09:00",
-  "reason": "실행 종료"
- }
+  "reason": "실행 종료",
+  "last_result": "failed"
+ },
+ "note": "Codex 구독 사용량 한도에 도달했습니다. 사용량 초기화 시각을 확인해 주세요 (exit=1)"
 }
