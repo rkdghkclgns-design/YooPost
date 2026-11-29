@@ -8685,5 +8685,22 @@
    "https://www.antigravity.google/docs/changelog"
   ],
   "draft_id": "20261130_071148_2"
+ },
+ {
+  "date": "2026-11-30",
+  "title": "🎬 코딩 에이전트가 비디오 모델을 이겼다: 시각 추론 0.923 vs 0.670, 비용 차이까지 읽는 법",
+  "topic": "Solve Vision with Code: Coding Agents Are Stronger Visual Reasoners Than Video Models",
+  "category": "AI 논문 분석",
+  "source_url": "https://arxiv.org/abs/2611.34813",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/11/0923-vs-0670.html"
+  },
+  "sources": [
+   "https://arxiv.org/abs/2611.34813",
+   "https://arxiv.org/html/2611.34813",
+   "https://huggingface.co/papers/2611.34813",
+   "https://trendoday.com/hugging-face/papers/2026/11/27"
+  ],
+  "draft_id": "20261130_071929_3"
  }
 ]
