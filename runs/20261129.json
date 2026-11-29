@@ -5,9 +5,9 @@
  "activity_at": "2026-11-29T07:04:58+09:00",
  "fallback": {
   "provider": "codex",
-  "status": "waiting",
-  "category": "AI 도구",
-  "taken_over": "2026-11-29T09:01:03+09:00",
+  "status": "writing",
+  "category": "AI 공모주 분석",
+  "taken_over": "2026-11-29T13:31:02+09:00",
   "first_taken_over": "2026-11-29T09:01:03+09:00",
   "reason": "실행 종료",
   "last_result": "failed"
