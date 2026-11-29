@@ -1,0 +1,120 @@
+{
+ "topic": "Rocket, an Indian rival to Lovable and Replit, is shutting down (TechCrunch, 2026-11-29) / Unite.AI 보도",
+ "source_url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+   "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+   "publisher": "TechCrunch",
+   "published": "2026-11-29",
+   "official": false
+  },
+  {
+   "id": "S2",
+   "title": "Rocket to Shut Down After Investors Cancel Planned Funding Round",
+   "url": "https://unite.ai/rocket-to-shut-down-after-investors-cancel-planned-funding-round",
+   "publisher": "Unite.AI",
+   "published": "2026-11-29",
+   "official": false
+  },
+  {
+   "id": "S3",
+   "title": "Rocket.new, one of India's first vibe-coding startups, snags $15M from Accel, Salesforce Ventures",
+   "url": "https://techcrunch.com/2025/09/22/rocket-new-one-of-indias-first-vibe-coding-startups-snags-15m-from-accel-salesforce-ventures",
+   "publisher": "TechCrunch",
+   "published": "2025-09-22",
+   "official": false
+  },
+  {
+   "id": "S4",
+   "title": "Indian vibe coding startup Rocket's $50 million fundraise collapses after due diligence",
+   "url": "https://lapaasvoice.com/indian-vibe-coding-startup-rockets-50-million-fundraise-collapses-after-due-diligence/",
+   "publisher": "Lapaas Voice",
+   "published": "2026-11-18",
+   "official": false
+  },
+  {
+   "id": "S5",
+   "title": "Rocket 공식 사이트",
+   "url": "https://www.rocket.new/",
+   "publisher": "Rocket",
+   "official": true
+  },
+  {
+   "id": "S6",
+   "title": "Rocket 요금 페이지",
+   "url": "https://www.rocket.new/pricing",
+   "publisher": "Rocket",
+   "official": true
+  },
+  {
+   "id": "S7",
+   "title": "Backing Rocket and the shift to vibe solutioning",
+   "url": "https://accel.com/news/backing-rocket-and-the-shift-to-vibe-solutioning",
+   "publisher": "Accel",
+   "official": false,
+   "published": "2025-09-23"
+  }
+ ],
+ "images": [
+  {
+   "id": "I1",
+   "image_url": "https://techcrunch.com/wp-content/uploads/2026/11/rocket-shutdown-notice.jpg",
+   "page_url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+   "caption": "Rocket 웹사이트에 표시된 종료 날짜 안내",
+   "credit": "Jagmeet Singh / TechCrunch"
+  },
+  {
+   "id": "I2",
+   "image_url": "https://techcrunch.com/wp-content/uploads/2025/09/rocket-new-platform-screenshot.jpg",
+   "page_url": "https://techcrunch.com/2025/09/22/rocket-new-one-of-indias-first-vibe-coding-startups-snags-15m-from-accel-salesforce-ventures",
+   "caption": "Rocket.new 플랫폼 화면 (2025년 시드 발표 당시)",
+   "credit": "Rocket.new / TechCrunch"
+  }
+ ],
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "Rocket 서비스 종료에서 확인된 사실과 미확인 주장은 무엇이며, 비슷한 AI 앱 제작 서비스를 쓰는 사람은 무엇을 점검해야 하는가",
+  "limitations": "직접 서비스를 실행하거나 Rocket 이메일 원문을 보지 못했고 TechCrunch 보도에 의존함. 매출 불일치는 Moneycontrol 보도를 TechCrunch·Lapaas Voice가 인용한 미확인 주장이며 회사가 반박함. EY 보고서 원문은 공개되지 않음. 계산은 기사 숫자를 나눈 단순 계산.",
+  "contributions": [
+   {
+    "kind": "calculation",
+    "section": "🔢 숫자로 다시 보는 Rocket: 약속과 현실의 거리",
+    "excerpt": "2026년 6월 목표 6,000만~7,000만 달러는 약 13.3~15.6배입니다",
+    "source_ids": [
+     "S3",
+     "S1",
+     "S4"
+    ],
+    "added_value": "기사에 흩어진 시드 ARR·목표·투자자 제시 ARR을 한 기준으로 나눠 배수와 지분 비율을 계산하고 가정과 한계를 표시함"
+   },
+   {
+    "kind": "decision_guide",
+    "section": "🚪 바이브 코딩 서비스를 쓰는 팀의 점검 기준",
+    "excerpt": "가장 먼저 볼 것은 '내가 만든 결과물을 내 손으로 꺼낼 수 있는가'입니다",
+    "source_ids": [
+     "S1",
+     "S5"
+    ],
+    "added_value": "사용자가 서비스 종료 소식을 접했을 때 점검할 항목과 확인 방법, 보도에 없는 항목을 구분한 표 제공"
+   },
+   {
+    "kind": "source_synthesis",
+    "section": "🔍 두 보도를 겹쳐 읽으면 보이는 것",
+    "excerpt": "11월 18일 시점에는 투자 라운드가 실사 중 무산됐다는 보도가 나왔고",
+    "source_ids": [
+     "S1",
+     "S4"
+    ],
+    "added_value": "11월 18일(Lapaas Voice/Moneycontrol)과 11월 29일(TechCrunch) 서로 다른 보도를 시간순으로 연결해 종료 확정 전후 상황을 정리"
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 62,
+  "confirmed": 62,
+  "removed": [],
+  "note": "Opus 검증(claude-opus-5-5): S1 TechCrunch(2026-11-29 7:36 AM PST)·S2 Unite.AI(meta 2026-11-29, AI 작성·편집팀 검토 명시, 보조 자료로만 사용)·S3 TechCrunch(2025-09-22)·S4 Lapaas Voice(meta 2026-11-18)·S5/S6 rocket.new·S7 Accel(meta 2025-09-23, published 추가)을 다시 열어 대조. 고친 것: 실사 결과를 '매출'→'ARR 수치'로(TechCrunch 문구), '무산됐다' 단정→'불일치가 나왔다고 전함'·회사 반박·미확인 명시, '생명이 위태로운'→'nearly fatal', EY 실사 미완료 사유(CEO 건강), 법률 실사 주체, 정리 기관 역할, '연말'→'2025년 말', 6.7배 계산 오류→'6배 넘게(1,000만 달러 미만 기준)', 시드 주도 표기에 Accel 자사 글의 공동 주도 표기 병기, 공식 사이트 문구에 180 countries 추가. 재계산 확인: 4.44~5.56배, 13.33~15.56배, 15/25.2=59.5%, 40~50/500=8~10%(투자 후 가치 가정), 크레딧 단가 0.25/0.20/0.167달러, 3.75배, 32일, 11일. 인용 이미지 I1 1080x678·I2 1080x605(HTTP 200 image/webp) 480px 이상 확인. EGRESS_BLOCKED 출처 없음."
+ }
+}
