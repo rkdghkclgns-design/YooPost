@@ -1,0 +1,97 @@
+{
+ "topic": "Solve Vision with Code: Coding Agents Are Stronger Visual Reasoners Than Video Models",
+ "source_url": "https://arxiv.org/abs/2611.34813",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Solve Vision with Code: Coding Agents Are Stronger Visual Reasoners Than Video Models (arXiv abstract)",
+   "url": "https://arxiv.org/abs/2611.34813",
+   "publisher": "arXiv",
+   "published": "2026-11-25",
+   "official": true
+  },
+  {
+   "id": "S2",
+   "title": "Solve Vision with Code (arXiv HTML full text)",
+   "url": "https://arxiv.org/html/2611.34813",
+   "publisher": "arXiv",
+   "published": "2026-11-25",
+   "official": true
+  },
+  {
+   "id": "S3",
+   "title": "Solve Vision with Code - Hugging Face Papers",
+   "url": "https://huggingface.co/papers/2611.34813",
+   "publisher": "Hugging Face",
+   "published": "2026-11-26",
+   "official": false
+  },
+  {
+   "id": "S4",
+   "title": "HF Daily Papers, November 27, 2026 (trendoday)",
+   "url": "https://trendoday.com/hugging-face/papers/2026/11/27",
+   "publisher": "trendoday",
+   "published": "2026-11-27",
+   "official": false
+  }
+ ],
+ "images": [
+  {
+   "id": "I1",
+   "image_url": "https://arxiv.org/html/2611.34813v1/fig_teaser.png",
+   "page_url": "https://arxiv.org/html/2611.34813",
+   "caption": "같은 입력에서 비디오 모델과 코딩 에이전트의 해법을 비교한 개요 그림(묘사형·명제형 프로그램 예시 포함)",
+   "credit": "arXiv 2611.34813 저자"
+  },
+  {
+   "id": "I2",
+   "image_url": "https://arxiv.org/html/2611.34813v1/fig_comparation_G-131.png",
+   "page_url": "https://arxiv.org/html/2611.34813",
+   "caption": "G-131 인스턴스 하나에 대한 묘사형·명제형 프로그램 비교",
+   "credit": "arXiv 2611.34813 저자"
+  }
+ ],
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "코딩 에이전트가 비디오 모델보다 시각 추론에서 낫다는 결과를 비용과 한계까지 고려하면 어디까지 믿고 적용할 수 있는가",
+  "limitations": "논문 본문과 공개 페이지만 읽었고 직접 재현 실험은 하지 않았다. 비용 비율은 논문 표의 사용량을 단순 나눈 값이며 요금이 아니다. 실제 영상 일반화와 후속 연구는 미확인.",
+  "contributions": [
+   {
+    "kind": "calculation",
+    "section": "💰 점수는 비슷한데 비용은 천차만별",
+    "excerpt": "Gemini CLI의 입력 토큰은 Codex의 약 **11.6배**(659k ÷ 57k), Claude Code는 약 4.1배(233k ÷ 57k)입니다.",
+    "source_ids": [
+     "S2"
+    ],
+    "added_value": "표 수치를 직접 나눠 토큰·호출·시간 배율을 계산하고 논문 본문의 배율 서술(약 12배·4배·8배·3배)과 대조했으며, 논문에 없는 시간 배율(4.8배·9.9배)을 추가하고 요금 비교로 오해하지 않도록 단서를 붙임"
+   },
+   {
+    "kind": "comparison",
+    "section": "📊 핵심 결과: 점수표로 보는 격차",
+    "excerpt": "가장 눈에 띄는 숫자는 **Codex(gpt-6-astra) 0.923**입니다.",
+    "source_ids": [
+     "S1",
+     "S2"
+    ],
+    "added_value": "에이전트-비디오 모델 격차(0.253)와 에이전트 간 격차(0.030)를 같은 조건에서 비교"
+   },
+   {
+    "kind": "decision_guide",
+    "section": "🧭 우리 팀에 적용한다면: 판단 기준과 한계",
+    "excerpt": "해답이 첫 프레임과 설명에서 계산으로 나오는 규칙형 과제라면 코드 에이전트가 유력한 후보입니다.",
+    "source_ids": [
+     "S2"
+    ],
+    "added_value": "상황별 적용 기준과 제외 조건 제시"
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 62,
+  "confirmed": 62,
+  "removed": [
+   "아직은 계획 단계이며 결과가 공개된 것은 아닙니다. (논문에 없는 단정이라 '논문이 제안한 향후 과제·실제 영상 우위는 열린 질문'으로 교체)"
+  ],
+  "note": "Opus 검증: arXiv 초록(S1)·HTML 전문(S2, Table 2·3·4, 3.3·3.4절, 4절 한계)·HF Papers(S3)·trendoday(S4)를 다시 열어 대조. 각 출처 published 날짜가 페이지 표기(arXiv v1 25 Nov 2026, HF Published Time 26 Nov 2026, trendoday 2026-11-27)와 일치. 오류 수정: Table 4 에서 Codex 시간 중앙값 57→22초, 입력 토큰 22k→57k, Claude Code 입력 토큰 105k→233k(표·요약·결정표·FAQ 모두). 배율 재계산: 입력 토큰 Gemini/Codex 659/57=11.6배(논문 '약 12배'), Claude/Codex 233/57=4.1배(논문 '약 4배'), 호출 9.2/3.2=2.9배·25.3/3.2=7.9배(논문 '약 3배·8배'), 시간 105/22=4.8배·218/22=9.9배(논문에 배율 없음, 직접 계산). 기존 원고의 30배·4.8배(토큰)·3.8배(시간)는 잘못 옮긴 표 값에서 나온 것이라 교체. '한 자릿수 크기' 표현을 '거의 10배(order of magnitude)'로 바로잡음. 보완: 비디오 모델 점수는 공개 리더보드 값(재실행 안 함), 37개 시스템 중 GLM-5 5위·Kimi K2.5 7위, 호출 수 4분위 최고 구간 점수(Claude Code 0.843, Gemini CLI 0.819), 한계의 실제 영상 조건. 이미지 2개 URL 200 image/png 확인. 막힌 출처 없음."
+ }
+}
