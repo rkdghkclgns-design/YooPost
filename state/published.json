@@ -8740,5 +8740,24 @@
    "https://www.infosecurity-magazine.com/news/researchers-new-ai-attack-path/"
   ],
   "draft_id": "20261130_073244_5"
+ },
+ {
+  "date": "2026-11-30",
+  "title": "🛡 영국 CMA, Meta Muse 출시일 성명: AI 에이전트 책임은 누구 몫이고 무엇부터 점검할까",
+  "topic": "CMA statement on UK launch of Meta Muse (UK Competition and Markets Authority, 2026-11-24) / MediaNama·TLT 해설",
+  "category": "AI 인사이트",
+  "source_url": "https://competitionandmarkets.blog.gov.uk/2026/11/24/cma-statement-on-uk-launch-of-meta-muse/",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/11/cma-meta-muse-ai.html"
+  },
+  "sources": [
+   "https://competitionandmarkets.blog.gov.uk/2026/11/24/cma-statement-on-uk-launch-of-meta-muse/",
+   "https://www.medianama.com/2026/11/223-uk-cma-ai-agent-user-control-meta-muse-launch/",
+   "https://www.tlt.com/insights-and-events/insight/agentic-ai-regulators-respond-to-launch-of-first-personal-ai-agents",
+   "https://completeaitraining.com/news/cma-issues-consumer-protection-guidance-as-meta-launches/",
+   "https://www.gov.uk/government/publications/complying-with-consumer-law-when-using-ai-agents",
+   "https://www.pinsentmasons.com/out-law/news/ai-agents-dark-patterns-digital-fairness-act"
+  ],
+  "draft_id": "20261130_074045_6"
  }
 ]
