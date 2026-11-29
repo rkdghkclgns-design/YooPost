@@ -5,7 +5,7 @@
  "activity_at": "2026-11-29T07:04:58+09:00",
  "fallback": {
   "provider": "codex",
-  "status": "writing",
+  "status": "waiting",
   "category": "AI 도구",
   "taken_over": "2026-11-29T17:36:13+09:00",
   "first_taken_over": "2026-11-29T09:01:03+09:00",

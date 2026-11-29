@@ -2,7 +2,7 @@
  "attempts": {
   "20261129:daily:AI 도구": {
    "at": "2026-11-29T17:36:13+09:00",
-   "status": "writing",
+   "status": "failed",
    "count": 3,
    "note": "Codex 구독 사용량 한도에 도달했습니다. 사용량 초기화 시각을 확인해 주세요 (exit=1)",
    "skip_ids": [
@@ -14,7 +14,9 @@
     "result": "failed",
     "kind": "usage_limit",
     "note": "Codex 구독 사용량 한도에 도달했습니다. 사용량 초기화 시각을 확인해 주세요 (exit=1)"
-   }
+   },
+   "finished_at": "2026-11-29T17:37:16+09:00",
+   "next_retry_at": "2026-11-29T21:37:16+09:00"
   },
   "20261129:daily:AI 공모주 분석": {
    "at": "2026-11-29T13:31:02+09:00",
@@ -35,31 +37,7 @@
    }
   }
  },
- "lease": {
-  "owner": "46243351315-1",
-  "at": "2026-11-29T17:36:13+09:00",
-  "expires": "2026-11-29T19:36:13+09:00",
-  "task": {
-   "day": "20261129",
-   "request": "",
-   "kind": "daily",
-   "category": "AI 도구",
-   "topic": "",
-   "reason": "건너뜀: 최근 3일(11-26 이후) 새 도구 소식 없음: 공식 changelog·릴리스(Claude Code·Codex·Cursor·Perplexity·GitHub·LangChain·vLLM 등) 최신 항목이 11-25 이전이고, 11-26 Ollama·Cline 릴리스는 다른 매체 보도 없음",
-   "previous_attempt": {
-    "at": "2026-11-29T07:57:27+09:00",
-    "finished_at": "2026-11-29T07:57:27+09:00",
-    "status": "skipped",
-    "count": 1,
-    "note": "최근 3일(11-26 이후) 새 도구 소식 없음: 공식 changelog·릴리스(Claude Code·Codex·Cursor·Perplexity·GitHub·LangChain·vLLM 등) 최신 항목이 11-25 이전이고, 11-26 Ollama·Cline 릴리스는 다른 매체 보도 없음",
-    "skip_ids": [
-     "20261129_075727_2"
-    ]
-   },
-   "owner": "46243351315-1",
-   "at": "2026-11-29T17:36:13+09:00"
-  }
- },
+ "lease": {},
  "recoveries": [
   {
    "key": "20261006:C0C50SP7VV5-1791248113935869:AI 언어 모델",
@@ -123,6 +101,6 @@
  },
  "service_wait": {
   "failure_kind": "usage_limit",
-  "until": "2026-11-29T17:32:04+09:00"
+  "until": "2026-11-29T21:37:16+09:00"
  }
 }
