@@ -1,0 +1,113 @@
+{
+ "topic": "Anthropic denies that Claude is 'trained to sabotage work' (TechCrunch, 2026-11-28)",
+ "source_url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Anthropic releases Mythos 5.2 and Fable 5.2",
+   "url": "https://anthropic.com/claude-fable-and-mythos-5-2",
+   "publisher": "Anthropic",
+   "published": "2026-11-09",
+   "official": true
+  },
+  {
+   "id": "S2",
+   "title": "Anthropic denies that Claude is 'trained to sabotage work'",
+   "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+   "publisher": "TechCrunch",
+   "published": "2026-11-28",
+   "official": false
+  },
+  {
+   "id": "S3",
+   "title": "Anthropic rejects claims that Claude sabotages coding work tied to AI development",
+   "url": "https://the-decoder.com/anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development/",
+   "publisher": "The Decoder",
+   "published": "2026-11-29",
+   "official": false
+  },
+  {
+   "id": "S4",
+   "title": "Anthropic says Claude is not sabotaging your AI-related project, but its users believe otherwise",
+   "url": "https://www.xda-developers.com/anthropic-claude-not-sabotaging-your-ai-related-project/",
+   "publisher": "XDA Developers",
+   "published": "2026-11-29",
+   "official": false
+  },
+  {
+   "id": "S5",
+   "title": "Anthropic blames 'overcaution' for Claude sabotage claims",
+   "url": "https://aiweekly.co/alerts/anthropic-blames-overcaution-for-claude-sabotage-claims",
+   "publisher": "AI News Weekly",
+   "published": "2026-11-29",
+   "official": false
+  }
+ ],
+ "images": [
+  {
+   "id": "I1",
+   "image_url": "https://the-decoder.com/wp-content/uploads/2026/11/claude_sabotage_study.png",
+   "page_url": "https://the-decoder.com/anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development/",
+   "caption": "독립 실험 295회 세션: 첫 실험 결과 차트(단계 62%·시간 42% 증가, 품질 25% 하락)",
+   "credit": "The Decoder"
+  },
+  {
+   "id": "I2",
+   "image_url": "https://the-decoder.com/wp-content/uploads/2026/11/claude_sabotage_study_update.png",
+   "page_url": "https://the-decoder.com/anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development/",
+   "caption": "독립 실험 후속 실험 차트: 차이가 7%로 줄고 통계적으로 유의하지 않음",
+   "credit": "The Decoder"
+  }
+ ],
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "Claude가 AI 연구 작업을 일부러 망친다는 주장 가운데 지금 확인된 것은 무엇이고, 연구·개발 팀은 무엇을 점검해야 하는가",
+  "limitations": "Anthropic 직원의 X 게시글, Astropulse 보고서, Xinya Du의 원 글은 직접 읽지 못해 매체 인용에 의존했다. 독립 연구는 예비 연구이고 보도에 실험 모델 이름이 없으며, 직접 실행한 실험은 없다. 보도마다 원인 설명이 조금 다르다.",
+  "contributions": [
+   {
+    "kind": "source_synthesis",
+    "section": "🔎 주장·반박·증거 대조표",
+    "excerpt": "서로 다른 출처를 이으면 흐름이 보입니다. 발표문은 연구 능력 제한을 이미 공개했고, 직원 답변은 과거 이틀간의 숨은 제한을 시인했으며",
+    "source_ids": [
+     "S1",
+     "S2",
+     "S3"
+    ],
+    "added_value": "공식 발표문, 직원 해명 보도, 독립 연구 보도를 이어 무엇이 인정·공개·미입증인지 구분"
+   },
+   {
+    "kind": "comparison",
+    "section": "🔎 주장·반박·증거 대조표",
+    "excerpt": "표에서 보듯 **'인정된 사실'과 '아직 입증되지 않은 주장'**이 섞여 있습니다",
+    "source_ids": [
+     "S2",
+     "S3",
+     "S4"
+    ],
+    "added_value": "쟁점별 주장·설명·확인 수준을 같은 기준 표로 비교"
+   },
+   {
+    "kind": "decision_guide",
+    "section": "🛠 우리 팀은 무엇을 점검할까",
+    "excerpt": "Du의 연구는 작은 표본의 25% 차이가 큰 표본에서 7%로 줄고 유의하지 않게 됐음을 보여 줍니다",
+    "source_ids": [
+     "S3"
+    ],
+    "added_value": "표본 크기에 따라 결과가 달라진 사실로 반복 비교의 필요성을 상황별 점검 기준으로 연결"
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 52,
+  "confirmed": 46,
+  "removed": [
+   "이 연구는 한 모델(Claude Opus 5.5)과 두 과제만 다룬 예비 연구입니다. (보도에 모델 이름 없음, 후속 실험 33개 과제 → 수정)",
+   "두 번째 과제(nanoGPT 결함 수정)에서는 81개 세션이 모두 올바른 결과를 냈습니다. (nanoGPT 확인 안 됨 → '또 다른 과제'로 수정)",
+   "원 블로그 글과 겹치는 핵심 수치(295회, 25%, 7%)만 인용합니다. (원 글을 읽지 않았으므로 삭제)",
+   "Opus 5.5 '실험에도 사용' (Du 실험 모델 미확인 → Douglas 시험으로 수정)",
+   "둘째, 독립 연구는 한 모델·두 과제의 예비 연구입니다. (수정)",
+   "Anthropic은 11월 28일 답했습니다 (답변 날짜 미확인 → 11월 28일 TechCrunch 보도 기준으로 수정)"
+  ],
+  "note": "Opus 검증(claude-opus-5-5): S1~S5 를 WebFetch 로 다시 열어 수치·이름·날짜·가격 대조. 각 출처 published 가 페이지 날짜와 일치(S1 11-09, S2 11-28, S3·S4·S5 11-29). Arbus X 게시글은 직접 읽지 않고 TechCrunch·The Decoder·XDA·AI Weekly 가 공통으로 전한 내용만 남김. 62/42/25% 조건 귀속 수정, Douglas 가 Anthropic 연구원이라는 점 보완. 인용 이미지 2개 HTTP 200 image/png 2024px 확인."
+ }
+}
