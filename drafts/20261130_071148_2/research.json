@@ -1,0 +1,110 @@
+{
+ "topic": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token (GitHub issue #1890, antigravity-cli)",
+ "source_url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "agy acp --agent <custom-agent> consumes 4x Gemini quota per token in 1.5.17 vs 1.5.16 (Issue #1890)",
+   "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+   "publisher": "GitHub (google-antigravity/antigravity-cli)",
+   "published": "2026-11-27",
+   "official": false
+  },
+  {
+   "id": "S2",
+   "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+   "url": "https://news.ycombinator.com/item?id=50686688",
+   "publisher": "Hacker News",
+   "published": "2026-11-29",
+   "official": false
+  },
+  {
+   "id": "S3",
+   "title": "Antigravity Plans",
+   "url": "https://www.antigravity.google/docs/plans",
+   "publisher": "Google Antigravity",
+   "official": true
+  },
+  {
+   "id": "S4",
+   "title": "Antigravity CLI — Agents",
+   "url": "https://www.antigravity.google/docs/cli/commands/agents",
+   "publisher": "Google Antigravity",
+   "official": true
+  },
+  {
+   "id": "S5",
+   "title": "Antigravity CLI — Credits",
+   "url": "https://www.antigravity.google/docs/cli/credits",
+   "publisher": "Google Antigravity",
+   "official": true
+  },
+  {
+   "id": "S6",
+   "title": "Antigravity changelog",
+   "url": "https://www.antigravity.google/docs/changelog",
+   "publisher": "Google Antigravity",
+   "published": "2026-11-27",
+   "official": true
+  }
+ ],
+ "images": [],
+ "images_none_reason": "출처가 GitHub 이슈 스레드·해커뉴스·글자 중심 공식 문서라 원고 내용을 보여 주는 본문 그림이 없음",
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "Antigravity CLI 커스텀 에이전트의 쿼터 4배 논란에서 무엇이 확인됐고, 내 구독 쿼터는 어떻게 점검·절약할 수 있나",
+  "limitations": "직접 실행·측정하지 않았고 GitHub 이슈의 한 사용자 측정과 해커뉴스 댓글에 의존함. 다른 모델·요금제에서의 배율과 적용 범위, 긴 변경 기록 전체는 확인하지 못함. 이슈 개설일은 2026-11-26, 담당자 답변·종료일은 2026-11-27.",
+  "contributions": [
+   {
+    "kind": "calculation",
+    "section": "🔢 보고된 수치로 계산해 보기: 4배는 어디까지 4배인가",
+    "excerpt": "표의 두 소모값을 나누면 **약 4.97배**가 나옵니다. 그런데 이것은 한 번 실행할 때 줄어든 쿼터 전체의 비율입니다.",
+    "source_ids": [
+     "S1"
+    ],
+    "added_value": "보고된 소모량 비율(약 4.97배)을 API 환산 비용 비율(약 1.24배)로 나눠 토큰당 4.00배와 맞아떨어짐을 보이고, 5시간/주간 창의 4배 관계를 계산함"
+   },
+   {
+    "kind": "comparison",
+    "section": "⚖ 환경별로 달랐던 보고: 비교 정리",
+    "excerpt": "정리하면 **개인(소비자) 요금제의 커스텀 에이전트**에서 배율 증가가 보고됐고, 엔터프라이즈 프로젝트에서는",
+    "source_ids": [
+     "S1"
+    ],
+    "added_value": "서로 다른 조건의 사용자 보고를 한 표로 놓고 조건 차이를 명시해 우열 단정을 피함"
+   },
+   {
+    "kind": "source_synthesis",
+    "section": "📚 공식 문서는 무엇을 말하고 무엇을 말하지 않나",
+    "excerpt": "확인한 세 문서 어디에도 \"커스텀 에이전트는 더 높은 비율\"이라는 문장이 없었고, 이 문서화 부재가",
+    "source_ids": [
+     "S3",
+     "S4",
+     "S5",
+     "S1"
+    ],
+    "added_value": "요금제·에이전트·크레딧 문서와 담당자 답변을 연결해 공식 문서의 공백을 확인"
+   },
+   {
+    "kind": "decision_guide",
+    "section": "🧭 내 쿼터를 지키는 선택 기준 (해석)",
+    "excerpt": "실전에서는 같은 작업을 기본 에이전트와 커스텀 에이전트로 한 번씩 돌리고 `/usage` 의 변화량을 비교하",
+    "source_ids": [
+     "S1",
+     "S3",
+     "S4"
+    ],
+    "added_value": "독자 상황별 점검 항목과 제외 조건을 표로 제시"
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 42,
+  "confirmed": 40,
+  "removed": [
+   "도구가 하나도 없고 프롬프트가 한 줄뿐인 커스텀 에이전트였습니다. (\"프롬프트가 한 줄\" 부분 확인 안 됨 → tools: [] 로 수정)",
+   "그래서 이 글은 \"대략 4~5배\"라는 범위로만 받아들이기를 권합니다. (원문 표의 API 환산 비용으로 4.97배÷1.24배=4.00배가 설명되므로 삭제·수정)"
+  ],
+  "note": "Opus 검증: S1 GitHub 이슈 #1890 을 다시 열어 개설 2026-11-26·담당자(yaoshengzhe) 답변 및 completed 종료 2026-11-27, 측정 표(주간·5시간 pp, API 환산 비용, $/pp, 4.001×), 댓글(lolmatikx 11-26 45분, Pgooone 11-27 10분, aberoham 1.5.20 엔터프라이즈, wbkepler 1.5.17 Windows 1.05배, 👎468) 확인. S2 해커뉴스는 페이지와 HN API 로 2026-11-29 10:46 UTC 게시·555점·댓글 283개 확인. S3~S5 공식 문서(요금제·에이전트·크레딧)와 S6 변경 기록 v2.36.0(2026-11-27) 선불 지갑 수정, CLI 목록 v1.5.16 까지 확인. 배율 계산을 다시 해 4.97배(소모량)÷1.24배(API 환산 비용)=4.00배(토큰당)로 원문 정의와 일치하도록 해석을 고침. '한도는 언제든' → '변경될 수 있다'(원문 subject to modification), 👎 반응 수·HN 점수 직접 확인값으로 수정, 원인 배제 근거를 원문 문장(도구·안전 모니터·429·재개 0건)으로 수정, S6 source_ids 추가. EGRESS_BLOCKED 출처 없음."
+ }
+}
