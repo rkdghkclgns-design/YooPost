@@ -8722,5 +8722,23 @@
    "https://accel.com/news/backing-rocket-and-the-shift-to-vibe-solutioning"
   ],
   "draft_id": "20261130_072534_4"
+ },
+ {
+  "date": "2026-11-30",
+  "title": "🔒 에이전트에 도구를 붙이기 전, OX Security 54만 건 스캔이 던진 점검 질문 3가지",
+  "topic": "AI Agents Are Taking Orders From Strangers, OX Security Research Finds — 'Plug and Pray: How AI Is Changing Software Supply Chain Attacks' (OX Security, 2026-11-23)",
+  "category": "AI 보안",
+  "source_url": "https://finance.yahoo.com/technology/ai/articles/ai-agents-taking-orders-strangers-150000503.html",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/11/ox-security-54-3.html"
+  },
+  "sources": [
+   "https://finance.yahoo.com/technology/ai/articles/ai-agents-taking-orders-strangers-150000503.html",
+   "https://vibegraveyard.ai/story/ox-security-plug-and-pray-mcp-agent-skills-study/",
+   "https://dev.to/dekita/your-agent-already-has-the-keys-audit-the-instructions-before-you-connect-563b",
+   "https://helpnetsecurity.com/2026/05/05/ai-agent-security-skills-blind-spots",
+   "https://www.infosecurity-magazine.com/news/researchers-new-ai-attack-path/"
+  ],
+  "draft_id": "20261130_073244_5"
  }
 ]
