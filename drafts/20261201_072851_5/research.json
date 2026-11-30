@@ -1,0 +1,92 @@
+{
+ "topic": "UK says cyberattack on pensions department was 'AI-enabled' (TechCrunch, 2026-11-30) / Temporary disruption to some DWP online services (GOV.UK, 2026-11-27)",
+ "source_url": "https://www.gov.uk/government/news/temporary-disruption-to-some-dwp-online-services",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Temporary disruption to some DWP online services",
+   "url": "https://www.gov.uk/government/news/temporary-disruption-to-some-dwp-online-services",
+   "publisher": "GOV.UK (DWP)",
+   "published": "2026-11-27",
+   "official": true
+  },
+  {
+   "id": "S2",
+   "title": "UK says cyberattack on pensions department was 'AI-enabled'",
+   "url": "https://techcrunch.com/2026/11/30/uk-says-cyberattack-on-welfare-department-was-ai-enabled/",
+   "publisher": "TechCrunch",
+   "published": "2026-11-30",
+   "official": false
+  },
+  {
+   "id": "S3",
+   "title": "Prime Minsiter confirms DWP cyber attack was AI-assisted",
+   "url": "https://www.cityam.com/prime-minsiter-confirms-dwp-cyber-attack-was-ai-assisted/",
+   "publisher": "City AM",
+   "published": "2026-11-30",
+   "official": false
+  },
+  {
+   "id": "S4",
+   "title": "Cyber attack on DWP services likely carried out by 'AI tools', Burnham warns",
+   "url": "https://www.lbc.co.uk/article/cyber-attack-dwp-used-ai-tools-5HjdnkS_2/",
+   "publisher": "LBC",
+   "published": "2026-11-30",
+   "official": false
+  },
+  {
+   "id": "S5",
+   "title": "Government to investigate 'AI-enabled' DWP cyber attack",
+   "url": "https://businesscloud.co.uk/news/government-to-investigate-ai-enabled-dwp-cyber-attack/",
+   "publisher": "BusinessCloud",
+   "published": "2026-11-30",
+   "official": false
+  },
+  {
+   "id": "S6",
+   "title": "Familiar weaknesses, exploited faster: defending against agentic cyber attacks",
+   "url": "https://www.ncsc.gov.uk/blogs/familiar-weaknesses-exploited-faster-defending-against-agentic-cyber-attacks",
+   "publisher": "NCSC (UK)",
+   "published": "2026-11-24",
+   "official": true
+  }
+ ],
+ "images": [],
+ "images_none_reason": "GOV.UK 안내문은 글자뿐이고, NCSC 블로그에는 장식용 헤더 사진 외에 도표가 없으며 TechCrunch 의 사진은 의회 중계 화면이라 원고 내용을 설명하지 않는다.",
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "영국 DWP 공격이 'AI 지원'이라는 총리 발언은 어디까지 확인됐고, 우리 조직은 무엇부터 점검해야 하나?",
+  "limitations": "DWP 공격의 기술 보고서·공격자·AI 의 구체적 역할은 공개되지 않았다. NCSC 글은 DWP 사건을 언급하지 않으며 두 문서의 연결은 해석이다. 직접 실행한 시험은 없다. 총리 발언은 기사 인용 기준이며 의회 중계 원문은 직접 확인하지 않았다.",
+  "contributions": [
+   {
+    "kind": "source_synthesis",
+    "section": "🔗 NCSC 분석과 겹쳐 읽으면 보이는 것",
+    "excerpt": "악용된 약점이 새 것이 아니라는 점**입니다. 도구가 평범한 공격자에게 새 능력을 주는 것도 아니라고 합니다",
+    "source_ids": [
+     "S2",
+     "S3",
+     "S6"
+    ],
+    "added_value": "NCSC 분석과 총리 발언·보도를 항목별로 겹쳐 읽고 확인된 정도를 구분"
+   },
+   {
+    "kind": "decision_guide",
+    "section": "🛡 우리 조직이 오늘 점검할 순서",
+    "excerpt": "아래 표는 NCSC 권고를 상황별로 재배열한 이 글의 판단 가이드이며, NCSC 가 우선순위를 이렇게 정한 것은 아닙니다",
+    "source_ids": [
+     "S6"
+    ],
+    "added_value": "NCSC 권고를 조직 상황별 우선순위 표로 재배열하고 한계를 명시"
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 62,
+  "confirmed": 62,
+  "removed": [
+   "일부 매체 제목은 AI 가 수천 개 계정을 뚫었다고 쓰지만, 본문에는 계정 수가 없고 AI 관여도 '의심' 수준으로만 적힌 경우가 있었습니다.",
+   "LBC: 장관이 국가 개입 가능성을 배제하지 않음 (이 LBC 기사 본문에 없고 다른 기사 사이드바 요약에만 있음)"
+  ],
+  "note": "Opus 검증 (claude-opus-5-5): 6개 출처를 모두 다시 열어 대조, 각 published 가 페이지 날짜와 일치(GOV.UK 11-27 첫 게시·11-29 갱신, TechCrunch·City AM·LBC·BusinessCloud 11-30, NCSC 11-24). 수정: 'AI 도구의 도움을 받은 것으로 보인다' 단정·완화 표현을 기사별 실제 표현으로 구분(총리 인용 'does indicate'·LBC/BusinessCloud 'We are confirming', TechCrunch·LBC 요약 'likely', City AM 제목 'confirms'); '공격 6일 전 NCSC' → 공격 이틀 전(11-24 vs 11-26); TechCrunch 는 '목요일'만, LBC 는 '목요일 저녁'으로 구분; 11-29 GOV.UK 갱신 내용을 변경 이력 문구대로; 600명은 LBC·City AM 기준, GOV.UK 는 '월요일 추가 인력'만; TechCrunch '시끄러운 공격'은 일반론으로 명시(DWP 특징 아님); 매체 비교표 한계 칸을 기사 내용대로; NCSC 약점 예시·권고 문구를 원문대로; TechCrunch 제목을 현재 페이지 제목(pensions department)으로. Artex·Cairn 과 DWP 연결은 미확인으로 유지. 이미지 없음 사유 확인(NCSC 본문 그림 없음·헤더 사진만, GOV.UK 글자뿐, TechCrunch 사진은 의회 중계 화면)."
+ }
+}
