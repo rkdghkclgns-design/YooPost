@@ -12,8 +12,8 @@
    "rejected_candidates": [],
    "last_notified": {
     "result": "failed",
-    "kind": "usage_limit",
-    "note": "Codex 구독 사용량 한도에 도달했습니다. 사용량 초기화 시각을 확인해 주세요 (exit=1)"
+    "kind": "authentication",
+    "note": "Codex 클라우드 전용 인증이 만료되었거나 거부되었습니다. 전용 로그인을 갱신해 주세요 (exit=1)"
    },
    "finished_at": "2026-11-30T21:07:23+09:00",
    "next_retry_at": "2026-12-01T01:07:23+09:00"
