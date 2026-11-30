@@ -1,0 +1,110 @@
+{
+ "topic": "Adobe Analytics: 2026 블랙프라이데이 미국 온라인 지출 131억 달러, AI 유입 방문 두 배 (Digital Commerce 360, 2026-11-28) / Marketing Newsroom·The Boston Report·DesignRush 보도",
+ "source_url": "https://www.digitalcommerce360.com/article/black-friday-ecommerce-sales/",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Black Friday ecommerce sales top $13 billion in 2026 as AI-driven shopping surges",
+   "url": "https://www.digitalcommerce360.com/article/black-friday-ecommerce-sales/",
+   "publisher": "Digital Commerce 360",
+   "published": "2026-11-28",
+   "official": false
+  },
+  {
+   "id": "S2",
+   "title": "Black Friday online spend hit $13.1bn, AI visits doubled",
+   "url": "https://marketingnewsroom.com/ecommerce/us-black-friday-online-spend-adobe-ai-traffic/",
+   "publisher": "Marketing Newsroom",
+   "published": "2026-11-29",
+   "official": false
+  },
+  {
+   "id": "S3",
+   "title": "Black Friday Online Sales Hit $13.1B",
+   "url": "https://thebostonreport.com/2026/11/29/adobe-black-friday-online-sales-record-13-1-billion-2026",
+   "publisher": "The Boston Report",
+   "published": "2026-11-29",
+   "official": false
+  },
+  {
+   "id": "S4",
+   "title": "Adobe Finds AI Traffic Doubled on Black Friday: 3 Ecommerce Fixes",
+   "url": "https://news.designrush.com/adobe-black-friday-2026-ai-traffic-retailers-doubled",
+   "publisher": "DesignRush",
+   "published": "2026-11-30",
+   "official": false
+  },
+  {
+   "id": "S5",
+   "title": "Adobe: U.S. Holiday Shopping Season to Hit Record $275.1 Billion Online, Rising 6.7% YoY",
+   "url": "https://news.adobe.com/news/2026/09/adobe-us-holiday-shopping-season-to-hit-record",
+   "publisher": "Adobe",
+   "published": "2026-09-28",
+   "official": true
+  }
+ ],
+ "images": [
+  {
+   "id": "I1",
+   "image_url": "https://news.adobe.com/news/downloads/images/2026/09/media_19ab6d5676e580883f2b73b625678db52796466c8.png",
+   "page_url": "https://news.adobe.com/news/2026/09/adobe-us-holiday-shopping-season-to-hit-record",
+   "caption": "연말 시즌 미국 온라인 지출 추이와 2026년 예측 2,751억 달러 (Adobe Analytics)",
+   "credit": "Adobe"
+  }
+ ],
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "블랙프라이데이 AI 유입 두 배·전환율 68%라는 보도 숫자에서 무엇을 말할 수 있고, 무엇은 말할 수 없나?",
+  "limitations": "Adobe의 블랙프라이데이 결과 원문(business.adobe.com HTTP 503, news.adobe.com 결과 발표 미발견)을 읽지 못하고 4개 매체 보도로 교차함. Bain/Similarweb 1% 미만은 DesignRush 2차 보도. 계산은 보도 수치로 한 산술이며 직접 실측·실행 없음. 사이버먼데이 확정치 없음.",
+  "contributions": [
+   {
+    "kind": "calculation",
+    "section": "🧮 계산해 보기: 전환율 +68%, 방문당 매출 +126%의 간극",
+    "excerpt": "비AI 방문의 전환율을 1, 방문당 매출을 1로 두면 AI 유입 방문의 전환율은 1.68,",
+    "source_ids": [
+     "S1",
+     "S2",
+     "S4"
+    ],
+    "added_value": "전환율 +68%와 방문당 매출 +126%를 결합해 구매 한 건당 금액 약 35% 높음을 추정하고 가정을 표시"
+   },
+   {
+    "kind": "comparison",
+    "section": "⚖ Adobe·Salesforce·Shopify: 숫자를 나란히 놓기 전에",
+    "excerpt": "Shopify는 입점 판매자 매출을 76억 달러(+21%)로 발표했습니다. 범위(미국·전 세계)와 표본이 달라 직접 비교할 수 없습니다.",
+    "source_ids": [
+     "S1",
+     "S4"
+    ],
+    "added_value": "Adobe·Salesforce·Shopify의 범위·표본 차이를 표로 비교해 직접 비교 불가 조건을 명시"
+   },
+   {
+    "kind": "decision_guide",
+    "section": "🧭 소매·마케팅 팀을 위한 판단 기준",
+    "excerpt": "아래는 보도된 수치에서 끌어낸 해석이며 Adobe의 권고가 아닙니다.",
+    "source_ids": [
+     "S4"
+    ],
+    "added_value": "팀 상황별 먼저 볼 지표와 보류할 판단을 정리"
+   },
+   {
+    "kind": "source_synthesis",
+    "section": "🔍 증가율과 비중은 다른 질문입니다",
+    "excerpt": "그렇다면 두 사실은 모순되지 않습니다. 비중이 작은 채널은 두 배가 되어도 전체에서 여전히 작을 수 있고",
+    "source_ids": [
+     "S1",
+     "S4"
+    ],
+    "added_value": "증가율(Adobe)과 비중(Bain 분석)이 다른 질문임을 서로 다른 출처를 이어 해석"
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 62,
+  "confirmed": 61,
+  "removed": [
+   "또 한 매체는 쇼핑객의 69%가 AI 어시스턴트의 도움으로 산 물건을 반품할 가능성이 낮다고 답했다고 소개했지만, 조사 방법이 확인되지 않아 참고용입니다. (S1~S4 어디에도 없음)"
+  ],
+  "note": "Opus 검증(claude-opus-5-5): S1~S5 를 WebFetch 로 다시 열어 수치·날짜·이름을 하나씩 대조. 131억 달러·+11.1%·전년 118억·예측 129억(+9.2%)·AI 유입 +100%(예측 95%)·전환율 +68%(전년 38%)·장바구니 +61%·방문당 매출 +126% 는 S1/S2/S4 일치. 추수감사절 71억(+10.4%, 예측 69억)·모바일 63.2%·프라티니 74%(링크드인)·토 61억/일 64억 예측은 S3, 추수감사절 AI 유입 162%(S3)·163%(S4) 범위 유지. 9월 예측(2,751억 +6.7%, 추수감사절 69억 +8.5%, 사이버먼데이 151억 +6.2%, 닷새 475억 +7.4%, AI 유입 130/159/95/88%, 링크 클릭 정의)은 S5 원문 확인, 2025년 2,578억은 S5 차트 이미지로 확인. Salesforce·Shopify·Adobe 표본 수치는 S1, Salesforce 에이전트 +11% vs +4.8%·Bain/Similarweb 1% 미만(2차)·805%·세 가지 제안은 S4. 계산 재계산: 2.26/1.68=1.345, 71+131=202억, 202/475=42.5%, 61+64+151=276억, 합 478억, 11.1-9.2=1.9%p, 모바일 74/131≈56.5%(보도 56.7%). 출처 published 는 각 페이지 날짜와 일치(S1 11-28, S2 11-29, S3 11-29, S4 11-30, S5 09-28). Adobe 결과 원문(business.adobe.com holiday-shopping-report)은 재시도에도 HTTP 503 이고 news.adobe.com 결과 보도자료는 검색되지 않아 출처 추가 못함. 'Adobe가 비중을 공개하지 않았다'는 '보도 자료에 나오지 않는다'로 표현 수정, 모바일 63.2%·프라티니 발언 출처를 The Boston Report 로 명시. 이미지 I1: HTTP 200 image/png 2000x1000, S5 본문 'Holiday Season Topline Spending' 차트(2019~2026 시즌 지출, 2026 예측 2,751억) — 본문 첫 소제목과 관련."
+ }
+}
