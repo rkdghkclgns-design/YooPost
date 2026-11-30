@@ -8795,5 +8795,23 @@
    "https://the-decoder.com/spacex-bets-60-billion-on-cursor-to-catch-openai-and-anthropic/"
   ],
   "draft_id": "20261201_071042_2"
+ },
+ {
+  "date": "2026-12-01",
+  "title": "🧠 Stable GDN-2: 선형 어텐션의 상태 폭주를 대칭 삭제로 막을 수 있을까",
+  "topic": "Stable Gated DeltaNet-2: Understanding and Mitigating Recurrent State Instability",
+  "category": "AI 논문 분석",
+  "source_url": "https://arxiv.org/abs/2611.34051",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/12/stable-gdn-2.html"
+  },
+  "sources": [
+   "https://arxiv.org/abs/2611.34051",
+   "https://arxiv.org/html/2611.34051",
+   "https://huggingface.co/papers/2611.34051",
+   "https://arxiv.org/abs/2605.22791",
+   "https://arxiv.org/html/2605.22791"
+  ],
+  "draft_id": "20261201_071626_3"
  }
 ]
