@@ -1,0 +1,105 @@
+{
+ "topic": "We Must Pace the Frontier, Part 2 — Anthropic delays next model's pre-training, Dario Amodei (2026-11-30) / OpenAI: People must remain in control of the future",
+ "source_url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "We Must Pace the Frontier, Part 2",
+   "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+   "publisher": "Dario Amodei (Anthropic)",
+   "published": "2026-11-30",
+   "official": true
+  },
+  {
+   "id": "S2",
+   "title": "People must remain in control of the future",
+   "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
+   "publisher": "OpenAI",
+   "published": "2026-11-30",
+   "official": true
+  },
+  {
+   "id": "S3",
+   "title": "Perplexity and intelligence",
+   "url": "https://openai.com/index/perplexity-and-intelligence/",
+   "publisher": "OpenAI",
+   "published": "2026-11-22",
+   "official": true
+  },
+  {
+   "id": "S4",
+   "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
+   "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+   "publisher": "TechCrunch",
+   "published": "2026-11-30",
+   "official": false
+  },
+  {
+   "id": "S5",
+   "title": "OpenAI echoes Anthropic's call to pace AI, minus the details",
+   "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+   "publisher": "TechCrunch",
+   "published": "2026-11-30",
+   "official": false
+  }
+ ],
+ "images": [],
+ "images_none_reason": "공식 출처(에세이·OpenAI 글) 본문에 그림이 없고 글자 중심 문서입니다. perplexity 그래프는 추출된 이미지 주소를 확인하지 못했습니다.",
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "Anthropic의 사전학습 연기와 OpenAI의 한계선 제안은 각각 무엇을 확인해 주고, 모델을 쓰는 팀은 무엇을 점검해야 하나",
+  "limitations": "직접 실행·실측 없음. 아모데이 에세이는 화면에 'November 2026'으로만 표시되나 페이지의 time 태그(dateTime=2026-11-30)와 TechCrunch 보도(2026-11-30 07:59 PST)로 2026-11-30 확인. METR·Politico 내용은 TechCrunch 인용이며 원문 미확인. 출시일·모델명 미공개.",
+  "contributions": [
+   {
+    "kind": "calculation",
+    "section": "🧮 OpenAI 쪽: perplexity 수치로 읽는 '능력 한계선'",
+    "excerpt": "GPT-3.5에서 GPT-4까지 약 0.99에서 약 0.91로 **약 0.08** 내려갔고",
+    "source_ids": [
+     "S3"
+    ],
+    "added_value": "OpenAI가 본문에 제시한 로그 perplexity 수치를 모델 간 하락 폭으로 계산해, 다음 구간까지 얼마나 남았는지 가늠하게 한다(해석 한계 명시)."
+   },
+   {
+    "kind": "comparison",
+    "section": "⚖ 두 회사 글을 같은 조건으로 나란히 놓으면",
+    "excerpt": "두 글은 목적과 형식이 다릅니다. 아모데이의 글은 길고 항목별로 구체적이며",
+    "source_ids": [
+     "S1",
+     "S2",
+     "S4"
+    ],
+    "added_value": "두 회사 글을 같은 항목(일정·정부 역할·집행·측정·경쟁 환경)으로 나란히 비교해 무엇이 비어 있는지 보여 준다."
+   },
+   {
+    "kind": "decision_guide",
+    "section": "🧑‍💻 모델을 가져다 쓰는 팀이 점검할 것",
+    "excerpt": "아래는 출처에 적힌 사실을 바탕으로 한 **이 글의 판단 가이드**이며, 두 회사가 제시한 절차가 아닙니다. 기준은 '내 제품 계획이 다음 세대 모델 공개 시점에 얼마나 기대고 있는가'입니다.",
+    "source_ids": [
+     "S1",
+     "S4"
+    ],
+    "added_value": "모델 의존 팀의 상황별 판단 기준과 근거·한계를 제시한다."
+   },
+   {
+    "kind": "source_synthesis",
+    "section": "⚖ 두 회사 글을 같은 조건으로 나란히 놓으면",
+    "excerpt": "한 가지 짚을 점은 **중단 사유**입니다. Anthropic의 연기는 특정 사고 때문이 아니라고 했지만",
+    "source_ids": [
+     "S2",
+     "S4",
+     "S5"
+    ],
+    "added_value": "Anthropic 에세이, OpenAI 글, TechCrunch 보도를 연결해 두 회사 중단·연기의 사유 차이를 정리한다."
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 62,
+  "confirmed": 62,
+  "removed": [
+   "아모데이는 이 연기를 '일시 중단'이 아니라고 선을 긋습니다. (에세이에 없는 표현 — '개발 중단은 불가능·바람직하지 않지만 속도를 늦춰야 한다'로 수정)",
+   "주요 알고리즘 개선은 '학습 전에' 평가 (원문에 '학습 전' 없음 — '새로운 주요 알고리즘 개선마다 평가 시작'으로 수정)"
+  ],
+  "note": "Opus 검증(claude-opus-5-5): S1~S5 를 WebFetch 로 다시 열어 수치·날짜·이름·직함·인용을 대조. 수정: 인력 이동(수십 명 이동, 100명+ 추가 이동 중), 외부 소프트웨어 '교체 추진', perplexity 수치는 표가 아닌 본문 문장, OpenAI 'real competitive cost' 번역, 불럭 직함(senior policy director), RSP 등 링크 위치(본문), FAQ 에 1월 연장 가능성 추가. S1 published 는 페이지 time 태그 dateTime=2026-11-30 으로 확인(화면 표기 'November 2026'). S2 2026-11-30, S3 2026-11-22, S4 2026-11-30 07:59 PST, S5 2026-11-30 13:17 PST 페이지 표기와 일치. EGRESS_BLOCKED 출처 없음."
+ }
+}
