@@ -1,0 +1,120 @@
+{
+ "topic": "Cursor is now Grok Build (Grok / SpaceXSI)",
+ "source_url": "https://grok.com/news/cursor-is-now-grok-build",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Cursor is now Grok Build",
+   "url": "https://grok.com/news/cursor-is-now-grok-build",
+   "publisher": "Grok (SpaceXSI)",
+   "published": "2026-11-30",
+   "official": true
+  },
+  {
+   "id": "S2",
+   "title": "SpaceXSI absorbs Cursor into Grok Build, retiring the brand it bought for $60 billion in August",
+   "url": "https://the-decoder.com/spacexsi-absorbs-cursor-into-grok-build-retiring-the-brand-it-bought-for-60-billion-in-august/",
+   "publisher": "The Decoder",
+   "published": "2026-11-30",
+   "official": false
+  },
+  {
+   "id": "S3",
+   "title": "Cursor becomes Grok Build with a rewritten Agents Window",
+   "url": "https://www.testingcatalog.com/cursor-becomes-grok-build-with-a-rewritten-agents-window/",
+   "publisher": "TestingCatalog",
+   "published": "2026-11-30",
+   "official": false
+  },
+  {
+   "id": "S4",
+   "title": "Cursor becomes Grok Build",
+   "url": "https://news.sulat.com/2026/12/01/cursor-grok-build/",
+   "publisher": "Sulat AI & Tech News",
+   "published": "2026-12-01",
+   "official": false
+  },
+  {
+   "id": "S5",
+   "title": "SpaceX bets $60 billion on Cursor to catch OpenAI and Anthropic",
+   "url": "https://the-decoder.com/spacex-bets-60-billion-on-cursor-to-catch-openai-and-anthropic/",
+   "publisher": "The Decoder",
+   "published": "2026-06-16",
+   "official": false
+  }
+ ],
+ "images": [
+  {
+   "id": "I1",
+   "image_url": "https://media.x.ai/cdn-cgi/image/fit=scale-down,onerror=redirect,f=auto/v1/website/grok-build_light_v3-0739016b.png",
+   "page_url": "https://grok.com/news/cursor-is-now-grok-build",
+   "caption": "Grok 제품군(Grok, Grok Build 등)을 하나로 묶어 보여 주는 도표",
+   "credit": "Grok (SpaceXSI)"
+  },
+  {
+   "id": "I2",
+   "image_url": "https://media.x.ai/cdn-cgi/image/fit=scale-down,onerror=redirect,f=auto/v1/website/grok-build_features-11c93bfc.webp",
+   "page_url": "https://grok.com/news/cursor-is-now-grok-build",
+   "caption": "멀티플레이어 Projects·Apps·Agents SDK·Computer use 등 새 기능 소개 그림",
+   "credit": "Grok (SpaceXSI)"
+  },
+  {
+   "id": "I3",
+   "image_url": "https://media.x.ai/cdn-cgi/image/fit=scale-down,onerror=redirect,f=auto/v1/website/grok-build_tui-0968175c.webp",
+   "page_url": "https://grok.com/news/cursor-is-now-grok-build",
+   "caption": "Grok Build TUI v1.0 터미널 화면",
+   "credit": "Grok (SpaceXSI)"
+  }
+ ],
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "Cursor가 Grok Build로 바뀌면 기존 사용자와 팀은 무엇을 확인하고 언제까지 바꿔야 하나?",
+  "limitations": "직접 설치·실행하지 않았고 속도 수치는 회사 설명이며 독립 검증이 없다. 가격·요금제·정식 확대 시점·외부 모델 세부 조건은 미공개. 인수 금액은 공식 발표문이 아닌 매체 보도.",
+  "contributions": [
+   {
+    "kind": "source_synthesis",
+    "section": "📰 두 원문을 겹쳐 읽으면 보이는 흐름",
+    "excerpt": "공식 발표문과 매체 기사를 나란히 놓으면 **무엇이 확정이고 무엇이 해석인지**가 갈립니다. 발표문은 인수가 8월에 끝났고 제",
+    "source_ids": [
+     "S1",
+     "S2",
+     "S5"
+    ],
+    "added_value": "공식 발표문과 매체 보도를 대조해 확정 사실(8월 인수 완료)과 보도 수치(600억 달러)·해석을 구분하고 시점 불일치를 명시"
+   },
+   {
+    "kind": "decision_guide",
+    "section": "⚖ 기존 Cursor 사용자 상황별 판단 기준",
+    "excerpt": "이 소식을 읽는 독자의 질문은 결국 **'지금 내가 쓰는 Cursor는 어떻게 되나, 옮겨야 하나'**일 것입니다. 공식 근거",
+    "source_ids": [
+     "S1",
+     "S3"
+    ],
+    "added_value": "개인·팀·CLI 자동화·Claude Code 사용자 등 상황별로 지금 할 일과 미룰 이유를 정리"
+   },
+   {
+    "kind": "decision_guide",
+    "section": "🗓 12월 7일 전에 점검할 것: 팀 사용자 체크리스트",
+    "excerpt": "가장 구체적인 날짜는 **12월 7일**입니다. 발표문은 Slack, GitHub, Linear, Jira 같은 앱에서 에이전",
+    "source_ids": [
+     "S1",
+     "S2"
+    ],
+    "added_value": "12월 7일 @Build 전환 대상과 영향 없는 CLI·API 자동화를 구분해 점검 순서 제안"
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 46,
+  "confirmed": 44,
+  "removed": [
+   "개인 사용자에게 무엇이 바뀌는지는 이 기사에도 나오지 않습니다. (The Decoder 기사 범위에 대한 단정 — 근거 불충분해 삭제)"
+  ],
+  "corrected": [
+   "Sulat 후기: '로그인 화면이 없어 에이전트 세션을 시험하지 못했다' → '로그인하지 않아 에이전트 세션은 실행해 보지 않았다'(원문: I didn't sign in), 설치 대상 Grok Build CLI·채널 표기 보정",
+   "/import-claude 가져오는 항목: TestingCatalog 단독 인용 → 공식 발표문 원문으로 확인(설정·권한·환경 변수·MCP 서버·훅), 본문·FAQ 출처 표기 수정",
+   "Computer use·멀티플레이어 Projects 설명을 공식 문구(데스크톱 앱 조작·UI 확인, 공유 공간·공유 맥락)에 맞게 보정"
+  ],
+  "note": "Opus 검증: S1 공식 발표문(grok.com, 페이지 날짜 30 Nov 2026)을 원문 HTML로 다시 받아 전 문장 대조(3x more responsive, worker threads, VS Code internals 분리, weeks instead of months, 5개 브랜드, 신기능 5종, TUI 항목, /import-claude·/resume-*, 12월 3일 워크숍, 12월 7일 @Build, CLI·API agent 자동화 유지, 8월 인수 완료). S2 The Decoder(2026-11-30): 제목의 '8월 600억 달러'는 매체 표기, 기사 본문에 속도 수치 없음. S5 The Decoder(2026-06-16): 600억 달러는 로이터·블룸버그 인용, 'formally closed'와 'expected to close in Q3' 서술 혼재 확인 → 공식 발표문 기준 '8월'만 사용, 금액은 매체 보도로만 표기. 속도: 공식·TestingCatalog '3x more responsive', TestingCatalog가 인용한 Grok Build 게시글·Sulat '3-10x faster' — 원고의 구분 표기 유지. S3 TestingCatalog(30 Nov 2026)·S4 Sulat(1 Dec 2026) 페이지 날짜와 published 일치. 인용 이미지 3개는 S1 본문 그림(og:image 아님)으로 HTTP 200 image/* (5760x2460 PNG, 5760x3240, 1920x1080) 확인, 캡션이 본문 alt(제품군·신기능 4종·TUI v1.0 화면)와 일치. EGRESS_BLOCKED 출처 없음."
+ }
+}
