@@ -8759,5 +8759,23 @@
    "https://www.pinsentmasons.com/out-law/news/ai-agents-dark-patterns-digital-fairness-act"
   ],
   "draft_id": "20261130_074045_6"
+ },
+ {
+  "date": "2026-12-01",
+  "title": "🧭 Anthropic 다음 모델 사전학습 6주 이상 연기, OpenAI의 '한계선' 제안과 무엇이 다른가",
+  "topic": "We Must Pace the Frontier, Part 2 — Anthropic delays next model's pre-training, Dario Amodei (2026-11-30) / OpenAI: People must remain in control of the future",
+  "category": "AI 언어 모델",
+  "source_url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/12/anthropic-6-openai.html"
+  },
+  "sources": [
+   "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+   "https://openai.com/index/people-must-remain-in-control-of-the-future/",
+   "https://openai.com/index/perplexity-and-intelligence/",
+   "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+   "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/"
+  ],
+  "draft_id": "20261201_070536_1"
  }
 ]
