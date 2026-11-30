@@ -8830,5 +8830,24 @@
    "https://techcrunch.com/2026/09/29/openai-takes-on-microsoft-with-the-launch-of-what-feels-a-whole-lot-like-chatgpts-own-office-suite/"
   ],
   "draft_id": "20261201_072327_4"
+ },
+ {
+  "date": "2026-12-01",
+  "title": "🔒 DWP 사이버 공격은 'AI 지원'이었나: 총리 발언과 NCSC 분석으로 점검하는 우리 조직",
+  "topic": "UK says cyberattack on pensions department was 'AI-enabled' (TechCrunch, 2026-11-30) / Temporary disruption to some DWP online services (GOV.UK, 2026-11-27)",
+  "category": "AI 보안",
+  "source_url": "https://www.gov.uk/government/news/temporary-disruption-to-some-dwp-online-services",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/12/dwp-ai-ncsc.html"
+  },
+  "sources": [
+   "https://www.gov.uk/government/news/temporary-disruption-to-some-dwp-online-services",
+   "https://techcrunch.com/2026/11/30/uk-says-cyberattack-on-welfare-department-was-ai-enabled/",
+   "https://www.cityam.com/prime-minsiter-confirms-dwp-cyber-attack-was-ai-assisted/",
+   "https://www.lbc.co.uk/article/cyber-attack-dwp-used-ai-tools-5HjdnkS_2/",
+   "https://businesscloud.co.uk/news/government-to-investigate-ai-enabled-dwp-cyber-attack/",
+   "https://www.ncsc.gov.uk/blogs/familiar-weaknesses-exploited-faster-defending-against-agentic-cyber-attacks"
+  ],
+  "draft_id": "20261201_072851_5"
  }
 ]
