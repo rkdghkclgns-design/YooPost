@@ -1,0 +1,92 @@
+{
+ "topic": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google (TechCrunch, 2026-11-30) / AWS Quick: AI for work (Amazon, 2026-11-30)",
+ "source_url": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "AWS Quick: AI for work (Quick Docs, Sheets, Slides)",
+   "url": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work",
+   "publisher": "Amazon",
+   "published": "2026-11-30",
+   "official": true
+  },
+  {
+   "id": "S2",
+   "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
+   "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
+   "publisher": "TechCrunch",
+   "published": "2026-11-30",
+   "official": false
+  },
+  {
+   "id": "S3",
+   "title": "Amazon Quick adds Microsoft Excel, PowerPoint extensions and updates the Word extension (Preview)",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/04/amazon-quick-microsoft-excel",
+   "publisher": "AWS",
+   "published": "2026-04-30",
+   "official": true
+  },
+  {
+   "id": "S4",
+   "title": "OpenAI takes on Microsoft with the launch of what feels a whole lot like ChatGPT's own office suite",
+   "url": "https://techcrunch.com/2026/09/29/openai-takes-on-microsoft-with-the-launch-of-what-feels-a-whole-lot-like-chatgpts-own-office-suite/",
+   "publisher": "TechCrunch",
+   "published": "2026-09-29",
+   "official": false
+  }
+ ],
+ "images": [
+  {
+   "id": "I1",
+   "image_url": "https://techcrunch.com/wp-content/uploads/2026/11/AWS-Quick-e1796045520819.png",
+   "page_url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
+   "caption": "에이전트가 문서 안에서 일하는 방식: Quick Sheets 화면에 동료(Sam)와 Quick 커서가 함께 표시된 모습",
+   "credit": "Amazon Web Services (via TechCrunch)"
+  },
+  {
+   "id": "I2",
+   "image_url": "https://assets.aboutamazon.com/dims4/default/29156ab/2147483647/strip/true/crop/1600x900+0+0/resize/1320x743!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2F60%2F70%2F4eca2f0f42aca015aa78257dcff5%2Findustryconnectors-awsquick-inline-amazonnewsck112926.png",
+   "page_url": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work",
+   "caption": "산업별 카탈로그: AWS Quick에 연결되는 산업 커넥터 파트너 목록",
+   "credit": "Amazon"
+  }
+ ],
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "AWS Quick의 새 문서·시트·슬라이드 앱은 무엇이 공개됐고, 4월 확장·OpenAI 제품과 비교해 우리 팀은 무엇을 확인해야 하나",
+  "limitations": "직접 실행·체험하지 않았고 공개 글만 근거로 함. 가격은 TechCrunch 보도만 있고 공식 글에는 없음. 관리 정책·충돌 처리 등은 미공개.",
+  "contributions": [
+   {
+    "kind": "comparison",
+    "section": "🔍 같은 기준으로 비교: Quick의 이전 방식 vs 이번 앱 vs OpenAI",
+    "excerpt": "Quick은 **기존 오피스 안에서 돕던 방식**에서 **자체 앱으로 작업면을 옮기는** 쪽으로 움직였고",
+    "source_ids": [
+     "S1",
+     "S3",
+     "S4"
+    ],
+    "added_value": "4월 확장·11월 신규 앱·OpenAI 제품을 작업 위치·상태·에이전트 역할·가격 근거로 같은 항목에 놓고 조건 차이를 명시해 우열 단정을 피함"
+   },
+   {
+    "kind": "decision_guide",
+    "section": "🧭 우리 팀에 맞을까요? 판단 기준",
+    "excerpt": "12월 미리보기가 시작되면 소규모 파일로 에이전트의 수정 범위와 승인 흐름을 먼저 시험해 보는 정도가 현실적인 첫걸음으로 보입니다",
+    "source_ids": [
+     "S1",
+     "S3"
+    ],
+    "added_value": "S3 확장 방식과 S1 신규 앱 정보를 연결해 AWS 사용 여부·MS365 중심·규제 업종·즉시 투입 팀별로 확인할 항목과 제외 조건을 제시"
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 49,
+  "confirmed": 49,
+  "removed": [
+   "승인을 받아 반영하는 선제 제안 (공식 글은 승인 필요를 명시하지 않음 → '출처와 연결된 제안으로 표시, 직원이 통제권 유지'로 수정, 표·FAQ 동일 수정)",
+   "'AI 네이티브'는 문서 위에 AI 버튼을 덧붙인 것이 아니라 처음부터 ... 만든 앱이라는 뜻 (공식 글에 없는 대비 설명 → 공식 정의 문구로 교체)",
+   "Microsoft 365 앱 안에 설치하는 확장 ('설치' 표현 근거 없음 → 'Microsoft 365 환경 안에서 동작하는 확장')"
+  ],
+  "note": "Opus 검증(claude-opus-5-5): S1~S4 를 다시 열어 수치·날짜·이름·가격·일정·기능 주장을 대조. 가격 월 20달러는 TechCrunch(S2)만, 공식 글(S1)에는 가격 없음 확인. Docs 12월·Sheets/Slides 2027년 1월 미리보기, 15만 명 이상 직원, 500개 이상 함수·데이터셋, 7개 업종·파트너, HP 2027 계획 확인. HP Gagan Singh 직함을 수석부사장(SVP, Personal Systems)으로 정정. 모든 출처 published 가 페이지 날짜와 일치. 인용 이미지 2개 직접 내려받아 PNG(1079x528·1320x743) 본문 그림 확인, I1 은 에이전트 작업 방식 문단 뒤로 옮기고 캡션 정정. 본문 6,317자(출처 표기 제외 6,197자)."
+ }
+}
