@@ -8954,5 +8954,22 @@
    "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html"
   ],
   "draft_id": "20261202_073311_5"
+ },
+ {
+  "date": "2026-12-02",
+  "title": "📰 Apple Siri AI 뉴스 제휴, 21개 명단과 비공개 결제 조건을 구분해 읽기",
+  "topic": "Apple partnerships expand access to news content in Siri AI responses (Apple Newsroom, 2026-11-30) / TechCrunch: Apple strikes deals with news publishers to make Siri AI more useful",
+  "category": "AI 인사이트",
+  "source_url": "https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/12/apple-siri-ai-21.html"
+  },
+  "sources": [
+   "https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/",
+   "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful",
+   "https://www.macrumors.com/2026/11/30/news-deals-to-improve-siri-ai/",
+   "https://www.niemanlab.org/2026/08/apple-may-start-paying-publishers-to-deliver-news-with-siri-ai/"
+  ],
+  "draft_id": "20261202_073747_6"
  }
 ]
