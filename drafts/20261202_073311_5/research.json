@@ -1,0 +1,72 @@
+{
+ "topic": "Docker Sandboxes CVE-2026-136998 — 승인된 키트 새 버전이 API 키를 공격자 호스트로 보낼 수 있던 결함",
+ "source_url": "https://www.endorlabs.com/learn/cve-2026-136998-docker-sandboxes",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "CVE-2026-136998: Docker Sandboxes (Endor Labs)",
+   "url": "https://www.endorlabs.com/learn/cve-2026-136998-docker-sandboxes",
+   "publisher": "Endor Labs",
+   "published": "2026-11-30",
+   "official": true
+  },
+  {
+   "id": "S2",
+   "title": "Docker Sandboxes release notes (0.55.0)",
+   "url": "https://docs.docker.com/ai/sandboxes/release-notes",
+   "publisher": "Docker",
+   "published": "2026-11-30",
+   "official": true
+  },
+  {
+   "id": "S3",
+   "title": "Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal API Keys",
+   "url": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html",
+   "publisher": "The Hacker News",
+   "published": "2026-12-01",
+   "official": false
+  }
+ ],
+ "images": [
+  {
+   "id": "I1",
+   "image_url": "https://cdn.prod.website-files.com/6574c9e538a34feac8cec013/6b073e969fac98276449a296_1dc8aeaa.png",
+   "page_url": "https://www.endorlabs.com/learn/cve-2026-136998-docker-sandboxes",
+   "caption": "키트 버전 교체로 자격 증명 바인딩이 악용되는 3단계 흐름(공격자·운영자·sandboxd)",
+   "credit": "Endor Labs"
+  }
+ ],
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "Docker Sandboxes에서 서드파티 키트를 승인한 적이 있는데 내 API 키는 안전한가, 무엇을 점검해야 하는가",
+  "limitations": "공개 문서만 읽고 정리했으며 직접 재현·실행하지 않았다. CVE 기록 페이지는 내용을 읽지 못했다. 클라우드 샌드박스 영향과 해시 연동·주입 로그 반영 여부는 미확인.",
+  "contributions": [
+   {
+    "kind": "decision_guide",
+    "section": "🧭 내 환경은 위험한가: 상황별 판단 기준",
+    "excerpt": "발견자는 첫 승인 때만이 아니라 **`sbx create`를 할 때마다** 각 키트의 주입 도메인",
+    "source_ids": [
+     "S1"
+    ],
+    "added_value": "출처의 권고를 독자 상황별 점검 순서로 재배열"
+   },
+   {
+    "kind": "source_synthesis",
+    "section": "🧩 세 자료를 겹쳐 읽기: 같은 사실과 서로 다른 강조점",
+    "excerpt": "Docker가 공개한 수정은 **'목적지 강제'**라는 가장 직접적인 부분이고",
+    "source_ids": [
+     "S1",
+     "S2",
+     "S3"
+    ],
+    "added_value": "세 자료를 비교해 수정 범위의 확인된 부분과 미확인 부분을 구분"
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 46,
+  "confirmed": 46,
+  "removed": [],
+  "note": "Opus 검증(claude-opus-5-5): S1 Endor Labs(2026-11-30)·S2 Docker 릴리스 노트(0.55.0, 2026-11-30)·S3 The Hacker News(2026-12-01)를 다시 열어 CVE 번호·발견자·CWE-863·CVSS(3.1 8.2/초기 9.3, 4.0 6.9/벤더 5.6)·보고일 9/21·CVE-2026-103916 v0.51.0(11/3)·수정 0.55.0·메커니즘·권고·악용 보고 없음을 대조. 각 출처 published 는 페이지 날짜와 일치. 영향 버전: THN도 0.43.0 동의 시스템에서 발생했다고 쓰고 '0.55.0 이전 전부'는 CVE 기록 인용임을 본문·표에 반영. Windows 경로는 THN 출처로 표시, 공격 흐름 '세 단계'는 다이어그램(3 phases) 기준으로 명시. 점검 순서는 S1·S3 권고 항목과 대조(순서는 해석으로 표기). 이미지 I1 200 image/png 1344x1236 확인. CVE 기록 페이지는 출처로 쓰지 않음."
+ }
+}
