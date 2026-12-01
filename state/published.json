@@ -8938,5 +8938,21 @@
    "https://techcrunch.com/2026/09/25/astra-and-opus-just-passed-turings-other-test/"
   ],
   "draft_id": "20261202_072438_4"
+ },
+ {
+  "date": "2026-12-02",
+  "title": "🔒 Docker Sandboxes 키 유출 취약점: 한 번 승인한 키트, 내 API 키는 안전할까",
+  "topic": "Docker Sandboxes CVE-2026-136998 — 승인된 키트 새 버전이 API 키를 공격자 호스트로 보낼 수 있던 결함",
+  "category": "AI 보안",
+  "source_url": "https://www.endorlabs.com/learn/cve-2026-136998-docker-sandboxes",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/12/docker-sandboxes-api.html"
+  },
+  "sources": [
+   "https://www.endorlabs.com/learn/cve-2026-136998-docker-sandboxes",
+   "https://docs.docker.com/ai/sandboxes/release-notes",
+   "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html"
+  ],
+  "draft_id": "20261202_073311_5"
  }
 ]
