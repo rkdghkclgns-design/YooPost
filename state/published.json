@@ -8884,5 +8884,24 @@
    "https://www.fnnews.com/news/202611281001389053"
   ],
   "draft_id": "20261201_074144_7"
+ },
+ {
+  "date": "2026-12-02",
+  "title": "🤖 아마존 Ergo 오픈웨이트 공개: 1.1조 파라미터 코딩 모델, 어디서 앞서고 어디서 밀리나",
+  "topic": "Amazon releases its first open-weight model, Ergo (Amazon FMR model card, 2026-12-01)",
+  "category": "AI 언어 모델",
+  "source_url": "https://huggingface.co/Amazon-FMR/Ergo",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/12/ergo-11.html"
+  },
+  "sources": [
+   "https://huggingface.co/Amazon-FMR/Ergo",
+   "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+   "https://www.cnbc.com/2026/12/01/aws-ergo-open-weight-ai-model.html",
+   "https://decrypt.co/384382/amazon-unveils-ergo-massive-open-ai-model-agentic-coding",
+   "https://mlq.ai/news/amazon-releases-ergo-an-open-weights-coding-model-priced-at-1-per-million-tokens/",
+   "https://venturebeat.com/technology/amazon-debuts-open-weights-ai-model-ergo-running-at-up-to-2-200-tokens-per-second-on-its-trainium-chips"
+  ],
+  "draft_id": "20261202_070511_1"
  }
 ]
