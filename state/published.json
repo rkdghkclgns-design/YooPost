@@ -8988,5 +8988,26 @@
    "https://newstomato.com/ReadNews.aspx?no=1317869"
   ],
   "draft_id": "20261202_074423_7"
+ },
+ {
+  "date": "2026-12-02",
+  "title": "🤝 AWS 공유 Kiro Crew, 한 사람의 교정이 팀 스킬이 되면 비용과 권한은 어떻게 달라지나",
+  "topic": "Kiro launches a shared, self-learning AI workspace to help teams ship software faster (Amazon News, 2026-11-30) / SD Times·i10X·startuphub.ai 보도",
+  "category": "AI 도구",
+  "source_url": "https://www.aboutamazon.com/news/aws/kiro-crew-shared-ai-agent-enterprise",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/12/aws-kiro-crew.html"
+  },
+  "sources": [
+   "https://www.aboutamazon.com/news/aws/kiro-crew-shared-ai-agent-enterprise",
+   "https://sdtimes.com/agentic-ai/aws-launches-shared-kiro-crew-to-unify-ai-coding-agents-across-engineering-teams/",
+   "https://i10x.ai/news/shared-kiro-crew-aws-team-coding-agent-memory-skills-costs",
+   "https://www.startuphub.ai/ai-news/artificial-intelligence/2026/shared-kiro-crew-turns-one-fix-into-team-skill",
+   "https://kiro.dev/blog/crew-for-teams/",
+   "https://kiro.dev/pricing/",
+   "https://kiro.dev/crew",
+   "https://kiro.dev/blog/credit-pooling/"
+  ],
+  "draft_id": "20261202_075453_2"
  }
 ]
