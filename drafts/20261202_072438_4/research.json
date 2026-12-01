@@ -1,0 +1,127 @@
+{
+ "topic": "OpenAI's latest model cracked a historical mystery. That's a warning for the future. (TechCrunch, 2026-11-30) / Generative History·The Brief·Wisevoter·AiLookout 보도",
+ "source_url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "OpenAI's latest model cracked a historical mystery. That's a warning for the future.",
+   "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
+   "publisher": "TechCrunch",
+   "published": "2026-11-30",
+   "official": false
+  },
+  {
+   "id": "S2",
+   "title": "GPT 6.2 Astra Solves a Historical Mystery",
+   "url": "https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical",
+   "publisher": "Generative History (Mark Humphries)",
+   "published": "2026-11-24",
+   "official": true
+  },
+  {
+   "id": "S3",
+   "title": "OpenAI Model Names the Artist Behind an Anonymous 1808 Sketchbook",
+   "url": "https://www.thebrief.news/en/standard/article/48766/openai-model-names-the-artist-behind-an-anonymous-1808-sketchbook",
+   "publisher": "The Brief",
+   "published": "2026-11-30",
+   "official": false
+  },
+  {
+   "id": "S4",
+   "title": "AI Model Identifies Artist Behind 1808 Canadian Sketchbook",
+   "url": "https://wisevoter.com/world/ca/2026/12/01/ai-identifies-artist-1808-canadian-sketchbook",
+   "publisher": "Wisevoter",
+   "published": "2026-12-01",
+   "official": false
+  },
+  {
+   "id": "S5",
+   "title": "OpenAI GPT-6.2 Astra identifies artist behind anonymous 1808 sketchbook in 20 minutes",
+   "url": "https://ailookout.news/blog/openai-astra-identifies-1808-sketchbook-artist",
+   "publisher": "AiLookout",
+   "published": "2026-12-01",
+   "official": false
+  },
+  {
+   "id": "S6",
+   "title": "Astra and Opus just passed Turing's other test",
+   "url": "https://techcrunch.com/2026/09/25/astra-and-opus-just-passed-turings-other-test/",
+   "publisher": "TechCrunch",
+   "published": "2026-09-25",
+   "official": false
+  }
+ ],
+ "images": [
+  {
+   "id": "I1",
+   "image_url": "https://substackcdn.com/image/fetch/$s_!n2JH!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0774392d-4748-4838-8d24-9e193754ed9d_2000x1299.jpeg",
+   "page_url": "https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical",
+   "caption": "스케치북 사건 정리: 익명 스케치북의 '세인트조지프 요새' 그림(fol. 17r)",
+   "credit": "Beinecke Rare Book and Manuscript Library, Yale University (WA MSS S-4271)"
+  },
+  {
+   "id": "I2",
+   "image_url": "https://substackcdn.com/image/fetch/$s_!-Jwt!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3308b848-1190-43ea-a105-f7b2878a688a_2000x1208.jpeg",
+   "page_url": "https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical",
+   "caption": "검증 과정: 샤보의 1808년 6월 18일 일기(상부 지방 여행 일기 36~37쪽)",
+   "credit": "Lafayette Microfilm Collection, reel 55, Cleveland State University"
+  }
+ ],
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "ChatGPT 6.2 Astra가 1808년 스케치북 화가를 20분 만에 짚었다는 소식에서 모델이 한 일과 사람이 확인한 일은 무엇이고, 이 결과를 어디까지 믿을 수 있나",
+  "limitations": "직접 모델을 실행하거나 재현하지 않았고 연구자 본인 서술과 보도에 의존함. 예일 도서관 목록은 확인하지 못해 공식 귀속 여부 미확인. CryptoSlate·Mezha는 403으로 읽지 못해 출처에서 제외.",
+  "contributions": [
+   {
+    "kind": "comparison",
+    "section": "📊 숫자로 보기: 22분과 3일은 무엇을 재는가",
+    "excerpt": "**같은 조건으로 놓고 보면 모델의 22분과 연구자의 사흘은 서로 다른 일을 잰 숫자입니다**.",
+    "source_ids": [
+     "S1",
+     "S2"
+    ],
+    "added_value": "출처가 대비만 제시한 22분과 3근무일이 각각 무엇을 재는지 나누고, 사본 요청 기간이 빠져 있어 배율 비교가 부정확함을 밝힘"
+   },
+   {
+    "kind": "source_synthesis",
+    "section": "🧩 출처끼리 다르게 말하는 부분 맞춰 읽기",
+    "excerpt": "세부 수치는 **연구자의 원문**을 기준으로 삼고 언론 보도는 요약으로 읽는 것이 안전합니다.",
+    "source_ids": [
+     "S1",
+     "S2",
+     "S3",
+     "S4",
+     "S5"
+    ],
+    "added_value": "기사와 연구자 원글, 2차 요약의 소요 시간·일기 보관 상태 차이를 표로 맞추고 독립 확인 여부를 가림"
+   },
+   {
+    "kind": "decision_guide",
+    "section": "🛠 판단 가이드: AI가 낸 이름을 받았을 때",
+    "excerpt": "1단계 입력 점검: 질문에 후보나 힌트를 넣었다면 그것이 결과를 끌어갔는지 따져 봅니다.",
+    "source_ids": [
+     "S2"
+    ],
+    "added_value": "사건에서 드러난 검증 방식을 독자가 AI 결과를 받았을 때 쓸 확인 순서로 정리하고 한계를 표시"
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 60,
+  "confirmed": 49,
+  "removed": [
+   "여기서 하루를 8시간으로 가정해 단순 계산하면 사흘은 약 1,440분이고, 22분의 약 65배입니다. (출처 없는 가정 계산 — 삭제)",
+   "검색에서 확인한 요약 보도에 따르면 예일 카탈로그는 이 스케치북의 화가를 아직 미상으로 올려 두었다고 합니다. (검색 요약만 근거 — 삭제, '읽은 출처에 표기 변경 내용 없음'으로 대체)",
+   "TechCrunch는 모델이 각주를 찾았다고 쓰고, 연구자 본인의 글은 각주를 따라 일기의 존재를 추적한 사람이 연구자라고 적습니다. (오류: 연구자 글도 모델이 각주를 찾았다고 씀 — 삭제·표 행 교체)",
+   "OpenAI가 직접 발표한 것이 아니라고 요약 보도들도 언급합니다. (AiLookout 한 곳 근거 — '1차 기록은 연구자 개인 블로그, TechCrunch도 그의 설명 근거'로 대체)",
+   "OpenAI의 그렉 브록만 사장이 이 발견을 다시 올렸다는 점 (AiLookout 단독 — 삭제)",
+   "AiLookout 기사는 ... 험프리스 교수가 필적 전문가는 아니라고 밝혔다고 전합니다. (AiLookout 단독 — 연구자 글 기준 서술로 대체)",
+   "AiLookout: 사람이 같은 자료를 시간이 있으면 찾았을 것이라는 반응도 있었다고 전함 (단독 — 삭제)",
+   "Wisevoter: 1차 인용이 없다고 지적 (Wisevoter 본문에 없음 — 수정)",
+   "The Brief는 자신이 TechCrunch 한 곳을 요약한 글이라고 밝혔고 (본문에 그런 진술 없음 — 'TechCrunch 보도를 근거로'로 수정)",
+   "확신을 과장하지 않았다는 점은 사람이 읽는 입장에서 오히려 믿을 만한 신호입니다. (연구자는 오히려 지나친 의심으로 평가 — 수정)",
+   "자신이 호스팅하지 않는 '개인 소장 자료' (확인 안 됨 — '호스팅하지 않는' 삭제)"
+  ],
+  "note": "Opus 검증(claude-opus-5-5). S1·S6 TechCrunch는 curl 403(Cloudflare)이라 WebFetch로 본문·발표일 확인(11-30, 09-25). S2~S5는 직접 내려받아 본문·published 메타 대조(S2 11-24, S3 11-30, S4 12-01, S5 12-01 모두 일치). 수정: '프랑스어 박사 논문'→프랑스 역사학자의 2014년 리즈대 논문(S2 각주), '3일'은 연구자 글이 아니라 TechCrunch 인터뷰 발언으로 귀속, Fable 5.2 비교는 같은 프롬프트였음(S2), 넬슨 일기는 '보조 증거'가 아니라 샤보 여행의 유일한 학술 언급으로 소개, 5년 뒤 책·대학원생 서술을 TechCrunch 표현에 맞춤, 버크 댓글 표현 수정, 출처 간 불일치 절을 실제 불일치(20분/22분1초, 일기 디지털화 여부)로 교체. 인용 이미지 2개 모두 200 image/jpeg 1456px, S2 본문 그림·캡션 순서 확인. EGRESS_BLOCKED 출처 없음."
+ }
+}
