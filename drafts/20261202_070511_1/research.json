@@ -1,0 +1,108 @@
+{
+  "topic": "Amazon releases its first open-weight model, Ergo (Amazon FMR model card, 2026-12-01)",
+  "source_url": "https://huggingface.co/Amazon-FMR/Ergo",
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Amazon-FMR/Ergo (Hugging Face model card)",
+      "url": "https://huggingface.co/Amazon-FMR/Ergo",
+      "publisher": "Amazon Frontier Model Research",
+      "published": "2026-12-01",
+      "official": true
+    },
+    {
+      "id": "S2",
+      "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise 'exhaust'",
+      "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+      "publisher": "TechCrunch",
+      "published": "2026-12-01",
+      "official": false
+    },
+    {
+      "id": "S3",
+      "title": "Amazon releases open-weight AI model as potential China crackdown looms",
+      "url": "https://www.cnbc.com/2026/12/01/aws-ergo-open-weight-ai-model.html",
+      "publisher": "CNBC",
+      "published": "2026-12-01",
+      "official": false
+    },
+    {
+      "id": "S4",
+      "title": "Amazon Unveils Ergo, a Massive Open AI Model for Agentic Coding",
+      "url": "https://decrypt.co/384382/amazon-unveils-ergo-massive-open-ai-model-agentic-coding",
+      "publisher": "Decrypt",
+      "published": "2026-12-01",
+      "official": false
+    },
+    {
+      "id": "S5",
+      "title": "Amazon releases Ergo, an open-weights coding model priced at $1 per million tokens",
+      "url": "https://mlq.ai/news/amazon-releases-ergo-an-open-weights-coding-model-priced-at-1-per-million-tokens/",
+      "publisher": "MLQ.ai",
+      "published": "2026-12-01",
+      "official": false
+    },
+    {
+      "id": "S6",
+      "title": "Amazon debuts open weights AI model Ergo running at up to 2,200 tokens per second on its Trainium chips",
+      "url": "https://venturebeat.com/technology/amazon-debuts-open-weights-ai-model-ergo-running-at-up-to-2-200-tokens-per-second-on-its-trainium-chips",
+      "publisher": "VentureBeat",
+      "published": "2026-12-01",
+      "official": false
+    }
+  ],
+  "images": [
+    {
+      "id": "I1",
+      "image_url": "https://huggingface.co/Amazon-FMR/Ergo/resolve/main/assets/benchmarks.png",
+      "page_url": "https://huggingface.co/Amazon-FMR/Ergo",
+      "caption": "Ergo와 경쟁 오픈웨이트 모델의 벤치마크 비교 차트",
+      "credit": "Amazon Frontier Model Research (Hugging Face 모델 카드)"
+    }
+  ],
+  "editorial": {
+    "standard_version": 1,
+    "reader_question": "아마존 Ergo는 코딩·에이전트 작업에서 정말 쓸 만하고, 내려받아 돌릴 가치가 있는가?",
+    "limitations": "Ergo를 직접 실행·측정하지 않았다. 벤치마크는 대부분 아마존 자체 측정이며 외부 재현 전이다. 하드웨어 요구 사양과 라이선스 전문은 확인하지 못했다. 비용 계산은 가정 시나리오다.",
+    "contributions": [
+      {
+        "kind": "comparison",
+        "section": "📊 벤치마크: 어디서 앞서고 어디서 밀리나",
+        "excerpt": "카드의 12개 행 전체를 세면 Ergo가 오픈웨이트 중 1위인 행은 **4개**(FMR-Bench 3종과 FrontierSWE v2)이고, 나머지 8개는 Kimi K3.1 Pro가 앞섭니다.",
+        "source_ids": [
+          "S1",
+          "S5"
+        ],
+        "added_value": "아마존의 1위 주장을 모델 카드 12개 행 전체로 다시 세어 Ergo 1위 행 수와 내부 벤치마크 비중을 드러냄"
+      },
+      {
+        "kind": "calculation",
+        "section": "💰 Bedrock 가격과 속도를 숫자로 계산해 보기",
+        "excerpt": "계산하면 시간은 약 34% 짧고(14.3/21.7 = 0.66) 비용은 약 11% 낮습니다(1.41/1.58 = 0.89).",
+        "source_ids": [
+          "S5",
+          "S6"
+        ],
+        "added_value": "작업당 시간·비용 수치를 비율로 환산하고 가정 사용량의 Bedrock 비용을 계산해 비용 감각을 제공"
+      },
+      {
+        "kind": "decision_guide",
+        "section": "💡 우리 팀에는 맞을까: 상황별 선택 기준",
+        "excerpt": "정리하면 Ergo의 강점은 **\"성능 1위\"보다 \"직접 소유할 수 있는 미국산 대형 모델 + 낮은 단가\"**에 가깝습니다.",
+        "source_ids": [
+          "S1",
+          "S2",
+          "S3",
+          "S5"
+        ],
+        "added_value": "텍스트 전용, 가중치 크기, 미국산 대안, 벤치마크 약점을 상황별 검토·제외 조건으로 정리"
+      }
+    ]
+  },
+  "factcheck": {
+    "claims": 62,
+    "confirmed": 62,
+    "removed": [],
+    "note": "Opus 검증 (claude-opus-5-5): 모델 카드 README 원문(raw)·TechCrunch·CNBC·Decrypt·MLQ 를 다시 열어 스펙·가중치 크기·12개 벤치마크 행·가격·속도·안전·라이선스를 대조. 클로즈드 모델(Opus 5.5·GPT-6 Astra) 수치와 작업당 14.3분·$1.41 대 21.7분·$1.58 은 VentureBeat(S6)에서 교차 확인해 유지. 수정: TechCrunch 는 Trainium3SR 을 언급하지 않아 해당 주장을 Decrypt·VentureBeat 로 귀속, 데산티스 조직 문장의 인과 표현 완화, 라이선스 MaaS 2천만 달러 조건(VentureBeat) 보완. 계산(비트·비용·비율·GPU 장수) 재계산 일치. 모든 출처 published 가 페이지 날짜(2026-12-01)와 일치. 인용 이미지 benchmarks.png 200 image/png 1436x772 확인."
+  }
+}
