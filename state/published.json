@@ -8903,5 +8903,21 @@
    "https://venturebeat.com/technology/amazon-debuts-open-weights-ai-model-ergo-running-at-up-to-2-200-tokens-per-second-on-its-trainium-chips"
   ],
   "draft_id": "20261202_070511_1"
+ },
+ {
+  "date": "2026-12-02",
+  "title": "🎮 AAAWorld: AI가 프롬프트 한 줄로 AAA 게임을 만들 수 있을까, 사람 평가로 본 현재 수준",
+  "topic": "AAAWorld: How Far Are We From Generating AAA Games With a Single Prompt?",
+  "category": "AI 논문 분석",
+  "source_url": "https://arxiv.org/abs/2611.38800",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/12/aaaworld-ai-aaa.html"
+  },
+  "sources": [
+   "https://arxiv.org/abs/2611.38800",
+   "https://arxiv.org/html/2611.38800v1",
+   "https://huggingface.co/papers/2611.38800"
+  ],
+  "draft_id": "20261202_071904_3"
  }
 ]
