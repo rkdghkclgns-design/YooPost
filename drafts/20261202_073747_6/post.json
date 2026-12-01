@@ -1,0 +1,372 @@
+{
+ "title": "📰 Apple Siri AI 뉴스 제휴, 21개 명단과 비공개 결제 조건을 구분해 읽기",
+ "category": "AI 인사이트",
+ "intro": "Siri AI가 뉴스 질문에 어떤 매체를 근거로 답하는지, 그리고 그 대가를 누가 어떻게 받는지는 이용자와 발행사 모두에게 중요한 질문입니다. Apple은 2026년 11월 30일 뉴스 발행사와의 상업 계약을 발표했고, 같은 날 TechCrunch와 MacRumors도 이를 다뤘습니다. 그런데 명단을 세는 단위에 따라 숫자가 달라지고, 결제 조건은 공개되지 않아 보도와 사실이 섞이기 쉽습니다. 이 글은 Apple 뉴스룸을 기준으로 두고 두 매체의 기사와 8월의 Nieman Lab 기사를 맞대어, 확인된 사실과 보도뿐인 내용을 나누어 정리합니다. 직접 기기에서 실행해 본 내용은 없습니다.",
+ "summary": [
+  "Apple이 2026-11-30 뉴스룸에서 Siri AI에 뉴스 발행사의 과거·실시간 보도를 반영하는 상업 계약을 발표했습니다.",
+  "Apple이 이름을 밝힌 첫 명단은 USA TODAY Co.를 포함한 21개 항목이고, 끝에 '그 밖에 다수'가 붙어 전체 합계는 공개되지 않았습니다.",
+  "결제 금액과 계산 방식은 Apple이 공개하지 않았고, 8월의 변동 보상안·수익 풀 보도는 확인되지 않은 보도입니다.",
+  "답변에는 사용한 출처 링크가 붙습니다.",
+  "Siri AI는 베타이며 27.2 이상, 6개 언어, EU 일부 제외, 일일 한도가 있습니다.",
+  "다른 AI 회사들과 같은 매체가 겹치는 사례가 명단에서 보입니다.",
+  "이 글에서 배울 것: 21개 항목과 25개 이름의 차이, 공개된 사실과 보도의 구분, 이용 조건 점검 순서"
+ ],
+ "sections": [
+  {
+   "heading": "📰 Apple 발표 배경: 무엇이 공개됐나",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "Apple은 2026년 11월 30일 뉴스룸에서 **뉴스 발행사와의 상업 계약(commercial partnerships)**을 발표했습니다. 참여 발행사의 과거 보도와 실시간 보도를 Siri AI의 '폭넓은 세상 지식(broad world knowledge)' 답변에 반영한다는 내용입니다. Apple은 이를 통해 Siri AI가 더 많은 최신 뉴스 출처를 참고할 수 있고, 답변이 더 시의적절하고 정확해진다고 설명합니다."
+    },
+    {
+     "type": "paragraph",
+     "text": "답변에는 **사용한 출처로 가는 링크**가 붙고, 이용자는 그 링크를 눌러 발행사의 자체 플랫폼에서 주제를 더 읽을 수 있습니다. 즉 AI가 답을 요약해 주되 원문 매체로 돌아가는 길을 남겨 둔 구조입니다. Apple은 앞으로 글로벌·지역 발행사를 더 추가해 지역 맞춤 뉴스를 제공하겠다고도 밝혔습니다."
+    },
+    {
+     "type": "info",
+     "title": "💡 이 글이 답하려는 질문",
+     "text": "'Apple의 뉴스 제휴는 이용자와 발행사에게 실제로 무엇을 바꾸나'를 Apple 뉴스룸, TechCrunch, MacRumors, 8월의 Nieman Lab 기사를 맞대어 확인합니다. 결제 조건처럼 공개되지 않은 부분은 공개되지 않았다고 구분해서 적습니다."
+    }
+   ]
+  },
+  {
+   "heading": "🧮 21곳인가 25곳인가: 명단 숫자를 읽는 법",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "명단을 세는 방법에 따라 숫자가 달라져 먼저 정리합니다. Apple 뉴스룸이 이름을 밝힌 명단은 20개 발행사와 **USA TODAY Co.** 한 항목을 합쳐 **21개 항목**이고, USA TODAY Co. 항목 안에 USA TODAY와 함께 The Arizona Republic, The Detroit News, The Indianapolis Star, The Tennessean 같은 지역 매체가 적혀 있습니다. 명단 끝에는 **'and many more(그 밖에 다수)'**가 붙어 있어, 21은 전체 계약 수가 아니라 이름이 공개된 항목 수입니다. MacRumors는 21곳의 이름을 적었고, TechCrunch는 같은 이름들을 옮겼지만 합계 숫자는 적지 않았습니다."
+    },
+    {
+     "type": "paragraph",
+     "text": "세는 단위에 따라 숫자가 달라집니다. 20 + 1 = 21개 항목(발행사 기준)이고, USA TODAY Co. 아래 지역 매체 4곳을 따로 세면 21 + 4 = 25개 이름(제호 기준)이 됩니다. 다만 **'25'라는 합계는 Apple 뉴스룸·TechCrunch·MacRumors 어디에도 적혀 있지 않은 이 글의 계산**이고, 지역 매체 4곳도 '같은(such as)'이라는 표현으로 소개돼 전부가 아닐 수 있습니다. 그래서 이 글에서는 '이름이 공개된 21개 발행사 항목'이라고 쓰겠습니다."
+    },
+    {
+     "type": "table",
+     "headers": [
+      "출처",
+      "세는 방식",
+      "숫자"
+     ],
+     "rows": [
+      [
+       "Apple 뉴스룸 (2026-11-30)",
+       "이름을 밝힌 명단 항목 + '그 밖에 다수'",
+       "21개 항목 (전체 합계 비공개)"
+      ],
+      [
+       "TechCrunch (2026-11-30)",
+       "Apple 명단의 이름을 옮김",
+       "합계 표기 없음"
+      ],
+      [
+       "MacRumors (2026-11-30)",
+       "기사에 이름을 적은 발행사",
+       "21곳"
+      ],
+      [
+       "이 글의 계산",
+       "USA TODAY Co. 하위 지역 매체 4곳을 따로 셈",
+       "25개 이름"
+      ]
+     ]
+    },
+    {
+     "type": "warning",
+     "title": "⚠️ 합계만 보고 비교하지 마세요",
+     "text": "'21'은 이름이 공개된 항목 수일 뿐 전체 계약 수가 아닙니다. Apple은 '그 밖에 다수'와 추가 예정을 함께 적었으므로, 다른 AI 회사의 제휴 수와 견줄 때도 세는 단위와 공개 범위가 같은지 먼저 확인해야 합니다."
+    }
+   ]
+  },
+  {
+   "heading": "🗞 제휴 명단: 어떤 매체가 들어갔나",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "Apple 뉴스룸이 이름을 밝힌 첫 참여 발행사는 The Associated Press, The Atlantic, Australian Broadcasting Corporation, Axios, BBC, The Chosun Daily, CNN, Condé Nast, The Globe and Mail, The Guardian, Hearst, Los Angeles Times, Newsmax, People Inc., Postmedia, RNZ, Sports Illustrated, Telegraph, Toronto Star, The Washington Post, 그리고 USA TODAY Co.이고, 그 밖에도 여러 곳이 참여한다고 적었습니다. 한국 매체로는 **The Chosun Daily**가 명단에 있습니다."
+    },
+    {
+     "type": "paragraph",
+     "text": "명단은 미국·영국 매체뿐 아니라 호주(ABC), 캐나다(Globe and Mail, Postmedia, Toronto Star), 뉴질랜드(RNZ), 한국(The Chosun Daily) 매체까지 이어집니다. 국가 구분은 각 매체의 이름과 본사 소재지에 따른 일반적인 분류이며, 발표문이 국가별로 묶어 설명한 것은 아닙니다. 어디까지나 출시 시점의 명단이고 Apple은 더 늘리겠다고 했습니다."
+    },
+    {
+     "type": "table",
+     "headers": [
+      "묶음",
+      "포함된 발행사 (Apple 명단 기준)"
+     ],
+     "rows": [
+      [
+       "통신·방송",
+       "Associated Press, ABC(호주), BBC, CNN, RNZ"
+      ],
+      [
+       "신문·잡지",
+       "The Atlantic, The Guardian, The Washington Post, Los Angeles Times, Telegraph, Toronto Star, The Globe and Mail, The Chosun Daily"
+      ],
+      [
+       "미디어 그룹",
+       "Condé Nast, Hearst, People Inc., Postmedia, USA TODAY Co."
+      ],
+      [
+       "온라인·스포츠·기타",
+       "Axios, Newsmax, Sports Illustrated"
+      ]
+     ]
+    },
+    {
+     "type": "info",
+     "title": "💡 묶음 표는 이 글의 분류입니다",
+     "text": "위 표의 묶음은 독자가 명단을 훑기 쉽도록 이 글이 나눈 것이며 Apple의 분류가 아닙니다. 일부 매체는 여러 성격을 함께 가지므로 가장 대표적인 성격으로 놓았습니다."
+    }
+   ]
+  },
+  {
+   "heading": "💰 결제 조건: 공개된 것과 보도뿐인 것",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "가장 궁금한 돈 문제는 **Apple이 공개하지 않았습니다.** MacRumors는 'Apple did not reveal how much publishers will receive or how payments will be calculated'라는 취지로, 발행사가 얼마를 받는지와 계산 방식이 공개되지 않았다고 적었습니다. TechCrunch도 '계약 조건이 공개되지 않았다(Terms of the deals were not disclosed)'고 썼습니다."
+    },
+    {
+     "type": "paragraph",
+     "text": "배경은 8월 보도입니다. Nieman Lab은 2026년 8월 13일 월스트리트저널 보도를 전하며 Apple이 '**9자리(nine-figure) 예산**'을 논의했고 기사는 시작 수치를 1억 달러로 짚었다고 썼습니다. 방식은 **Siri AI가 발행사 콘텐츠를 쓸 때만 보상하는 변동 보상안**이며, 고정 수수료와 폭넓은 접근권을 묶는 다른 AI 라이선스 계약과 다르다고 설명했습니다. MacRumors는 같은 8월 보도를 '수억 달러 규모 예산'으로 요약했습니다."
+    },
+    {
+     "type": "paragraph",
+     "text": "11월 30일에는 또 다른 층이 더해졌습니다. TechCrunch는 The Information이 익명 취재원을 인용해 발행사들이 **수익 풀(revenue pool)에서 대금을 받는다**고 보도했다고 전했습니다. 이는 The Information 취재원의 말(its sources said)을 옮긴 것으로 **Apple이 확인한 내용이 아닙니다.** The Information 원문은 유료 벽 때문에 읽지 못해, 이 글은 TechCrunch가 옮긴 한 문장만 근거로 삼고 미확인 보도로 다룹니다."
+    },
+    {
+     "type": "table",
+     "headers": [
+      "시점",
+      "내용",
+      "성격"
+     ],
+     "rows": [
+      [
+       "2026-08-13",
+       "변동 보상안, 9자리 예산 논의 (WSJ 보도를 Nieman Lab이 전함)",
+       "보도 · Apple 미확인"
+      ],
+      [
+       "2026-11-30 (TechCrunch)",
+       "The Information: 수익 풀에서 지급",
+       "익명 취재원 · Apple 미확인 (TechCrunch 경유 인용)"
+      ],
+      [
+       "2026-11-30 (Apple·MacRumors)",
+       "금액·계산 방식 비공개",
+       "공식 발표 · 비공개 확인"
+      ]
+     ]
+    },
+    {
+     "type": "warning",
+     "title": "⚠️ '변동 보상'과 '수익 풀'은 같은 말이 아닙니다",
+     "text": "두 표현이 모순인지 같은 구조의 다른 설명인지는 공개된 자료로 판단할 수 없습니다. 여기서는 '사용량에 연동된 변동 방식'과 '풀에서 나누는 방식'이 서로 다른 보도라는 점만 구분하고, 실제 계약 조건은 알려지지 않았다고 정리합니다."
+    }
+   ]
+  },
+  {
+   "heading": "⚖ 다른 AI 회사와의 비교: 제휴 수를 어떻게 읽나",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "TechCrunch는 Apple의 소식을 쓰면서 다른 회사의 발행사 계약도 나열했습니다. OpenAI는 AP, News Corp, The Atlantic, Financial Times, Axios, Condé Nast, Hearst, Vox Media, The Washington Post 등 **9곳의 이름을 적고 '그 외'**를 덧붙였고, Google은 CNN, Financial Times, Axios, Forbes, The Guardian 등 5곳과 '더 많은 곳', Meta는 People Inc., CNN, Fox News, USA Today, Le Monde 등 5곳과 '그 외'였습니다. Anthropic은 이번 달 AP와 첫 계약을 맺었다고 적었고, Microsoft·Amazon·Perplexity·Mistral은 여러 발행사와 계약했다고만 적었습니다."
+    },
+    {
+     "type": "paragraph",
+     "text": "여기서 **기사에 이름이 나온 수는 전체 계약 수가 아닙니다.** TechCrunch는 정확한 합계를 주지 않았기 때문에 이 숫자로 '누가 더 많다'고 말할 수 없습니다. 그래서 아래 표는 명단의 겹침만 비교합니다. Apple 명단과 겹치는 이름은 OpenAI와는 AP, The Atlantic, Axios, Condé Nast, Hearst, The Washington Post, Google과는 CNN, Axios, The Guardian, Meta와는 People Inc., CNN, USA Today입니다."
+    },
+    {
+     "type": "table",
+     "headers": [
+      "회사",
+      "TechCrunch가 적은 이름 수",
+      "Apple 명단과 겹치는 이름"
+     ],
+     "rows": [
+      [
+       "OpenAI",
+       "9곳 + 그 외",
+       "AP, The Atlantic, Axios, Condé Nast, Hearst, The Washington Post"
+      ],
+      [
+       "Google",
+       "5곳 + 더 많은 곳",
+       "CNN, Axios, The Guardian"
+      ],
+      [
+       "Meta",
+       "5곳 + 그 외",
+       "People Inc., CNN, USA Today"
+      ],
+      [
+       "Anthropic",
+       "AP 1건 언급",
+       "AP"
+      ]
+     ]
+    },
+    {
+     "type": "info",
+     "title": "💡 겹침이 말해 주는 것",
+     "text": "같은 매체가 여러 AI 회사와 동시에 계약하는 사례가 명단에서 보입니다. 따라서 이번 제휴는 독점 계약이라는 근거가 공개된 자료에는 없습니다. 독점 여부와 기간은 이번 발표에 적혀 있지 않습니다."
+    }
+   ]
+  },
+  {
+   "heading": "📱 이용자가 확인할 조건: 가용성과 한도",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "뉴스 제휴가 발표됐다고 모든 이용자가 바로 쓰는 것은 아닙니다. Apple 뉴스룸에 따르면 Siri AI는 **베타**이고, 지원 언어로 설정된 Apple Intelligence 지원 기기가 필요합니다. 지원 언어는 영어, 프랑스어, 일본어, 한국어, 포르투갈어, 스페인어이며 iOS·iPadOS·macOS·watchOS·visionOS **27.2 이상**이 요구됩니다. 일부 기능은 지역이나 언어에 따라 쓰지 못할 수 있습니다."
+    },
+    {
+     "type": "paragraph",
+     "text": "**EU에서는 iOS, iPadOS, watchOS에서 쓸 수 없고**, Apple은 'EU와 건설적으로 협의 중'이라고 밝혔습니다. 13세 미만은 이용할 수 없습니다. Siri AI 같은 서버 측 기능은 기능·요청 복잡도·시스템 수요 등에 따라 달라지는 **일일 한도**가 있고, 확대된 이용은 앞으로 유료로 제공될 예정이라고 합니다. MacRumors는 더 높은 허용량을 iCloud+ 요금제로 제공하는 방안이 iOS 27.3 베타에서 시험 중이라고 덧붙였습니다."
+    },
+    {
+     "type": "table",
+     "headers": [
+      "조건",
+      "Apple 뉴스룸 기준",
+      "확인 방법"
+     ],
+     "rows": [
+      [
+       "상태",
+       "베타",
+       "설정에서 Siri AI 사용 가능 여부"
+      ],
+      [
+       "기기·OS",
+       "Apple Intelligence 지원 기기, 27.2 이상",
+       "소프트웨어 업데이트 버전"
+      ],
+      [
+       "언어",
+       "영어·프랑스어·일본어·한국어·포르투갈어·스페인어",
+       "기기 언어 설정"
+      ],
+      [
+       "지역",
+       "EU의 iOS·iPadOS·watchOS 제외",
+       "계정 지역"
+      ],
+      [
+       "연령",
+       "13세 미만 제외",
+       "—"
+      ],
+      [
+       "사용량",
+       "일일 한도 있음, 확대 이용은 향후 유료",
+       "Apple 지원 문서"
+      ]
+     ]
+    },
+    {
+     "type": "warning",
+     "title": "⚠️ 한국어 지원과 뉴스 답변의 범위는 별개입니다",
+     "text": "한국어가 지원 언어에 들어 있다는 사실과, 한국어 질문에 The Chosun Daily 같은 한국 매체 내용이 실제로 얼마나 반영되는지는 공개된 자료로 확인되지 않았습니다. 저는 직접 기기에서 실행해 보지 않았습니다."
+    }
+   ]
+  },
+  {
+   "heading": "🧭 상황별 판단 기준: 누가 무엇을 지켜볼까",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "지금까지 확인된 사실을 바탕으로, 독자의 입장별로 무엇을 지켜보면 좋을지 정리합니다. 아래는 이 글의 해석이며 발표문이 제시한 기준이 아닙니다."
+    },
+    {
+     "type": "table",
+     "headers": [
+      "독자 입장",
+      "지켜볼 점",
+      "근거"
+     ],
+     "rows": [
+      [
+       "Siri AI 이용자",
+       "뉴스 답변에 붙는 출처 링크로 원문을 직접 확인하기",
+       "Apple: 답변에 출처 링크 포함"
+      ],
+      [
+       "콘텐츠 제작·발행 담당",
+       "명단 추가와 지역 매체 확대 여부, 결제 방식 공개 여부",
+       "Apple: 더 많은 발행사 추가 예정 / 결제 비공개"
+      ],
+      [
+       "AI 서비스 기획·정책 담당",
+       "다른 AI 회사와의 계약에서도 같은 매체가 겹치는지",
+       "TechCrunch의 회사별 명단"
+      ],
+      [
+       "한국 이용자",
+       "한국어 지원 범위와 한국 매체 반영 정도",
+       "Apple: 한국어 지원 / 실제 반영은 미확인"
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "선택 기준은 단순합니다. **출처 링크가 붙는다는 점은 공식 확인된 사실**이므로 답변을 쓰기 전에 링크를 열어 보는 습관이 가장 확실한 안전장치입니다. 반대로 결제 규모, 수익 풀, 독점 여부처럼 공개되지 않은 부분은 확정된 사실로 받아들이지 않는 편이 안전합니다."
+    },
+    {
+     "type": "info",
+     "title": "💡 '발행사 제휴'가 곧 정확성 보증은 아닙니다",
+     "text": "Apple은 제휴가 답변을 더 시의적절하고 정확하게 만든다고 설명하지만, 그 정확도를 수치로 보여 주는 자료는 이번 발표에 없습니다. 중요한 사실은 출처 링크로 확인하는 것을 권합니다."
+    }
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Apple이 발행사에 얼마를 지급하나요?",
+   "a": "Apple은 금액과 계산 방식을 공개하지 않았습니다. 8월 월스트리트저널 보도를 전한 Nieman Lab은 9자리 예산 논의와 변동 보상안을 전했고, TechCrunch는 The Information이 수익 풀을 보도했다고 전했지만 둘 다 Apple이 확인한 내용이 아닙니다."
+  },
+  {
+   "q": "참여 발행사는 몇 곳인가요?",
+   "a": "Apple 뉴스룸이 이름을 밝힌 명단은 21개 항목이고 USA TODAY Co. 아래에 지역 매체 4곳이 예로 적혀 있습니다. 명단 끝에 '그 밖에 다수'가 붙어 있어 전체 합계는 공개되지 않았고, Apple은 앞으로 발행사를 더 추가한다고 밝혔습니다."
+  },
+  {
+   "q": "Siri AI 답변에서 기사 원문을 볼 수 있나요?",
+   "a": "Apple에 따르면 답변에는 사용한 출처로 가는 링크가 포함되고, 이용자가 눌러 발행사의 플랫폼에서 더 읽을 수 있습니다."
+  },
+  {
+   "q": "한국에서도 쓸 수 있나요?",
+   "a": "한국어는 지원 언어에 들어 있고 The Chosun Daily가 명단에 있습니다. 다만 Siri AI는 베타이며 27.2 이상과 Apple Intelligence 지원 기기가 필요하고, 한국어 질문에서 한국 매체가 얼마나 반영되는지는 공개된 자료로 확인되지 않았습니다."
+  },
+  {
+   "q": "EU 이용자는 어떻게 되나요?",
+   "a": "Apple 뉴스룸은 EU에서 iOS, iPadOS, watchOS용 Siri AI가 제공되지 않으며 EU와 건설적으로 협의 중이라고 밝혔습니다."
+  }
+ ],
+ "closing": "정리하면 이번 발표에서 공식 확인된 것은 제휴 명단, 출처 링크 제공, 베타·언어·지역·한도 같은 이용 조건입니다. 21은 이름이 공개된 항목 수일 뿐 전체 합계가 아니었고, 결제 방식은 공개되지 않아 8월의 변동 보상안과 수익 풀 보도는 미확인 정보로 남아 있습니다. 앞으로 명단 확대와 결제 방식 공개 여부, 한국어 질문에서의 실제 반영 범위를 더 지켜볼 필요가 있습니다. 여러분도 한번 Siri AI의 뉴스 답변과 출처 링크를 직접 체험해보시길 추천드리면서 저는 다음 시간에 더 유익한 정보를 가지고 다시 찾아뵙겠습니다. 감사합니다.",
+ "caveat": "Siri AI는 베타 기능이며 지원 조건·한도·요금은 바뀔 수 있으니 Apple 공식 문서에서 최신 정보를 확인하세요.",
+ "hashtags": [
+  "Apple",
+  "SiriAI",
+  "뉴스제휴",
+  "AI뉴스",
+  "발행사계약",
+  "AI백과사전",
+  "AI인사이트",
+  "TechCrunch",
+  "MacRumors",
+  "언론",
+  "AI저작권",
+  "AppleIntelligence",
+  "iOS27",
+  "콘텐츠라이선스"
+ ],
+ "source_ids": [
+  "S1",
+  "S2",
+  "S3",
+  "S4"
+ ]
+}
