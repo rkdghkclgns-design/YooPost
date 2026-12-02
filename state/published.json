@@ -9009,5 +9009,23 @@
    "https://kiro.dev/blog/credit-pooling/"
   ],
   "draft_id": "20261202_075453_2"
+ },
+ {
+  "date": "2026-12-03",
+  "title": "🎙 Gemini 4 Live·Live Translate 공개: 0.39초 응답과 분당 비용, 지금 바꿀 만한가",
+  "topic": "Gemini 4 Live and Gemini 4 Live Translate (Google, 2026-12-02)",
+  "category": "AI 언어 모델",
+  "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/12/gemini-4-livelive-translate-039.html"
+  },
+  "sources": [
+   "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+   "https://the-decoder.com/google-launches-real-time-audio-models-gemini-4-live-and-gemini-4-live-translate/",
+   "https://aistudio.google.com/docs/pricing",
+   "https://artificialanalysis.ai/speech-to-speech",
+   "https://aistudio.google.com/docs/live-api"
+  ],
+  "draft_id": "20261203_070529_1"
  }
 ]
