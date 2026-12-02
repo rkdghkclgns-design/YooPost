@@ -1,0 +1,97 @@
+{
+ "topic": "Finding and fixing an 18-year-old vulnerability in server firmware (Anthropic, 2026-11-30) / Google·Anthropic AI Found an 18-Year-Old UEFI Flaw — CVE-2026-97631",
+ "source_url": "https://www.anthropic.com/research/server-firmware-vulnerability",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Finding and fixing an 18-year-old vulnerability in server firmware",
+   "url": "https://www.anthropic.com/research/server-firmware-vulnerability",
+   "publisher": "Anthropic",
+   "published": "2026-11-30",
+   "official": true
+  },
+  {
+   "id": "S2",
+   "title": "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot",
+   "url": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html",
+   "publisher": "The Hacker News",
+   "published": "2026-12-01",
+   "official": false
+  },
+  {
+   "id": "S3",
+   "title": "PXECUTE (CVE-2026-97631): Eighteen years in plain sight and the new reality of firmware embargoes",
+   "url": "https://security.googlecloudcommunity.com/community-blog-42/pxecute-cve-2026-97631-eighteen-years-in-plain-sight-and-the-new-reality-of-firmware-embargoes-8595",
+   "publisher": "Google Cloud Community (Google Security)",
+   "published": "2026-11-25",
+   "official": true
+  },
+  {
+   "id": "S4",
+   "title": "Pre-boot RCE in EDK II PXE driver (GHSA-99cj-7hg9-mp4m)",
+   "url": "https://github.com/tianocore/edk2/security/advisories/GHSA-99cj-7hg9-mp4m",
+   "publisher": "TianoCore (GitHub Security Advisories)",
+   "published": "2026-10-22",
+   "official": true
+  }
+ ],
+ "images": [
+  {
+   "id": "I1",
+   "image_url": "https://assets.claude.com/9cce68cd3e425169fac7df66b04234600747602b.png?w=2560&q=70&fm=webp&fit=max",
+   "page_url": "https://www.anthropic.com/research/server-firmware-vulnerability",
+   "caption": "CVE-2026-97631의 공격 표면과 영향: 공격자 유형 세 가지, PXE 부팅 순서, Secure Boot가 적용되는 지점",
+   "credit": "Anthropic"
+  },
+  {
+   "id": "I2",
+   "image_url": "https://assets.claude.com/a32254d198ef0c74931e0d1756fe3a9fcf9a2b60.png?w=2560&q=70&fm=webp&fit=max",
+   "page_url": "https://www.anthropic.com/research/server-firmware-vulnerability",
+   "caption": "UEFI 수정 배포 일정: 일반적인 6~12개월 이상 경로와 Anthropic이 제시한 더 짧은 경로 비교",
+   "credit": "Anthropic"
+  }
+ ],
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "PXE로 부팅하는 서버는 CVE-2026-97631에 노출되는지, 펌웨어 패치가 오기 전에 무엇을 할 수 있는가",
+  "limitations": "직접 장비에서 실행·재현하지 않았고 공식 글과 보도만 읽어 정리했다. 벤더별 패치 현황은 보도 시점 기준이며 달라졌을 수 있다. 두 회사의 탐지 성능 수치는 공개되지 않았다.",
+  "contributions": [
+   {
+    "kind": "decision_guide",
+    "section": "🎯 우리 서버가 노출되는지 가르는 기준",
+    "excerpt": "프로비저닝 망이 격리되어 있지 않으면 다른 구간의 기계도 대상의 주소와 시점을 알아내면 닿을 수 있고",
+    "source_ids": [
+     "S1",
+     "S3"
+    ],
+    "added_value": "Google의 세 단계 노출 분류를 독자 환경(부팅 구성)별 점검 순서로 바꿔 우선순위를 제시"
+   },
+   {
+    "kind": "comparison",
+    "section": "🤖 같은 결함을 두 회사가 다르게 찾은 방식",
+    "excerpt": "탐지율·오탐률 같은 수치는 공개하지 않았습니다. 따라서 이번 사례는 가능성을 보여 주는 한 건",
+    "source_ids": [
+     "S1",
+     "S3"
+    ],
+    "added_value": "두 회사의 발견 시점·도구·산출물·재현 방식을 같은 항목으로 비교하고 성능 우열은 단정하지 않음"
+   },
+   {
+    "kind": "source_synthesis",
+    "section": "⚖ AI가 찾은 취약점은 공개 일정을 어떻게 바꾸나",
+    "excerpt": "이 해석은 두 글의 주장을 결합한 이 글의 추론이며, 실제 악용 사례는 확인되지 않았습니다",
+    "source_ids": [
+     "S2",
+     "S3"
+    ],
+    "added_value": "Google의 공개 유예 주장과 The Hacker News의 반대 의견·정책 미병합 상태를 연결해 대기 기간의 의미를 해석"
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 62,
+  "confirmed": 62,
+  "removed": [],
+  "note": "Opus 검증(claude-opus-5-5): S1 Anthropic(2026-11-30)·S2 The Hacker News(2026-12-01)·S3 Google Cloud Community(2026-11-25 17:58 UTC)·S4 TianoCore GHSA(2026-10-22) 를 모두 다시 열어 published 날짜가 페이지 표기와 같음을 확인. CVE·CVSS 4.0 9.5·504바이트·두 오류·2008-04/2010-11/2018-12/2023 중반/2026-02 연표·10월 15일 병합·Google 5월/Anthropic 9월 초 발견·세 팀 독립 발견·노출 3단계·ICMP 필터(500바이트)·PR #13302/#13200/#47·Akrites·6~12개월 이상(저자 추정, 과거 UEFI 공개 기준) 확인. 고친 것: 권고 '현재 패치되지 않음'과 안정 릴리스 불일치 서술을 THN 원문대로(릴리스 노트에 결함 미언급) 수정하고 edk2-stable202611 표기 제거, 탐지 규칙·테스트를 '연구팀 검증 후 전달'로 쓴 부분을 '패치만 검증'으로 수정, Akrites 를 이번 건 창구가 아니라 조직 소개로 수정, RFC 를 Google 글 귀속·저장소 명시, 연표 표 연도 표기 정리. 벤더별 패치 표는 THN 12월 1일 기사 귀속 표기 유지하고 THN 원문 세부(HPE 11월 11~13일 빌드, Project Mu 10월 26일 태그, AL2 10월 30일)와 대조. 공격 절차는 포함하지 않음(결함 원인·방어 조치만). editorial 발췌 3개 본문 일치 확인. EGRESS_BLOCKED 출처 없음. 인용 이미지 2개 HTTP 200 image/webp 확인."
+ }
+}
