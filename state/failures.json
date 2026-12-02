@@ -5,12 +5,5 @@
   "attempts": 1,
   "permanent": true,
   "excluded": true
- },
- "20261203_073206_5": {
-  "hash": "c57c63f6cd85cfaa",
-  "reason": "원고 보관 실패 (HTTP 500): 20261203_073206_5",
-  "attempts": 1,
-  "permanent": false,
-  "next_retry_at": "2026-12-03T08:07:46.485892+09:00"
  }
 }
