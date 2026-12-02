@@ -1,0 +1,106 @@
+{
+ "topic": "Nvidia CEO Jensen Huang's hearing in a word: Yikes (TechCrunch, 2026-12-02) / House Foreign Affairs Committee: Top Five Takeaways From Jensen Huang's Transcribed Interview",
+ "source_url": "https://foreignaffairs.house.gov/news/press-releases/top-five-takeaways-from-jensen-huang-s-transcribed-interview-with-the-house-foreign-affairs-committee",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Top Five Takeaways From Jensen Huang's Transcribed Interview With The House Foreign Affairs Committee",
+   "url": "https://foreignaffairs.house.gov/news/press-releases/top-five-takeaways-from-jensen-huang-s-transcribed-interview-with-the-house-foreign-affairs-committee",
+   "publisher": "House Foreign Affairs Committee",
+   "published": "2026-12-01",
+   "official": true
+  },
+  {
+   "id": "S2",
+   "title": "Nvidia CEO Jensen Huang's hearing in a word: Yikes",
+   "url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
+   "publisher": "TechCrunch",
+   "published": "2026-12-02",
+   "official": false
+  },
+  {
+   "id": "S3",
+   "title": "Huang defends China chip strategy, denies national security violations",
+   "url": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/",
+   "publisher": "TechCrunch",
+   "published": "2026-12-01",
+   "official": false
+  },
+  {
+   "id": "S4",
+   "title": "The unfolding Jensen Huang scandal: a timeline",
+   "url": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+   "publisher": "TechCrunch",
+   "published": "2026-12-01",
+   "official": false
+  },
+  {
+   "id": "S5",
+   "title": "Nvidia tightens chip controls with new hires and tracking requirements",
+   "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
+   "publisher": "TechCrunch",
+   "published": "2026-11-30",
+   "official": false
+  },
+  {
+   "id": "S6",
+   "title": "NVIDIA Board Reinstates Jensen Huang as President, CEO and Board Director",
+   "url": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director",
+   "publisher": "NVIDIA",
+   "published": "2026-11-23",
+   "official": true
+  }
+ ],
+ "images": [],
+ "images_none_reason": "공식 출처(하원 외교위원회 보도자료)와 엔비디아 발표문 본문에 도표·스크린샷이 없고 로고뿐이며, TechCrunch 의 사진은 Getty Images 대표 사진이라 쓰지 않음",
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "젠슨 황의 12월 1일 비공개 면담에서 무엇이 문제가 되었고, 위원회 요약·황 CEO 진술서·언론 보도 중 어디까지를 사실로 읽어야 하는가",
+  "limitations": "속기록이 공개되지 않아 위원회 요약과 언론 보도를 비교했을 뿐 직접 확인한 면담 내용은 없다. 로이터·블룸버그·NYT 등은 원문을 읽지 못하고 TechCrunch 인용으로만 전했다. 직접 실행·실측은 없다.",
+  "contributions": [
+   {
+    "kind": "comparison",
+    "section": "⚖ 2025년 발언과 이번 증언, 같은 조건으로 나란히 보기",
+    "excerpt": "위원회 요약에 따르면 2025년에는 선서 없이 '유출 증거가 없다'고 했고, 이번에는 **보도된 밀수를 부인하지 않았다**는 점이 달라졌습니다.",
+    "source_ids": [
+     "S1",
+     "S2"
+    ],
+    "added_value": "위원회 보도자료의 항목 제목('유출 인정')·본문 발언 서술('부인하지 않음')·TechCrunch('선서 아래 인정')의 표현 차이를 2025년 발언과 같은 표에 놓아 인용 시 주의점을 보임"
+   },
+   {
+    "kind": "decision_guide",
+    "section": "🛡 엔비디아가 11월 30일에 내놓은 통제책의 범위",
+    "excerpt": "이 장치는 공개되지 않은 칩의 위치를 스스로 밝히는 도구가 아니라, 감독기관이 확인할 수 있는 자료를 만들어 주는 도구에 가깝습니다.",
+    "source_ids": [
+     "S5"
+    ],
+    "added_value": "Fleet Intelligence 의 한계(직접 전송 없음, 밀수 칩 식별 불가)와 미확인 항목을 구분해 통제책 효과를 단정하지 않는 기준을 제시"
+   },
+   {
+    "kind": "source_synthesis",
+    "section": "🔍 누구의 말인지 구분해 읽는 법",
+    "excerpt": "같은 사실도 누가 말했는지에 따라 확정도가 다르므로, 출처 종류별로 나누어 읽는 표를 만들어 보겠습니다.",
+    "source_ids": [
+     "S1",
+     "S3",
+     "S2",
+     "S6"
+    ],
+    "added_value": "위원회 보도자료·황 CEO 진술서·언론·엔비디아 공식 발표를 성격별로 나누어 각 문서에서 믿을 수 있는 범위를 정리"
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 58,
+  "confirmed": 53,
+  "removed": [
+   "알리스 황 관련 '중국 정부는 부인한 것으로 전해집니다' (어느 출처에도 없음)",
+   "'2025년에는 공식 증언이 아닌 인터뷰에서' 의 '인터뷰' 표현 (위원회는 '선서 없이'라고만 적음, TechCrunch 는 선서 아래 발언이라 적어 서로 다름 — 두 표현을 병기로 교체)",
+   "'외교위원회 요약은 직접 인정했다고 쓰지는 않았습니다' (위원회 4번 항목 제목이 'Jensen Finally Admits AI Chip Diversion Exists' — 제목/본문 구분으로 교체)",
+   "'기사마다 날짜 표기가 달라' (확인되지 않음 — Teter 면담·상원 청문은 날짜 없이 처리)",
+   "11월 5일 표의 '(위원회 보도자료 링크)' 표기 (확인 안 됨)"
+  ],
+  "note": "Opus 검증(claude-opus-5-5): 하원 외교위원회 보도자료(curl 원문, 페이지 날짜 December 1, 2026 일치)·TechCrunch 4건(WebFetch, 페이지 날짜 12/02·12/01·12/01·11/30 일치)·엔비디아 발표(11/23 일치)를 다시 열어 주장별 대조. 수정: '면담을 이틀 앞둔'→'하루 전'(11/30→12/1), 메가스피드 기억 못한 항목을 원문대로(판매 수량·자회사·실사·판매 중단 이유·매출), 물레나르 'naive' 맥락 보완, 세마포어 보도는 S2가 아니라 S4(TechCrunch 타임라인)가 전한 것으로 귀속·전언 표기, '익명 소식통'→'미국 관료·비밀 메모', 엔비디아 판매 부인 문장을 진술서 표현(유출한다고 믿은 고객에 판매 안 함)으로. 133억 달러는 로이터 원문 미확인 → TechCrunch 인용으로 귀속 유지. 밴스 전화·약 12시간·naive·willful blindness 는 TechCrunch 단독 전언으로 표기. Teter 면담·상원 청문은 날짜 없이. 인물·가족 관련은 위원회 문서에 적힌 범위만(배우자 관련 서술은 넣지 않음). 문단 형광 강조 보완. 이미지 없음 사유 유지."
+ }
+}
