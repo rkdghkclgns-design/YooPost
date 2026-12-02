@@ -9043,5 +9043,23 @@
    "https://fortune.com/2026/09/29/openai-takes-on-metas-muse-with-new-dot-agents-and-unveils-a-potential-google-workspace-competitor/"
   ],
   "draft_id": "20261203_071259_2"
+ },
+ {
+  "date": "2026-12-03",
+  "title": "🧠 Freehand: 에이전트 하네스는 덜 결정할수록 좋을까, 논문 수치로 따져 보기",
+  "topic": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+  "category": "AI 논문 분석",
+  "source_url": "https://arxiv.org/abs/2612.02442",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/12/freehand.html"
+  },
+  "sources": [
+   "https://arxiv.org/abs/2612.02442",
+   "https://huggingface.co/papers/2612.02442",
+   "https://microsoft.github.io/FreeHand/",
+   "https://github.com/microsoft/FreeHand",
+   "https://pypi.org/project/freehand-ai/"
+  ],
+  "draft_id": "20261203_071747_3"
  }
 ]
