@@ -1,0 +1,112 @@
+{
+ "topic": "Gemini 4 Live and Gemini 4 Live Translate (Google, 2026-12-02)",
+ "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Gemini 4 Live and Gemini 4 Live Translate",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+   "publisher": "Google",
+   "published": "2026-12-02",
+   "official": true
+  },
+  {
+   "id": "S2",
+   "title": "Google launches real-time audio models Gemini 4 Live and Gemini 4 Live Translate",
+   "url": "https://the-decoder.com/google-launches-real-time-audio-models-gemini-4-live-and-gemini-4-live-translate/",
+   "publisher": "The Decoder",
+   "published": "2026-12-02",
+   "official": false
+  },
+  {
+   "id": "S3",
+   "title": "Gemini Developer API pricing",
+   "url": "https://aistudio.google.com/docs/pricing",
+   "publisher": "Google",
+   "official": true
+  },
+  {
+   "id": "S4",
+   "title": "Speech to Speech AI Models Leaderboard",
+   "url": "https://artificialanalysis.ai/speech-to-speech",
+   "publisher": "Artificial Analysis",
+   "official": false
+  },
+  {
+   "id": "S5",
+   "title": "Live API overview",
+   "url": "https://aistudio.google.com/docs/live-api",
+   "publisher": "Google",
+   "official": true
+  }
+ ],
+ "images": [
+  {
+   "id": "I1",
+   "image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/A2A_Gemini_4_Live__benchmark__AA.height-605.format-webp.webp",
+   "page_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+   "caption": "벤치마크: Artificial Analysis 기준 첫 음성까지의 시간 비교 도표",
+   "credit": "Google"
+  },
+  {
+   "id": "I2",
+   "image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/A2A_Gemini_4_Live__benchmark__Ta.height-605.format-webp.webp",
+   "page_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+   "caption": "벤치마크: Tau Voice v2 정확도 평가 도표",
+   "credit": "Google"
+  },
+  {
+   "id": "I3",
+   "image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-4-live-translate__benchma.height-605.format-webp.webp",
+   "page_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+   "caption": "통역 모델 벤치마크: 번역 품질·음성 품질·지연 비교 도표",
+   "credit": "Google"
+  }
+ ],
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "Gemini 4 Live 와 Live Translate 로 지금 바꿀 만한가: 속도·정확도 수치가 출처마다 어떻게 다르고 분당 비용은 얼마인가",
+  "limitations": "직접 호출·측정하지 않았고 모든 수치는 공개 자료 기준이다. 통역 벤치마크는 구글이 돌린 평가이며 독립 재현은 확인되지 않았다. 가격 페이지 발표일, 컨텍스트 크기, 동시 세션 한도, 한국어 품질은 확인되지 않았다.",
+  "contributions": [
+   {
+    "kind": "calculation",
+    "section": "💰 가격과 분당 비용 계산",
+    "excerpt": "분당 비용으로 바꾸면 Live 는 입력 $0.005에 출력 $0.018을 더한 $0.023, Translate 는 $0.0053에 $0.0315를 더한 $0.0368입니다",
+    "source_ids": [
+     "S3"
+    ],
+    "added_value": "가격 페이지의 분당 요금을 합산하고 25토큰/초 기준으로 검산해 분당·시간당 비용 상한을 제시"
+   },
+   {
+    "kind": "source_synthesis",
+    "section": "📊 벤치마크: 구글 수치와 외부 측정을 같이 읽기",
+    "excerpt": "구글 블로그 수치와 Artificial Analysis 화면 수치를 나란히 놓으면 같은 이름의 지표라도 값이 다릅니다",
+    "source_ids": [
+     "S1",
+     "S2",
+     "S4"
+    ],
+    "added_value": "구글 블로그·The Decoder 의 79.6% 와 Artificial Analysis 페이지의 75.0% 불일치를 표로 대조"
+   },
+   {
+    "kind": "decision_guide",
+    "section": "💡 상황별 선택 기준: 어느 모델을 볼까",
+    "excerpt": "말로 주고받는 에이전트라면 Live 를, 통역이라면 Translate 를 보되 통역에서는 첫 응답 속도와 원음성 유사도가 중요한지",
+    "source_ids": [
+     "S1",
+     "S3",
+     "S4"
+    ],
+    "added_value": "서비스 상황별로 먼저 볼 지표와 근거 수치(구글 벤치마크 표·Artificial Analysis·가격 페이지)를 연결한 선택 기준"
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 67,
+  "confirmed": 66,
+  "removed": [
+   "텍스트를 거치지 않고 음성을 바로 다루는 모델이라는 점에서 일반 채팅 모델과는 쓰임새가 다릅니다. (원문에 '텍스트를 거치지 않는다'는 표현 없음 → '음성을 듣고 음성으로 바로 답하는 실시간 모델'로 교체)"
+  ],
+  "note": "Opus 검증(claude-opus-5-5). S1 구글 블로그(페이지 날짜 Dec 02, 2026 = published 일치)·S2 The Decoder(Dec 2, 2026 일치)·S3 가격 페이지·S4 Artificial Analysis·S5 Live API 문서를 다시 열어 확인, S3·S4·S5 는 페이지에 날짜 없음(published 비움). 막힌 출처 없음. 구글 블로그 본문 벤치마크 그림(I1~I3 및 통역 산점도)을 내려받아 수치 직접 판독: 통역 Start Offset 1.83초·S2S YAAL 4.81초(3.5 Live Translate 4.00초, GPT-Realtime-Translate 4.43초)·Qwen 3.8 품질 0.66 대 0.64, UTMOSv2 3.23 대 3.08·WavLM 유사도 0.24 최고 → The Decoder 재인용이 아닌 구글 원표로 출처 교체. Tau Voice 도표는 'AA reported', 79.6%(High)·65.1% 는 기본 3.8 Live 가 아니라 '3.8 Live Extended Thinking(High)' → 수정. AA 페이지는 τ-Voice 2.0 75.0%/68.6%/30.1% 로 구글 도표와 불일치(그대로 병기). 직전 모델 가격 동일 여부는 S3 에서 Gemini 3.8 Live(오디오 $3/$12)·Gemini 3.5 Live Translate 프리뷰($3.50/$21) 확인 → '확인 안 함' 문장을 확인된 비교로 교체. 그 밖에 병렬 도구 호출·영어-힌디어·Antigravity 사례·'AA' 도표 표기 표현을 원문에 맞게 수정, Translate '표준 등급만'→'Standard 등급만 표시'. 분당 비용 계산 검산(1,500토큰/분) 일치."
+ }
+}
