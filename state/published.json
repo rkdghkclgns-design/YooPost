@@ -9061,5 +9061,24 @@
    "https://pypi.org/project/freehand-ai/"
   ],
   "draft_id": "20261203_071747_3"
+ },
+ {
+  "date": "2026-12-03",
+  "title": "🏛 젠슨 황의 12월 1일 비공개 청문, 의원들이 문제 삼은 다섯 가지와 황 CEO의 반론",
+  "topic": "Nvidia CEO Jensen Huang's hearing in a word: Yikes (TechCrunch, 2026-12-02) / House Foreign Affairs Committee: Top Five Takeaways From Jensen Huang's Transcribed Interview",
+  "category": "AI 뉴스 리뷰",
+  "source_url": "https://foreignaffairs.house.gov/news/press-releases/top-five-takeaways-from-jensen-huang-s-transcribed-interview-with-the-house-foreign-affairs-committee",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/12/12-1-ceo.html"
+  },
+  "sources": [
+   "https://foreignaffairs.house.gov/news/press-releases/top-five-takeaways-from-jensen-huang-s-transcribed-interview-with-the-house-foreign-affairs-committee",
+   "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
+   "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/",
+   "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+   "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
+   "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director"
+  ],
+  "draft_id": "20261203_072553_4"
  }
 ]
