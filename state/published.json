@@ -9027,5 +9027,21 @@
    "https://aistudio.google.com/docs/live-api"
   ],
   "draft_id": "20261203_070529_1"
+ },
+ {
+  "date": "2026-12-03",
+  "title": "🤖 ChatGPT dots, Plus까지 열렸다: 로그인·결제 권한을 맡기기 전 요금제별 확인표",
+  "topic": "Bringing dots to more people in ChatGPT / OpenAI rolls out Dots agent to ChatGPT Plus",
+  "category": "AI 도구",
+  "source_url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/12/chatgpt-dots-plus.html"
+  },
+  "sources": [
+   "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+   "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+   "https://fortune.com/2026/09/29/openai-takes-on-metas-muse-with-new-dot-agents-and-unveils-a-potential-google-workspace-competitor/"
+  ],
+  "draft_id": "20261203_071259_2"
  }
 ]
