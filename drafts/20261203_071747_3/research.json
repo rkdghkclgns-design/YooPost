@@ -1,0 +1,124 @@
+{
+ "topic": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+ "source_url": "https://arxiv.org/abs/2612.02442",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses (arXiv 2612.02442)",
+   "url": "https://arxiv.org/abs/2612.02442",
+   "publisher": "arXiv (Microsoft Research·Xi'an Jiaotong Univ.·Zhejiang Univ.·Fudan Univ.)",
+   "published": "2026-12-01",
+   "official": true
+  },
+  {
+   "id": "S2",
+   "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses - Hugging Face Papers",
+   "url": "https://huggingface.co/papers/2612.02442",
+   "publisher": "Hugging Face",
+   "published": "2026-12-02",
+   "official": false
+  },
+  {
+   "id": "S3",
+   "title": "Freehand 프로젝트 페이지",
+   "url": "https://microsoft.github.io/FreeHand/",
+   "publisher": "Microsoft Research",
+   "published": "",
+   "official": true
+  },
+  {
+   "id": "S4",
+   "title": "microsoft/FreeHand (GitHub README)",
+   "url": "https://github.com/microsoft/FreeHand",
+   "publisher": "Microsoft",
+   "published": "2026-12-01",
+   "official": true
+  },
+  {
+   "id": "S5",
+   "title": "freehand-ai 0.1.0 (PyPI)",
+   "url": "https://pypi.org/project/freehand-ai/",
+   "publisher": "PyPI / Microsoft Corporation",
+   "published": "2026-12-02",
+   "official": true
+  }
+ ],
+ "images": [
+  {
+   "id": "I1",
+   "image_url": "https://arxiv.org/html/2612.02442v1/fig2_method.png",
+   "page_url": "https://arxiv.org/html/2612.02442v1",
+   "caption": "Freehand 설계: 기존 하네스와 Freehand의 구조 비교",
+   "credit": "Zeng et al., arXiv 2612.02442 Figure 2"
+  },
+  {
+   "id": "I2",
+   "image_url": "https://arxiv.org/html/2612.02442v1/fig5_cases.png",
+   "page_url": "https://arxiv.org/html/2612.02442v1",
+   "caption": "제거 실험과 사례: 하네스 프리셋이 병목이 된 세 가지 궤적",
+   "credit": "Zeng et al., arXiv 2612.02442 Figure 7"
+  }
+ ],
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "모델이 강해질수록 에이전트 하네스는 덜 결정할수록 좋은가, 내 모델과 환경에서 따라 해도 되는가",
+  "limitations": "논문·README·프로젝트 페이지 수치는 저자 보고값이며 직접 실행·재현하지 않았다. 독립 재현·언론 보도는 확인하지 못했고 이슈 확인은 Hugging Face Papers 페이지 기준이다. 절감률·점수 차는 논문 표 값으로 AI백과사전이 계산한 값이다.",
+  "contributions": [
+   {
+    "kind": "calculation",
+    "section": "💰 비용과 시간 계산: 어디서 얼마나 줄었나",
+    "excerpt": "절감률이 가장 큰 곳은 화면 조작 과제인 **OSWorld 2.1(약 72~73%)**이고, 가장 작은 곳은 약 30%의 Au",
+    "source_ids": [
+     "S1"
+    ],
+    "added_value": "논문 표의 설정별 비용을 (자사-Freehand)/자사로 재계산해 절감률 범위(약 30~73%)와 속도가 느려진 설정을 드러냄"
+   },
+   {
+    "kind": "calculation",
+    "section": "📊 벤치마크 결과: 11개 설정 전부에서 앞섰다는 주장",
+    "excerpt": "11개 차이를 모두 더하면 56.2pp이고 11로 나누면 약 5.1pp로, 논문이 말하는 **평균 5.1점 우위**와 일치합니",
+    "source_ids": [
+     "S1"
+    ],
+    "added_value": "설정별 점수 차를 계산해 5.1pp 평균이 맞는지 확인하고 우위 크기의 편차를 제시"
+   },
+   {
+    "kind": "comparison",
+    "section": "⚠ 한계점과 주의사항: 약한 모델에서는 결과가 뒤집힌다",
+    "excerpt": "차이를 계산하면 각각 5.7pp, 6.7pp, 5.1pp로, **세 모델 모두 자사 하네스가 이겼습니다**.",
+    "source_ids": [
+     "S1"
+    ],
+    "added_value": "프런티어 대 하위 모델의 동일 벤치마크 비교로 우위가 뒤집히는 조건을 명시"
+   },
+   {
+    "kind": "decision_guide",
+    "section": "💻 직접 써 보려면: 설치와 선택 기준",
+    "excerpt": "논문 설계와 제어 실험에서 뽑을 수 있는 개선 후보는 세 가지입니다. 고정 시간 제한을 모델이 조절하게 하기, 매 턴 컨텍스트",
+    "source_ids": [
+     "S1",
+     "S4"
+    ],
+    "added_value": "모델 등급·환경 보안·속도 요구별로 시험 여부를 가르는 기준과 개선 후보 제시"
+   },
+   {
+    "kind": "source_synthesis",
+    "section": "🔬 제거 실험과 사례: 어떤 선택이 비용을 키웠나",
+    "excerpt": "프로젝트 페이지는 하네스 프리셋이 병목이 된 사례를 소개합니다. 모두 저자들이 보고한 개별 실행 사례라 일반",
+    "source_ids": [
+     "S1",
+     "S3"
+    ],
+    "added_value": "논문 제어 실험(S1)과 프로젝트 페이지의 개별 사례(S3)를 연결해 어떤 프리셋이 비용을 키우는지 해석"
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 78,
+  "confirmed": 78,
+  "removed": [
+   "논문 본문이 175회와 191회로 다르게 적은 프런티어 평가 라운드 수는 확인한 범위에서 정리되지 않았습니다. (논문 부록 D가 본표 175회+제어 실험 16회=191회로 설명 — 모순 아님, 문장 교체)"
+  ],
+  "note": "Opus 검증(claude-opus-5-5): arXiv abs·HTML v1(표 2·5·6·9·13, 부록 G), HF Papers, 프로젝트 페이지, GitHub 저장소(git clone으로 README·CHANGELOG·LICENSE 확인 — 웹 API는 세션 권한 403), PyPI JSON을 다시 열어 대조. 11개 점수 차 합 56.2pp/11=5.11pp, 절감률 29.6~73.5%(논문 표기 30~74%), 11설정 자사 평균 $7.34·Freehand $3.73, 제어 실험 +19%/+7%/+68%/+53%/+35% 재계산 일치. 수정: 저자 소속을 'MSRA 단독'에서 MSRA+시안교통대·저장대·푸단대(인턴)로, OSWorld Task 065를 항공권→기차표(railway booking), DeepSeek V4.1 Flash 비용 처리 표현, 검정력 문장 출처를 부록으로, 체크리스트 근거 문구. published: S3 프로젝트 페이지는 'December 2026'만 적혀 비움, S4는 저장소 CHANGELOG의 0.1.0 날짜(2026-12-01)로 수정, S5 PyPI 업로드 2026-12-02(UTC) 확인. 이미지 I1(Figure 2)·I2(Figure 7) 직접 열어 PNG 1250px 확인. EGRESS_BLOCKED 출처 없음. 수치는 저자 보고값."
+ }
+}
