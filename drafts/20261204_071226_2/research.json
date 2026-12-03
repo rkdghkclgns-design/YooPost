@@ -1,0 +1,129 @@
+{
+ "topic": "Meet Muse Charm, the First Device Made Just for Your Muse (Meta Newsroom, 2026-12-03) / MacRumors·The Decoder 보도",
+ "source_url": "https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Meet Muse Charm, the First Device Made Just for Your Muse",
+   "url": "https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/",
+   "publisher": "Meta Newsroom",
+   "published": "2026-12-03",
+   "official": true
+  },
+  {
+   "id": "S2",
+   "title": "Meet Muse Charm, the First Device Made for Your Muse",
+   "url": "https://www.meta.com/blog/meet-muse-charm-the-first-device-made-for-your-muse/",
+   "publisher": "Meta",
+   "published": "2026-12-03",
+   "official": true
+  },
+  {
+   "id": "S3",
+   "title": "Meta Launches Muse Charm",
+   "url": "https://macrumors.com/2026/12/01/meta-launches-muse-charm",
+   "publisher": "MacRumors",
+   "published": "2026-12-01",
+   "official": false
+  },
+  {
+   "id": "S4",
+   "title": "Meta puts its Muse AI agent into a $299 pocket gadget for US buyers as EU users wait beyond the UK rollout",
+   "url": "https://the-decoder.com/meta-puts-its-muse-ai-agent-into-a-299-pocket-gadget-for-us-buyers-as-eu-users-wait-beyond-the-uk-rollout",
+   "publisher": "The Decoder",
+   "published": "2026-12-02",
+   "official": false
+  },
+  {
+   "id": "S5",
+   "title": "Meta wants $300 for a keychain that talks to its AI",
+   "url": "https://digitaltrends.com/cool-tech/meta-wants-300-for-a-keychain-that-talks-to-its-ai",
+   "publisher": "Digital Trends",
+   "published": "2026-11-19",
+   "official": false
+  },
+  {
+   "id": "S6",
+   "title": "Meta launches Muse Charm, a Tamagotchi-like keychain for its AI agent",
+   "url": "https://www.notebookcheck.net/Meta-launches-Muse-Charm-a-Tamagotchi-like-keychain-for-its-AI-agent.1407283.0.html",
+   "publisher": "Notebookcheck",
+   "published": "2026-09-24",
+   "official": false
+  }
+ ],
+ "images": [
+  {
+   "id": "I1",
+   "image_url": "https://lookaside.fbsbx.com/mwp/media/?path=wp-content%2Fuploads%2F2026%2F12%2FMuse_Charm_Smoke_Carried_Kim_Crossbody_RGB_16x9_M-1024x577.webp",
+   "page_url": "https://www.meta.com/blog/meet-muse-charm-the-first-device-made-for-your-muse/",
+   "caption": "Muse Charm 등장 배경: 열쇠고리에 달아 바지 고리에 건 Muse Charm, 화면에 Muse 캐릭터가 보인다",
+   "credit": "Meta"
+  },
+  {
+   "id": "I2",
+   "image_url": "https://lookaside.fbsbx.com/mwp/media/?path=wp-content%2Fuploads%2F2026%2F12%2FMuse_Charm_Smoke_Carried_Jeremy_Crossbody_RGB_16x9_M-1024x578.webp",
+   "page_url": "https://www.meta.com/blog/meet-muse-charm-the-first-device-made-for-your-muse/",
+   "caption": "Muse Charm 공식 스펙 중 휴대용 스트랩: 크로스백 끈에 스트랩으로 단 기기와 화면 속 Muse 캐릭터",
+   "credit": "Meta"
+  }
+ ],
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "스마트폰에 Muse 앱이 이미 있는 사람이 299달러짜리 전용 기기 Muse Charm을 살 이유가 있는가",
+  "limitations": "기기를 직접 사용하거나 테스트하지 않았다. Bloomberg 리뷰 원문은 읽지 못해 The Decoder 전달 범위만 썼다. 13개월 이후 통신 요금과 Muse 구독 가격·한도는 미공개다. Digital Trends(11-19)·Notebookcheck(09-24)는 최신 이슈 기간 밖 보도로 배경(타임라인)용으로만 썼다. 월 24.9달러는 299÷12 단순 환산으로 메타 수치가 아니다.",
+  "contributions": [
+   {
+    "kind": "calculation",
+    "section": "💰 구매 조건과 비용: 299달러에 포함된 것과 빠진 것",
+    "excerpt": "299달러를 포함된 12개월로 나누면 월 약 24.9달러(299 ÷ 12)입니다.",
+    "source_ids": [
+     "S1",
+     "S4"
+    ],
+    "added_value": "기기값 299달러와 포함 12개월을 단순 균등 분할해 월 환산치를 보이고, 통신 요금·구독료가 빠진 가정임을 명시해 총비용 판단을 돕는다."
+   },
+   {
+    "kind": "source_synthesis",
+    "section": "🔍 메타 발표와 외부 리뷰를 겹쳐 읽기",
+    "excerpt": "같은 사실이 한쪽에서는 장점, 다른 쪽에서는 단점으로 읽힙니다. 알림 없음이 대표적입니다.",
+    "source_ids": [
+     "S1",
+     "S4"
+    ],
+    "added_value": "메타 공식 설명과 Bloomberg 리뷰(The Decoder 전달)를 쟁점별로 맞대어 알림·통신·기능 범위의 해석 차이를 드러낸다."
+   },
+   {
+    "kind": "decision_guide",
+    "section": "💡 누구에게 맞을까: 상황별 선택 기준",
+    "excerpt": "Muse 앱을 써 본 적이 없다면 기기부터 사는 것은 순서가 반대입니다.",
+    "source_ids": [
+     "S1",
+     "S3",
+     "S4"
+    ],
+    "added_value": "지역·연령·요금 미확인 조건을 기준으로 구매 고려, 대기, 제외 상황을 나누고 앱 먼저 검증하라는 순서를 제시한다."
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 46,
+  "confirmed": 45,
+  "removed": [
+   "한도와 구독 안내는 메타의 Muse 구독 도움말에서 확인할 수 있다고 알려져 있으나 저는 해당 페이지의 세부 내용을 읽지 못했습니다."
+  ],
+  "corrected": [
+   "Digital Trends 보도 시점 '9월'→'11월 19일'",
+   "Rabbit R1 서술을 원문('두 번째 AI 기기를 들고 다니게 설득하기 쉽지 않음')에 맞춤",
+   "소문 단계 지적 '휴대전화로 걸 수 없다'→'Charm 자체로는 전화를 걸 수 없다'(Digital Trends)",
+   "'기기 모서리의 지문 센서'→'지문 센서가 내장된 버튼'(뉴스룸)",
+   "배터리 단서 문구를 원문(설정·사용량·배터리 노후·Bluetooth·무선 환경)에 맞춤",
+   "작업 예시 출처를 MacRumors 정리로 명시하고 뉴스룸 예시(예약·장보기·항공권 가격 추적) 추가",
+   "국제 출시 시사의 근거를 'The Decoder 정리'로 표기(본문·표·FAQ)",
+   "요약의 'Muse 앱만으로도 충분' → Gurman의 '앱 이상의 기능이 적다' 평가로 수정",
+   "타임라인 2026-09-24를 보도일로 표기",
+   "이미지 I1·I2 캡션을 실제 사진 내용(열쇠고리·크로스백 끈에 단 기기)으로 수정"
+  ],
+  "note": "Opus 검증 (claude-opus-5-5): S1 뉴스룸(published Dec 3, 2026 일치)·S2 메타 블로그(Dec 3, 2026 일치)·S3 MacRumors(Dec 1, 2026 일치)·S4 The Decoder(Dec 2, 2026 일치)·S5 Digital Trends(Nov 19, 2026 일치)·S6 Notebookcheck(Sep 24, 2026 일치)를 WebFetch로 다시 열어 가격·사양·통신·판매일·리뷰 인용을 대조. EGRESS_BLOCKED 출처 없음. Bloomberg 원문은 미확인, The Decoder 전달 범위만 유지. 299÷12=24.92 계산 확인, 본문에 임의 환산치로 명시됨. 이미지 2개는 내려받아(HTTP 200 image/webp, 1024px) 직접 보고 캡션 수정. 웹페이지(The Decoder)에 삽입된 지시문은 따르지 않음.",
+  "editorial_check": "reader_question·limitations·contributions 3종(calculation/source_synthesis/decision_guide, 서로 다른 소제목) 원문 대조: 계산식 299÷12 확인, 대조표의 Bloomberg 항목은 The Decoder 전달과 일치, 결정 기준은 확인된 지역·연령·미공개 요금에 근거. 직접 사용 경험 서술 없음."
+ }
+}
