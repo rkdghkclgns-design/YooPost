@@ -1,0 +1,121 @@
+{
+ "topic": "Video Models as Generative Renderers: Foundations, Interfaces, Systems, and Beyond",
+ "source_url": "https://arxiv.org/abs/2612.02428",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Video Models as Generative Renderers: Foundations, Interfaces, Systems, and Beyond",
+   "url": "https://arxiv.org/abs/2612.02428",
+   "publisher": "arXiv",
+   "published": "2026-12-01",
+   "official": true
+  },
+  {
+   "id": "S2",
+   "title": "Video Models as Generative Renderers (Hugging Face Papers)",
+   "url": "https://huggingface.co/papers/2612.02428",
+   "publisher": "Hugging Face",
+   "published": "2026-12-02",
+   "official": false
+  },
+  {
+   "id": "S3",
+   "title": "Video Models as Generative Renderers: arXiv HTML 본문 (v1)",
+   "url": "https://arxiv.org/html/2612.02428v1",
+   "publisher": "arXiv",
+   "published": "2026-12-01",
+   "official": true
+  },
+  {
+   "id": "S5",
+   "title": "Video Models as Generative Renderers (arXiv PDF v1 전문)",
+   "url": "https://arxiv.org/pdf/2612.02428v1",
+   "publisher": "arXiv",
+   "published": "2026-12-01",
+   "official": true
+  },
+  {
+   "id": "S6",
+   "title": "Video Models as Generative Renderers: A Paradigm Shift from Content Invention to Conditional Rendering",
+   "url": "https://kongchang.com/en/articles/video-models-as-generative-renderers-a-paradigm-shift-from-content-invention-to-conditional-rendering",
+   "publisher": "KongchangAI",
+   "published": "2026-12-02",
+   "official": false
+  },
+  {
+   "id": "S7",
+   "title": "Video Models as Generative Renderers: A Four-Tier Specification Ladder",
+   "url": "https://zicq.com/articles/n-85a25dd81e5e96f980853b54ed3e63b8-Video-Models-as-Generative-Renderers-A-F.html",
+   "publisher": "ZICQ",
+   "published": "2026-12-01",
+   "official": false
+  }
+ ],
+ "images": [
+  {
+   "id": "I1",
+   "image_url": "https://arxiv.org/html/2612.02428v1/figures/generated/genrender_teaser_v19_transparent.png",
+   "page_url": "https://arxiv.org/html/2612.02428v1",
+   "caption": "Figure 1: 생성형 비디오 렌더링의 외부 명세 개요 — 텍스트 프롬프트(T0)·참조 이미지(T1)·조합 조건(T2)·외부 구조(T3a 고정/T3b 스트리밍)",
+   "credit": "Li et al., arXiv 2612.02428 (CC BY 4.0)"
+  },
+  {
+   "id": "I2",
+   "image_url": "https://arxiv.org/html/2612.02428v1/ch02_fig04_ladder.png",
+   "page_url": "https://arxiv.org/html/2612.02428v1",
+   "caption": "Figure 4: 명세 사다리 — Tier 0 텍스트부터 Tier 3 외부 구조까지, 외형(A)·구조(S) 요인별 정밀도",
+   "credit": "Li et al., arXiv 2612.02428 (CC BY 4.0)"
+  }
+ ],
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "영상 생성에서 무엇을 모델에 맡기고 무엇을 외부 구조로 고정해야 하는가, 이 서베이의 명세 사다리는 그 판단에 어떻게 쓰이는가",
+  "limitations": "서베이 논문이며 인용 수치는 원 연구 보고값(서베이도 재측정하지 않음, 원 논문까지 거슬러 확인하지 않음). 소개된 시스템을 직접 실행하지 않았음. 선택 기준표와 비용-정확도 교환은 글쓴이의 해석. 논문도 지적하듯 PROWBench 등은 외부 상태 중심 설계라 렌더러 쪽에 유리할 수 있음.",
+  "contributions": [
+   {
+    "kind": "comparison",
+    "section": "🔍 2023년 파이프라인과 2026년 시스템, 무엇이 달라졌나",
+    "excerpt": "이 표는 논문의 서술을 같은 축으로 다시 배열한 것입니다. 논문은 2026년 쪽 ",
+    "source_ids": [
+     "S5",
+     "S3"
+    ],
+    "added_value": "논문이 흩어 서술한 2023년 파이프라인과 2026년 시스템의 차이를 제어 방식·구조 입력 경로·상호작용 세 축으로 한 표에 나란히 배열했습니다."
+   },
+   {
+    "kind": "calculation",
+    "section": "📊 숫자로 보는 지금: 54개 시스템과 몇 가지 측정값",
+    "excerpt": "단순 계산으로 54개 중 36개는 3분의 2, 36개 중 18개는 절반입니다. 즉",
+    "source_ids": [
+     "S5"
+    ],
+    "added_value": "54개 중 36개(2/3)와 18개(절반), 0.475→0.558의 차이 0.083(약 17.5%)을 계산해 최근 집중도와 향상 폭을 가늠하게 했고 표본 한계를 함께 적었습니다."
+   },
+   {
+    "kind": "decision_guide",
+    "section": "🧭 내 상황에 맞는 단계는 어디인가: 선택 기준",
+    "excerpt": "판단 기준을 한 줄로 줄이면 **\"결과가 얼마나 정확히 지켜져야 하는가\"**입니다",
+    "source_ids": [
+     "S5"
+    ],
+    "added_value": "사다리 단계를 만들려는 결과물의 정확도 요구와 구조 제작 비용에 대응시킨 선택 기준을 해석임을 밝히고 제시했습니다."
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 58,
+  "confirmed": 51,
+  "removed": [
+   "Hugging Face Papers 트렌딩 목록에 128 추천으로 보였습니다 ('트렌딩' 미확인 → '오늘의 논문 2위, 추천 128개'로 수정)",
+   "서베이 허브에는 CUHK·HKUST(GZ)·SJTU·CASIA 등 여러 기관 로고가 걸려 있습니다 (허브 페이지에 날짜 없음 → 출처 제외, PDF 첫 쪽 18개 기관 소속으로 대체)",
+   "서베이 허브는 정리한 벤치마크가 모두 30개라고 밝힙니다 (허브 출처 제외로 삭제)",
+   "서베이 허브에는 인용 연구 347편… 본문의 '340편 넘는'과 같은 범위 (정보 박스·FAQ, 허브 출처 제외로 삭제)",
+   "2023년 파이프라인 '주로 이미지 조건', '오프라인 생성 위주' (논문에 없는 표현 → 논문 서술대로 수정)",
+   "주행 생성기 3분의 1 이하 결과도 '명세 대조'식 평가에서 나온 숫자 (논문은 반사실·기하 탐침으로 분류 → 삭제)",
+   "Tier 3b 위험으로 '위 14/15 사례' (14/15는 종단 간 월드 모델 결과 → 논문 9.3절 개체 누락 위험으로 수정)",
+   "두 연구 방향 모두 위 측정값과 이어진다 (근거 없음 → KV 창 축출 문제로 수정)",
+   "arXiv 페이지에는 소속이 따로 적혀 있지 않습니다 (PDF에는 18개 기관 소속 명시 → 경고 박스 교체)"
+  ],
+  "note": "Opus 검증 (claude-opus-5-5): arXiv abs(제출일·42명·82쪽/17그림/20표·cs.CV/cs.AI)·arXiv PDF v1 전문을 pdftotext로 읽어 PhyGenBench 0.475→0.558(VideoCoCo, 3.3절·표2), PROWBench 38/40(3.2절·표2), 15개 중 14개(1.4절), 주행 1/3 이하, 54개 중 36개·10월 18개, 주입 경로 14/18/13/4/3/1/1, T3a 12·T3b 20 대표, Seedance 2.5 이미지 30·영상/오디오 10, DLSS 5·NBA 2K27(2026년 9월), 8요인·평가 3갈래·6개 연구 방향·재측정 없음(1.7절) 대조. HF Papers: 'Published on Dec 1 · Submitted on Dec 2 · #2 Paper of the day · Upvote 128' 확인(published는 HF 게재일 12-02). 이슈화 출처로 KongchangAI(2026-12-02)·ZICQ(2026-12-01) 기사 직접 읽고 추가. 서베이 허브는 페이지에 날짜가 없어 출처에서 제외. 이미지 2개 내려받아(200, image/png, 2400px·1999px) Figure 1·Figure 4 와 캡션 일치 확인. editorial v1: 비교표 축·17.5% 계산(0.083/0.475)·선택표 해석 표기 대조, 벤치마크 편향 한계 추가."
+ }
+}
