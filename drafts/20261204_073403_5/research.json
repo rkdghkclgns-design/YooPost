@@ -1,0 +1,114 @@
+{
+ "topic": "React2Keys: React2Shell 악용 AI 보조 자격 증명 탈취 캠페인 (CloudSEK, 2026-11-30) / Hackread·eSecurity Planet·CSO 보도",
+ "source_url": "https://www.cloudsek.com/blog/react2keys-react2shell-ai-powered-credential-theft",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "React2Keys: React2Shell AI-powered credential theft",
+   "url": "https://www.cloudsek.com/blog/react2keys-react2shell-ai-powered-credential-theft",
+   "publisher": "CloudSEK",
+   "published": "2026-11-30",
+   "official": true
+  },
+  {
+   "id": "S2",
+   "title": "React2Keys Campaign Steals Over 50,000 Credentials Using React2Shell Flaw",
+   "url": "https://hackread.com/react2keys-steals-50000-credentials-react2shell-flaw/",
+   "publisher": "Hackread",
+   "published": "2026-11-30",
+   "official": false
+  },
+  {
+   "id": "S3",
+   "title": "React2Keys campaign exploits React2Shell to steal 50,000+ credentials",
+   "url": "https://www.esecurityplanet.com/cybersecurity-threats/news-react2keys-react2shell-credential-theft/",
+   "publisher": "eSecurity Planet",
+   "published": "2026-12-01",
+   "official": false
+  },
+  {
+   "id": "S4",
+   "title": "React2Keys makes forgotten React2Shell exposure an expensive mistake",
+   "url": "https://www.csoonline.com/article/4255116/react2keys-makes-forgotten-react2shell-exposure-an-expensive-mistake.html",
+   "publisher": "CSO Online",
+   "published": "2026-12-01",
+   "official": false
+  }
+ ],
+ "images": [
+  {
+   "id": "I1",
+   "image_url": "https://cdn.prod.website-files.com/635e632477408d12d1811a64/6b0c66e970087ef582d70703_bff6a94b.png",
+   "page_url": "https://www.cloudsek.com/blog/react2keys-react2shell-ai-powered-credential-theft",
+   "caption": "CloudSEK 보고서 본문 'Campaign Timeline' 그림: React2Keys 캠페인이 2026-11-09 스캔 시작부터 11-19 마지막 기록까지 약 10일 이어진 타임라인",
+   "credit": "CloudSEK"
+  },
+  {
+   "id": "I2",
+   "image_url": "https://cdn.prod.website-files.com/635e632477408d12d1811a64/6b0c66e970087ef582d70706_cf0e731e.png",
+   "page_url": "https://www.cloudsek.com/blog/react2keys-react2shell-ai-powered-credential-theft",
+   "caption": "CloudSEK 보고서 본문 'Modus Operandi' 그림: 인증서 로그 표적 발견 → Next.js 필터 → 원격 코드 실행 → 비밀 수집 → 키 검증·순위 → 훔친 클라우드로 스캔 확장으로 이어지는 공격 흐름",
+   "credit": "CloudSEK"
+  }
+ ],
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "React2Shell 을 패치한 뒤에도 AI 키를 포함한 서버 비밀 중 무엇을 어떤 순서로 바꿔야 하는가",
+  "limitations": "직접 실행·재현 없음. 5만 건·1만 9천·400곳·키 종류 등 핵심 수치는 CloudSEK 단일 조사(공격자 유출 로그) 기반이며, Hackread·eSecurity Planet·CSO 는 같은 수치를 CloudSEK 에 귀속해 인용할 뿐 독립 재현은 공개되지 않음. 1만 9천의 단위(피해자/호스트)는 매체마다 표현이 다름. 패치·폐기 순서와 점검 우선순위는 권고를 종합한 해석.",
+  "contributions": [
+   {
+    "kind": "decision_guide",
+    "section": "🧮 패치와 비밀 폐기: 무엇이 무엇을 막는가",
+    "excerpt": "패치는 입구를 닫을 뿐, 이미 가져간 열쇠를 되돌리지 못합니다. 서버가 캠페인 기간(2026-11-09~11-19)에 취약 버전으로 인터넷에 노출돼 있었다면",
+    "source_ids": [
+     "S1",
+     "S3"
+    ],
+    "added_value": "위험 유형별로 패치가 막는 것과 추가 조치가 필요한 것을 구분"
+   },
+   {
+    "kind": "source_synthesis",
+    "section": "🔍 공격 흐름: 인증서 로그에서 키 순위 매기기까지",
+    "excerpt": "공개 인증서 투명성(Certificate Transparency) 로그 **6곳을 3분마다** 조회해",
+    "source_ids": [
+     "S1",
+     "S3",
+     "S4"
+    ],
+    "added_value": "CloudSEK 와 CSO 의 서술을 단계표로 연결"
+   },
+   {
+    "kind": "decision_guide",
+    "section": "🛠 우리 팀 점검 순서: 비용이 나가는 비밀부터",
+    "excerpt": "AI 키처럼 즉시 청구가 일어나는 비밀과 클라우드 관리자 권한을 폐기하고",
+    "source_ids": [
+     "S1",
+     "S3",
+     "S4"
+    ],
+    "added_value": "비용·권한 기준 폐기 우선순위 제시"
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 58,
+  "confirmed": 54,
+  "removed": [
+   "Hackread 는 400곳 이상이라는 조직 수가 피해자 수와 별개로 센 값이라고 설명합니다. (Hackread 본문에서 해당 설명 문장 확인 안 됨 — 단위 비교 문장으로 대체)",
+   "또 CSO 는 아직 취약한 소프트웨어를 쓰는 조직의 수와 피해자별 손해 규모가 불분명하다고 적었습니다. (CSO 본문에 없음 — 수치 미공개 사실로 대체)",
+   "피해 조직의 이름은 공개되지 않았습니다. (출처 문장으로 확인 안 됨)",
+   "많은 환경에서는 이 필드를 수집하지 않습니다. (출처 근거 없음 — CloudSEK 가 적은 'FileContents 는 표준 필드가 아니므로 백엔드 지원 확인'으로 대체)"
+  ],
+  "corrected": [
+   "1만 9천 '호스트' → '피해자(호스트)': CloudSEK·Hackread 는 victims, eSecurity Planet 은 hosts, CSO 는 hosts and victims 로 표기",
+   "AI 가 결함을 찾지 않았다는 설명의 출처를 CSO → CloudSEK 로 정정 (CSO 본문에는 해당 서술 없음, 박스·FAQ 모두)",
+   "OpenAI Codex: '피해자 네트워크 안에서 키 유효성 확인받음' → 'Codex 로 훔친 키를 스트리밍 요청으로 검증, 피해자 네트워크 안에서 실행'",
+   "Azure AI Foundry: 'Claude·OpenAI 배포 검증' → 'Azure 위 Claude 배포 시험' (보고서 표기)",
+   "공격 흐름 표 '수집·검증' 출처에서 CSO 제외 (일곱 상태 분류는 CloudSEK 에만 있음)",
+   "Telegram 봇 토큰: 9개 중 1개 공격자, 8개 피해자로 보완",
+   "CSO 전문가 권고를 Cequence Security Randolph Barr 한 사람의 발언으로 귀속 정정",
+   "캠페인 기간: eSecurity Planet 11/9~19 + CloudSEK 타임라인 그림(11-09 18:21 UTC~11-19 06:39 UTC) 대조, '2026-11-09 이전부터' → '캠페인 기간에'"
+  ],
+  "note": "Opus 검증 (claude-opus-5-5): CloudSEK 원문·Hackread·eSecurity Planet·CSO 4개 출처를 다시 열어 수치·날짜·이름·CVE·인용문을 대조. 5만 건·1만 9천·400곳·190만 줄·90만 파일은 세 매체 수치가 원문과 일치하나 모두 CloudSEK 귀속 단일 출처로 본문에 표기. CVE-2025-55182, React 공개일 2025-12-03·심각도 10/10(Hackread), 패치 버전 19.0.1·19.1.2·19.2.1(CloudSEK·eSecurity Planet), CT 로그 6곳·3분·3%, 7가지 키 상태, OpenRouter Claude 4종, Bedrock 사용 신청, ASIA 225·WordPress 2,939/4·1,483,686줄/297조각·Telegram 9·횡이동 74, Sigma experimental·FileContents, Randolph Barr·Crystal Morin 인용 확인. published 확인: CloudSEK 페이지 표기 November 30, 2026(JSON-LD datePublished 2026-12-01T05:13Z 은 UTC 기록 시각), Hackread November 30, 2026, eSecurity Planet·CSO Dec 1, 2026 — research.json 과 일치. 인용 이미지 2개는 CloudSEK 본문 그림(Campaign Timeline·Modus Operandi)을 직접 내려받아 HTTP 200 image/png, 986x1306·1279x1358 확인. editorial v1 대조: 기여 3개(decision_guide 2·source_synthesis 1) 발췌가 소제목 본문과 일치하도록 기여 1 발췌 보완, 해석 문장은 본문에 '제 판단/해석'으로 표시돼 있음. 방어 권고는 일반 수준이며 공격 재현 코드 없음."
+ }
+}
