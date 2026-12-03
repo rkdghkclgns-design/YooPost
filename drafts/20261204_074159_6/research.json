@@ -1,0 +1,139 @@
+{
+ "topic": "Cerebras and NVIDIA Collaborate to Accelerate Agentic Inference (NVIDIA Newsroom, 2026-12-01) / TestingCatalog·XenoSpectrum·Analytics India Magazine 보도",
+ "source_url": "https://nvidianews.nvidia.com/news/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Cerebras and NVIDIA Collaborate to Accelerate Agentic Inference",
+   "url": "https://nvidianews.nvidia.com/news/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference",
+   "publisher": "NVIDIA Newsroom",
+   "published": "2026-12-01",
+   "official": true
+  },
+  {
+   "id": "S2",
+   "title": "Cerebras and NVIDIA split inference to speed up AI agents",
+   "url": "https://testingcatalog.com/cerebras-and-nvidia-split-inference-to-speed-up-ai-agents",
+   "publisher": "TestingCatalog",
+   "published": "2026-12-01",
+   "official": false
+  },
+  {
+   "id": "S3",
+   "title": "Cerebras and NVIDIA disaggregated AI inference",
+   "url": "https://xenospectrum.com/en/cerebras-nvidia-disaggregated-ai-inference/",
+   "publisher": "XenoSpectrum",
+   "published": "2026-12-01",
+   "official": false
+  },
+  {
+   "id": "S4",
+   "title": "Cerebras, NVIDIA partner to accelerate agentic AI inference",
+   "url": "https://analyticsindiamag.com/ai-news/cerebras-nvidia-partner-to-accelerate-agentic-ai-inference",
+   "publisher": "Analytics India Magazine",
+   "published": "2026-12-01",
+   "official": false
+  },
+  {
+   "id": "S5",
+   "title": "Disaggregated inference",
+   "url": "https://cerebras.ai/blog/disaggregated-inference",
+   "publisher": "Cerebras",
+   "published": "2026-03-26",
+   "official": true
+  },
+  {
+   "id": "S6",
+   "title": "AWS and Cerebras collaboration for AI inference",
+   "url": "https://www.aboutamazon.com/news/aws/aws-cerebras-ai-inference",
+   "publisher": "Amazon",
+   "published": "2026-03-13",
+   "official": true
+  },
+  {
+   "id": "S7",
+   "title": "Groq and Nvidia Enter Non-Exclusive Inference Technology Licensing Agreement to Accelerate AI Inference at Global Scale",
+   "url": "https://groq.com/newsroom/groq-and-nvidia-enter-non-exclusive-inference-technology-licensing-agreement-to-accelerate-ai-inference-at-global-scale",
+   "publisher": "Groq",
+   "published": "2025-12-24",
+   "official": true
+  },
+  {
+   "id": "S8",
+   "title": "NVIDIA Groq 3 LPX Now in Full Production With World-Class Speed for Agentic AI",
+   "url": "https://nvidianews.nvidia.com/news/nvidia-groq-3-lpx-now-in-full-production-with-world-class-speed-for-agentic-ai",
+   "publisher": "NVIDIA Newsroom",
+   "published": "2026-08-24",
+   "official": true
+  },
+  {
+   "id": "S9",
+   "title": "Oracle Is Expanding The Accelerator Options In OCI For Enterprises",
+   "url": "https://www.nextplatform.com/ai/2026/10/27/oracle-is-expanding-the-accelerator-options-in-oci-for-enterprises/5305815",
+   "publisher": "The Next Platform",
+   "published": "2026-10-27",
+   "official": false
+  }
+ ],
+ "images": [],
+ "images_none_reason": "공식 출처(엔비디아 보도자료·세레브라스 블로그·아마존 기사)는 로고·헤더 이미지뿐이고 구조를 보여 주는 본문 도표가 없음 (AWS 기사도 다이어그램 없음)",
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "프리필은 GPU, 디코드는 웨이퍼 규모 칩으로 나누는 분리형 추론은 무엇이 새롭고 어디까지 증명됐으며, 추론 서비스를 고르는 팀은 무엇을 확인해야 하는가?",
+  "limitations": "구성을 직접 실행·측정하지 않았고 모든 성능 수치는 벤더 발표·매체 보도 기준. GB300+CS-3 조합의 성능 수치는 공개되지 않음. 가정 계산은 블로그 예시에서 역산한 하한.",
+  "contributions": [
+   {
+    "kind": "comparison",
+    "source_ids": [
+     "S1",
+     "S3",
+     "S5",
+     "S6"
+    ],
+    "added_value": "AMD·AWS·엔비디아 세 분리 구성을 프리필/디코드·연결 방식·공개 근거로 같은 틀에 맞추고, 세 '5배'가 측정(AMD 11월, 전력당 처리 토큰, CS-3 단독 대비)·추정(AMD 7월, 전력당 초당 토큰, WSE 단독 대비)·기대(Trainium, 토큰 처리량, 통합형 대비)로 조건과 기준선이 달라 비교할 수 없음을 명시했습니다.",
+    "section": "📊 세 가지 분리 구성을 같은 틀로 비교하기",
+    "excerpt": "하나는 측정 배율이고 다른 하나는 추정이나 기대여서, 구성 간 우열을 가리는 근거로 쓸 수 없습니다"
+   },
+   {
+    "kind": "calculation",
+    "source_ids": [
+     "S5"
+    ],
+    "added_value": "블로그의 50토큰/초·30초·1,200토큰/초 예시에서 최소 1,500토큰을 역산하고 1.25초를 계산해, 속도 차이가 체인 대기 시간으로 곱해지는 규모를 가정으로 보였습니다.",
+    "section": "🧮 속도가 에이전트 체인에서 갖는 의미: 가정 계산",
+    "excerpt": "체인의 실제 토큰 수는 출처에 없고, 1,500이라는 값은 블로그의 두 숫자에서 역산한 하한일 뿐입니다"
+   },
+   {
+    "kind": "decision_guide",
+    "source_ids": [
+     "S1",
+     "S3"
+    ],
+    "added_value": "서비스 유형별로 분리형을 눈여겨볼 이유와 먼저 확인할 수치를 표로 정리하고, 이득이 불확실한 제외 조건을 함께 제시했습니다.",
+    "section": "🎯 우리 팀은 어떻게 읽을까: 판단 기준과 제외 조건",
+    "excerpt": "아래는 출처에 있는 사실에서 끌어낸 **상황별 점검표**이며, 필자의 해석이 섞여 있습니다"
+   },
+   {
+    "kind": "source_synthesis",
+    "source_ids": [
+     "S1",
+     "S4",
+     "S7",
+     "S8",
+     "S9"
+    ],
+    "added_value": "엔비디아 보도자료와 AIM이 전한 Groq 라이선스·Groq 3 LPX(Nebius)·오라클 맥락을 당사자 발표(Groq·엔비디아)와 The Next Platform으로 교차 확인해 엮고, 엔비디아가 저지연 디코드를 별도 설계와 섞는 선택지를 열어 둔다는 해석을 필자 해석으로 표시했습니다.",
+    "section": "🔗 여러 보도를 이으면 보이는 것: 엔비디아의 선택지",
+    "excerpt": "다만 이것은 여러 출처를 엮은 필자의 해석입니다. 보도자료는 Groq를 언급하지 않으며"
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 46,
+  "confirmed": 45,
+  "removed": [
+   "오라클이 엔비디아 GPU를 클라우드에 더하겠다고 밝혔다는 부분 (AIM 단독, The Next Platform·오라클 발표로는 구글 TPU·세레브라스만 확인되어 엔비디아 GPU 부분 삭제)"
+  ],
+  "note": "Opus 검증(claude-opus-5-5): S1 엔비디아 보도자료(2026-12-01, GTC Washington D.C., GB300 NVL72 프리필·CS-3 디코드·Dynamo·KVPortal RDMA over RoCE·Cerebras Cloud 'this year'·2027 Vera Rubin NVL72/CS-4/CS-5·NVLink Fusion/MGX·attention-FFN·OpenAI MRA 위험공시·Groq 미언급), S5 세레브라스 블로그(2026-03-26, WSE-3 사양, 10단계 체인 50tok/s 30초+·1200tok/s 3초 미만, P95 4.5배, Trainium 5배 기대), S6 아마존(2026-03-13, EFA·Bedrock·Nitro·첫 클라우드 제공자), S3 XenoSpectrum(AMD 11월 측정=CS-3 단독 대비 전력당 처리 토큰 5배, 7월=WSE 단독 대비 전력당 초당 토큰 최대 5배 추정, Kimi 2.6 1T)을 다시 열어 대조. 수정: 비교표·경고 박스의 '5배' 조건(7월 수치를 '토큰 속도 추정'으로 잘못 적은 것→전력당 초당 토큰 추정, 기준선 명시), XenoSpectrum 제약 지적의 근거를 Dynamo 개발자 문서로 정정, 발언자 직함 추가, 제공 시점 '2026년 중'→'올해 안'. AIM 단독이던 Groq 라이선스·Groq 3 LPX/Nebius는 S7 Groq 발표(2025-12-24)·S8 엔비디아 발표(2026-08-24)로, 오라클 TPU·세레브라스는 S9 The Next Platform(2026-10-27)으로 확인해 출처 추가. 가정 계산 50×30=1,500토큰(하한), 1,500÷1,200=1.25초 산식 확인·가정 표기 유지. 모든 출처 published 가 페이지 표기 날짜와 일치. editorial 기준 v1: contributions 4종(비교·계산·판단 기준·출처 종합) 발췌가 본문과 일치하는지 확인하고 비교·출처 종합 기록을 본문 수정에 맞춰 갱신."
+ }
+}
