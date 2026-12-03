@@ -9169,5 +9169,24 @@
    "https://www.notebookcheck.net/Meta-launches-Muse-Charm-a-Tamagotchi-like-keychain-for-its-AI-agent.1407283.0.html"
   ],
   "draft_id": "20261204_071226_2"
+ },
+ {
+  "date": "2026-12-04",
+  "title": "🎬 영상 생성 모델은 '렌더러'가 되고 있다: 명세 사다리로 보는 생성형 렌더링 서베이",
+  "topic": "Video Models as Generative Renderers: Foundations, Interfaces, Systems, and Beyond",
+  "category": "AI 논문 분석",
+  "source_url": "https://arxiv.org/abs/2612.02428",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/12/blog-post.html"
+  },
+  "sources": [
+   "https://arxiv.org/abs/2612.02428",
+   "https://huggingface.co/papers/2612.02428",
+   "https://arxiv.org/html/2612.02428v1",
+   "https://arxiv.org/pdf/2612.02428v1",
+   "https://kongchang.com/en/articles/video-models-as-generative-renderers-a-paradigm-shift-from-content-invention-to-conditional-rendering",
+   "https://zicq.com/articles/n-85a25dd81e5e96f980853b54ed3e63b8-Video-Models-as-Generative-Renderers-A-F.html"
+  ],
+  "draft_id": "20261204_072013_3"
  }
 ]
