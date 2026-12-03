@@ -9224,5 +9224,27 @@
    "https://www.csoonline.com/article/4255116/react2keys-makes-forgotten-react2shell-exposure-an-expensive-mistake.html"
   ],
   "draft_id": "20261204_073403_5"
+ },
+ {
+  "date": "2026-12-04",
+  "title": "⚡ 엔비디아·세레브라스 '읽기는 GPU, 쓰기는 웨이퍼' 분리 추론: 숫자 없는 발표를 어떻게 읽을까",
+  "topic": "Cerebras and NVIDIA Collaborate to Accelerate Agentic Inference (NVIDIA Newsroom, 2026-12-01) / TestingCatalog·XenoSpectrum·Analytics India Magazine 보도",
+  "category": "AI 인사이트",
+  "source_url": "https://nvidianews.nvidia.com/news/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/12/gpu.html"
+  },
+  "sources": [
+   "https://nvidianews.nvidia.com/news/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference",
+   "https://testingcatalog.com/cerebras-and-nvidia-split-inference-to-speed-up-ai-agents",
+   "https://xenospectrum.com/en/cerebras-nvidia-disaggregated-ai-inference/",
+   "https://analyticsindiamag.com/ai-news/cerebras-nvidia-partner-to-accelerate-agentic-ai-inference",
+   "https://cerebras.ai/blog/disaggregated-inference",
+   "https://www.aboutamazon.com/news/aws/aws-cerebras-ai-inference",
+   "https://groq.com/newsroom/groq-and-nvidia-enter-non-exclusive-inference-technology-licensing-agreement-to-accelerate-ai-inference-at-global-scale",
+   "https://nvidianews.nvidia.com/news/nvidia-groq-3-lpx-now-in-full-production-with-world-class-speed-for-agentic-ai",
+   "https://www.nextplatform.com/ai/2026/10/27/oracle-is-expanding-the-accelerator-options-in-oci-for-enterprises/5305815"
+  ],
+  "draft_id": "20261204_074159_6"
  }
 ]
