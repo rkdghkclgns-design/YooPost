@@ -1,0 +1,113 @@
+{
+ "topic": "Google $17 billion Columbia County, Georgia data center campus (Google blog, 2026-12-02) / CNBC·WRDW·Capitol Beat 보도 (+ WNN·ANS 9월 원전 합의)",
+ "source_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/columbia-county-georgia/",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Google Columbia County, Georgia data center investment",
+   "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/columbia-county-georgia/",
+   "publisher": "Google",
+   "published": "2026-12-02",
+   "official": true
+  },
+  {
+   "id": "S2",
+   "title": "Google to invest $17 billion in new Georgia data center campus",
+   "url": "https://www.cnbc.com/2026/12/02/google-to-invest-17-billion-in-new-georgia-data-center-campus.html",
+   "publisher": "CNBC",
+   "published": "2026-12-02",
+   "official": false
+  },
+  {
+   "id": "S3",
+   "title": "Google announces new investments in Columbia County tied to $17B data center",
+   "url": "https://www.wrdw.com/2026/12/02/google-announces-new-investments-columbia-county-tied-17b-data-center/",
+   "publisher": "WRDW/WAGT",
+   "published": "2026-12-02",
+   "official": false
+  },
+  {
+   "id": "S4",
+   "title": "Google to put $17 billion toward data center in Columbia County",
+   "url": "https://capitol-beat.org/2026/12/google-to-put-17-billion-toward-data-center-in-columbia-county/",
+   "publisher": "Capitol Beat",
+   "published": "2026-12-02",
+   "official": false
+  },
+  {
+   "id": "S5",
+   "title": "Google agreement to support Georgia plant uprates",
+   "url": "https://www.world-nuclear-news.org/articles/google-agreement-to-support-georgia-plant-uprates",
+   "publisher": "World Nuclear News",
+   "published": "2026-09-22",
+   "official": false
+  },
+  {
+   "id": "S6",
+   "title": "Google, Georgia Power announce partnership to uprate plants",
+   "url": "https://www.ans.org/news/2026-09-23/article-8424/google-georgia-power-announce-partnership-to-uprate-plants/",
+   "publisher": "American Nuclear Society (Nuclear News)",
+   "published": "2026-09-23",
+   "official": false
+  }
+ ],
+ "images": [
+  {
+   "id": "I1",
+   "image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_images/691A1676.jpg",
+   "page_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/columbia-county-georgia/",
+   "caption": "구글 블로그 본문 사진: 컬럼비아 카운티 데이터센터 건설 현장 앞의 견습 훈련기관·조지아 파워·구글·카운티 위원회 관계자",
+   "credit": "Google"
+  }
+ ],
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "구글 조지아 170억 달러 데이터센터 발표에서 전기요금·일자리 약속 중 무엇이 확인됐고 무엇이 비어 있는가",
+  "limitations": "공식 블로그와 다섯 매체의 글을 읽고 대조했을 뿐 현장 확인·계약 문서 확인은 하지 않았다(원전 가입 계약서는 공개 서류에서 가려져 있음). 부지 면적·키네틱·조례 일정은 WRDW 보도. 일자리당 투자액은 170억÷450 가정 계산이다.",
+  "contributions": [
+   {
+    "kind": "calculation",
+    "section": "🧮 170억 달러를 일자리 수로 나누면",
+    "excerpt": "이 값은 투자 규모에 비해 상시 고용이 작다는 점을 보여 주는 가정 계산이며, 공식 지표가 아닙니다.",
+    "source_ids": [
+     "S1",
+     "S2"
+    ],
+    "added_value": "170억 달러와 450개 일자리 수치를 나눠 규모감을 주고 계산의 한계를 표로 명시"
+   },
+   {
+    "kind": "source_synthesis",
+    "section": "🔍 네 곳의 보도를 나란히 읽기",
+    "excerpt": "반대로 견습 훈련센터 지원과 에너지 기금의 용도는 구글 블로그에 가장 구체적으로 적혀 있습니다.",
+    "source_ids": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ],
+    "added_value": "네 출처가 각각 다룬 항목과 빠뜨린 항목을 표로 대조해 약속과 확정을 구분"
+   },
+   {
+    "kind": "decision_guide",
+    "section": "🧭 주민·투자자·실무자 판단 기준",
+    "excerpt": "같은 문장이라도 구글의 약속인지, 전력회사 임원의 발언인지, 규제기관의 결정인지에 따라 무게가 다릅니다.",
+    "source_ids": [
+     "S1",
+     "S3"
+    ],
+    "added_value": "독자 입장별 확인 항목과 후속 확인 순서 제공"
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 42,
+  "confirmed": 41,
+  "removed": [
+   "WRDW에 따르면 컬럼비아 카운티 개발청(EDA)은 8월에 계약을 승인했고 (WRDW 단독 — 다른 매체로 확인 안 됨, 본문·일정표에서 삭제)",
+   "다만 WRDW는 조지아 공공서비스위원회(PSC)의 승인이 아직 필요하다고 적었습니다 (데이터센터·요금 승인처럼 읽히는 표현 → WNN·ANS로 확인되는 '원전 출력 증강 합의의 PSC 승인'으로 고침)",
+   "WRDW에 따르면 구글과 조지아 파워는 9월에 ... 약 100메가와트 (WRDW 단독 → WNN·ANS로 9월 합의·약 96MW·약 9억 달러 확인 후 수치·출처 고침)",
+   "더 엄격한 보호 조항을 담은 조례가 1월에 나올 예정 (WRDW 원문대로 '1월 위원회 상정 예정'으로 고침)"
+  ],
+  "note": "Opus 검증(claude-opus-5-5): 출처 S1~S4 재열람, 각 published 를 페이지 메타(article:published_time·datePublished)·본문 날짜와 대조(S1 2026-12-02, S2 2026-12-02 2:58PM EST, S3 2026-12-02, S4 2026-12-02, S5 2026-09-22, S6 2026-09-23 일치). 8월 EDA 승인은 WRDW 외 확인 불가로 삭제, 9월 원전 합의·PSC 승인 필요·9억 달러는 WNN·ANS(S5·S6)로 교차 확인. 일자리당 3,780만 달러는 170억÷450 가정 계산으로 표기 확인. 이미지 I1 은 본문 figure(webp 변형은 octet-stream)라 original_images JPEG(200 image/jpeg, 8192x5464) 주소로 교체, 캡션 인물 확인. 원고 보완: 원전 합의(NU-1·ZEC·IRP·해치 승인 대기) 문단·표 추가. editorial 기준 v1: reader_question·limitations·contributions 3종(계산·출처 종합·판단 기준) 대조 — 계산 한계 명시, 출처별 표 유지."
+ }
+}
