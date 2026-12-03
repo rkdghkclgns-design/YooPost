@@ -9132,5 +9132,24 @@
    "https://github.com/tianocore/edk2/security/advisories/GHSA-99cj-7hg9-mp4m"
   ],
   "draft_id": "20261203_073206_5"
+ },
+ {
+  "date": "2026-12-04",
+  "title": "🧠 MiniMax-M4 공개: 2.74T 오픈 웨이트, 가중치 전에 API로 써 볼 만한가",
+  "topic": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts (MoE) model (MiniMax, 2026-12-03) / Unite.AI·Hacker News 보도",
+  "category": "AI 언어 모델",
+  "source_url": "https://github.com/MiniMax-AI/MiniMax-M4",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/12/minimax-m4-274t-api.html"
+  },
+  "sources": [
+   "https://github.com/MiniMax-AI/MiniMax-M4",
+   "https://platform.minimax.io/docs/guides/text-generation",
+   "https://raw.githubusercontent.com/MiniMax-AI/MiniMax-M4/main/docs/MiniMax_M4_Technical_Report.pdf",
+   "https://unite.ai/minimax-launches-m4-for-efficient-serving-on-chinese-accelerators",
+   "https://digestai.news/story/minimax-releases-m4-open-weight-model-with-2-74t-parameters",
+   "https://platform.minimax.io/docs/pricing/overview"
+  ],
+  "draft_id": "20261204_070454_1"
  }
 ]
