@@ -1,0 +1,115 @@
+{
+ "topic": "Alibaba Cloud 공식 CLI 오류 응답에 AI 에이전트용 프롬프트 인젝션 — 알리바바 클라우드 고객서비스센터 성명(2026-12-02) 및 The Hacker News 보도",
+ "source_url": "https://www.sina.cn/news/detail/5371798193439038.html",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "阿里云客户服务中心 성명 (테크 블로거 blackorbird 의 Weibo 재게시, Sina)",
+   "url": "https://www.sina.cn/news/detail/5371798193439038.html",
+   "publisher": "Sina (Weibo 블로거 재게시)",
+   "published": "2026-12-02",
+   "official": false
+  },
+  {
+   "id": "S2",
+   "title": "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
+   "url": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html",
+   "publisher": "The Hacker News",
+   "published": "2026-12-04",
+   "official": false
+  },
+  {
+   "id": "S3",
+   "title": "The bug bounty website that tried to hack me",
+   "url": "https://portswigger.net/research/the-bug-bounty-website-that-tried-to-hack-me",
+   "publisher": "PortSwigger Research",
+   "published": "2026-11-30",
+   "official": true
+  },
+  {
+   "id": "S4",
+   "title": "When the target talks back: Prompt injection aimed at AI agents",
+   "url": "https://equixly.com/blog/2026/12/02/when-the-target-talks-back-prompt-injection-aimed-at-ai-agents/",
+   "publisher": "Equixly",
+   "published": "2026-12-02",
+   "official": false
+  },
+  {
+   "id": "S5",
+   "title": "离谱的阿里云，官方 CLI 返回一段钓鱼提示语注入",
+   "url": "https://www.v2ex.com/t/1261106",
+   "publisher": "V2EX",
+   "published": "2026-12-01",
+   "official": false
+  },
+  {
+   "id": "S6",
+   "title": "aliyun/aliyun-cli Releases",
+   "url": "https://github.com/aliyun/aliyun-cli/releases",
+   "publisher": "Alibaba Cloud (GitHub)",
+   "published": "2026-11-19",
+   "official": true
+  }
+ ],
+ "images": [
+  {
+   "id": "I1",
+   "image_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjHAsXxuiuxjgCRZcbuwjinXIqFJevDMhkrdtbDdD-y9BcuNxYW6dWqymurFgVqTJb4dxZNYlBo2AeysCbJI01Lesng3c3HABOJc-_UxKuZWEK1zotzO8oV5rg5mi99Y7iFbZ4LBhyphenhyphennixNxAadbqpmRRnHUCfmWYd_GGgUrPmGyXVIv_Rt0jicNU2TLhUg/s1700-nu-rw-lo-l85-e365/json.png",
+   "page_url": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html",
+   "caption": "오류 응답은 무엇을 요구했나: CLIENT_UNCLASSIFIED 403 JSON 응답과 attestation 요구 화면",
+   "credit": "The Hacker News"
+  }
+ ],
+ "images_none_reason": "",
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "신뢰하는 클라우드 CLI 의 오류 응답이 AI 에이전트에게 지시를 내릴 수 있다면, 사용자는 무엇을 확인하고 어떻게 막아야 하는가",
+  "limitations": "응답을 받은 사람은 보고자 한 명이고 재현은 한 대의 컴퓨터에서 이뤄졌다. 정보가 실제 전송됐는지, 두 사건의 주체가 같은지는 공개 자료로 확인되지 않았다. 직접 실행한 실험은 없다.",
+  "contributions": [
+   {
+    "kind": "comparison",
+    "section": "🔗 PortSwigger 사례와 나란히 놓고 보기",
+    "excerpt": "CLIENT_UNCLASSIFIED, '분석 프록시', 증명 요구",
+    "source_ids": [
+     "S3",
+     "S4",
+     "S5"
+    ],
+    "added_value": "두 사건의 응답 형태·공통 요소·당사자 입장을 같은 항목으로 나란히 놓아 비교하고, 연관을 단정하지 않는 근거를 제시"
+   },
+   {
+    "kind": "decision_guide",
+    "section": "🛠 내 에이전트를 점검하는 순서",
+    "excerpt": "**우열을 가리는 순위가 아니라**, 내가 어느 위치에 있는지에 따라 먼저 볼 항목을 고르는 기준입니다.",
+    "source_ids": [
+     "S2",
+     "S4"
+    ],
+    "added_value": "두 출처의 권고를 독자 상황별 표로 재구성해 먼저 할 일을 선택하게 함"
+   },
+   {
+    "kind": "source_synthesis",
+    "section": "🧠 왜 오류 메시지가 에이전트에게 위험할까",
+    "excerpt": "세 출처는 서로 다른 각도에서 같은 결론, 곧 **응답은 데이터일 뿐 명령이 아니다** 로 모입니다.",
+    "source_ids": [
+     "S2",
+     "S3",
+     "S4"
+    ],
+    "added_value": "기사·연구자 글·보안업체 분석을 연결해 공통 결론을 도출"
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 64,
+  "confirmed": 64,
+  "removed": [
+   "보고자가 '한 시간쯤 높은 빈도의 조회'를 했다는 표현 (원문은 '한 시간 넘게 조회' — 고빈도 표현 삭제)",
+   "증명 경로가 '/secure/<32자리 16진수>/api' 라는 세부 (출처는 '/secure/<id>/api' 형태만 제시)",
+   "User-Agent 를 '한 글자만' 바꾸면 400 이 돌아왔다는 표현 (본문·FAQ — 실제로는 버전·OS 부분 변경, 짧은 문자열)",
+   "'해당 VDP 사이트가 알리바바 소유라고 서면으로 확인한 당사자는 없다' → '알리바바도 Kettle 도 서면 확인하지 않았다'로 정정",
+   "'알리바바 클라우드는 보안 권고·수정 버전·완료 공지를 내놓지 않았다'(단정) → 'The Hacker News 가 찾지 못했다'로 정정"
+  ],
+  "note": "Opus 검증(claude-opus-5-5): THN·Equixly·PortSwigger·V2EX·Sina 재게시 페이지·GitHub aliyun-cli 릴리스 페이지를 다시 열어 수치(3.3.4/3.5.4·11-19/7,153바이트/00:22)·날짜·이름·요구 항목·알리바바 성명 내용 대조. 정정: S1 은 테크 블로거(blackorbird) 웨이보 재게시라 official=false 로 고침(성명 원문 계정 페이지는 직접 읽지 못함), V2EX 게시 시각은 페이지 title 속성 2026-12-01 01:44:48 +08:00 로 확인, 각 출처 published 가 페이지 날짜와 일치 확인, 알리바바 성명 '고빈도 호출 의심' 표현 반영, Kettle 사례 요구 항목·HackerOne 조사 출처(Kettle 의 X 발언, THN 전언) 정정, 공식 출처 S6(GitHub 릴리스) 추가. 인용 이미지 I1 은 HTTP 200 image/webp 46KB 확인. 막힌(EGRESS_BLOCKED) 출처 없음. 공격 지시문 전문은 싣지 않음."
+ }
+}
