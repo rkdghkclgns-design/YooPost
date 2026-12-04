@@ -1,0 +1,132 @@
+{
+ "topic": "OpenAI ends November with ~$50B annualized revenue, nearly 20% below internal Q4 target, WSJ reports (CNBC, 2026-12-04)",
+ "source_url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "OpenAI trails Q4 revenue target, WSJ reports",
+   "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
+   "publisher": "CNBC",
+   "published": "2026-12-04",
+   "official": false
+  },
+  {
+   "id": "S2",
+   "title": "OpenAI's revenue stalls 20% below its internal target, WSJ reports",
+   "url": "https://thenextweb.com/news/openai-revenue-target-wsj-ai-stocks-fall",
+   "publisher": "The Next Web",
+   "published": "2026-12-04",
+   "official": false
+  },
+  {
+   "id": "S3",
+   "title": "OpenAI Shifts Focus to Revenue After Shortfall Rattles AI Stocks",
+   "url": "https://investing.com/news/stock-market-news/openai-shifts-focus-to-revenue-after-shortfall-rattles-ai-stocks-5067882",
+   "publisher": "Investing.com",
+   "published": "2026-12-04",
+   "official": false
+  },
+  {
+   "id": "S4",
+   "title": "OpenAI Is Reportedly 20% Behind Its Revenue Target. Here's the Stock With the Most to Lose.",
+   "url": "https://www.fool.com/investing/2026/12/04/openai-is-reportedly-20-behind-its-revenue-target-here-s-the-stock-with-the-most-to-lose/",
+   "publisher": "The Motley Fool",
+   "published": "2026-12-04",
+   "official": false
+  },
+  {
+   "id": "S5",
+   "title": "OpenAI $50B Revenue Stall: What Is Reported vs Verified",
+   "url": "https://explainx.ai/blog/openai-50-billion-annualized-revenue-flat-november-20-percent-below-q4-target-wsj-claimed-vs-verified-december-2026",
+   "publisher": "explainx.ai",
+   "published": "2026-12-04",
+   "official": false
+  },
+  {
+   "id": "S6",
+   "title": "Stock market today: Dow, S&P 500, Nasdaq sink as AI sell-off deepens, bitcoin falls below $50K",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html",
+   "publisher": "Yahoo Finance",
+   "published": "2026-12-04",
+   "official": false
+  },
+  {
+   "id": "S7",
+   "title": "OpenAI's annualized revenue $20 billion less than previously signaled, FT reports",
+   "url": "https://www.thestar.com.my/tech/tech-news/2026/10/09/openai039s-annualized-revenue-20-billion-less-than-previously-signaled-ft-reports",
+   "publisher": "Reuters via The Star",
+   "published": "2026-10-09",
+   "official": false
+  },
+  {
+   "id": "S8",
+   "title": "GPT-6.2 Astra and GPT-6.2 Sol are now available",
+   "url": "https://community.openai.com/t/gpt-6-2-astra-and-sol-are-now-available/1417531",
+   "publisher": "OpenAI Developer Community",
+   "published": "2026-11-17",
+   "official": true
+  }
+ ],
+ "images": [],
+ "images_none_reason": "공식 발표 없이 익명 인용 보도와 시장 시세로 구성된 소식이라 원고 내용을 보여 주는 공식 본문 그림(도표·화면)이 없고, 매체 대표 이미지·썸네일은 쓰지 않음",
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "OpenAI 연환산 매출이 목표에 못 미쳤다는 12월 4일 보도에서 확인된 것과 아닌 것은 무엇이고, 내 판단에는 무엇이 필요한가",
+  "limitations": "WSJ 원문(유료)과 Bloomberg(접속 차단)는 읽지 못해 2차 보도로 확인했고 OpenAI 공식 수치 게시는 없음. 계산은 보도 수치에 가정을 더한 것이며 직접 실행·실측 없음.",
+  "contributions": [
+   {
+    "kind": "calculation",
+    "section": "🧮 숫자로 따져 보기: 목표·약정·조달 규모",
+    "excerpt": "500억 달러가 목표보다 정확히 20% 낮다면 목표는 500÷0.8로 **625억 달러**입니다.",
+    "source_ids": [
+     "S1",
+     "S2"
+    ],
+    "added_value": "공개된 수치에서 내부 목표를 역산하고 '20% 가까이'라는 표현의 한계를 밝힘"
+   },
+   {
+    "kind": "calculation",
+    "section": "🧮 숫자로 따져 보기: 목표·약정·조달 규모",
+    "excerpt": "이를 연환산 500억 달러로 나누면 **15배**입니다. 약정이 2027년부터 2030년까지 4년에 고르게 나뉜다고 가정하면 연평균 1,875억 달러로 현재 연환산 매출의 3.75배",
+    "source_ids": [
+     "S4",
+     "S1"
+    ],
+    "added_value": "약정 총액을 현재 연환산 매출에 견주고 4년·5년 균등 가정별 연 부담을 계산"
+   },
+   {
+    "kind": "source_synthesis",
+    "section": "🔁 10월 '700억 달러 논란'과 무엇이 달라졌나",
+    "excerpt": "10월에는 **'숫자를 어떻게 세었나'**가 쟁점이었고, 12월에는 **'그 숫자가 왜 더 자라지 않았나'**가 쟁점입니다.",
+    "source_ids": [
+     "S7",
+     "S1",
+     "S2"
+    ],
+    "added_value": "10월 Reuters 보도와 12월 보도를 연결해 쟁점이 기준에서 성장 속도로 옮겨 간 점을 정리"
+   },
+   {
+    "kind": "decision_guide",
+    "section": "🧭 상황별 판단 기준: 내 일에는 무엇이 달라질까",
+    "excerpt": "공통으로 권할 만한 확인 순서는 세 단계입니다. 첫째, **OpenAI가 직접 낸 자료**가 있는지 봅니다.",
+    "source_ids": [
+     "S1",
+     "S3",
+     "S5"
+    ],
+    "added_value": "독자 상황별 확인 항목과 수치 성격 판별 순서를 제시"
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 58,
+  "confirmed": 52,
+  "removed": [
+   "OpenAI는 AWS·Google Cloud 같은 클라우드 파트너 경유 매출을 넣지 않고 (Reuters 원문에 회사명 예시 없음 → '클라우드 파트너'로 축소)",
+   "일부 매체는 표현이 서로 달라 (근거 불명 → OpenAI 공식 자료 없음·explainx.ai의 '2026년 상장 철회 요약 엇갈림'으로 교체)",
+   "금액은 200÷300으로 약 3분의 1이 줄었고, 가치는 1.25÷1.4로 최소선 기준 약 10.7% 낮습니다. 최소 1조 4,000억 달러였으므로 실제 하향 폭은 이보다 클 수 있습니다. (11월 1일 기존 글과 겹치는 조달 하향 계산 → 한 문장으로 축소, 새 사실은 WSJ의 '200억 달러 라운드 마무리 난항' 보도)",
+   "\"더 큰 흐름은 여전히 강하다\" 직접 인용 표기 (CNBC는 의역 → 인용부호 제거·소비자 수익화 근거 추가)"
+  ],
+  "note": "Opus 검증(claude-opus-5-5): S1 CNBC·S2 TNW·S3 Investing.com·S4 Motley Fool·S5 explainx·S6 Yahoo Finance·S7 The Star(Reuters)·S8 OpenAI 커뮤니티를 다시 열어 모든 published 가 페이지 날짜와 일치함 확인. 수정: Brockman 메모 귀속을 'Bloomberg·WSJ'→'Bloomberg'(Investing.com 기준), '내부 목표 변동성이 크다'→'클 수 있다', 광고 30억 달러 해석을 explainx.ai가 OfficeChai 인용으로 전한 Friar CFO 설명으로 정확히 귀속, 주가 표 '종가 기준' 삭제(CNBC는 종가 여부 미기재, Oracle·Microsoft는 Motley Fool 시세 상자, 본문은 Oracle '8% 넘게'), Oracle '종가'→'시세 상자', IPO는 CNBC 전언(2026년 6월 비공개 제출·2027년 예상)으로 한정하고 확정 아님 명시, Anthropic 11월 상장·+4.1%는 CNBC 귀속 유지. 계산 재확인: 500÷0.8=625, 500÷0.81≈617.3, 7,500÷500=15, 7,500÷4=1,875(3.75배), 7,500÷5=1,500(3배), 30÷500=6%, 300÷664≈45.2%, 200÷300≈0.667(약 1/3 감소) 모두 맞음. 겹침: 10월 15일 글(700억 달러 논란)·11월 1일 글(조달 300억→200억)과 겹치는 배경은 축소하고 기존 글 언급, 이번 글은 11월 정체·목표 미달·지표 변경 메모·12월 4일 시장 반응 중심. WSJ(유료)·Bloomberg(차단) 미열람, 모든 수치는 2차 보도 귀속으로 표기. 투자 권유 문구 없음."
+ }
+}
