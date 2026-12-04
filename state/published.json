@@ -9338,5 +9338,24 @@
    "https://www.sec.gov/Archives/edgar/data/1048695/000104869526000080/ffiv-20261203.htm"
   ],
   "draft_id": "20261205_072645_4"
+ },
+ {
+  "date": "2026-12-05",
+  "title": "🔒 알리바바 클라우드 CLI 오류 응답에 숨은 AI 에이전트용 지시문, 내 에이전트는 따르지 않을까",
+  "topic": "Alibaba Cloud 공식 CLI 오류 응답에 AI 에이전트용 프롬프트 인젝션 — 알리바바 클라우드 고객서비스센터 성명(2026-12-02) 및 The Hacker News 보도",
+  "category": "AI 보안",
+  "source_url": "https://www.sina.cn/news/detail/5371798193439038.html",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/12/cli-ai.html"
+  },
+  "sources": [
+   "https://www.sina.cn/news/detail/5371798193439038.html",
+   "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html",
+   "https://portswigger.net/research/the-bug-bounty-website-that-tried-to-hack-me",
+   "https://equixly.com/blog/2026/12/02/when-the-target-talks-back-prompt-injection-aimed-at-ai-agents/",
+   "https://www.v2ex.com/t/1261106",
+   "https://github.com/aliyun/aliyun-cli/releases"
+  ],
+  "draft_id": "20261205_073311_5"
  }
 ]
