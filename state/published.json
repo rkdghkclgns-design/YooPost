@@ -9319,5 +9319,24 @@
    "https://explainx.ai/blog/recurloop-transformer-open-weights-1-3b-december-2026"
   ],
   "draft_id": "20261205_072009_3"
+ },
+ {
+  "date": "2026-12-05",
+  "title": "🛡 F5가 AI 에이전트 보안 Zenity를 약 7억 달러에 인수: 보도된 10억 달러와 무엇이 달랐나",
+  "topic": "F5 signs share purchase agreement to acquire Zenity — AI agent security (F5 8-K Exhibit 99.1, 2026-12-03) / Investing.com·Calcalist·Digital Today 보도",
+  "category": "AI 뉴스 리뷰",
+  "source_url": "https://www.sec.gov/Archives/edgar/data/0001048695/000104869526000080/exhibit991-december2026.htm",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/12/f5-ai-zenity-7-10.html"
+  },
+  "sources": [
+   "https://www.sec.gov/Archives/edgar/data/0001048695/000104869526000080/exhibit991-december2026.htm",
+   "https://www.investing.com/news/company-news/f5-to-acquire-ai-agent-security-firm-zenity-for-700m-93CH-5065769",
+   "https://www.digitaltoday.co.kr/en/view/133422/f5-in-talks-to-buy-ai-agent-security-startup-zenity-for-1-billion-dollars",
+   "http://www.calcalistech.com/ctechnews/article/p8fg4zedh",
+   "https://www.f5.com/company/news/press-releases/f5-ai-security-platform-control-enterprise-risk",
+   "https://www.sec.gov/Archives/edgar/data/1048695/000104869526000080/ffiv-20261203.htm"
+  ],
+  "draft_id": "20261205_072645_4"
  }
 ]
