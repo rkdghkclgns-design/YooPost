@@ -1,0 +1,107 @@
+{
+ "topic": "Recurloop Transformer: Superposition Across Depth and Tokens (arXiv 2612.03907, 2026-12-02) / Hugging Face Papers 일간 논문(2026-12-04) 등록 · Glonce·explainx.ai 보도",
+ "source_url": "https://arxiv.org/abs/2612.03907",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Recurloop Transformer: Superposition Across Depth and Tokens",
+   "url": "https://arxiv.org/abs/2612.03907",
+   "publisher": "arXiv",
+   "published": "2026-12-02",
+   "official": true
+  },
+  {
+   "id": "S2",
+   "title": "Paper page - Recurloop Transformer: Superposition Across Depth and Tokens",
+   "url": "https://huggingface.co/papers/2612.03907",
+   "publisher": "Hugging Face Papers",
+   "published": "2026-12-04",
+   "official": false
+  },
+  {
+   "id": "S3",
+   "title": "Recurloop Transformer claims up to 2.39x FLOP efficiency at 113M-1.3B",
+   "url": "https://glonce.com/recurloop-transformer-claims-up-to-2-39x-flop/",
+   "publisher": "Glonce",
+   "published": "2026-12-04",
+   "official": false
+  },
+  {
+   "id": "S4",
+   "title": "Recurloop Transformer: 2x FLOP Efficiency, How to Run",
+   "url": "https://explainx.ai/blog/recurloop-transformer-open-weights-1-3b-december-2026",
+   "publisher": "explainx.ai",
+   "published": "2026-12-04",
+   "official": false
+  }
+ ],
+ "images": [
+  {
+   "id": "I1",
+   "image_url": "https://arxiv.org/html/2612.03907v1/recurloop_teaser.png",
+   "page_url": "https://arxiv.org/html/2612.03907",
+   "caption": "표 숫자로 직접 계산한 개선 폭: Recurloop의 다운스트림 성능과 학습 효율 (논문 Figure 1)",
+   "credit": "Feng et al., arXiv 2612.03907"
+  },
+  {
+   "id": "I2",
+   "image_url": "https://arxiv.org/html/2612.03907v1/recurloop_architecture_spaced_state.png",
+   "page_url": "https://arxiv.org/html/2612.03907",
+   "caption": "핵심 설계 3가지: 루프 구조 비교와 Recurloop 아키텍처 (논문 Figure 2)",
+   "credit": "Feng et al., arXiv 2612.03907"
+  }
+ ],
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "같은 파라미터에서 계산을 깊이와 토큰 두 방향으로 재사용하면, 늘어나는 학습·디코딩 비용을 감수할 만큼 성능이 오르는가, 우리 팀이 써 볼 만한가?",
+  "limitations": "직접 모델을 실행하거나 학습하지 않았다. 모든 성능 수치는 저자 자체 평가이며 독립 재현은 확인되지 않았다. 공개 모델 비교는 데이터·레시피가 달라 아키텍처만의 효과가 아니다. 차이·배수는 논문 표 수치로 계산한 값이다.",
+  "contributions": [
+   {
+    "kind": "calculation",
+    "section": "📊 표 숫자로 직접 계산한 개선 폭",
+    "excerpt": "올랐고, 같은 크기의 CORE22는 33.18에서 44.02로 10.84점, Ext46은 24.31에서 37.09로 12.78점 올랐습니다.",
+    "source_ids": [
+     "S1"
+    ],
+    "added_value": "Table 1 수치를 뺀 차이와 검증 손실 차이(0.03)를 대조해 수학·코드 과제에 효과가 집중됨을 보임"
+   },
+   {
+    "kind": "comparison",
+    "section": "⚖️ 공개 모델과의 비교: 2점 차이를 어떻게 읽을까",
+    "excerpt": "논문 수치로 나누면 Ouro는 토큰이 약 59배(7.7T÷130B), FLOPs가 약 37배(2.59×10²³÷7.0×10²¹)입니다.",
+    "source_ids": [
+     "S1"
+    ],
+    "added_value": "점수가 더 높은 공개 모델의 훈련 자원을 나눗셈으로 비교해 이 논문의 주장이 절대 성능이 아닌 자원 대비 효율임을 드러냄"
+   },
+   {
+    "kind": "source_synthesis",
+    "section": "⚡ 효율과 속도: 2.39배라는 숫자의 조건",
+    "excerpt": "Glonce는 기사에서 2.39배는 상한이고 2.0배가 계획용으로 더 적절한 숫자라고 짚었는데",
+    "source_ids": [
+     "S1",
+     "S3"
+    ],
+    "added_value": "논문의 실험 조건(84B 고정 데이터 vs 단일 에폭)과 매체 해설을 연결해 어느 배수를 계획 기준으로 쓸지 제시"
+   },
+   {
+    "kind": "decision_guide",
+    "section": "🛠 우리 팀은 써 볼까: 판단 기준과 제외 조건",
+    "excerpt": "explainx.ai는 몇 가지 현실 조건을 짚었습니다. 공개 모델이 텍스트 전용이고,",
+    "source_ids": [
+     "S1",
+     "S4"
+    ],
+    "added_value": "상황별 권장·보류 기준 표와 텍스트 전용·원격 코드·라이선스 조건을 연결하고, 매체가 적은 컨텍스트 길이(2,048)를 논문 설정표(1.3B 8,192)로 바로잡음"
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 94,
+  "confirmed": 88,
+  "removed": [
+   "열 개 과제의 구성도 요약 기사에서는 따로 밝혀지지 않았습니다. (논문 Table 2에 열 개 과제가 명시돼 있어 과제 목록으로 교체)"
+  ],
+  "note": "Opus 검증(claude-opus-5-5): arXiv abs(제출 2026-12-02, citation_date 2026/12/02)·arXiv HTML 본문 Table 1·2·3·4·5·8.1·10.1·11.x, 3.2~3.4·5.4~5.5절·결론을 다시 열어 수치·이름·모델 크기·훈련 자원을 대조, HF Papers(Published Dec 2, Submitted on Dec 4 → S2 published 2026-12-03→2026-12-04 수정), Glonce(article:published_time 2026-12-04), explainx.ai(2026-12-04) 재확인, HF 모델 카드 zgcagi/Recurloop-1.3B·113M 으로 컨텍스트(8,192/2,048)와 auto_map(원격 코드) 교차 확인. 차이·배수 재계산: 1.3B Table1 차이 7개, FLOPs 매칭 +8.15/+9.76/+13.57, 2.05·3.75점, Ouro 7.7T/0.13T=59.2·259/7.0=37.0, Qwen3-4B 36T/0.13T=276.9·864/7.0=123.4, 148.1/159.5=92.9%, 52.67-45.10=7.57, 24.1/4.9=4.92, 113M GSM8K +6.75 모두 일치. 수정 5건: HF Papers 등록일(12/3→12/4), 디코딩 정확도 문장(52.67%에서 → 45.10%에서 52.67%로), 1.3B 컨텍스트(explainx 2,048 → 논문·모델카드 8,192), 두 줄기 어블레이션 표현(Equal split 대비, Augmented 최고), 역전파 범위(패스마다 최대 마지막 4회)·Dynamic HC 혼합 위치. Qwen3.5-2B 훈련 예산 비공개·Qwen3 토큰 추정치 표기 보완. 인용 이미지 2개 모두 HTTP 200 image/png(937px·2038px), 논문 Figure 1·2 본문 그림 확인."
+ }
+}
