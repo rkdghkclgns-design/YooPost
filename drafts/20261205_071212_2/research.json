@@ -1,0 +1,110 @@
+{
+ "topic": "Chrome auto browse expands to Google AI Plus (Android Authority, 2026-12-04) / Jacob Bank 발표 2026-12-03",
+ "source_url": "https://www.androidauthority.com/chrome-auto-browse-expands-to-ai-plus-3743070/",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Chrome's auto browse feature is coming to the cheaper AI Plus tier",
+   "url": "https://www.androidauthority.com/chrome-auto-browse-expands-to-ai-plus-3743070/",
+   "publisher": "Android Authority",
+   "published": "2026-12-04",
+   "official": false
+  },
+  {
+   "id": "S2",
+   "title": "Chrome Auto Browse Expands “Google AI Plus” Rollout in the US",
+   "url": "https://jetstream.blog/en/chrome-auto-browse-google-ai-plus-us/",
+   "publisher": "Jetstream",
+   "published": "2026-12-04",
+   "official": false
+  },
+  {
+   "id": "S3",
+   "title": "Google Expands Chrome Auto Browse to AI Plus Subscribers",
+   "url": "https://industrywired.com/artificial-intelligence/google-expands-chrome-auto-browse-to-ai-plus-subscribers-12866662",
+   "publisher": "IndustryWired",
+   "published": "2026-12-04",
+   "official": false
+  },
+  {
+   "id": "S4",
+   "title": "Ask Gemini in Chrome to complete tasks for you with auto browse - Computer (Google Chrome Help)",
+   "url": "https://support.google.com/chrome/answer/16821166",
+   "publisher": "Google",
+   "official": true
+  },
+  {
+   "id": "S5",
+   "title": "The new era of browsing: Putting Gemini to work in Chrome",
+   "url": "https://blog.google/products-and-platforms/products/chrome/gemini-3-auto-browse/",
+   "publisher": "Google",
+   "published": "2026-01-28",
+   "official": true
+  },
+  {
+   "id": "S6",
+   "title": "Ask Gemini in Chrome to complete tasks for you with auto browse - Android phone & tablet (Google Chrome Help)",
+   "url": "https://support.google.com/chrome/answer/16821166?hl=en&co=GENIE.Platform%3DAndroid",
+   "publisher": "Google",
+   "official": true
+  }
+ ],
+ "images": [
+  {
+   "id": "I1",
+   "image_url": "",
+   "page_url": "https://blog.google/products-and-platforms/products/chrome/gemini-3-auto-browse/",
+   "caption": "auto browse가 민감한 행동 전에 사용자의 확인·직접 넘겨받기를 요청하는 Chrome 화면",
+   "credit": "Google"
+  }
+ ],
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "AI Plus 구독자는 Chrome auto browse를 지금 써도 되며, 어떤 작업을 맡기고 어떤 작업은 직접 해야 하는가",
+  "limitations": "직접 실행하지 않았고 모든 내용은 공개 자료 기준. Jacob Bank의 X 게시물은 X에서 직접 열지 못하고 매체 기사에 담긴 내용으로 확인. 구글의 별도 공식 발표문은 찾지 못함. 구글 도움말(컴퓨터·Android)에는 날짜가 없어 문구 수정 시점 불명. 미국 AI Plus 요금은 확인하지 못함.",
+  "contributions": [
+   {
+    "kind": "source_synthesis",
+    "section": "⚙ 구글 도움말 기준 이용 조건 정리",
+    "excerpt": "여기서 눈에 띄는 점은 도움말이 **지역 조건을 플랫폼마다 다르게 적고 있다**는 것입니다. 컴퓨터 안내는 미국만, Android 안내는 미국 또는 인도를 조건으로 둡니다.",
+    "source_ids": [
+     "S1",
+     "S4",
+     "S6"
+    ],
+    "added_value": "발표(미국·인도)와 구글 도움말의 컴퓨터(미국)·Android(미국·인도) 조건을 대조해, 인도 사용자는 도움말 기준 Android에서 쓸 수 있다는 판단을 끌어냄"
+   },
+   {
+    "kind": "decision_guide",
+    "section": "🎯 AI Plus 사용자를 위한 판단 기준",
+    "excerpt": "제외 조건**도 분명합니다. 만 18세 미만, 시크릿 모드, iPhone·iPad, 컴퓨터의 학교 계정, 한국처럼 발표 대상에 없는 지역에서는",
+    "source_ids": [
+     "S4",
+     "S5"
+    ],
+    "added_value": "도움말의 확인 요청·직접 넘겨받기 목록을 작업 유형별 위임 수준과 제외 조건으로 바꿔 독자의 선택을 돕는 해석"
+   },
+   {
+    "kind": "comparison",
+    "section": "🔍 무엇이 달라졌나: 요금제별 접근 변화",
+    "excerpt": "Android Authority는 구글이 Android용 Chrome에 이 기능을 5월에 가져왔다고 덧붙였습",
+    "source_ids": [
+     "S1",
+     "S4",
+     "S6"
+    ],
+    "added_value": "Android 5월 도입 보도와 도움말의 플랫폼별 안내(컴퓨터·Android·iPhone)를 맞춰 보고 모바일 사용 가능 여부를 정리"
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 46,
+  "confirmed": 43,
+  "removed": [
+   "세 곳 모두 공식 블로그 글이 아니라 Jacob Bank의 게시물을 근거로 삼은 것으로 보입니다. (IndustryWired 근거 확인 불가 — 기사에 게시물을 담은 두 곳만 남김)",
+   "반면 구글 도움말은 현재 데스크톱에서만 쓸 수 있다고 안내합니다. 두 설명이 어긋나는 이유는 자료만으로 알 수 없으므로… (도움말 Android 탭 확인 결과 틀림 — 교체)",
+   "도움말 문구만 보면 인도는 조건에 없습니다. (Android 탭에 '미국 또는 인도' — 교체)"
+  ],
+  "note": "Opus 검증(claude-opus-5-5): S1~S5 를 WebFetch 로 다시 열어 수치·날짜·이름·요금·조건 대조, 각 출처 published 를 페이지 표기와 대조(S1 Dec 4 2026 ET, S2 2026/12/4, S3 04 Dec 2026 IST, S5 Jan 28 2026 일치; S4·S6 도움말은 날짜 없음이라 published 비움). 구글 도움말 Android 탭(S6 추가)으로 지역·플랫폼 확인: 컴퓨터 '18세 이상·미국', Android '18세 이상·미국 또는 인도' → 지역·플랫폼 서술을 고침. Jacob Bank 직함을 AA 표기 'VP of product at Google' 로 고침. 진행 중 넘겨받기 흐름(알림·Resume/Give back task)과 1월 블로그 예시(일정 예약) 표현을 원문대로 고침. 학교 계정 제외는 컴퓨터 기준으로 한정. 인도 Rs.399(IndustryWired)만 확인, 미국 요금은 미확인으로 유지. 인용 이미지 Still_safety_moment(blog.google) 주소는 200 이지만 Content-Type 이 application/octet-stream 이라 image_url 비우고 page_url 만 둠. EGRESS_BLOCKED 출처 없음. X 게시물은 직접 열지 않고 AA·Jetstream 기사에 담긴 게시물로 확인."
+ }
+}
