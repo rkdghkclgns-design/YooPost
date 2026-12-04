@@ -9302,5 +9302,22 @@
    "https://support.google.com/chrome/answer/16821166?hl=en&co=GENIE.Platform%3DAndroid"
   ],
   "draft_id": "20261205_071212_2"
+ },
+ {
+  "date": "2026-12-05",
+  "title": "🔁 Recurloop Transformer: 같은 가중치를 깊이와 토큰 방향으로 두 번 돌리면 1.3B가 2B를 넘을까",
+  "topic": "Recurloop Transformer: Superposition Across Depth and Tokens (arXiv 2612.03907, 2026-12-02) / Hugging Face Papers 일간 논문(2026-12-04) 등록 · Glonce·explainx.ai 보도",
+  "category": "AI 논문 분석",
+  "source_url": "https://arxiv.org/abs/2612.03907",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/12/recurloop-transformer-13b-2b.html"
+  },
+  "sources": [
+   "https://arxiv.org/abs/2612.03907",
+   "https://huggingface.co/papers/2612.03907",
+   "https://glonce.com/recurloop-transformer-claims-up-to-2-39x-flop/",
+   "https://explainx.ai/blog/recurloop-transformer-open-weights-1-3b-december-2026"
+  ],
+  "draft_id": "20261205_072009_3"
  }
 ]
