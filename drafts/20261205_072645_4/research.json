@@ -1,0 +1,123 @@
+{
+ "topic": "F5 signs share purchase agreement to acquire Zenity — AI agent security (F5 8-K Exhibit 99.1, 2026-12-03) / Investing.com·Calcalist·Digital Today 보도",
+ "source_url": "https://www.sec.gov/Archives/edgar/data/0001048695/000104869526000080/exhibit991-december2026.htm",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "F5 Form 8-K Exhibit 99.1 — F5 to acquire Zenity (December 2026)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001048695/000104869526000080/exhibit991-december2026.htm",
+   "publisher": "F5, Inc. (SEC)",
+   "published": "2026-12-03",
+   "official": true
+  },
+  {
+   "id": "S2",
+   "title": "F5 to acquire AI agent security firm Zenity for $700M",
+   "url": "https://www.investing.com/news/company-news/f5-to-acquire-ai-agent-security-firm-zenity-for-700m-93CH-5065769",
+   "publisher": "Investing.com",
+   "published": "2026-12-03",
+   "official": false
+  },
+  {
+   "id": "S3",
+   "title": "F5 in talks to buy AI agent security startup Zenity for $1 billion",
+   "url": "https://www.digitaltoday.co.kr/en/view/133422/f5-in-talks-to-buy-ai-agent-security-startup-zenity-for-1-billion-dollars",
+   "publisher": "Digital Today",
+   "published": "2026-12-01",
+   "official": false
+  },
+  {
+   "id": "S4",
+   "title": "F5 in talks to acquire Israeli AI security startup Zenity in deal valued at $1 billion",
+   "url": "http://www.calcalistech.com/ctechnews/article/p8fg4zedh",
+   "publisher": "Calcalist CTech",
+   "published": "2026-11-30",
+   "official": false
+  },
+  {
+   "id": "S5",
+   "title": "F5 launches AI Security Platform to put security leaders in control of enterprise AI risk",
+   "url": "https://www.f5.com/company/news/press-releases/f5-ai-security-platform-control-enterprise-risk",
+   "publisher": "F5",
+   "published": "2026-06-22",
+   "official": true
+  },
+  {
+   "id": "S6",
+   "title": "F5, Inc. Form 8-K (Item 1.01 Share Purchase Agreement with Zenity, Ltd.)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1048695/000104869526000080/ffiv-20261203.htm",
+   "publisher": "F5, Inc. (SEC)",
+   "published": "2026-12-03",
+   "official": true
+  }
+ ],
+ "images": [],
+ "images_none_reason": "공식 출처(F5 공시 exhibit)는 글자뿐인 문서이고 F5 보도자료 페이지에는 장식용 헤더 그래픽 외에 내용과 관련된 본문 그림이 없습니다.",
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "F5의 Zenity 인수는 보도된 협상설과 어떤 조건으로 달라졌고, AI 에이전트를 운영하는 조직은 무엇을 확인해야 하는가?",
+  "limitations": "직접 제품을 실행하거나 측정하지 않았고 F5 공시·언론 보도 수치만 사용했다. 계산은 단순 나눗셈 예시이며 가치 평가가 아니다. 통합 로드맵·가격·추가 주식 규모는 미공개. CalypsoAI·SurePath AI 금액과 Zenity 투자·직원 수는 F5 공시가 아닌 Calcalist·Digital Today 보도 수치다.",
+  "contributions": [
+   {
+    "kind": "comparison",
+    "section": "⚖ 협상 보도와 공식 발표, 무엇이 달랐나요?",
+    "excerpt": "보도 단계의 거래 규모는 약 10억 달러였지만, F5가 공시한 최종 구매 대가는 약 7억 달러였습니다.",
+    "source_ids": [
+     "S1",
+     "S2",
+     "S4",
+     "S6"
+    ],
+    "added_value": "보도 시점 추정치와 공시 확정 조건을 같은 항목으로 나란히 놓고, 직접 비교의 한계(추가 주식 미공개)를 명시했습니다."
+   },
+   {
+    "kind": "calculation",
+    "section": "🧮 7억 달러를 가늠해 보는 간단한 계산",
+    "excerpt": "공시 가격과 보도된 누적 투자금으로 계산하면 약 7억 달러는 Zenity가 지금까지 유치한 누적 투자금 약 1억 8,500만 달러의 3.8배 안팎입니다.",
+    "source_ids": [
+     "S1",
+     "S3",
+     "S4"
+    ],
+    "added_value": "공시 7억 달러를 누적 투자·앞선 인수·FY2027 기여 매출로 나눠 규모감을 주되 식과 한계를 표로 적었습니다."
+   },
+   {
+    "kind": "decision_guide",
+    "section": "✅ 에이전트를 쓰는 조직이 확인할 점",
+    "excerpt": "자사 에이전트 보안 도구가 Zenity라면, 계약 갱신·지원 조건·데이터 처리 위치를 F5에 먼저 문의해 두는 편이 안전합니다.",
+    "source_ids": [
+     "S1",
+     "S5"
+    ],
+    "added_value": "독자 상황별로 먼저 확인할 항목과 이유를 제시했습니다."
+   },
+   {
+    "kind": "source_synthesis",
+    "section": "🧩 F5의 AI 보안 플랫폼과 어떻게 맞물리나요?",
+    "excerpt": "6월 플랫폼은 발견 단계에서 AI 앱·에이전트를 용도·의도별로 분류하는 데 그쳤다면, 이번 발표문은 **에이전트별 행동 경계를 학습해 판단·행동 지점에서 강제하는 기능**을 Zenity로 보태겠다고 설명한다는 점이 차이로 읽힙니다.",
+    "source_ids": [
+     "S1",
+     "S5"
+    ],
+    "added_value": "6월 플랫폼 발표(발견 단계의 의도 분류)와 12월 인수 발표문(에이전트별 행동 경계 강제)을 대조해 새로 더해지는 기능을 구분했습니다."
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 58,
+  "confirmed": 58,
+  "removed": [],
+  "corrected": [
+   "'인수 의사 발표 단계' → 8-K Item 1.01 기준 2026-12-03 주식매매계약(Share Purchase Agreement) 체결·종결 전으로 정정 (도입·요약·본문·비교표·FAQ)",
+   "종결 조건에 HSR 대기 기간 만료, 2027-05-31 해지 가능 기한, 자금 조달 조건 없음 추가 (S6)",
+   "확정 융자 제공자 'Bank of America, N.A.' → 'BofA Securities와 Bank of America, N.A.(단독)'",
+   "앞선 인수 금액 출처 'Calcalist 보도 기준' → 'Calcalist·Digital Today 보도 기준(F5 공식 금액 아님)' — 두 매체 모두 1억 4,520만·5,010만 달러를 적음",
+   "직원 '이전 보도 기준 230명 이상' → Calcalist 기준 230명 이상(약 150명 이스라엘)",
+   "계산 문단 '공시 수치만으로' → 누적 투자금은 보도 수치이므로 '공시 가격과 보도된 누적 투자금으로'",
+   "FY2027 기여 매출 한계 '회계연도 중간 이후 종결' → '2분기 종결 예상, 일부 기간만 반영'",
+   "6월 플랫폼에 '의도 층이 비어 있었다' 해석 → 6월 발표에도 SurePath 의도 분류가 있으므로 '발견 단계 분류 vs 에이전트별 행동 경계 강제' 대조로 수정",
+   "선택 가이드 이유 '시장에서 인수 사례' → F5의 CalypsoAI·SurePath AI·Zenity 연속 인수로 구체화"
+  ],
+  "note": "Opus 검증(claude-opus-5-5): S1 EX-99.1 원문과 S6 8-K 본문·EDGAR 접수 색인(Period of Report 2026-12-03, Accepted 2026-12-03 20:22, Filing Date 2026-12-04)을 다시 열어 가격 약 7억 달러(cash-free debt-free)·최대 5억 달러 선순위 무담보 term loan·FY2027 2분기 종결·가이던스(매출 성장 8~9%→9~10%, Zenity 약 2,000만 달러, 비GAAP 영업이익률 약 100bp·33~35% 하단, EPS 17.25~17.55달러, FY2028·29 각 1%p 이상, FY2028 마진 동일·FY2029 확대)·자문사·CEO 발언·통합 설명을 대조. 발표문 날짜는 본문 'today, Dec 3'과 파일명·8-K 기간으로 2026-12-03 확인. S2 Investing.com(2026-12-03), S3 Digital Today(2026-12-01), S4 Calcalist(2026-11-30 23:37), S5 F5 보도자료(2026-06-22) 페이지 날짜가 published 와 일치. 표 계산 재계산: 700/185=3.78, 700/(145.2+50.1)=3.58, 1000-700=300(30%), 700/20=35. EGRESS_BLOCKED 출처 없음. 투자 권유 문장 없음."
+ }
+}
