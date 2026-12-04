@@ -9264,5 +9264,24 @@
    "https://www.consumernews.co.kr/news/articleView.html?idxno=769659"
   ],
   "draft_id": "20261204_075006_7"
+ },
+ {
+  "date": "2026-12-05",
+  "title": "🤖 Qwen4-35B-A3B 공개, 24GB 장비에서 1M 컨텍스트 MoE를 써도 될까: 벤치마크와 비용 비교",
+  "topic": "Qwen4-35B-A3B — Alibaba Qwen 팀 Hugging Face 블로그 'Qwen 4: Cutting-edge intelligence on-device'",
+  "category": "AI 언어 모델",
+  "source_url": "https://huggingface.co/blog/qwen4",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/12/qwen4-35b-a3b-24gb-1m-moe.html"
+  },
+  "sources": [
+   "https://huggingface.co/blog/qwen4",
+   "https://mlq.ai/news/alibaba-releases-open-qwen4-35b-a3b-model-that-can-run-on-a-24-gb-mac/",
+   "https://theterminal.space/ai/qwen4-35b-a3b-apache-2-million-token-window",
+   "https://dev.to/paullovelace/alibaba-just-open-sourced-qwen4-35b-a3b-a-1m-context-multimodal-moe-that-punches-above-its-weight-gl7",
+   "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+   "https://artificialanalysis.ai/models/qwen4-35b-a3b"
+  ],
+  "draft_id": "20261205_070447_1"
  }
 ]
