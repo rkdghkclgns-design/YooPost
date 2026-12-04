@@ -9283,5 +9283,24 @@
    "https://artificialanalysis.ai/models/qwen4-35b-a3b"
   ],
   "draft_id": "20261205_070447_1"
+ },
+ {
+  "date": "2026-12-05",
+  "title": "🤖 Chrome auto browse, AI Plus로 확대: 미국·인도 조건과 맡길 작업 판단 기준",
+  "topic": "Chrome auto browse expands to Google AI Plus (Android Authority, 2026-12-04) / Jacob Bank 발표 2026-12-03",
+  "category": "AI 도구",
+  "source_url": "https://www.androidauthority.com/chrome-auto-browse-expands-to-ai-plus-3743070/",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/12/chrome-auto-browse-ai-plus.html"
+  },
+  "sources": [
+   "https://www.androidauthority.com/chrome-auto-browse-expands-to-ai-plus-3743070/",
+   "https://jetstream.blog/en/chrome-auto-browse-google-ai-plus-us/",
+   "https://industrywired.com/artificial-intelligence/google-expands-chrome-auto-browse-to-ai-plus-subscribers-12866662",
+   "https://support.google.com/chrome/answer/16821166",
+   "https://blog.google/products-and-platforms/products/chrome/gemini-3-auto-browse/",
+   "https://support.google.com/chrome/answer/16821166?hl=en&co=GENIE.Platform%3DAndroid"
+  ],
+  "draft_id": "20261205_071212_2"
  }
 ]
