@@ -1,0 +1,126 @@
+{
+ "topic": "Qwen4-35B-A3B — Alibaba Qwen 팀 Hugging Face 블로그 'Qwen 4: Cutting-edge intelligence on-device'",
+ "source_url": "https://huggingface.co/blog/qwen4",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Qwen 4 (Qwen4-35B-A3B) — Hugging Face 블로그",
+   "url": "https://huggingface.co/blog/qwen4",
+   "publisher": "Hugging Face / Alibaba Qwen",
+   "published": "2026-12-04",
+   "official": true
+  },
+  {
+   "id": "S2",
+   "title": "Alibaba releases open Qwen4-35B-A3B model that can run on a 24 GB Mac",
+   "url": "https://mlq.ai/news/alibaba-releases-open-qwen4-35b-a3b-model-that-can-run-on-a-24-gb-mac/",
+   "publisher": "MLQ.ai",
+   "published": "2026-12-04",
+   "official": false
+  },
+  {
+   "id": "S3",
+   "title": "Qwen4-35B-A3B: Apache 2.0, 1M context, mixed benchmarks",
+   "url": "https://theterminal.space/ai/qwen4-35b-a3b-apache-2-million-token-window",
+   "publisher": "The Terminal",
+   "published": "2026-12-04",
+   "official": false
+  },
+  {
+   "id": "S4",
+   "title": "Alibaba Just Open-Sourced Qwen4-35B-A3B: a 1M-Context Multimodal MoE That Punches Above Its Weight",
+   "url": "https://dev.to/paullovelace/alibaba-just-open-sourced-qwen4-35b-a3b-a-1m-context-multimodal-moe-that-punches-above-its-weight-gl7",
+   "publisher": "DEV Community",
+   "published": "2026-12-04",
+   "official": false
+  },
+  {
+   "id": "S5",
+   "title": "Qwen/Qwen4-35B-A3B 모델 카드",
+   "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+   "publisher": "Alibaba Qwen (Hugging Face)",
+   "published": "2026-12-03",
+   "official": true
+  },
+  {
+   "id": "S6",
+   "title": "Qwen4 35B A3B - Intelligence, Performance & Price Analysis",
+   "url": "https://artificialanalysis.ai/models/qwen4-35b-a3b",
+   "publisher": "Artificial Analysis",
+   "published": "2026-12-04",
+   "official": false
+  }
+ ],
+ "images": [
+  {
+   "id": "I1",
+   "image_url": "https://huggingface.co/buckets/huggingface-projects/qwen-release-assets/resolve/qwen4-arch.png",
+   "page_url": "https://huggingface.co/blog/qwen4",
+   "caption": "Qwen4-35B-A3B 구조도: Gated DeltaNet·QSA 층과 MoE 구성",
+   "credit": "Hugging Face / Alibaba Qwen"
+  },
+  {
+   "id": "I2",
+   "image_url": "https://huggingface.co/buckets/huggingface-projects/qwen-release-assets/resolve/qwen-frontier-list-benchmarks.png",
+   "page_url": "https://huggingface.co/blog/qwen4",
+   "caption": "Qwen4-35B-A3B 벤치마크 차트: Frontier List 8개 항목에서 Qwen3.8-Flash-Next·Qwen3.8-27B·Inkling2 Mini와 비교",
+   "credit": "Hugging Face / Alibaba Qwen"
+  }
+ ],
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "Qwen4-35B-A3B를 24GB급 로컬 장비나 서비스에 도입해도 되는지, 어떤 지표를 먼저 확인해야 하는지",
+  "limitations": "직접 실행하지 않았다. 벤치마크는 Alibaba 모델 카드·Hugging Face 블로그 차트를 직접 읽은 벤더 수치이고, 속도·비용은 Artificial Analysis 실측값(12월 5일 확인)이라 바뀔 수 있다. 독립 평가는 Artificial Analysis 외 미확인.",
+  "contributions": [
+   {
+    "kind": "comparison",
+    "section": "📊 벤치마크 성능: 이긴 곳과 진 곳 나눠 보기",
+    "excerpt": "더 큰 Qwen3.8-Flash-Next와는 DeepSWE·NL2Repo·AutomationBench·HealthBench·Chartography·VideoIndex에서 앞서고",
+    "source_ids": [
+     "S1",
+     "S5",
+     "S2",
+     "S3"
+    ],
+    "added_value": "모델 카드 차트 12개 항목을 직접 읽어 한 표로 옮기고, 매체 수치와 대조한 뒤 비교 모델별 승패(Flash-Next 6승 6패, 27B에는 GPQA만 패)를 셌다."
+   },
+   {
+    "kind": "calculation",
+    "section": "🧮 Artificial Analysis 평가로 본 비용과 속도",
+    "excerpt": "출력 단가($0.36)는 중간값($0.31)보다 약 1.16배 높고 출력 토큰은 1.82배이므로",
+    "source_ids": [
+     "S6",
+     "S3"
+    ],
+    "added_value": "출력 토큰 175M÷95.9M=1.82배, 첫 토큰 22.63÷8.35=2.71배, 출력 비용 환산 $63÷$29.7≈2.1배를 직접 계산하고 보도 시점과 현재 지연 값 차이를 짚었다."
+   },
+   {
+    "kind": "decision_guide",
+    "section": "🎯 어떤 사람에게 맞나: 선택 기준과 제외 조건",
+    "excerpt": "100만 토큰을 지원한다는 사실이 100만 토큰 전체에서 정확하다는 뜻은 아닙니다",
+    "source_ids": [
+     "S1",
+     "S2",
+     "S3",
+     "S4",
+     "S5",
+     "S6"
+    ],
+    "added_value": "메모리·지연·토큰·라이선스 수치를 상황별 선택 기준과 제외 조건 표로 정리했다."
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 68,
+  "confirmed": 68,
+  "removed": [
+   "더 큰 Qwen3.8-Flash-Next에는 DeepSWE만 앞서고 Terminal Bench와 FrontierCode에서는 졌습니다. (틀림: 모델 카드 차트 12개 기준 6승 6패 — 수정)",
+   "출력 단가가 100만 토큰당 $0.36로 싸도 같은 일을 하는 데 1.8배의 토큰을 쓰면 체감 비용 이점은 그만큼 줄어듭니다. (틀림: Artificial Analysis 기준 출력 단가는 중간값 $0.31보다 비쌈 — 수정)",
+   "첫 답변 토큰 17.75초 vs 8.01초를 현재값처럼 쓴 표·FAQ·선택표 (Artificial Analysis 12월 5일 값 22.63초 vs 8.35초로 수정, 보도 시점 값은 경고 박스에 구분)",
+   "같은 차트의 일부 점수는 Artificial Analysis와 Mercor에서 가져온 것이어서 측정 조건이 완전히 같다고 단정할 수 없습니다. (모델 카드 주석대로 항목별 출처로 교체)",
+   "'GPQA Diamond'·'FrontierCode'·'Inkling 2 Mini' 표기 (차트 표기 GPQA·FrontierCode-AA 2.0·Inkling2 Mini로 수정), 'Qwen3.8-Flash-Next 보도 없음' 칸(차트 값으로 채움)",
+   "Qwen4-35B-A3B를 '소형 모델'로 부른 문장 (Hugging Face 표현 mid-sized로 수정)"
+  ],
+  "note": "Opus 검증(claude-opus-5-5). S1 Hugging Face 블로그 HTML·S5 모델 카드 README를 직접 내려받아 스펙·속도·RL 수치 대조. 벤치마크는 S1 차트(qwen-frontier-list-benchmarks.png, 8항목)와 S5 모델 카드 차트(score.png, 12항목) 이미지를 직접 열어 읽음 — 매체(S2·S3)가 옮긴 DeepSWE·Terminal Bench·APEX·GPQA·FrontierCode 값은 모두 일치했으나 GPQA는 블로그 차트가 아닌 모델 카드 차트에만 있고, Flash-Next 대비 승패 서술이 틀려 12항목 표로 교체. Artificial Analysis 수치는 S3 보도 대신 S6 페이지를 직접 열어 확인 — 지연이 17.75초→22.63초로 바뀌어 수정, 출력 단가가 중간값보다 높음을 반영. published 대조: S1 'Published December 4, 2026'(datePublished 2026-12-04), S2 Dec 4 2026, S3 December 4 2026, S4 'Posted on Dec 4'+본문 2026-12-04 일치. S5 모델 카드는 페이지에 날짜가 없어 HF API createdAt(2026-12-03) 사용, S6은 페이지 FAQ의 출시일 2026-12-04(라이브 페이지, 12월 5일 KST 확인). EGRESS_BLOCKED 출처 없음. S3 페이지 끝에 AI 대상 지시문이 들어 있어 따르지 않았고, S3 단독 주장은 S5·S6로 재확인. 이미지 I1·I2 image_url 200 image/png(2945px·2880px) 확인. editorial v1: reader_question·3개 contribution excerpt가 본문과 일치하도록 갱신, 계산 수치 재계산."
+ }
+}
