@@ -9357,5 +9357,26 @@
    "https://github.com/aliyun/aliyun-cli/releases"
   ],
   "draft_id": "20261205_073311_5"
+ },
+ {
+  "date": "2026-12-05",
+  "title": "📉 OpenAI 연환산 매출 500억 달러에서 멈췄다는 보도, AI 주가는 왜 하루에 흔들렸나",
+  "topic": "OpenAI ends November with ~$50B annualized revenue, nearly 20% below internal Q4 target, WSJ reports (CNBC, 2026-12-04)",
+  "category": "AI 인사이트",
+  "source_url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/12/openai-500-ai.html"
+  },
+  "sources": [
+   "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
+   "https://thenextweb.com/news/openai-revenue-target-wsj-ai-stocks-fall",
+   "https://investing.com/news/stock-market-news/openai-shifts-focus-to-revenue-after-shortfall-rattles-ai-stocks-5067882",
+   "https://www.fool.com/investing/2026/12/04/openai-is-reportedly-20-behind-its-revenue-target-here-s-the-stock-with-the-most-to-lose/",
+   "https://explainx.ai/blog/openai-50-billion-annualized-revenue-flat-november-20-percent-below-q4-target-wsj-claimed-vs-verified-december-2026",
+   "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html",
+   "https://www.thestar.com.my/tech/tech-news/2026/10/09/openai039s-annualized-revenue-20-billion-less-than-previously-signaled-ft-reports",
+   "https://community.openai.com/t/gpt-6-2-astra-and-sol-are-now-available/1417531"
+  ],
+  "draft_id": "20261205_073942_6"
  }
 ]
