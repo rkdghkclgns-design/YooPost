@@ -1,0 +1,98 @@
+{
+  "topic": "How Perplexity defended against an autonomous AI attacker (Perplexity, 2026-12-02) / BleepingComputer·CSO Online 보도 / CISA 경보 Defending against malicious use of agentic offensive frameworks",
+  "source_url": "https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker",
+  "sources": [
+    {
+      "id": "S1",
+      "title": "How Perplexity defended against an autonomous AI attacker",
+      "url": "https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker",
+      "publisher": "Perplexity",
+      "published": "2026-12-02",
+      "official": true
+    },
+    {
+      "id": "S2",
+      "title": "Autonomous AI attack targeted Perplexity to steal cloud credentials",
+      "url": "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/",
+      "publisher": "BleepingComputer",
+      "published": "2026-12-02",
+      "official": false
+    },
+    {
+      "id": "S3",
+      "title": "Defending against malicious use of agentic offensive frameworks",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks",
+      "publisher": "CISA",
+      "published": "2026-11-30",
+      "official": true
+    },
+    {
+      "id": "S4",
+      "title": "Perplexity caught an AI attacker casing its cloud",
+      "url": "https://www.csoonline.com/article/4256164/perplexity-caught-an-ai-attacker-casing-its-cloud.html",
+      "publisher": "CSO Online",
+      "published": "2026-12-03",
+      "official": false
+    }
+  ],
+  "images": [],
+  "images_none_reason": "공식 출처 본문의 그림 3개(FIG. 01~03)는 이미지 파일 주소를 확인할 수 없었고 확인된 이미지는 대표(히어로) 이미지뿐이라 인용하지 않음. CISA 경보에는 그림 없음.",
+  "editorial": {
+    "standard_version": 1,
+    "reader_question": "자율 AI 에이전트의 탐색 공격을 막은 Perplexity 사례에서, 내 서비스는 어떤 기본 통제를 먼저 점검해야 하는가",
+    "limitations": "직접 실행·재현·측정 없음. 수치와 다른 조직 피해는 Perplexity 단독 보고에 기댐(매체 보도도 같은 근거). 계산은 출처 수치로 나눈 어림값이며 CISA 권고와의 대응은 작성자 해석.",
+    "contributions": [
+      {
+        "kind": "calculation",
+        "section": "🧮 숫자로 읽기: 규모를 가늠하는 간단한 계산",
+        "excerpt": "값은 같은 경로를 반복해 두드리기보다 넓게 훑었다는 뜻으로 읽힙니다.",
+        "source_ids": [
+          "S1",
+          "S2"
+        ],
+        "added_value": "48,000건·13분·28,000경로, 11월 3일 약 9,300·12,700건(각 15분), 3,681건·3,300개 이상 키·14시간, 276개·19.5시간, 약 290개 프록시·40개 이상 계정, 37개 중 19개를 나눠 속도·경로당·키당 시도 수를 어림하고(61건/초, 약 10·14건/초, 1.7건, 1.1건 이하, 263건/시간, 14건/시간, 7.25개 상한, 51%) 분산 탐색 해석과 한계를 붙임"
+      },
+      {
+        "kind": "source_synthesis",
+        "section": "🛡️ CISA 경보와 겹쳐 읽기",
+        "excerpt": "대응 관계는 제 해석이며 CISA가 이 사건을 직접 언급한 것은 아닙니다.",
+        "source_ids": [
+          "S1",
+          "S3"
+        ],
+        "added_value": "CISA 일반 권고와 Perplexity 사건 기록을 항목별로 대응시켜 어떤 통제가 실제 사례에서 작동했는지 연결"
+      },
+      {
+        "kind": "decision_guide",
+        "section": "✅ 상황별 점검 순서: 우리 팀은 어디부터 볼까",
+        "excerpt": "어떤 항목이 해당되지 않는다면 그 줄은 건너뛰어도 됩니다. 각 조직의 구조에 따라 우선순위는 달라질 수 있습니다.",
+        "source_ids": [
+          "S1",
+          "S3"
+        ],
+        "added_value": "서비스 상황별로 먼저 확인할 통제와 근거 사건을 매핑하고 해당 없으면 건너뛰는 기준 제시"
+      },
+      {
+        "kind": "comparison",
+        "section": "🧾 자료별로 달라 보이는 부분 비교",
+        "excerpt": "세 자료 모두 최종 근거가 하나의 Perplexity 글이라는 점이 중요합니다.",
+        "source_ids": [
+          "S1",
+          "S2",
+          "S4"
+        ],
+        "added_value": "세 자료의 기간·수치·검증 수준을 같은 항목으로 비교해 독립 확인이 아님을 명시"
+      }
+    ]
+  },
+  "factcheck": {
+    "claims": 64,
+    "confirmed": 64,
+    "removed": [
+      "\"탐색이 민감한 코드 경로로 옮겨 가자\" (원문은 '겨눈 코드 경로를 살펴 예방용 강화 변경 초안' — 문장 수정)",
+      "\"위 표와 합치면 약 2주 반 정도의 활동 흔적\" (10/24~11/8 은 16일 안팎 — 수정)",
+      "FAQ \"CISA가 기본 방어를 우선하라고 권합니다\" (원문 표현에 맞춰 '심층 방어 원칙과 패치·최소 권한·네트워크 분리 계속 적용'으로 수정)"
+    ],
+    "note": "Opus 검증(claude-opus-5-5, 2026-12-06 KST): S1 Perplexity(페이지 날짜 Dec 2, 2026)·S2 BleepingComputer(December 2, 2026)·S3 CISA(November 30, 2026)·S4 CSO Online(Dec 3, 2026)을 WebFetch로 다시 열어 published 일치 확인, EGRESS_BLOCKED 출처 없음. 타임라인(10/24~28, 11/2~8 UTC), 48,000건·13분·28,000경로·200건/초 초과, 11/3 약 9,300·12,700건(각 15분), 3,681건·3,300개 이상 키·14시간, 40개 이상 계정·약 290개 프록시, 207포트·29포트·1만 개 이상 파일, 작업공간 3곳 동일 목표(Bedrock 최신 모델 2개), 276개·19.5시간·최대 14개 동시, dead end 37개 중 19개·중앙값 31분, 회사 A(삭제된 git 이력 속 고객 OAuth 자격 증명·단기 AWS 자격 증명·Bedrock 권한 없음)·회사 B(데모 환경 노출 관리 API·로컬 비밀번호 저장소·쿠버네티스 비밀값·EC2 역할 자격 증명), 5일 넘는 전담 워크플로, 강화 조치 3종, CISA 프레임워크 5종·TTP 불변·권고·의심 신호를 원문과 대조. 수정: 기간 표현, 코드 경로 문장, CISA FAQ 표현, 회사 B 수집 항목, '저장소 조회 실패율'→'실패한 저장소 조회 속도', 비교표 BleepingComputer 독립 검증 칸, 무관 해시태그(프롬프트주입) 교체. 계산 검산: 48000/780=61.5, 48000/28000=1.71, 9300/900=10.3, 12700/900=14.1, 3681/14=262.9, 3681/3300=1.12, 276/19.5=14.2, 290/40=7.25, 19/37=51.4% 모두 일치. 11/20 Amazon Cairn 글은 published.json 기존 글(2026-11-26 발행)과 S2 배경 언급으로 확인. editorial v1 기여 4건 본문 대조(계산 기여에 새 계산 2개 반영). 공격 재현 절차·페이로드 없음(범주 수준 서술, 방어 중심) 확인. 이미지: S1 본문 FIG.01~03 파일 주소 확인 불가(페이지 403·히어로만 확인)로 images_none_reason 유지."
+  }
+}
