@@ -9467,5 +9467,22 @@
    "https://www.aljazeera.com/economy/2026/11/13/nvidias-huang-lutnick-summoned-to-testify-to-us-senate"
   ],
   "draft_id": "20261206_072409_4"
+ },
+ {
+  "date": "2026-12-06",
+  "title": "🛡️ Perplexity가 막아낸 2주짜리 AI 자율 공격: 우리 서비스는 같은 질문을 견딜까",
+  "topic": "How Perplexity defended against an autonomous AI attacker (Perplexity, 2026-12-02) / BleepingComputer·CSO Online 보도 / CISA 경보 Defending against malicious use of agentic offensive frameworks",
+  "category": "AI 보안",
+  "source_url": "https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/12/perplexity-2-ai.html"
+  },
+  "sources": [
+   "https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker",
+   "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/",
+   "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks",
+   "https://www.csoonline.com/article/4256164/perplexity-caught-an-ai-attacker-casing-its-cloud.html"
+  ],
+  "draft_id": "20261206_073259_5"
  }
 ]
