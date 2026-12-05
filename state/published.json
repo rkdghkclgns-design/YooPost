@@ -9428,5 +9428,23 @@
    "https://aistudio.google.com/docs/interactions-overview"
   ],
   "draft_id": "20261206_071131_2"
+ },
+ {
+  "date": "2026-12-06",
+  "title": "🖥 Time to Ground: GUI 에이전트는 사람만큼 빨리 화면을 찾을까, SS-E·H-GATE 읽기",
+  "topic": "Time to Ground: Can GUI Grounding Match Human Efficiency?",
+  "category": "AI 논문 분석",
+  "source_url": "https://arxiv.org/abs/2611.41659",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/12/time-to-ground-gui-ss-eh-gate.html"
+  },
+  "sources": [
+   "https://arxiv.org/abs/2611.41659",
+   "https://arxiv.org/html/2611.41659",
+   "https://huggingface.co/papers/2611.41659",
+   "https://dang-ai.github.io/ScreenSpot-Efficiency",
+   "https://github.com/DANG-ai/ScreenSpot-Efficiency-Code"
+  ],
+  "draft_id": "20261206_071720_3"
  }
 ]
