@@ -9394,5 +9394,22 @@
    "https://dealsite.co.kr/articles/173640"
   ],
   "draft_id": "20261205_075332_7"
+ },
+ {
+  "date": "2026-12-06",
+  "title": "🤖 Molmo 3 공개, 오픈 VLM의 깊이·3D 점수 격차는 내 카메라에서도 통할까",
+  "topic": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model (Ai2, 2026-12-03) / LetsDataScience·AlphaSignal 보도",
+  "category": "AI 언어 모델",
+  "source_url": "https://allenai.org/blog/molmo3",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/12/molmo-3-vlm-3d.html"
+  },
+  "sources": [
+   "https://allenai.org/blog/molmo3",
+   "https://letsdatascience.com/news/ai2-releases-molmo-3-an-open-3d-grounding-vision-language-mo-16329f5f",
+   "https://alphasignal.ai/news/ai2-s-molmo-3-beats-gpt-and-gemini-on-3d-spatial-reasoning",
+   "https://huggingface.co/blog/allenai/dr-tulu2"
+  ],
+  "draft_id": "20261206_070443_1"
  }
 ]
