@@ -9446,5 +9446,26 @@
    "https://github.com/DANG-ai/ScreenSpot-Efficiency-Code"
   ],
   "draft_id": "20261206_071720_3"
+ },
+ {
+  "date": "2026-12-06",
+  "title": "🔒 엔비디아 칩 밀수 조사, 규제 당국이 흔들렸나: CBS 보도와 상원 청문회 12월 3일 정리",
+  "topic": "Lutnick, deputies impeded probes into Nvidia chip smuggling, insiders say",
+  "category": "AI 뉴스 리뷰",
+  "source_url": "https://cbsnews.com/news/lutnick-commerce-nvidia-chip-smuggling-cases-fbi",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/12/cbs-12-3.html"
+  },
+  "sources": [
+   "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls",
+   "https://www.techpolicy.press/transcript-of-nvidia-ceo-jensen-huangs-testimony-before-the-senate-banking-committee",
+   "https://www.wftv.com/news/business/takeaways-combative/DKDFVRUJQM6KPIW7SJFEOEGTQM/",
+   "https://www.cfodive.com/news/senators-say-huang-prioritized-nvidia-profit-over-national-security/876363/",
+   "https://www.rawstory.com/lutnick-nvidia-investigation/",
+   "https://fourweekmba.com/ai-cbs-50-or-60-nvidia-probes-macheted-down-at-commerce/",
+   "https://letsdatascience.com/news/lutnick-and-deputies-reportedly-impeded-nvidia-smuggling-pro-bff81b0e",
+   "https://www.aljazeera.com/economy/2026/11/13/nvidias-huang-lutnick-summoned-to-testify-to-us-senate"
+  ],
+  "draft_id": "20261206_072409_4"
  }
 ]
