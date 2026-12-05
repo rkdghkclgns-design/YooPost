@@ -1,0 +1,132 @@
+{
+ "topic": "Lutnick, deputies impeded probes into Nvidia chip smuggling, insiders say",
+ "source_url": "https://cbsnews.com/news/lutnick-commerce-nvidia-chip-smuggling-cases-fbi",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Lutnick, deputies impeded probes into Nvidia chip smuggling, insiders say",
+   "url": "https://cbsnews.com/news/lutnick-commerce-nvidia-chip-smuggling-cases-fbi",
+   "publisher": "CBS News",
+   "published": "2026-12-03",
+   "official": false
+  },
+  {
+   "id": "S2",
+   "title": "Protecting America's AI Advantage: Oversight of U.S. Export Controls (Hearing)",
+   "url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls",
+   "publisher": "U.S. Senate Committee on Banking, Housing, and Urban Affairs",
+   "published": "2026-12-03",
+   "official": true
+  },
+  {
+   "id": "S3",
+   "title": "Transcript of Nvidia CEO Jensen Huang's Testimony Before the Senate Banking Committee",
+   "url": "https://www.techpolicy.press/transcript-of-nvidia-ceo-jensen-huangs-testimony-before-the-senate-banking-committee",
+   "publisher": "Tech Policy Press",
+   "published": "2026-12-03",
+   "official": false
+  },
+  {
+   "id": "S4",
+   "title": "Takeaways from combative Senate hearing with Nvidia CEO",
+   "url": "https://www.wftv.com/news/business/takeaways-combative/DKDFVRUJQM6KPIW7SJFEOEGTQM/",
+   "publisher": "Associated Press (WFTV)",
+   "published": "2026-12-03",
+   "official": false
+  },
+  {
+   "id": "S5",
+   "title": "Senators say Huang prioritized Nvidia profit over national security",
+   "url": "https://www.cfodive.com/news/senators-say-huang-prioritized-nvidia-profit-over-national-security/876363/",
+   "publisher": "CFO Dive",
+   "published": "2026-12-03",
+   "official": false
+  },
+  {
+   "id": "S6",
+   "title": "Lutnick Nvidia investigation (Raw Story)",
+   "url": "https://www.rawstory.com/lutnick-nvidia-investigation/",
+   "publisher": "Raw Story",
+   "published": "2026-12-03",
+   "official": false
+  },
+  {
+   "id": "S7",
+   "title": "CBS: 50 or 60 Nvidia Probes 'Macheted Down' at Commerce",
+   "url": "https://fourweekmba.com/ai-cbs-50-or-60-nvidia-probes-macheted-down-at-commerce/",
+   "publisher": "FourWeekMBA",
+   "published": "2026-12-03",
+   "official": false
+  },
+  {
+   "id": "S8",
+   "title": "Lutnick and deputies reportedly impeded Nvidia smuggling probes, CBS News reports",
+   "url": "https://letsdatascience.com/news/lutnick-and-deputies-reportedly-impeded-nvidia-smuggling-pro-bff81b0e",
+   "publisher": "LetsDataScience",
+   "published": "2026-12-03",
+   "official": false
+  },
+  {
+   "id": "S9",
+   "title": "US Senate summons Nvidia's Huang, Lutnick to testify",
+   "url": "https://www.aljazeera.com/economy/2026/11/13/nvidias-huang-lutnick-summoned-to-testify-to-us-senate",
+   "publisher": "Al Jazeera",
+   "published": "2026-11-13",
+   "official": false
+  }
+ ],
+ "images": [],
+ "images_none_reason": "출처는 글자 중심의 보도와 청문회 기록이며, 원고 내용을 보여 주는 본문 도표나 스크린샷이 없어 인용 이미지를 넣지 않습니다.",
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "엔비디아 칩 밀수 문제에서 12월 3일에 새로 드러난 것과 아직 주장에 머무는 것은 무엇이며, 12월 17일 전까지 무엇을 봐야 하는가",
+  "limitations": "직접 실행과 취재를 하지 않았고 공개 보도와 청문회 전사본을 읽고 정리했습니다. CBS 핵심 주장은 익명 취재원 4명에 기댑니다. 마스트 의원·베선트 장관 발언은 2차 전달 매체(LetsDataScience·Raw Story)를 통했고, 메가스피드 블랙리스트 정확한 지정일은 확인하지 못했습니다.",
+  "contributions": [
+   {
+    "kind": "source_synthesis",
+    "section": "⚖ 주장·부인·미확인, 누가 무엇을 말했나",
+    "excerpt": "같은 메가스피드를 두고도 숫자가 다릅니다. CBS는 기록상 최대 130억 달러어치 엔비디아 서버 구매를 전했고",
+    "source_ids": [
+     "S1",
+     "S3"
+    ],
+    "added_value": "CBS 기사와 청문회 전사본(워런·밴 홀런 의원 발언)의 서로 다른 메가스피드 수치를 한 쟁점으로 묶고, 집계 기준이 달라 우열을 단정할 수 없다는 조건을 명시"
+   },
+   {
+    "kind": "comparison",
+    "section": "⚖ 주장·부인·미확인, 누가 무엇을 말했나",
+    "excerpt": "아래 표는 누가 어떤 형태로 말했는지를 기준으로 쟁점을 나눈 것입니다.",
+    "source_ids": [
+     "S1",
+     "S3",
+     "S4"
+    ],
+    "added_value": "쟁점마다 말한 쪽, 상대 반응, 확인 수준을 같은 열 기준으로 분류"
+   },
+   {
+    "kind": "decision_guide",
+    "section": "📅 12월 17일까지 독자가 볼 기준",
+    "excerpt": "엔비디아 관련 사업을 지켜보는 독자라면 미확인 → 확인으로 바뀌는 지점만 따로 표시해 두는 편이 좋습니다.",
+    "source_ids": [
+     "S1",
+     "S3",
+     "S4"
+    ],
+    "added_value": "후속 일정 전 어떤 자료가 어떤 주장을 강화 또는 약화하는지 판단 기준 제시"
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 52,
+  "confirmed": 46,
+  "removed": [
+   "표: 상무부 관리가 NYT에 케슬러 차관이 정보 공유를 지시하지 않았다고 말함 (어떤 출처에서도 확인 안 됨 → 'CBS: 상무부 답변 없음'으로 교체)",
+   "FAQ: 엔비디아가 알면서 제한 칩을 팔지 않았다는 입장입니다 (출처 문장 확인 안 됨)",
+   "현장 방문에서 우려를 뒷받침할 증거를 찾지 못했다고 설명했습니다 (전사본은 말레이시아 현장 점검만 확인, '증거 없음' 답은 중간에 끊김 → 현장 점검만 남김)",
+   "블랙리스트 공백 18개월과 11월 메가스피드 지정은 상무부 명단 이력과 맞춰 볼 수 있는 사실에 가깝습니다 (CBS가 취재원 인용, 지정일 미확인 → 귀속·한계 명시로 교체)",
+   "다른 관리는 '대형 수출업체 관련' 사건이 사라졌다 ('대형 수출업체' 한정은 CBS 원문에 없음)",
+   "조사관들이 '지난해' 사건을 FBI로 넘기기 시작 (FBI 이첩 시점은 CBS에 없음)"
+  ],
+  "note": "Opus 검증(claude-opus-5-5): CBS 원문(S1, 2026-12-03 10:50 EST, 익명 4명)·상원 은행위 페이지(S2)·Tech Policy Press 전사본 전체(S3)·AP(S4)·CFO Dive(S5)·Raw Story(S6)·FourWeekMBA(S7)·LetsDataScience(S8)·알자지라(S9)를 다시 열어 대조, 모든 published 가 페이지 날짜와 일치. 고친 것: 46억 달러는 워런('보도에 따르면 46억 달러 이상')과 밴 홀런(블룸버그 인용 '최소 46억 달러')으로 귀속 수정, 130억 달러는 CBS '기록상 최대'로 병기; 베선트 발언은 악시오스가 아니라 Raw Story가 알자지라를 인용한 것이며 '상무부만 반대'가 아니라 '4개 기관 찬성, 담당 상무부는 아님'으로 수정; 2025년 5월 상무부 접촉은 코르테스 마스토 발언이 아니라 AP 서술로 귀속, 6월 판매금지 명단은 전사본(코르테스 마스토·라운즈) 확인; 소환장 안건 '이견 없이'→AP '들리는 반대 없이'(구두 표결); 싱가포르 매출 보고 답변을 전사본대로('주주들에게 더 도움'); 마러라고·연회장 발언 원문대로; 알자지라 기사일 11/13(요청은 하루 전, 원래 12월 3일 출석 요청)·Raw Story 12/10 불참 후 12/17 증언 약속·전사본·AP의 12/17을 함께 적어 출석일 경위 명시; CBS 주장 문장마다 'CBS는 ~라고 보도/전했다'로 귀속, 'CBS는 엔비디아 위반을 주장하지 않는다' 단정을 'CBS 기사는 위반을 적지 않았다'로 완화; 메가스피드 지정일은 CBS '지난달(11월)'만 확인돼 정확한 날짜는 미확인으로 표시. 의원 표기(리케츠 공화·네브래스카, 워런 민주·매사추세츠, 코르테스 마스토 민주·네바다, 틸리스 공화·노스캐롤라이나, 라운즈 공화·사우스다코타, 밴 홀런 민주·메릴랜드) 확인. editorial v1 발췌를 본문과 대조해 30자 이상 원문으로 갱신. 메가스피드 엔터티 리스트 등재일은 웹 검색으로 찾지 못함."
+ }
+}
