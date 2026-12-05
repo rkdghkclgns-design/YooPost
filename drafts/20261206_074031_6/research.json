@@ -1,0 +1,157 @@
+{
+ "topic": "Revealed: Europe's data centre plans could hike electricity use tenfold, erasing renewable gains (Investigate Europe, 2026-12-03) / TechPolicy.Press·아나돌루·Ara 보도",
+ "source_url": "https://www.investigate-europe.eu/posts/europes-data-centre-plans-could-hike-electricity-use-tenfold-erasing-renewable-gains-",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Revealed: Europe's data centre plans could hike electricity use tenfold, erasing renewable gains",
+   "url": "https://www.investigate-europe.eu/posts/europes-data-centre-plans-could-hike-electricity-use-tenfold-erasing-renewable-gains-",
+   "publisher": "Investigate Europe",
+   "published": "2026-12-03",
+   "official": true
+  },
+  {
+   "id": "S2",
+   "title": "Methodology — Data Center Bombs (Data for Good·Hubblo)",
+   "url": "https://datacenterbombs.org/methodology/",
+   "publisher": "Data for Good / Hubblo",
+   "published": "",
+   "official": true
+  },
+  {
+   "id": "S3",
+   "title": "EU's AI Data Center Boom Threatens Climate Targets As Energy Demand Soars",
+   "url": "https://www.techpolicy.press/eus-ai-data-center-boom-threatens-climate-targets-as-energy-demand-soars/",
+   "publisher": "Tech Policy Press",
+   "published": "2026-12-03",
+   "official": false
+  },
+  {
+   "id": "S4",
+   "title": "Europe's planned data center boom could generate emissions equivalent to Belgium's annual footprint",
+   "url": "https://www.aa.com.tr/en/europe/europe-s-planned-data-center-boom-could-generate-emissions-equivalent-to-belgium-s-annual-footprint/4146551",
+   "publisher": "Anadolu Agency",
+   "published": "2026-12-03",
+   "official": false
+  },
+  {
+   "id": "S5",
+   "title": "The environmental price of the race for AI: the data centers planned in Europe will pollute more than Belgium",
+   "url": "https://en.ara.cat/international/the-environmental-price-of-the-race-for-ai-the-data-centers-planned-in-europe-will-pollute-more-than-belgium_1_5931890.html",
+   "publisher": "Ara",
+   "published": "2026-12-03",
+   "official": false
+  },
+  {
+   "id": "S6",
+   "title": "The AI explosion in Europe could generate as much pollution annually as Belgium",
+   "url": "https://spotmedia.ro/en/news/environment/the-ai-explosion-in-europe-could-generate-as-much-pollution-annually-as-belgium",
+   "publisher": "Spotmedia",
+   "published": "2026-12-03",
+   "official": false
+  },
+  {
+   "id": "S7",
+   "title": "Data Center Bombs — The map of data centers in Europe",
+   "url": "https://datacenterbombs.org/",
+   "publisher": "Data for Good",
+   "published": "",
+   "official": true
+  }
+ ],
+ "images": [
+  {
+   "id": "I1",
+   "image_url": "https://minio.cloud-storage--dbw6s88mlxz6.addon.code.run:443/uploads/netherlands-google-final.jpg",
+   "page_url": "https://www.investigate-europe.eu/posts/europes-data-centre-plans-could-hike-electricity-use-tenfold-erasing-renewable-gains-",
+   "caption": "구글 에이넘스하번 데이터센터(네덜란드) — 가동 시설 중 추정 배출 최대",
+   "credit": "Shutterstock / Investigate Europe"
+  },
+  {
+   "id": "I2",
+   "image_url": "https://minio.cloud-storage--dbw6s88mlxz6.addon.code.run:443/uploads/final-spain-amazon-new.jpg",
+   "page_url": "https://www.investigate-europe.eu/posts/europes-data-centre-plans-could-hike-electricity-use-tenfold-erasing-renewable-gains-",
+   "caption": "아마존 웹서비스 우에스카(스페인) 데이터센터 위성 사진 — 물 부족 지역",
+   "credit": "Airbus/Google Earth / Investigate Europe"
+  }
+ ],
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "'유럽 데이터센터가 벨기에급 배출을 더한다'는 보도의 116·130·733 같은 숫자를 어떻게 검산하고 어디까지 인용해도 되는가",
+  "limitations": "원문 기사와 방법론 문서를 읽고 공개 수치로 검산했을 뿐 조사 원자료를 재계산하지 않았다. 부하율 환산은 기사 수치 기반 근사이며 직접 실행·실측은 없다.",
+  "contributions": [
+   {
+    "kind": "calculation",
+    "section": "🧮 17에서 130까지: 배출량 숫자 맞춰 보기",
+    "excerpt": "현재 1,700만 톤에서 1억 3,000만 톤이 되면 증가분은 **1억 1,300만 톤**입니다.",
+    "source_ids": [
+     "S1",
+     "S3",
+     "S4"
+    ],
+    "added_value": "총배출 130과 현재 17의 차 113을 기사 속 증가분 116·약 120과 대조해 인용 시 주의점을 제시"
+   },
+   {
+    "kind": "calculation",
+    "section": "⚡ 77 TWh에서 733 TWh로: 전력 숫자 검산",
+    "excerpt": "656÷876은 약 **75%**이며, 용량이 100 GW보다 크다면 이 비율은 더 낮아집니다.",
+    "source_ids": [
+     "S1",
+     "S2"
+    ],
+    "added_value": "733−77 증가분을 100 GW×8,760h로 나눠 방법론의 부하율 57~80%와 일치하는지 검산"
+   },
+   {
+    "kind": "source_synthesis",
+    "section": "🧪 이 숫자는 예측이 아니다: 방법론과 구글의 반론",
+    "excerpt": "사업자가 산 재생에너지 인증서와 청정전력 구매계약은 **빼지 않습니다**.",
+    "source_ids": [
+     "S1",
+     "S2",
+     "S6"
+    ],
+    "added_value": "방법론 문서의 계산식·가정과 구글의 반론을 연결해 두 입장이 측정 기준 차이임을 설명"
+   },
+   {
+    "kind": "decision_guide",
+    "section": "🧭 헤드라인을 읽는 독자별 판단 기준",
+    "excerpt": "'모든 계획이 최대 가동될 때의 잠재 추정'으로 쓰고 113·116 차이를 각주로 남김",
+    "source_ids": [
+     "S1",
+     "S2"
+    ],
+    "added_value": "독자 상황별로 인용·정책·구매·투자에서 숫자를 어떻게 쓸지 기준 제시"
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 58,
+  "confirmed": 58,
+  "removed": [],
+  "corrected": [
+   "방법론: 'm²당 0.3~6 kW'는 전형적 밀도가 아니라 점검용 허용 범위 → 유형별 전형적 밀도로 추정, 범위 밖이면 점검으로 수정",
+   "구글 79%는 벨기에 전체가 아니라 생기슬랭 시설, 82%는 네덜란드 전체 운영 → 본문·FAQ 수정",
+   "'생기슬랭이 에이넘스하번 다음' → 원문은 에이넘스하번·미덴메이르·생기슬랭 3곳이 가동 시설 중 추정 배출 상위라고만 적음 → 수정",
+   "'약 10만 EU 주민' → 'EU 평균 주민 10만 명 가까이'(close to 100,000)",
+   "파르시엔 중단 사유: 허가 없이 강물 취수용 냉각 설비 변경 (원문 그대로)",
+   "FAQ '가디언 등 같은 날 보도' → 원문 표기대로 '파트너 매체와 함께 발행'",
+   "'지도 페이지 약 2,987곳' → datacenterbombs.org 첫 페이지 '2,987 data centers mapped' (S7 추가)",
+   "'국가별 합계는 최소값' → 방법론 표기대로 '국가별 시설 수는 최소값, 추정은 보수적'",
+   "kWh당 배출 0.22→0.18 해석에 '배출에 Scope 3 제조분 포함 → 전력망 배출계수와 직접 비교 불가' 단서 추가 (S2)",
+   "15개국 시위·핀란드 형사 수사는 S1에 없어 S5(Ara)·S6(Spotmedia) 근거임을 본문에 명시",
+   "S2 published: 방법론 페이지에 날짜 표기 없음 → 비움 (S7도 비움)"
+  ],
+  "numbers_checked": {
+   "116Mt": "S1·S4·S5·S6 기사에 'additional/extra 116 million tonnes' 그대로 확인",
+   "120Mt": "S3(Tech Policy Press) 'almost an extra 120 million tonnes' 확인",
+   "113Mt": "기사 수치 아님 — 130−17=113 원고 계산 (S1·S3·S4·S5·S6 모두 17·약 130 표기)",
+   "ratios": "130÷17≈7.6(원문 '8배'), 733÷77≈9.5(원문 '10배')",
+   "power": "733−77=656 TWh, 100 GW×8,760h=876 TWh, 656÷876≈74.9%≈75% (방법론 완전가동 부하율 57~80% 안)",
+   "intensity": "17Mt÷77TWh≈0.221 kg/kWh, 130Mt÷733TWh≈0.177≈0.18 kg/kWh (Mt/TWh=kg/kWh)",
+   "germany": "733÷500≈1.47 → 독일(500 TWh 이상)의 약 1.5배 이하"
+  },
+  "published_checked": "S1 3 December 2026, S3 Dec 3 2026, S4 03 December 2026, S5 03/12/2026, S6 03.12.2026 — 모두 페이지 표기와 2026-12-03 일치. S2·S7 날짜 없음 → 비움",
+  "images_checked": "I1 1707×1194 image/jpeg, I2 1789×1180 image/jpeg, 둘 다 S1 본문 그림(캡션·크레딧 원문 일치)",
+  "note": "Opus 검증 (claude-opus-5-5): S1~S6 전부 curl 로 다시 열어(모두 200, EGRESS_BLOCKED 없음) 원문 대조. editorial v1 contributions 4건의 excerpt 가 본문과 일치하고 계산을 검산함. 확인 안 된 문장 없음(삭제 0), 부정확 표현 11곳 수정."
+ }
+}
