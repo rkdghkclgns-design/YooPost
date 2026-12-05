@@ -9484,5 +9484,25 @@
    "https://www.csoonline.com/article/4256164/perplexity-caught-an-ai-attacker-casing-its-cloud.html"
   ],
   "draft_id": "20261206_073259_5"
+ },
+ {
+  "date": "2026-12-06",
+  "title": "🌍 유럽 AI 데이터센터 '벨기에급 배출' 보도, 116과 113 중 어느 숫자를 믿고 인용할까",
+  "topic": "Revealed: Europe's data centre plans could hike electricity use tenfold, erasing renewable gains (Investigate Europe, 2026-12-03) / TechPolicy.Press·아나돌루·Ara 보도",
+  "category": "AI 인사이트",
+  "source_url": "https://www.investigate-europe.eu/posts/europes-data-centre-plans-could-hike-electricity-use-tenfold-erasing-renewable-gains-",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/12/ai-116-113.html"
+  },
+  "sources": [
+   "https://www.investigate-europe.eu/posts/europes-data-centre-plans-could-hike-electricity-use-tenfold-erasing-renewable-gains-",
+   "https://datacenterbombs.org/methodology/",
+   "https://www.techpolicy.press/eus-ai-data-center-boom-threatens-climate-targets-as-energy-demand-soars/",
+   "https://www.aa.com.tr/en/europe/europe-s-planned-data-center-boom-could-generate-emissions-equivalent-to-belgium-s-annual-footprint/4146551",
+   "https://en.ara.cat/international/the-environmental-price-of-the-race-for-ai-the-data-centers-planned-in-europe-will-pollute-more-than-belgium_1_5931890.html",
+   "https://spotmedia.ro/en/news/environment/the-ai-explosion-in-europe-could-generate-as-much-pollution-annually-as-belgium",
+   "https://datacenterbombs.org/"
+  ],
+  "draft_id": "20261206_074031_6"
  }
 ]
