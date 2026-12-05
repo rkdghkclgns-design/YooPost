@@ -1,0 +1,98 @@
+{
+ "topic": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model (Ai2, 2026-12-03) / LetsDataScience·AlphaSignal 보도",
+ "source_url": "https://allenai.org/blog/molmo3",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+   "url": "https://allenai.org/blog/molmo3",
+   "publisher": "Ai2 (Allen Institute for AI)",
+   "published": "2026-12-03",
+   "official": true
+  },
+  {
+   "id": "S2",
+   "title": "Ai2 releases Molmo 3, an open 3D-grounding vision-language model",
+   "url": "https://letsdatascience.com/news/ai2-releases-molmo-3-an-open-3d-grounding-vision-language-mo-16329f5f",
+   "publisher": "LetsDataScience",
+   "published": "2026-12-03",
+   "official": false
+  },
+  {
+   "id": "S3",
+   "title": "Ai2's Molmo 3 Beats GPT and Gemini on 3D Spatial Reasoning",
+   "url": "https://alphasignal.ai/news/ai2-s-molmo-3-beats-gpt-and-gemini-on-3d-spatial-reasoning",
+   "publisher": "AlphaSignal",
+   "published": "2026-12-03",
+   "official": false
+  },
+  {
+   "id": "S4",
+   "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+   "url": "https://huggingface.co/blog/allenai/dr-tulu2",
+   "publisher": "Ai2 (Hugging Face 블로그)",
+   "published": "2026-12-01",
+   "official": true
+  }
+ ],
+ "images": [
+  {
+   "id": "I1",
+   "image_url": "https://www.datocms-assets.com/64837/1796288514-molmo3-chart-depth-eval.png",
+   "page_url": "https://allenai.org/blog/molmo3",
+   "caption": "Depth-Eval 벤치마크 비교 차트",
+   "credit": "Ai2"
+  },
+  {
+   "id": "I2",
+   "image_url": "https://www.datocms-assets.com/64837/1796288514-molmo3-mask-decoder.png",
+   "page_url": "https://allenai.org/blog/molmo3",
+   "caption": "Molmo 3 마스크 디코더 구조 그림",
+   "credit": "Ai2"
+  },
+  {
+   "id": "I3",
+   "image_url": "https://www.datocms-assets.com/64837/1796288514-molmo3-chart-robotwin.png",
+   "page_url": "https://allenai.org/blog/molmo3",
+   "caption": "RoboTwin 2.0 로봇 조작 성공률 차트",
+   "credit": "Ai2"
+  }
+ ],
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "Molmo 3의 3D·깊이 벤치마크 우위를 내 카메라·로봇 프로젝트에 적용해도 되는지, 어디까지 믿고 무엇을 먼저 확인해야 하는가",
+  "limitations": "모델을 직접 실행하지 않았고 모든 벤치마크는 Ai2 자체 보고이며 모델 카드의 라이선스·사양은 출처로 읽지 않았다. 점수 차이·배수는 발표 수치를 이 글에서 계산한 값이다.",
+  "contributions": [
+   {
+    "kind": "comparison",
+    "section": "📊 벤치마크 성능: 3D 감각 과제에서 크게 앞선 숫자",
+    "excerpt": "벤치마크마다 지표(점수, 정확도, F1)가 다르므로 **같은 줄 안에서만 비교**해야 하며",
+    "source_ids": [
+     "S1",
+     "S2",
+     "S3"
+    ],
+    "added_value": "발표된 수치를 같은 줄 안에서만 비교하도록 점수 차이·배수를 계산하고 지표가 다른 줄끼리 비교하지 못하게 조건을 명시했다."
+   },
+   {
+    "kind": "decision_guide",
+    "section": "🧭 우리 팀에 맞을까: 상황별 선택 기준",
+    "excerpt": "같은 이미지 50~100장에 대해 지금 쓰는 모델과 Molmo 3 4B의 깊이·거리 답을",
+    "source_ids": [
+     "S1",
+     "S3"
+    ],
+    "added_value": "깊이·로봇·정밀 분할·긴 영상 상황별로 어떤 근거를 먼저 볼지 표로 나누고 자체 검증 절차 예시를 제시했다."
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 82,
+  "confirmed": 82,
+  "removed": [
+   "'12월 1일 공개된 4B 딥 리서치 에이전트 DR Tulu 2' 의 '4B' — HF 블로그 본문(4B)과 모델 목록(5B)이 달라 삭제",
+   "'두 매체 모두 … 독립 재현이 필요하다는 단서를 붙였습니다' / '두 보도 모두 독립 재현이 필요하다고 지적했고' — AlphaSignal 은 재현 필요를 말하지 않고 'Ai2's reported results' 로만 표기해, 독립 재현 언급은 LetsDataScience 로 한정해 고침"
+  ],
+  "note": "Opus 검증(claude-opus-5-5): S1 Ai2 블로그(2026-12-03)·S2 LetsDataScience(2026-12-03)·S3 AlphaSignal(2026-12-03)·S4 HF 블로그(2026-12-01)를 다시 열어 모든 수치·날짜·이름·스펙 대조, 각 페이지 날짜=published 확인(EGRESS_BLOCKED 출처 없음). 점수 차이·배수 재계산(66.6÷12.3=5.41, 28.7÷16.3=1.76, 차이 11개 일치). 이미지 3개 HTTP 200 image/png(2048px) 및 S1 본문 수록 확인, Depth-Eval·RoboTwin 차트의 4B 83.6%·MoGe-2 63.9%·Easy 78.9/78.2 를 차트에서 읽어 보완. 보완: 데이터 검증(30개+ 데이터셋, 0.79도)·2D→3D 증강 제거 67.7→48.0 F1·vLLM 구현·글자 좌표 성능 저하·CrossPoint 90.1/92.2·포인팅 GPT-6 Astra 83.4·Normal-Eval 범용 모델 수치. S4 제목을 페이지 실제 제목으로 수정. editorial v1 발췌·출처·계산 본문과 대조 일치."
+ }
+}
