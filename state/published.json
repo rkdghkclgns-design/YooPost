@@ -9524,5 +9524,26 @@
    "https://dailypharm.com/user/news/345389"
   ],
   "draft_id": "20261206_074708_7"
+ },
+ {
+  "date": "2026-12-07",
+  "title": "🛠 VS Code Copilot 11월 변경 모음: Browser Use·Inbox·Local 하네스 폐지, 팀은 무엇부터 점검할까",
+  "topic": "GitHub Copilot in VS Code, November 2026 releases (GitHub Changelog, 2026-12-04) — VS Code 1.145~1.148",
+  "category": "AI 도구",
+  "source_url": "https://blog.github.com/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases/",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/12/vs-code-copilot-11-browser-useinboxlocal.html"
+  },
+  "sources": [
+   "https://blog.github.com/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases/",
+   "https://windowsforum.com/news/vs-code-november-2026-updates-ai-browser-control-remote-agents-and-february-2027-harness-deadline.455395/",
+   "https://code.visualstudio.com/updates/v1_147",
+   "https://code.visualstudio.com/updates/v1_146",
+   "https://code.visualstudio.com/updates/v1_148",
+   "https://code.visualstudio.com/updates",
+   "https://code.visualstudio.com/blogs/2026/11/18/copilot-harness",
+   "https://code.visualstudio.com/docs/agents/run/move-to-copilot"
+  ],
+  "draft_id": "20261207_070835_2"
  }
 ]
