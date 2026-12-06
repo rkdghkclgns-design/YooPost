@@ -9586,5 +9586,22 @@
    "https://blog.mozilla.org/en/mozilla/post-quantum-transition/"
   ],
   "draft_id": "20261207_072219_4"
+ },
+ {
+  "date": "2026-12-07",
+  "title": "🔒 CyberStrikeAI로 ISP 서버 3대가 13분 만에: 마이크로소프트 보고서로 보는 AI 보조 침입의 한계와 방어 순서",
+  "topic": "Threat Actors Use AI-Assisted Framework to Target Linux Systems (Microsoft Security Blog, 2026-12-01) / The Hacker News·eSecurity Planet 보도",
+  "category": "AI 보안",
+  "source_url": "https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/12/cyberstrikeai-isp-3-13-ai.html"
+  },
+  "sources": [
+   "https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/",
+   "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
+   "https://www.esecurityplanet.com/artificial-intelligence/news-microsoft-linux-intrusion-cyberstrikeai/",
+   "https://dailysecurityreview.com/?p=46436"
+  ],
+  "draft_id": "20261207_072901_5"
  }
 ]
