@@ -1,0 +1,124 @@
+{
+ "topic": "How we're protecting and rewarding artists as AI changes music (YouTube Blog, 2026-12-04) — YouTube 완전 AI 곡 구독 정산 제외와 티달 전면 금지(MBW, 2026-11-24) 비교",
+ "source_url": "https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "How we're protecting and rewarding artists as AI changes music",
+   "url": "https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/",
+   "publisher": "YouTube Blog",
+   "published": "2026-12-04",
+   "official": true
+  },
+  {
+   "id": "S2",
+   "title": "YouTube AI Music Payouts Cut: Fully Generated Tracks Lose Subscription Money, and Singers Get a Voice Clone Detector",
+   "url": "https://mubert.com/blog/?p=6913",
+   "publisher": "Mubert",
+   "published": "2026-12-05",
+   "official": false
+  },
+  {
+   "id": "S3",
+   "title": "Tidal bans fully AI-generated music from its platform",
+   "url": "https://www.musicbusinessworldwide.com/tidal-bans-fully-ai-generated-music-from-its-platform/",
+   "publisher": "Music Business Worldwide",
+   "published": "2026-11-24",
+   "official": false
+  },
+  {
+   "id": "S4",
+   "title": "YouTube says it's cutting off 'fully AI' tracks from subscription payouts",
+   "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+   "publisher": "TechCrunch",
+   "published": "2026-12-05",
+   "official": false
+  },
+  {
+   "id": "S5",
+   "title": "Likeness detection on YouTube",
+   "url": "https://support.google.com/youtube/answer/16440338?hl=en",
+   "publisher": "YouTube Help",
+   "published": "",
+   "official": true
+  },
+  {
+   "id": "S6",
+   "title": "Disclose Gen AI usage for music content",
+   "url": "https://support.google.com/youtube/answer/17124251?hl=en",
+   "publisher": "YouTube Help",
+   "published": "",
+   "official": true
+  },
+  {
+   "id": "S7",
+   "title": "YouTube Music AI labels",
+   "url": "https://blog.youtube/news-and-events/youtube-music-ai-labels/",
+   "publisher": "YouTube Blog",
+   "published": "2026-10-14",
+   "official": true
+  }
+ ],
+ "images": [
+  {
+   "id": "I1",
+   "image_url": "https://www.musicbusinessworldwide.com/files/2026/11/AI-Music-Ban-1_1-Slide-2.png",
+   "page_url": "https://www.musicbusinessworldwide.com/tidal-bans-fully-ai-generated-music-from-its-platform/",
+   "caption": "티달 AI 정책 슬라이드: 전면 금지 방침과 AI 배지 6%(약 2,700만 곡)·43%·94% Suno·96% 재생 0회 수치 (티달 전면 금지 비교)",
+   "credit": "Tidal / Music Business Worldwide"
+  }
+ ],
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "완전 AI 곡을 구독 수익에서 빼는 YouTube의 방식은 곡을 지우는 티달의 방식과 무엇이 다르고, 음악을 올리는 사람은 무엇을 확인해야 하는가",
+  "limitations": "직접 사용·정산 확인은 하지 않은 문헌 분석입니다. Billboard·Axios 인터뷰 원문은 열람하지 못해 그 인터뷰에만 기댄 광고 수익 발언 등은 뺐습니다. 가입 조건은 기존 유사성 탐지 도움말 기준이며 노래 목소리 도구에 그대로 적용되는지는 확인되지 않았습니다. 두 발표는 날짜와 성격이 달라 우열을 단정하지 않았습니다.",
+  "contributions": [
+   {
+    "kind": "comparison",
+    "section": "⚖️ 티달 전면 금지와 YouTube 차등 정산, 같은 조건으로 비교",
+    "excerpt": "표의 두 열은 **서로 다른 날짜의 서로 다른 종류의 발표**입니다. 한쪽은 정산 규칙, 다른 쪽은 카탈로그 정책이고, 공개된 수치의 범위도 다릅니다",
+    "source_ids": [
+     "S1",
+     "S3"
+    ],
+    "added_value": "정산 제외와 삭제를 같은 항목 틀로 비교하고, 비교 조건이 달라 우열을 단정하지 않는 이유를 명시"
+   },
+   {
+    "kind": "decision_guide",
+    "section": "🧭 내 상황별 점검표",
+    "excerpt": "아래 표는 **공식 글과 보도가 실제로 말한 범위 안에서** 점검할 항목을 정리한 것",
+    "source_ids": [
+     "S1",
+     "S3",
+     "S5",
+     "S6"
+    ],
+    "added_value": "상황별(아티스트·창작자·유통사·청취자)로 확인할 항목을 구분"
+   },
+   {
+    "kind": "source_synthesis",
+    "section": "💰 '구독 수익 제외'와 '광고 수익'은 다른 이야기입니다",
+    "excerpt": "공식 글이 말하는 것은 **구독 수익 배분에서의 제외**뿐입니다. 팬이 음악 구독에 낸 돈이 음악을 만드는 사람에게 돌아가야 한다는 취지이고",
+    "source_ids": [
+     "S1",
+     "S2",
+     "S4"
+    ],
+    "added_value": "공식 글의 범위(구독 정산)와 매체·해설의 '수익 중단' 헤드라인을 대조해, 광고 수익은 공식적으로 확인되지 않았음을 분리"
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 46,
+  "confirmed": 46,
+  "removed": [
+   "Mubert 글은 Diab가 Billboard 인터뷰에서 광고 기반 서비스에서는 AI 곡도 '여전히 광고 수익을 낼 수 있다'고 말했다고 전합니다. (Billboard·Axios 원문 열람 불가 — 2차 전언만으로 확인 안 됨)",
+   "같은 글은 파트너 프로그램의 '반복·비독창 콘텐츠(inauthentic content)' 규정은 광고 수익에도 계속 적용되며 채널 전체에 걸린다고 짚습니다.",
+   "Diab의 발언 중 '버튼만 눌러 노래를 뽑아내는 사람'과 음악 학교를 나온 사람이 같은 몫을 나눠 가져서는 안 된다는 취지의 말이 S2에 인용되어 있습니다. (인터뷰 원문 열람 불가)",
+   "S2는 지난 10월 유니버설 뮤직 그룹의 Lucian Grainge가 윤리적이지 않게 만들어진 AI 곡을 다른 음악과 같은 기준으로 보상해서는 안 된다고 말했다고 전합니다. (Variety 원문 미확인)",
+   "S2는 12월 5일 갱신에서 ... 말하는 목소리가 다음 대상이라고 덧붙였습니다. (YouTube 도움말 S5 문구로 교체)",
+   "FAQ: Mubert 글이 인용한 Diab의 인터뷰 발언은 광고 수익은 여전히 가능하다는 내용 (삭제, 공식 글·TechCrunch 기준으로 교체)"
+  ],
+  "note": "Opus 검증 (claude-opus-5-5): S1 YouTube 블로그(2026-12-04, 페이지 날짜 일치)·S2 Mubert(12-05 게시, 12-06 갱신)·S3 MBW(2026-11-24, 페이지 날짜 일치)를 다시 열어 대조. 가입 조건은 YouTube 도움말 S5(만 18세 초과·채널 소유자/관리자·신분증+셀피 영상, 말하는 목소리 샘플)로, 10월 14일 라벨은 YouTube 블로그 S7(2026-10-14)과 도움말 S6(Fully/Partly/No Gen AI, Auto-Tune=No Gen AI)으로 재확인. 광고 수익 발언은 Axios(403)·Billboard 열람 불가로 삭제. 티달 수치는 기사 본문(6.3%, 65,000건 이상) 기준으로 고치고 슬라이드(6%, 약 66,000건, approx.)와의 차이를 본문에 명시. I1 슬라이드 이미지(2160x2160 PNG, HTTP 200)를 직접 열어 수치 확인 — 티달 비교 섹션 내용과 직접 관련. S3는 기간 밖(11-24)이지만 대표 원문은 S1(12-04). 이슈화 출처로 TechCrunch(S4, 2026-12-05, 다른 회사 매체) 추가. Diab 직함·Nash/Daddy Yankee 인용·'currently rolling out'·'starting to roll out' 문구 S1에서 확인."
+ }
+}
