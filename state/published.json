@@ -9642,5 +9642,23 @@
    "https://www.ebn.co.kr/news/articleView.html?idxno=1734027"
   ],
   "draft_id": "20261207_074530_7"
+ },
+ {
+  "date": "2026-12-07",
+  "title": "🤖 Amazon Chronos-3, 문장으로 예측을 조종하는 시계열 모델: 크기·비용 선택 기준",
+  "topic": "Introducing Chronos-3: Steering forecasts with natural language (Amazon Science, 2026-12-04) / MLQ.ai·beri.net 보도",
+  "category": "AI 언어 모델",
+  "source_url": "https://www.amazon.science/blog/introducing-chronos-3-steering-forecasts-with-natural-language",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/12/amazon-chronos-3.html"
+  },
+  "sources": [
+   "https://www.amazon.science/blog/introducing-chronos-3-steering-forecasts-with-natural-language",
+   "https://github.com/amazon-science/chronos-forecasting",
+   "https://mlq.ai/news/amazon-releases-chronos-3-a-forecasting-model-steered-by-plain-text/",
+   "https://www.beri.net/article/amazon-chronos-3-time-series-foundation-model-text-steering-forecasts-apache-2-fev-bench-gift-eval-no-fine-tuning-yet-demand-planning",
+   "https://huggingface.co/amazon/chronos-3-large"
+  ],
+  "draft_id": "20261207_075822_1"
  }
 ]
