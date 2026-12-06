@@ -1,0 +1,116 @@
+{
+ "topic": "Introducing Chronos-3: Steering forecasts with natural language (Amazon Science, 2026-12-04) / MLQ.ai·beri.net 보도",
+ "source_url": "https://www.amazon.science/blog/introducing-chronos-3-steering-forecasts-with-natural-language",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Introducing Chronos-3: Steering forecasts with natural language",
+   "url": "https://www.amazon.science/blog/introducing-chronos-3-steering-forecasts-with-natural-language",
+   "publisher": "Amazon Science",
+   "published": "2026-12-04",
+   "official": true
+  },
+  {
+   "id": "S2",
+   "title": "GitHub - amazon-science/chronos-forecasting (Chronos-3 README)",
+   "url": "https://github.com/amazon-science/chronos-forecasting",
+   "publisher": "Amazon Science (GitHub)",
+   "published": "2026-12-06",
+   "official": true
+  },
+  {
+   "id": "S3",
+   "title": "Amazon releases Chronos-3, a forecasting model steered by plain text",
+   "url": "https://mlq.ai/news/amazon-releases-chronos-3-a-forecasting-model-steered-by-plain-text/",
+   "publisher": "MLQ.ai",
+   "published": "2026-12-06",
+   "official": false
+  },
+  {
+   "id": "S4",
+   "title": "Backtest Amazon Chronos-3 on Your Data, Keep Tuned Chronos-2 Live",
+   "url": "https://www.beri.net/article/amazon-chronos-3-time-series-foundation-model-text-steering-forecasts-apache-2-fev-bench-gift-eval-no-fine-tuning-yet-demand-planning",
+   "publisher": "beri.net",
+   "published": "2026-12-06",
+   "official": false
+  },
+  {
+   "id": "S5",
+   "title": "amazon/chronos-3-large (Hugging Face model card)",
+   "url": "https://huggingface.co/amazon/chronos-3-large",
+   "publisher": "Amazon (Hugging Face)",
+   "published": "",
+   "official": true
+  }
+ ],
+ "images": [
+  {
+   "id": "I1",
+   "image_url": "https://cdn.amazon.science/dims4/default/7a12e42/2147483647/strip/true/crop/7149x2433+0+0/resize/1200x408!/quality/90/?url=https%3A%2F%2Famzn-science-production-science.s3.us-east-1.amazonaws.com%2Fscience%2F30%2Fa3%2F6efa3cf04983ba38934991fe6c78%2F05-chronos-3-text-steering-architecture-7149px.png",
+   "page_url": "https://www.amazon.science/blog/introducing-chronos-3-steering-forecasts-with-natural-language",
+   "caption": "Chronos-3 텍스트 조종 구조 다이어그램: 정형 문장이 프리픽스 토큰으로 바뀌는 과정",
+   "credit": "Amazon Science"
+  },
+  {
+   "id": "I2",
+   "image_url": "https://cdn.amazon.science/dims4/default/a0f729b/2147483647/strip/true/crop/3000x2600+0+0/resize/1200x1040!/quality/90/?url=https%3A%2F%2Famzn-science-production-science.s3.us-east-1.amazonaws.com%2Fscience%2F4e%2F4e%2F0b062dbe4f60b069e51c03364bd2%2F06-chronos-3-fev-text-pareto-3000px.png",
+   "page_url": "https://www.amazon.science/blog/introducing-chronos-3-steering-forecasts-with-natural-language",
+   "caption": "번역기 선택 비교: fev-text 정확도와 예측당 시간을 견준 도표 (Chronos-3 + Opus 5.5·Haiku 5.5 번역기 대 LLM 단독)",
+   "credit": "Amazon Science"
+  }
+ ],
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "문장으로 예측을 조종하는 Chronos-3를 내 예측 업무에 시험할 만한가, 어떤 크기와 번역기 조합이 맞는가",
+  "limitations": "직접 설치·실행하지 않았고 모든 성능 수치는 Amazon 자체 발표·모델 카드·벤치마크 기반. 발표일은 Amazon Science 글(12-04, 메타 태그 일치)과 GitHub README 뉴스 항목(6 Dec 2026)이 다르며 공식 글 날짜를 따름. 비용 계산은 Amazon이 제시한 Bedrock 2026-12 온디맨드 가격 가정에 의존. Chronos-2 문맥·분위수 수치는 해설 기사 기준. Hugging Face 모델 카드에는 게시일이 없음.",
+  "contributions": [
+   {
+    "kind": "calculation",
+    "section": "💰 번역기 선택 비교와 비용 계산",
+    "excerpt": "1,000건 기준 약 27달러와 약 1,120달러의 차이는 건당으로 환산하면 약 0.027달러와 1.12달러입니다",
+    "source_ids": [
+     "S1"
+    ],
+    "added_value": "1,120달러/27달러=약 41.5배, 절감률 약 97.6%, 점수 차 3.0점을 직접 계산해 속도·비용·정확도 맞교환을 수치로 제시"
+   },
+   {
+    "kind": "comparison",
+    "section": "💰 번역기 선택 비교와 비용 계산",
+    "excerpt": "정확도 점수만 보면 Opus 5.5가 Chronos-3 예측을 고쳐 쓰는 방식이 62.1로 가장 높고",
+    "source_ids": [
+     "S1",
+     "S3"
+    ],
+    "added_value": "같은 fev-text 조건의 세 방식을 점수·속도·비용으로 한 표에 비교하고 Haiku 결과는 점수 없음을 명시"
+   },
+   {
+    "kind": "decision_guide",
+    "section": "🛠 우리 팀에는 어떤 크기와 방식이 맞을까",
+    "excerpt": "CPU만 있고 지연 시간이 빡빡하다면 25M 파라미터의 tiny나 46M 파라미터의 mini가 출발점입니다",
+    "source_ids": [
+     "S2",
+     "S4"
+    ],
+    "added_value": "저장소의 크기별 권장 용도와 해설 기사의 병행 운영 권고를 상황별 선택표로 엮고 한계를 병기"
+   },
+   {
+    "kind": "comparison",
+    "section": "🔎 Chronos-2에서 무엇이 바뀌었나",
+    "excerpt": "tiny와 Chronos-2의 차이는 2.6점입니다. 정확도 차이가 이 정도라면 GPU 비용을 고려해",
+    "source_ids": [
+     "S5",
+     "S2"
+    ],
+    "added_value": "모델 카드의 크기별 점수를 한 표로 옮기고 크기 간 점수 차를 계산해 GPU 비용 대비 크기 선택 판단을 돕는다"
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 64,
+  "confirmed": 63,
+  "removed": [
+   "마지막으로 해설 기사들은 번역기로 쓴 Claude 모델명이 자료마다 Opus 5.5와 Haiku 5.5로 엇갈리게 적히니 도입 시 공식 코드의 설정을 확인하라고 권합니다. (출처에 없는 주장 — Amazon 글은 두 모델을 모두 비교, 코드는 Opus 5.5로 일관; 사실대로 고쳐 씀)"
+  ],
+  "note": "Opus 검증(claude-opus-5-5). S1 Amazon Science·S2 GitHub README·S3 MLQ.ai·S4 beri.net 를 다시 열어 64개 주장(수치·날짜·이름·가격·스펙·공개 여부) 대조. S5 Hugging Face 모델 카드(amazon/chronos-3-large, chronos-3-small)를 직접 읽어 출처로 추가(게시일 없음 → published 비움): 점수 53.5·56.9·48.5(Large, 계절 나이브 대비 확률 예측 skill) 대 Chronos-2 47.3·51.5·44.4, 파인튜닝 coming soon, 학습 기준일 2025-01-15, 인코더 1.2GB, AWS 자격 증명, 추론 제공자 없음 확인 → 근거를 '해설 기사'에서 '모델 카드'로 고침. MLQ.ai 는 같은 점수를 Base 53.1·56.4·48.4 로 적어 엇갈렸으나 모델 카드로 Large 값 확정. Chronos-2 8,192 스텝(S3·S4)·21개 분위수(S4) 는 해설 기사 기준으로 명시. 실제/시뮬레이션 사례 구분은 Amazon 그림 설명(ENTSO-E 공개 데이터 / 시뮬레이션)으로 근거 교체. 크기 구성 '자료에 명시 없음' → 저장소의 chronos-2 120M 으로 수정. 계산 검증: 1,120/27=41.48≈41.5배, (1,120-27)/1,120=97.6%(Amazon '98%'와 일치), 62.1-59.1=3.0, 53.5-53.1=0.4, 49.9-47.3=2.6. 발표일: S1 페이지 표기·article:published_time 메타 모두 2026-12-04, README 뉴스 항목 '6 Dec 2026' — 공식 글 날짜(12-04)를 대표 발표일로 유지, S2 published 는 페이지 표기대로 12-06. S3 Dec 6 2026, S4 December 6 2026 페이지 표기와 일치. 인용 이미지: 본문 그림이 placeholder 였으나 원본 HTML 의 cdn.amazon.science 리사이즈 주소를 찾아 열어 확인(I1 구조도 HTTP 200 image/png 1200x408, I2 fev-text 정확도-시간 도표 200 image/png 1200x1040), I1 을 텍스트 조종 섹션, I2 를 번역기 비교 섹션으로 옮김. 보강: 모델 카드 크기별 점수표·점 예측 점수, fev-text 44개 과제·515개 예측, Hugging Face 13억 회 다운로드, T5 기반 첫 Chronos·LLM 번역 구조로 언어 모델 카테고리 연관 명시."
+ }
+}
