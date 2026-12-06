@@ -1,0 +1,151 @@
+{
+ "topic": "GitHub Copilot in VS Code, November 2026 releases (GitHub Changelog, 2026-12-04) — VS Code 1.145~1.148",
+ "source_url": "https://blog.github.com/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases/",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "GitHub Copilot in VS Code, November 2026 releases",
+   "url": "https://blog.github.com/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases/",
+   "publisher": "GitHub Changelog",
+   "published": "2026-12-04",
+   "official": true
+  },
+  {
+   "id": "S2",
+   "title": "VS Code November 2026 Updates: AI Browser Control, Remote Agents and February 2027 Harness Deadline",
+   "url": "https://windowsforum.com/news/vs-code-november-2026-updates-ai-browser-control-remote-agents-and-february-2027-harness-deadline.455395/",
+   "publisher": "WindowsForum",
+   "published": "2026-12-04",
+   "official": false
+  },
+  {
+   "id": "S3",
+   "title": "Visual Studio Code 1.147 release notes",
+   "url": "https://code.visualstudio.com/updates/v1_147",
+   "publisher": "Visual Studio Code",
+   "published": "2026-11-18",
+   "official": true
+  },
+  {
+   "id": "S4",
+   "title": "Visual Studio Code 1.146 release notes",
+   "url": "https://code.visualstudio.com/updates/v1_146",
+   "publisher": "Visual Studio Code",
+   "published": "2026-11-11",
+   "official": true
+  },
+  {
+   "id": "S5",
+   "title": "Visual Studio Code 1.148 release notes",
+   "url": "https://code.visualstudio.com/updates/v1_148",
+   "publisher": "Visual Studio Code",
+   "published": "2026-11-25",
+   "official": true
+  },
+  {
+   "id": "S6",
+   "title": "Visual Studio Code updates (1.149)",
+   "url": "https://code.visualstudio.com/updates",
+   "publisher": "Visual Studio Code",
+   "published": "2026-12-02",
+   "official": true
+  },
+  {
+   "id": "S7",
+   "title": "The Copilot harness: Building on a shared foundation",
+   "url": "https://code.visualstudio.com/blogs/2026/11/18/copilot-harness",
+   "publisher": "Visual Studio Code Blog",
+   "published": "2026-11-18",
+   "official": true
+  },
+  {
+   "id": "S8",
+   "title": "Move from the Local to the Copilot harness",
+   "url": "https://code.visualstudio.com/docs/agents/run/move-to-copilot",
+   "publisher": "Visual Studio Code Docs",
+   "published": "2026-12-02",
+   "official": true
+  }
+ ],
+ "images": [
+  {
+   "id": "I1",
+   "image_url": "https://blog.github.com/media/changelog/github-copilot-in-visual-studio-code-november-2026-releases/inbox-mode-newsletter-image.png",
+   "page_url": "https://blog.github.com/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases/",
+   "caption": "Inbox 모드와 채팅 창: 에이전트 세션을 주의가 필요한 순으로 정리한 화면",
+   "credit": "GitHub"
+  },
+  {
+   "id": "I2",
+   "image_url": "https://blog.github.com/media/changelog/github-copilot-in-visual-studio-code-november-2026-releases/dev-container.png",
+   "page_url": "https://blog.github.com/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases/",
+   "caption": "원격 환경과 Dev Containers: 에이전트 세션용 Dev Container 만들기 화면",
+   "credit": "GitHub"
+  },
+  {
+   "id": "I3",
+   "image_url": "https://blog.github.com/media/changelog/github-copilot-in-visual-studio-code-november-2026-releases/sandbox.png",
+   "page_url": "https://blog.github.com/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases/",
+   "caption": "샌드박스 권한과 비밀번호 입력: 승인 드롭다운 화면",
+   "credit": "GitHub"
+  }
+ ],
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "11월 한 달치 VS Code Copilot 변경 중 어떤 것이 어느 버전에서 어떤 상태로 들어왔고, 2027년 2월 Local 하네스 제거 전에 팀은 무엇부터 점검해야 하는가",
+  "limitations": "직접 설치·실행한 결과는 없고 공식 변경 기록·릴리스 노트·전환 안내서·블로그와 기사 한 건에 근거한다. 우선순위 표는 필자의 해석이며, 하네스 비교표에서 Local 쪽이 공식 자료에 설명되지 않은 칸은 빈칸으로 표시했다. 하네스 효율 수치는 Microsoft 자체 측정이다.",
+  "contributions": [
+   {
+    "kind": "source_synthesis",
+    "section": "📰 4개 버전이 한 번에 묶인 이유와 변화 지도",
+    "excerpt": "공식 VS Code 릴리스 노트로 확인한 날짜는 1.146이 11월 11일, 1.147이 11월 18일, 1.148이 11월 25일이며",
+    "source_ids": [
+     "S1",
+     "S3",
+     "S4",
+     "S5",
+     "S6"
+    ],
+    "added_value": "GitHub의 월간 묶음 글과 버전별 릴리스 노트의 날짜·상태를 이어 붙여 기능별 도입 버전 지도를 만들었다."
+   },
+   {
+    "kind": "comparison",
+    "section": "🔄 Local 하네스 폐지: Copilot 하네스로 옮길 때 비교",
+    "excerpt": "전환 안내서(Move from the Local to the Copilot harness)는 Copilot 하네스를 골라도 파일이 클라우드로 옮겨지지 않는다고 밝히고",
+    "source_ids": [
+     "S4",
+     "S7",
+     "S8"
+    ],
+    "added_value": "Local 하네스와 Copilot 하네스를 상태·실행 위치·요금제·조직 정책·메모리·가상 저장소 항목별로 공식 릴리스 노트·블로그·전환 안내서에서 확인해 나란히 놓고, 공식 자료에 없는 칸은 빈칸으로 표시했다."
+   },
+   {
+    "kind": "decision_guide",
+    "section": "🧭 우리 팀은 무엇부터 켤까: 상황별 선택 기준",
+    "excerpt": "그래서 먼저 Copilot 하네스로 현재 작업이 도는지 보고, 그다음에 Inbox나 원격 기능을 팀 상황에 맞게 하나씩 더하는 순서가 부담이 작습니다.",
+    "source_ids": [
+     "S1",
+     "S3",
+     "S4",
+     "S5",
+     "S8"
+    ],
+    "added_value": "기능별 필요 조건과 상태를 근거로 팀 상황별 점검 순서와 제외 조건을 표로 제시했다."
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 92,
+  "confirmed": 92,
+  "removed": [
+   "\"이 동작(Mark Session as Done)은 제가 읽은 GitHub 글과 1.147·1.148 노트 발췌에는 나오지 않아 기사 쪽 설명으로만 남깁니다\" — 1.146 노트에 공식 설명이 있어 공식 근거 문장으로 교체",
+   "\"1.146 노트는 기능별 전체 비교표를 제공하지 않는다고 스스로 밝힙니다\" — 노트에 그런 문장이 없어 삭제",
+   "비교표 '가상 저장소: Local 하네스 지원하지 않았음' — 노트는 이전 Copilot 하네스가 미지원이었다고 적음(Local 아님), 수정",
+   "\"WindowsForum 기사는 ... 로컬 파일이 업로드되거나 Copilot 요금제가 바뀌지는 않지만, 기업의 샌드박스·프록시·권한 정책이 강제된다\" — 공식 전환 안내서·블로그 근거로 교체, 프록시는 '정책 강제'가 아니라 프록시 설정(PAC·Kerberos)을 따르는 것으로 정정",
+   "변화 지도 표 'Inbox 모드 1.147 도입'·'모델 비교는 실험' — Inbox는 1.146 첫 도입(실험), 모델 비교는 미리보기(에이전트 평가 도구만 실험)로 정정",
+   "\"Remote Environments 편집기를 새로 만들었다\" — 원문은 redesigned, '새로 디자인했다'로 정정",
+   "\"세션 목록의 Inbox 토글을 누르는 것\" — 노트 기준 Grouping > Inbox Mode 로 정정"
+  ],
+  "note": "Opus 검증 (claude-opus-5-5): GitHub Changelog(S1, 페이지 2026-12-04), VS Code 1.146/1.147/1.148/1.149 릴리스 노트(페이지 Release date 11-11/11-18/11-25/12-02)를 curl 로 다시 받아 원문 대조. WindowsForum(S2)은 curl 은 WAF 403 이지만 WebFetch 로 읽혀 게시일 2026-12-04 확인(EGRESS_BLOCKED 아님). Local/Copilot 하네스 주장은 VS Code 블로그(S7, 2026-11-18)와 전환 안내서(S8, ms.date 2026-12-02)를 추가해 공식 근거로 확인. 인용 이미지 3개 HTTP 200 image/png, 가로 500~1100px, S1 본문 그림 확인."
+ }
+}
