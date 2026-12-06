@@ -9563,5 +9563,28 @@
    "https://aiweekly.co/alerts/lumine2-opens-10b-game-agent-that-beats-cyberpunk-in-237h"
   ],
   "draft_id": "20261207_071531_3"
+ },
+ {
+  "date": "2026-12-07",
+  "title": "🔐 OpenAI·Anthropic 암호 약점 공동 성명, 우리 팀은 무엇부터 점검할까",
+  "topic": "Joint statement from OpenAI and Anthropic on recent advances in cryptography (OpenAI, 2026-12-05)",
+  "category": "AI 뉴스 리뷰",
+  "source_url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/12/openaianthropic.html"
+  },
+  "sources": [
+   "https://openai.com/index/joint-statement-recent-advances-cryptography",
+   "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+   "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+   "https://www.csoonline.com/article/4256210/nsa-urges-immediate-post-quantum-shift-after-ai-labs-report-cryptography-breakthroughs.html",
+   "https://words.filippo.io/nsa-advisory/",
+   "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities",
+   "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+   "https://letsencrypt.org/2026/12/03/crypto-algorithms",
+   "https://blog.cloudflare.com/project-quantum-leap",
+   "https://blog.mozilla.org/en/mozilla/post-quantum-transition/"
+  ],
+  "draft_id": "20261207_072219_4"
  }
 ]
