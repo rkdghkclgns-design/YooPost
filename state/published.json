@@ -9545,5 +9545,23 @@
    "https://code.visualstudio.com/docs/agents/run/move-to-copilot"
   ],
   "draft_id": "20261207_070835_2"
+ },
+ {
+  "date": "2026-12-07",
+  "title": "🎮 Lumine 2 논문 분석: 픽셀만 보는 에이전트는 AAA 게임을 어떻게 완주했나",
+  "topic": "Lumine 2: An Open Generalist Agent for Completing Full-Length AAA Games",
+  "category": "AI 논문 분석",
+  "source_url": "https://arxiv.org/abs/2612.02332",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/12/lumine-2-aaa.html"
+  },
+  "sources": [
+   "https://arxiv.org/abs/2612.02332",
+   "https://arxiv.org/html/2612.02332",
+   "https://huggingface.co/papers/2612.02332",
+   "https://letsdatascience.com/news/lumine-2-agent-completes-full-aaa-game-storylines-from-pixel-34583683",
+   "https://aiweekly.co/alerts/lumine2-opens-10b-game-agent-that-beats-cyberpunk-in-237h"
+  ],
+  "draft_id": "20261207_071531_3"
  }
 ]
