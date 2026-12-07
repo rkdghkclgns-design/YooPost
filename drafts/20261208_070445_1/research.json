@@ -1,0 +1,113 @@
+{
+  "topic": "Cohere Transcribe 2 and Transcribe 2 Nano — open-weight speech recognition models (Cohere, 2026-12-07)",
+  "source_url": "https://cohere.com/blog/transcribe-2",
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Cohere Transcribe 2 and Transcribe 2 Nano",
+      "url": "https://cohere.com/blog/transcribe-2",
+      "publisher": "Cohere",
+      "published": "2026-12-07",
+      "official": true
+    },
+    {
+      "id": "S2",
+      "title": "CohereLabs/cohere-transcribe-2.0 모델 카드",
+      "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+      "publisher": "Cohere Labs (Hugging Face)",
+      "official": true
+    },
+    {
+      "id": "S3",
+      "title": "A web app for running live transcription through Cohere Transcribe 2",
+      "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+      "publisher": "Simon Willison's Weblog",
+      "published": "2026-12-07",
+      "official": false
+    },
+    {
+      "id": "S4",
+      "title": "Introducing Cohere-transcribe: state-of-the-art speech recognition",
+      "url": "https://huggingface.co/blog/CohereLabs/cohere-transcribe-03-2026-release",
+      "publisher": "Hugging Face / Cohere Labs",
+      "published": "2026-03-26",
+      "official": true
+    }
+  ],
+  "images": [
+    {
+      "id": "I1",
+      "image_url": "https://cdn.sanity.io/images/rjtqmwfu/web3-prod/05a0a87c041a4b26c8c8d7a02970b50897ba6e2f-3140x1804.png",
+      "page_url": "https://cohere.com/blog/transcribe-2",
+      "caption": "정확도 숫자 읽기 — 사람 평가: Transcribe 2 를 다른 모델과 비교한 선호도(%)와 95% 신뢰구간",
+      "credit": "Cohere"
+    },
+    {
+      "id": "I2",
+      "image_url": "https://cdn.sanity.io/images/rjtqmwfu/web3-prod/11638e830e0c08093addca625307621b5ea93229-3140x1444.png",
+      "page_url": "https://cohere.com/blog/transcribe-2",
+      "caption": "처리 속도 계산 — vLLM 서빙 처리량(RTFx) 비교 도표",
+      "credit": "Cohere"
+    },
+    {
+      "id": "I3",
+      "image_url": "https://static.simonwillison.net/static/2026/cohere-transcribe-basic.webp",
+      "page_url": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+      "caption": "라이브 전사 웹 앱 화면 — Simon Willison 이 두 모델을 시험하려고 만든 앱",
+      "credit": "Simon Willison"
+    }
+  ],
+  "editorial": {
+    "standard_version": 1,
+    "reader_question": "Cohere Transcribe 2 와 Nano 중 내 음성 데이터에는 무엇을 먼저 써 볼 만하고, 공개된 숫자는 어디까지 믿을 수 있는가",
+    "limitations": "직접 모델을 실행하지 않았고 모든 수치는 Cohere 블로그·모델 카드의 제조사 측정값이다. 한국어 단독 점수·API 가격은 확인하지 못했고, 화자 분리는 모델 카드에 미지원으로 적혀 있다. 1,000시간 처리 시간은 vLLM 도표의 RTFx 를 단순 대입한 가정 계산이며 대기열·전처리·요금은 빠져 있다. 사람 평가 도표의 오차 막대 해석은 그림을 눈으로 읽은 것이다.",
+    "contributions": [
+      {
+        "kind": "comparison",
+        "section": "🔁 3월 모델에서 무엇이 바뀌었나",
+        "excerpt": "같은 조건에서 직접 비교한 값은 카드가 적은 6.26 대 4.39입니다",
+        "source_ids": [
+          "S1",
+          "S2",
+          "S4"
+        ],
+        "added_value": "3월 글의 5.42와 12월 카드의 6.26·4.39가 서로 다른 조건임을 구분해 개선폭을 잘못 계산하지 않도록 함"
+      },
+      {
+        "kind": "calculation",
+        "section": "⚡ 처리 속도를 비용 감각으로 바꿔 보기",
+        "excerpt": "아래 계산은 '1,000시간 오디오 ÷ RTFx = GPU 1장이 걸리는 시간'이라는 단순식이며",
+        "source_ids": [
+          "S1"
+        ],
+        "added_value": "도표의 RTFx 를 1,000시간 오디오 처리 시간(분)으로 환산하고 가정과 한계를 명시"
+      },
+      {
+        "kind": "decision_guide",
+        "section": "🧭 누구에게 어떤 모델이 맞을까",
+        "excerpt": "Nano 를 먼저 올려 보고 정확도가 모자란 언어나 음성에서만 전체 모델로 올리는 순서가 비용 면에서 합리적입니다",
+        "source_ids": [
+          "S1",
+          "S2"
+        ],
+        "added_value": "공개 수치만으로 상황별(비용·정확도·언어·잡음·배포) 선택 기준과 제외 조건을 정리"
+      }
+    ]
+  },
+  "factcheck": {
+    "claims": 64,
+    "confirmed": 64,
+    "removed": [],
+    "corrected": [
+      "'6.26%보다 낮지만.' 비문 → '낮습니다.'",
+      "사람 평가: 블로그는 오픈 웨이트뿐 아니라 Voxtral Mini Transcribe 3·Gemini 3.5 Transcribe 등 일부 상용 모델보다도 선호했다고 적음 → '범위는 오픈 웨이트' 서술 수정, ElevenLabs(46.6)·Microsoft(47.6)는 50 미만임과 영어 전사 쌍 비교·표본 수 미공개 추가",
+      "화자 분리 '확인 못 함' → 모델 카드 'No speaker diarization' 명시로 수정(본문·경고 박스·limitations)",
+      "라이브 전사: 모델 카드 'No native streaming'·vLLM VAD 구간 WebSocket 스트리밍 추가, Simon Willison 앱의 20초 상한 추가",
+      "CS-FLEURS Nano '확인 못 함' → 블로그 표 23.91%, CHiME-6 행(13.26%/14.92%) 추가",
+      "Compass '비디오 인텔리전스 화면이 실려 있다' → 블로그 본문에 그림 없음, 캡션 문장(회의 기록을 결정 사항 검색 기록으로) 기준으로 수정",
+      "Nano '정확도 비슷' 문단: 블로그 원문은 '원래 Transcribe 정확도에 맞춤'이며 같은 7개 세트 기준 5.22 < 6.26 임을 반영해 다시 씀",
+      "아키텍처: 카드 기준 디코더에 GQA 명시"
+    ],
+    "note": "Opus 검증(claude-opus-5-5): S1 Cohere 블로그(2026-12-07 게시 확인)·S2 HF 모델 카드(날짜 미표기, 기술 보고서 주소에 2026-12-07)·S3 Simon Willison(2026-12-07 확인)·S4 HF 3월 블로그(2026-03-26 확인)를 다시 열어 대조. WER 표·언어 감지 0.37pt·RTFx(오프라인 H200 8,700/20,000+, vLLM H100 8,120/4,310/3,479, 타임스탬프 -8%/-20%)·지원 14개 언어·Apache 2.0 확인. 사람 평가 10개 값과 Qwen3-ASR·Nemotron bf16 RTFx 는 블로그 본문 도표 이미지(I1·I2)를 내려받아 직접 읽어 확인. 3월 5.42(리더보드, 03.26.2026)와 카드의 03-2026 6.26(7개 공개 세트) 구분 맞음. 1,000시간 계산(1000/RTFx×60: 7.39·13.92·17.25·21.28·21.54·68.18·116.05분, 배율 1.239·2.334) 재계산 일치. 파일 크기 4.32GB·933MB, Claude Opus 5.5 로 앱 제작, 라이브 전사 미지원 문장 S3 에서 확인. 오차 막대: ElevenLabs~OpenAI 6줄 CI 가 50 선을 지나거나 닿음, Gemini 부터는 50 위 — 본문 서술과 일치. 이미지 3개 모두 HTTP 200 image/* 확인. editorial contributions 발췌 3개가 본문에 그대로 있음 확인. 본문이 ASR(음성 인식) 모델임을 도입·제외 조건·FAQ 에서 밝힘."
+  }
+}
