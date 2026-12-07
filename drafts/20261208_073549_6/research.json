@@ -1,0 +1,102 @@
+{
+ "topic": "Harvard finds just 2.9% of Americans pay for AI, and the biggest providers keep fewer than half their subscribers a year (Fortune, 2026-12-06)",
+ "source_url": "https://fortune.com/2026/12/06/ai-subscription-retention-harvard-study/",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Harvard finds just 2.9% of Americans pay for AI, and the biggest providers keep fewer than half their subscribers a year",
+   "url": "https://fortune.com/2026/12/06/ai-subscription-retention-harvard-study/",
+   "publisher": "Fortune",
+   "published": "2026-12-06",
+   "official": false
+  },
+  {
+   "id": "S2",
+   "title": "Gen AI Has Many Fans, but Few Consumers Pay For It",
+   "url": "https://library.hbs.edu/working-knowledge/gen-ai-has-many-fans-but-few-consumers-pay-for-it",
+   "publisher": "Harvard Business School Working Knowledge",
+   "published": "2026-11-13",
+   "official": true
+  },
+  {
+   "id": "S3",
+   "title": "Competition in Generative AI: Evidence from Consumer Demand (NBER Working Paper 35953)",
+   "url": "https://www.nber.org/papers/w35953",
+   "publisher": "NBER",
+   "official": true,
+   "published": "2026-10-26"
+  },
+  {
+   "id": "S4",
+   "title": "Here's who is spending money on AI subscriptions, and how much they cost",
+   "url": "https://www.cbsnews.com/news/generative-ai-subscriptions-consumer-spending/",
+   "publisher": "CBS News",
+   "published": "2026-04-17",
+   "official": false
+  },
+  {
+   "id": "S5",
+   "title": "Harvard finds only 2.9% of Americans pay for AI subscriptions",
+   "url": "https://dataconomy.com/2026/12/07/harvard-finds-only-29-of-americans-pay-for-ai-subscriptions/",
+   "publisher": "Dataconomy",
+   "published": "2026-12-07",
+   "official": false
+  }
+ ],
+ "images": [],
+ "images_none_reason": "출처 본문의 그림은 스톡 사진(Getty)과 저자 프로필 사진뿐이라 원고 내용(수치·표)을 보여 주는 도표가 없음",
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "AI 구독료를 내는 소비자는 얼마나 되고, 얼마나 오래 머물며, 가격이 오르면 어떻게 반응하는가",
+  "limitations": "직접 실행·실측 없음. 동료 심사 전 워킹페이퍼, 미국 소비자·Fiserv 거래 데이터·2026년 4월 기준. 이탈 사유와 회사별 유지율은 출처 페이지에서 확인하지 못함. 환산·가정 계산은 해석 예시.",
+  "contributions": [
+   {
+    "kind": "calculation",
+    "section": "🔁 유지율 20~45%를 어떻게 읽을까",
+    "excerpt": "같은 1,000명을 모아도 소비자 AI 쪽은 1년 뒤 **550~800명이 떠나는** 구조입니다",
+    "source_ids": [
+     "S1",
+     "S2"
+    ],
+    "added_value": "유지율 범위를 1,000명 기준 잔존·이탈 인원으로 환산하고 B2B SaaS 91%를 참고선으로 둠(직접 비교 불가 명시)"
+   },
+   {
+    "kind": "calculation",
+    "section": "💸 가격 10% 인상, 수요 46% 감소의 계산",
+    "excerpt": "매출 지수는 1.10 × 0.54 = **0.594**, 즉 매출이 약 41% 줄어듭니다",
+    "source_ids": [
+     "S2",
+     "S3",
+     "S4"
+    ],
+    "added_value": "46% 추정치를 월 20달러 가정에 적용해 매출 지수를 계산하고 단순화의 한계를 명시"
+   },
+   {
+    "kind": "source_synthesis",
+    "section": "🧭 서로 다른 두 조사를 겹쳐 보면",
+    "excerpt": "두 조사는 단위(가구와 개인)와 데이터 출처(PNC와 Fiserv), 시점이 다르므로 같은 숫자로 합치면 안 됩니다",
+    "source_ids": [
+     "S2",
+     "S4"
+    ],
+    "added_value": "HBS·Fiserv와 PNC·CBS의 단위·기간 차이를 밝히고 방향성의 일치만 연결"
+   },
+   {
+    "kind": "decision_guide",
+    "section": "🛒 개인과 팀을 위한 구독 점검 기준",
+    "excerpt": "팀이라면 개인 구독 대신 조직 계약의 사용량 한도와 관리 기능을 비교합니다",
+    "source_ids": [
+     "S1",
+     "S2"
+    ],
+    "added_value": "유지율·멀티호밍·대체재 수치를 개인·팀 구독 점검 항목으로 변환"
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 63,
+  "confirmed": 63,
+  "removed": [],
+  "note": "Opus 검증(claude-opus-5-5): Fortune(2026-12-06, Andrew Lisa)·HBS Working Knowledge(2026-11-13)·NBER w35953(citation_publication_date 2026-10-26, 페이지 표기 October 2026)·CBS(2026-04-17)를 다시 열어 2.9%(2026년 4월), 1억7,400만 명·1,140억 건, 600만 명·YouTube TV 3분의 2, 4개사(OpenAI·Anthropic·Google·xAI) 유지율 20~45%, 10% 인상 시 수요 46% 감소, 월 30달러 이하, $200,000 소득·55세 미만, $35/분기·$37/월, OpenAI 60%·Anthropic 20%, SaaS Capital 91%(2025, '직접 비교 불가' 단서), Dou 1.77/0.70/2.08(IPO 투자설명서 2026년 2분기), StatCounter 76.85%(2026년 4월)·84%·9%·11월 5% 미만, CBS 2%·7개월·$20·LeBlanc·25%를 원문 대조. 1,000명 환산과 1.10×0.54=0.594(약 41% 감소) 산식 확인, 해석·가정 표시 확인. 수정: Gropper 발언을 '고급 이용자'로 정확화, 이해관계 공시를 Egan·Yao/Small Business Index 자문위원회로 구체화, S3 published 추가. 보강(확인된 사실): HBS WP No.27-037·저자 소속, CBS 155% 증가, Dou '양쪽 압박' 발언, 기업 고객 비중·이탈 경향. 최신성: 대표 원문 Fortune 2026-12-06(7일 이내), 논문 자체는 2026-10 공개. 이슈 확인 출처로 Dataconomy(2026-12-07, Aytun Çelebi) 추가 — 2.9%·20~45%·46%·모델 출시 무렵 전환 증가 확인."
+ }
+}
