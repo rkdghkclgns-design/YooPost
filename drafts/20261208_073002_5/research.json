@@ -1,0 +1,87 @@
+{
+ "topic": "Cyber Actors Use Super Intelligence to Automate Attacks Against US Government and Private Sector (FBI IC3 PSA I-120526-PSA, 2026-12-05) / BleepingComputer 보도",
+ "source_url": "https://www.ic3.gov/PSA/2026/PSA261205",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Cyber Actors Use Super Intelligence to Automate Attacks Against US Government and Private Sector (I-120526-PSA)",
+   "url": "https://www.ic3.gov/PSA/2026/PSA261205",
+   "publisher": "FBI Internet Crime Complaint Center (IC3)",
+   "published": "2026-12-05",
+   "official": true
+  },
+  {
+   "id": "S2",
+   "title": "FBI urges automated defenses against AI-powered cyberattacks",
+   "url": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
+   "publisher": "BleepingComputer",
+   "published": "2026-12-06",
+   "official": false
+  },
+  {
+   "id": "S3",
+   "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
+   "url": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
+   "publisher": "BleepingComputer",
+   "published": "2026-12-06",
+   "official": false
+  },
+  {
+   "id": "S4",
+   "title": "ArtexPot: the honeypots that hack Artex back",
+   "url": "https://nebusec.ai/research/artexpot/",
+   "publisher": "NebuSec",
+   "published": "2026-11-28",
+   "official": false
+  },
+  {
+   "id": "S5",
+   "title": "Threat Overview of ARTEX Autonomous Penetration Testing Framework (FBI FLASH, 2026-11-13)",
+   "url": "https://www.ic3.gov/CSA/2026/261113.pdf",
+   "publisher": "FBI",
+   "published": "2026-11-13",
+   "official": true
+  }
+ ],
+ "images": [],
+ "images_none_reason": "FBI 공지는 글자 중심 문서이고 본문 도표·그림이 없어 인용할 이미지가 없습니다.",
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "FBI 12월 5일 공지의 권고 중 우리 팀은 무엇부터 손봐야 하는가?",
+  "limitations": "공지 원문과 보도 기사를 읽은 정리이며 직접 실행·침해 사례 확인은 없음. 우선순위 표와 점검 목록은 글쓴이의 제안. 침해 지표 IP 목록은 싣지 않음. 11월 FLASH 와의 비교는 두 문서 원문을 대조한 결과이며, IP 수 24개는 이 글이 PDF 표에서 센 값.",
+  "contributions": [
+   {
+    "kind": "decision_guide",
+    "section": "🛡️ 네 묶음 권고, 무엇부터 할까",
+    "excerpt": "12월 공지가 새로 붙인 일반 수칙의 첫머리는 **낮은 수준의 설정 오류들이 이어져 관리자 권한으로 번진다**는 점입니다",
+    "source_ids": [
+     "S1",
+     "S5"
+    ],
+    "added_value": "네 묶음 권고를 팀 상황별 우선순위 표로 재구성하고 비용 대비 효과가 큰 항목을 구분"
+   },
+   {
+    "kind": "source_synthesis",
+    "section": "🧭 FBI 권고와 NebuSec 연구를 나란히 읽기",
+    "excerpt": "FBI 공지와 NebuSec 연구는 목적이 다릅니다. 공지는 피해 조직을 위한 방어 권고이고, NebuSec",
+    "source_ids": [
+     "S1",
+     "S3",
+     "S4"
+    ],
+    "added_value": "방어 권고(FBI)와 공격 도구 약점 연구(NebuSec)를 연결해 약점을 전략 전제로 삼기 어려운 이유를 설명"
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 48,
+  "confirmed": 48,
+  "removed": [
+   "침해 지표 IP 목록은 100개 이상이며 BleepingComputer 는 102개로 보도했습니다. (공지 원문 102개로 정정)",
+   "공지 본문의 표현으로는 자격 증명 폐기와 시스템 격리 같은 핵심 봉쇄 조치를 자동으로 실행하되 (구체 예시는 BleepingComputer 표현으로 출처 구분)",
+   "대상에서 가져온 데이터가 공격 도구의 실행 환경에 닿는 경로를 정리하고 (원문 표현 '세 가지 설계 약점'으로 교체)",
+   "세션당 높은 레코드 수 (원문 'unusually high numbers of records' 로 교체)"
+  ],
+  "note": "Opus 검증: FBI IC3 PSA261205 원문(2026-12-05)·BleepingComputer 두 기사(2026-12-06)·NebuSec 연구(2026-11-28)를 다시 열어 수치·이름·날짜 대조. 11월 13일 FLASH PDF(S5)를 내려받아 텍스트 대조 — 네 묶음 권고·관찰 항목·LLM 게이트웨이 단서·인용 보고서 4곳은 11월 경보에도 있었음을 확인하고 본문에 명시, 12월 공지의 새 항목(SI 프레임워크로 확대, 102개 IP vs 11월 24개, artex UA·위장 단서, 공격 특성 3가지, 일반 수칙)을 비교표로 추가해 11-19 글과의 차이를 분명히 함. 침해 지표 IP·공격 재현 세부는 싣지 않음."
+ }
+}
