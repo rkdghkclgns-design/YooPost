@@ -9750,5 +9750,23 @@
    "https://www.ic3.gov/CSA/2026/261113.pdf"
   ],
   "draft_id": "20261208_073002_5"
+ },
+ {
+  "date": "2026-12-08",
+  "title": "💳 AI 구독자는 미국 소비자의 2.9%뿐: 하버드 논문으로 보는 유지율과 가격 민감도",
+  "topic": "Harvard finds just 2.9% of Americans pay for AI, and the biggest providers keep fewer than half their subscribers a year (Fortune, 2026-12-06)",
+  "category": "AI 인사이트",
+  "source_url": "https://fortune.com/2026/12/06/ai-subscription-retention-harvard-study/",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/12/ai-29.html"
+  },
+  "sources": [
+   "https://fortune.com/2026/12/06/ai-subscription-retention-harvard-study/",
+   "https://library.hbs.edu/working-knowledge/gen-ai-has-many-fans-but-few-consumers-pay-for-it",
+   "https://www.nber.org/papers/w35953",
+   "https://www.cbsnews.com/news/generative-ai-subscriptions-consumer-spending/",
+   "https://dataconomy.com/2026/12/07/harvard-finds-only-29-of-americans-pay-for-ai-subscriptions/"
+  ],
+  "draft_id": "20261208_073549_6"
  }
 ]
