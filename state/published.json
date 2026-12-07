@@ -9713,5 +9713,24 @@
    "https://huggingface.co/PaddlePaddle/PaddleOCR-VL-1.8"
   ],
   "draft_id": "20261208_071610_3"
+ },
+ {
+  "date": "2026-12-08",
+  "title": "🔍 엔비디아 중국 '비공개 합의' 논란, 멜라녹스 승인 조건에서 확인된 것과 모르는 것",
+  "topic": "Inside Nvidia's 'secret agreement' with Beijing (CBS News, 2026-12-07) / TechCrunch: Nvidia's secret deal with Beijing regulators helped Chinese AI labs catch up (2026-12-07)",
+  "category": "AI 뉴스 리뷰",
+  "source_url": "https://www.cbsnews.com/news/nvidia-secret-agreement-china-jensen-huang/",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/12/blog-post_08.html"
+  },
+  "sources": [
+   "https://www.cbsnews.com/news/nvidia-secret-agreement-china-jensen-huang/",
+   "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+   "https://chinaselectcommittee.house.gov/media/press-releases/moolenaar-nvidia-s-top-lawyer-deepens-national-security-concerns",
+   "https://thenextweb.com/news/nvidia-mellanox-china-approval-lawmaker",
+   "https://www.koreajoongangdaily.com/world/huang-confirms-nvidias-nonpublic-deal-with-china/13005870",
+   "https://www.cbsnews.com/news/tim-teter-nvidia-general-counsel-testimony-house-committees/"
+  ],
+  "draft_id": "20261208_072310_4"
  }
 ]
