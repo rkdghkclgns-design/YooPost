@@ -1,0 +1,125 @@
+{
+ "topic": "PaddleOCR-VL-1.8: Higher Accuracy, Faster Inference and Broader Language Coverage for Document Parsing",
+ "source_url": "https://arxiv.org/abs/2612.04209",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "PaddleOCR-VL-1.8: Higher Accuracy, Faster Inference and Broader Language Coverage for Document Parsing",
+   "url": "https://arxiv.org/abs/2612.04209",
+   "publisher": "arXiv (Baidu PaddlePaddle)",
+   "published": "2026-12-02",
+   "official": true
+  },
+  {
+   "id": "S2",
+   "title": "PaddleOCR-VL-1.8 (Hugging Face Papers)",
+   "url": "https://huggingface.co/papers/2612.04209",
+   "publisher": "Hugging Face",
+   "published": "2026-12-03",
+   "official": false
+  },
+  {
+   "id": "S3",
+   "title": "PaddleOCR VL 1.8 (PaddleOCR 공식 문서)",
+   "url": "https://www.paddleocr.ai/main/en/version3.x/algorithm/PaddleOCR-VL/PaddleOCR-VL-1.8.html",
+   "publisher": "PaddleOCR",
+   "official": true
+  },
+  {
+   "id": "S4",
+   "title": "PaddleOCR-VL-1.8 Adds Layout Model and Minority-Script Support",
+   "url": "https://letsdatascience.com/news/paddleocr-vl-18-adds-layout-model-and-minority-script-suppor-19460440",
+   "publisher": "Let's Data Science",
+   "published": "2026-12-03",
+   "official": false
+  },
+  {
+   "id": "S5",
+   "title": "Baidu's PaddleOCR-VL-1.8 hits 97.44 OmniDocBench at 4.34 pages/s",
+   "url": "https://aiweekly.co/alerts/baidus-paddleocr-vl-18-hits-9744-omnidocbench-at-434-pagess",
+   "publisher": "AI Weekly",
+   "published": "2026-12-03",
+   "official": false
+  },
+  {
+   "id": "S6",
+   "title": "PaddlePaddle/PaddleOCR-VL-1.8 모델 카드",
+   "url": "https://huggingface.co/PaddlePaddle/PaddleOCR-VL-1.8",
+   "publisher": "Hugging Face (PaddlePaddle)",
+   "official": true
+  }
+ ],
+ "images": [
+  {
+   "id": "I1",
+   "image_url": "https://raw.githubusercontent.com/cuicheng01/PaddleX_doc_images/a6882b5b65d8026d1a8afcd6a56aa70a71deb924/images/paddleocr_vl_1_8/architecture.png",
+   "page_url": "https://www.paddleocr.ai/main/en/version3.x/algorithm/PaddleOCR-VL/PaddleOCR-VL-1.8.html",
+   "caption": "PP-DocLayoutV4 와 0.9B 인식 모델로 이어지는 PaddleOCR-VL-1.8 구조",
+   "credit": "PaddleOCR (Baidu)"
+  },
+  {
+   "id": "I2",
+   "image_url": "https://raw.githubusercontent.com/cuicheng01/PaddleX_doc_images/a6882b5b65d8026d1a8afcd6a56aa70a71deb924/images/paddleocr_vl_1_8/omnidocbench_v1.6.png",
+   "page_url": "https://www.paddleocr.ai/main/en/version3.x/algorithm/PaddleOCR-VL/PaddleOCR-VL-1.8.html",
+   "caption": "OmniDocBench v1.6 종단 간 정확도 비교",
+   "credit": "PaddleOCR (Baidu)"
+  },
+  {
+   "id": "I3",
+   "image_url": "https://raw.githubusercontent.com/cuicheng01/PaddleX_doc_images/a6882b5b65d8026d1a8afcd6a56aa70a71deb924/images/paddleocr_vl_1_8/cmlocrbench.png",
+   "page_url": "https://www.paddleocr.ai/main/en/version3.x/algorithm/PaddleOCR-VL/PaddleOCR-VL-1.8.html",
+   "caption": "소수 민족 8개 언어 CMLOCRBench 전체 페이지 OCR 결과",
+   "credit": "PaddleOCR (Baidu)"
+  }
+ ],
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "PaddleOCR-VL-1.8 의 보고 수치는 어떤 조건에서 읽어야 하고, 내 문서(사진·희귀 글자·소수 문자·일반 PDF)에는 도입 전에 무엇을 시험해야 하나?",
+  "limitations": "논문·공식 문서·모델 카드·매체 기사만 읽고 정리했으며 모델을 직접 실행하지 않았다. 모든 성능·속도 수치는 개발팀 자체 보고이고 독립 재현은 확인되지 않았다. 일부 비교 모델 점수는 공식 리더보드 값(†)이라 같은 자리에서 함께 측정한 것이 아니고, 레이아웃과 데이터 효과를 분리한 실험은 논문 본문에 없다. 라이선스는 모델 카드 표기(Apache 2.0)만 확인했고 저장소에 LICENSE 파일은 없었다.",
+  "contributions": [
+   {
+    "kind": "comparison",
+    "section": "📊 벤치마크 비교: 어디서 얼마나 올랐나",
+    "excerpt": "표 TEDS 는 TeleOCR(96.82)과 OXR-1.0(96.61)이 1.8(96.56)보다 조금 높고, 수식 CDM 도 Xiaomi-OCR-0(98.43)이 1.8(98.35)보다 근소하게 높습니다",
+    "source_ids": [
+     "S1"
+    ],
+    "added_value": "종합 1위 표를 항목별로 풀어 1.8 이 단독 1위인 칸은 종합 점수와 읽기 순서뿐이고 글자 편집거리·표 TEDS·수식 CDM 은 다른 전문 모델이 앞선다는 점, †·¶ 표시로 리더보드 인용 값이 섞여 있다는 점을 짚었다."
+   },
+   {
+    "kind": "calculation",
+    "section": "📷 사진·왜곡 문서와 17개 언어에서의 결과",
+    "excerpt": ", 스캔(+0.34)에서는 작습니다. 레이아웃 모델과 변형 보정을 겨냥한 개선이 실제로 휘어진 사진에서 효과를 낸다는 쪽의 정",
+    "source_ids": [
+     "S1"
+    ],
+    "added_value": "Real5 조건별 1.8 과 1.6 의 점수 차(기울임 +2.12, 휨 +2.10, 스캔 +0.34)를 계산해 개선이 왜곡 문서에 집중됨을 보였다."
+   },
+   {
+    "kind": "decision_guide",
+    "section": "⚠️ 한계와 도입 전 판단 기준",
+    "excerpt": "이며, 논문이 직접 권고한 내용이 아닙니다. 가장 안전한 방법은 내 문서에서 작은 표본으로 이전 버전과 나란히 돌려 오류 유형",
+    "source_ids": [
+     "S1",
+     "S3",
+     "S4",
+     "S5"
+    ],
+    "added_value": "상황별(사진·희귀 글자·깨끗한 PDF·고위험 문서·GPU 환경) 판단 기준과 먼저 해볼 시험을 표로 제시했다."
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 92,
+  "confirmed": 92,
+  "removed": [
+   "1.8 이 앞서는 곳은 수식 CDM(98.35)과 읽기 순서(0.1131)입니다 (수식 CDM 은 Xiaomi-OCR-0 98.43 이 더 높아 삭제·수정)",
+   "최고 수준의 전문 OCR 기준선(OvisOCR3, 5.56)보다 훨씬 높지만 (전문 모델 차순위는 MiniCPM-OCR 1.0 30.83 이라 수정)",
+   "이 글이 확인한 범위에서는 그 기호의 의미를 모두 확인하지 못했습니다 (논문 4.1절에서 †=공식 리더보드, ¶=1.6 보고서로 확인해 교체)",
+   "해당 평가의 문서 유형은 이 글이 확인한 자료에 자세히 나와 있지 않습니다 (논문 4.3절 문서 구성으로 교체)",
+   "현재 확인한 공식 문서 페이지에는 라이선스가 명시되어 있지 않았습니다 (모델 카드 Apache 2.0 표기·LICENSE 파일 없음으로 교체)",
+   "논문 본문에 별도의 한계 절이 있는지는 찾지 못했습니다 (본문·부록 목차 확인 결과 한계 절 없음으로 교체)"
+  ],
+  "note": "Opus 검증(claude-opus-5-5): arXiv HTML 본문 전체(1~6절·표 1~9·부록 목차)를 curl 로 내려받아 모든 수치 대조 — OmniDocBench v1.6·Real5 조건별·Wild·MDPBench·CHAOS-Bench·희귀 글자·CMLOCRBench 언어별(한국어 0.933 포함)·속도(표 8)·학습 데이터 수치 일치. 오류 2건 수정(수식 CDM 1위 주장, CHAOS 전문 모델 비교), 미확인 4건을 원문 근거로 교체(†/¶ 의미, Real5 해석 한계, CMLOCRBench 문서 구성, 한계 절 유무). 라이선스는 HF 모델 카드 메타데이터·파일 목록으로 확인해 S6 추가. 공식 문서(S3)로 use_layout_deform·평가 시 보정 사용·vLLM 0.19.0 배포 이미지 확인. AI Weekly(2026-12-03 datePublished)·LDS(WebFetch, December 3, 2026)·HF Papers(Dec 2 공개, Dec 3 제출)·arXiv(2 Dec 2026 제출) 날짜 일치. 인용 이미지 3개 HTTP 200 image/png, 공식 문서 본문에 실린 그림 확인. editorial 계산(+2.12/+2.10/+0.34, +1.11, +6.35, +1.48) 재계산 일치."
+ }
+}
