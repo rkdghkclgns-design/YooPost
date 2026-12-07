@@ -9660,5 +9660,22 @@
    "https://huggingface.co/amazon/chronos-3-large"
   ],
   "draft_id": "20261207_075822_1"
+ },
+ {
+  "date": "2026-12-08",
+  "title": "🎙 Cohere Transcribe 2, Nano 와 전체 모델 중 내 음성 데이터에 맞는 쪽은",
+  "topic": "Cohere Transcribe 2 and Transcribe 2 Nano — open-weight speech recognition models (Cohere, 2026-12-07)",
+  "category": "AI 언어 모델",
+  "source_url": "https://cohere.com/blog/transcribe-2",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/12/cohere-transcribe-2-nano.html"
+  },
+  "sources": [
+   "https://cohere.com/blog/transcribe-2",
+   "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+   "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+   "https://huggingface.co/blog/CohereLabs/cohere-transcribe-03-2026-release"
+  ],
+  "draft_id": "20261208_070445_1"
  }
 ]
