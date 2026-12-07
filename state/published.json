@@ -9732,5 +9732,23 @@
    "https://www.cbsnews.com/news/tim-teter-nvidia-general-counsel-testimony-house-committees/"
   ],
   "draft_id": "20261208_072310_4"
+ },
+ {
+  "date": "2026-12-08",
+  "title": "🛡️ FBI '슈퍼 인텔리전스 자동화 공격' 공지(12월 5일), ARTEX 11월 경보에서 무엇이 달라졌고 우리 팀은 무엇부터 막을까",
+  "topic": "Cyber Actors Use Super Intelligence to Automate Attacks Against US Government and Private Sector (FBI IC3 PSA I-120526-PSA, 2026-12-05) / BleepingComputer 보도",
+  "category": "AI 보안",
+  "source_url": "https://www.ic3.gov/PSA/2026/PSA261205",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/12/fbi-12-5-artex-11.html"
+  },
+  "sources": [
+   "https://www.ic3.gov/PSA/2026/PSA261205",
+   "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
+   "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
+   "https://nebusec.ai/research/artexpot/",
+   "https://www.ic3.gov/CSA/2026/261113.pdf"
+  ],
+  "draft_id": "20261208_073002_5"
  }
 ]
