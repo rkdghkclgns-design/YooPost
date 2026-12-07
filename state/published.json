@@ -9677,5 +9677,22 @@
    "https://huggingface.co/blog/CohereLabs/cohere-transcribe-03-2026-release"
   ],
   "draft_id": "20261208_070445_1"
+ },
+ {
+  "date": "2026-12-08",
+  "title": "🎵 Suno의 '사람 관여' 라벨 계획, YouTube AI 곡 정산 제외와 무엇이 다를까",
+  "topic": "Promoting Human Artistry and a Healthy Music Ecosystem (Suno, 2026-12-07) — 사람 관여 라벨·Liner Notes·휴먼 오서드 배지 계획",
+  "category": "AI 도구",
+  "source_url": "https://suno.com/blog/promoting-human-artistry-and-a-healthy-music-ecosystem",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/12/suno-youtube-ai.html"
+  },
+  "sources": [
+   "https://suno.com/blog/promoting-human-artistry-and-a-healthy-music-ecosystem",
+   "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+   "https://www.thebrief.news/en/standard/article/51211/suno-proposes-a-graded-label-for-human-involvement-in-ai-generated-music",
+   "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/"
+  ],
+  "draft_id": "20261208_071057_2"
  }
 ]
