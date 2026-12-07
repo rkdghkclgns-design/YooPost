@@ -1,0 +1,101 @@
+{
+ "topic": "Promoting Human Artistry and a Healthy Music Ecosystem (Suno, 2026-12-07) — 사람 관여 라벨·Liner Notes·휴먼 오서드 배지 계획",
+ "source_url": "https://suno.com/blog/promoting-human-artistry-and-a-healthy-music-ecosystem",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Promoting Human Artistry and a Healthy Music Ecosystem",
+   "url": "https://suno.com/blog/promoting-human-artistry-and-a-healthy-music-ecosystem",
+   "publisher": "Suno",
+   "published": "2026-12-07",
+   "official": true
+  },
+  {
+   "id": "S2",
+   "title": "Suno wants to redefine what counts as AI-generated music with new label",
+   "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+   "publisher": "TechCrunch",
+   "published": "2026-12-07",
+   "official": false
+  },
+  {
+   "id": "S3",
+   "title": "Suno Proposes a Graded Label for Human Involvement in AI-Generated Music",
+   "url": "https://www.thebrief.news/en/standard/article/51211/suno-proposes-a-graded-label-for-human-involvement-in-ai-generated-music",
+   "publisher": "The Brief",
+   "published": "2026-12-07",
+   "official": false
+  },
+  {
+   "id": "S4",
+   "title": "YouTube says it's cutting off 'fully AI' tracks from subscription payouts",
+   "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+   "publisher": "TechCrunch",
+   "published": "2026-12-05",
+   "official": false
+  }
+ ],
+ "images": [
+  {
+   "id": "I1",
+   "image_url": "https://cdn.sanity.io/images/cl7b1q1i/production/addffd411a38fc966a2adc0d2833e12ce14c8d7d-1920x1080.png?w=1600&h=900&fit=crop&auto=format",
+   "page_url": "https://suno.com/blog/promoting-human-artistry-and-a-healthy-music-ecosystem",
+   "caption": "음악 작업 화면을 띄운 노트북 앞에서 작업하는 음악가 (Suno 공식 글 본문 그림)",
+   "credit": "Suno"
+  }
+ ],
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "Suno가 발표한 '사람 관여' 표시 계획은 실제로 무엇이고, YouTube의 AI 곡 정산 제외와 어떻게 다르며, 창작자는 지금 무엇을 알아 두면 되는가?",
+  "limitations": "두 기능 모두 출시 전이라 직접 실행·확인하지 못했고 공식 글에 기준·날짜·검증 방식이 없다. 여러 프롬프트 규칙·80% 커스텀 모드 수치는 TechCrunch 보도에만 있다. 상황별 표의 '할 만한 일'은 공개 문장에서 끌어낸 일반적 제안이며 효과가 검증되지 않았다. Billboard 의 Tidal 94% 수치는 원 보도를 읽지 못해 본문에서 뺐다.",
+  "contributions": [
+   {
+    "kind": "comparison",
+    "section": "🎬 YouTube 결정과 Suno 계획을 같은 눈높이로 비교하기",
+    "excerpt": "두 회사의 기준을 직접 비교할 수는 없습니다. YouTube는 수익 분배에서 무엇을 뺄지를, Suno는 사람의 관여를 어떻게 알릴지를 말하고 있기 때문입니다",
+    "source_ids": [
+     "S1",
+     "S2",
+     "S4"
+    ],
+    "added_value": "YouTube의 확정 정책과 Suno의 계획을 같은 항목(성격·대상·조치·미확정 사항)으로 나열하고 직접 비교가 불가능한 이유를 명시"
+   },
+   {
+    "kind": "decision_guide",
+    "section": "🧭 상황별로 지금 무엇을 해 두면 좋을까",
+    "excerpt": "아래는 공식 글과 보도에 적힌 사실에서 끌어낸 판단 기준 제안이며, Suno가 권고한 내용이 아닙니다.",
+    "source_ids": [
+     "S1",
+     "S2"
+    ],
+    "added_value": "독자 상황별로 지금 할 일과 주의점을 구분하고 출시 전 기능이라는 제외 조건을 표시"
+   },
+   {
+    "kind": "source_synthesis",
+    "section": "🏷️ 라벨은 결과물이 아니라 과정을 봅니다",
+    "excerpt": "'여러 프롬프트면 사람 관여가 있는 곡'이라는 규칙은 TechCrunch 보도에 나오는 설명이고, Suno 공식 글에는 이 문장이 없습니다.",
+    "source_ids": [
+     "S1",
+     "S2",
+     "S3"
+    ],
+    "added_value": "Suno 공식 글·TechCrunch·The Brief 의 설명을 대조해 공식 글에 있는 내용(단일 저노력 프롬프트 공개, 휴먼 오서드 배지)과 보도에만 있는 규칙(여러 프롬프트=사람 관여)·표기 차이(Liner/Linear Notes)를 구분"
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 42,
+  "confirmed": 42,
+  "removed": [
+   "빌보드가 Tidal에서 삭제된 곡의 94%가 Suno에서 나왔다고 보도했다는 문장 및 관련 추측 (원 보도 직접 확인 불가)",
+   "80% 커스텀 모드 수치로 '대부분의 곡이 같은 쪽에 놓일 수 있다'는 해석 (커스텀 모드≠여러 프롬프트, 근거 없음)",
+   "커스텀 모드 설명의 '보컬 특성' (TechCrunch 는 가사·스타일·제목만 언급)",
+   "'라벨이라는 마지막 퍼즐' 해석 문장",
+   "Liner Notes 옵트인·배지 선택 적용의 '설계 방향' 해석 문단 (공식 글 표현 인용으로 교체)",
+   "'어느 플랫폼 기준이 나오든 설명 자료로 쓸 수 있을 것' 추측 문장",
+   "'향후 단계가 초기 조치에 달려 있다' (공식 글은 DSP 등과의 협력 확대가 초기 조치 효과를 보며 진행된다고만 함 — 수정)",
+   "'공식 글에 날짜가 하나도 없다' (8월·11월·게시일이 있으므로 '새 기능의 출시일'로 수정)"
+  ],
+  "note": "Opus 검증: Suno 공식 글(2026-12-07, Mikey Shulman)·TechCrunch Suno 기사(2026-12-07)·TechCrunch YouTube 기사(2026-12-05, '금요일' 발표=12월 4일)·The Brief(2026-12-07)를 다시 열어 인용문(spirit of YouTube's decision, Artists should be able to decide...), Liner Notes 표기(공식)·Linear Notes(TechCrunch·The Brief), 4원칙·3단계, in the coming weeks, 8월 원칙·11월 이름·초상 보호, 워터마크 8월·9월 라이선스 모델·다운로드 제한, 80% 커스텀 모드, Bandcamp·iHeartRadio·Deezer·Tidal, YouTube 구독 정산 제외·삭제 아님·광고 수익 언급 없음·목소리 모방 탐지 도구·사람 음악 추천 우선을 대조. 각 출처 published 는 페이지 날짜와 일치. Billboard 94% 는 원 보도를 찾지 못해 삭제. 이미지 URL 은 HTTP 200 image/png 로 열어 내용을 보고 캡션 수정. 상황별 표는 '제안'으로 표시하고 주의 칸은 출처 사실로 한정."
+ }
+}
