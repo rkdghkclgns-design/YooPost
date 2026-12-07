@@ -9694,5 +9694,24 @@
    "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/"
   ],
   "draft_id": "20261208_071057_2"
+ },
+ {
+  "date": "2026-12-08",
+  "title": "📄 PaddleOCR-VL-1.8, 0.9B 문서 파서가 사진 찍은 문서에서도 통할까: 논문 수치로 따져 보기",
+  "topic": "PaddleOCR-VL-1.8: Higher Accuracy, Faster Inference and Broader Language Coverage for Document Parsing",
+  "category": "AI 논문 분석",
+  "source_url": "https://arxiv.org/abs/2612.04209",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/12/paddleocr-vl-18-09b.html"
+  },
+  "sources": [
+   "https://arxiv.org/abs/2612.04209",
+   "https://huggingface.co/papers/2612.04209",
+   "https://www.paddleocr.ai/main/en/version3.x/algorithm/PaddleOCR-VL/PaddleOCR-VL-1.8.html",
+   "https://letsdatascience.com/news/paddleocr-vl-18-adds-layout-model-and-minority-script-suppor-19460440",
+   "https://aiweekly.co/alerts/baidus-paddleocr-vl-18-hits-9744-omnidocbench-at-434-pagess",
+   "https://huggingface.co/PaddlePaddle/PaddleOCR-VL-1.8"
+  ],
+  "draft_id": "20261208_071610_3"
  }
 ]
