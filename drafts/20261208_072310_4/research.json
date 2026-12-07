@@ -1,0 +1,111 @@
+{
+ "topic": "Inside Nvidia's 'secret agreement' with Beijing (CBS News, 2026-12-07) / TechCrunch: Nvidia's secret deal with Beijing regulators helped Chinese AI labs catch up (2026-12-07)",
+ "source_url": "https://www.cbsnews.com/news/nvidia-secret-agreement-china-jensen-huang/",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Inside Nvidia's 'secret agreement' with Beijing",
+   "url": "https://www.cbsnews.com/news/nvidia-secret-agreement-china-jensen-huang/",
+   "publisher": "CBS News",
+   "published": "2026-12-07",
+   "official": false
+  },
+  {
+   "id": "S2",
+   "title": "Nvidia's secret deal with Beijing regulators helped Chinese AI labs catch up",
+   "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+   "publisher": "TechCrunch",
+   "published": "2026-12-07",
+   "official": false
+  },
+  {
+   "id": "S3",
+   "title": "Moolenaar: Nvidia's top lawyer deepens national security concerns",
+   "url": "https://chinaselectcommittee.house.gov/media/press-releases/moolenaar-nvidia-s-top-lawyer-deepens-national-security-concerns",
+   "publisher": "House Select Committee on the CCP",
+   "published": "2026-12-02",
+   "official": true
+  },
+  {
+   "id": "S4",
+   "title": "US lawmaker says Nvidia kept tech abroad to win China's Mellanox approval",
+   "url": "https://thenextweb.com/news/nvidia-mellanox-china-approval-lawmaker",
+   "publisher": "The Next Web",
+   "published": "2026-12-03",
+   "official": false
+  },
+  {
+   "id": "S5",
+   "title": "Huang confirms Nvidia's 'nonpublic' deal with China",
+   "url": "https://www.koreajoongangdaily.com/world/huang-confirms-nvidias-nonpublic-deal-with-china/13005870",
+   "publisher": "Korea JoongAng Daily",
+   "published": "2026-12-04",
+   "official": false
+  },
+  {
+   "id": "S6",
+   "title": "Read the transcript of Nvidia general counsel Tim Teter's testimony",
+   "url": "https://www.cbsnews.com/news/tim-teter-nvidia-general-counsel-testimony-house-committees/",
+   "publisher": "CBS News",
+   "published": "2026-12-07",
+   "official": false
+  }
+ ],
+ "images": [],
+ "images_none_reason": "출처 본문에 실린 그림이 원고 내용(합의·조건·연표)을 보여 주는 도표·화면이 아니라 인물 사진·청문회 현장 사진뿐이고, 의회 성명·CBS 기사 본문에는 그림이 없어 넣지 않음",
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "엔비디아의 중국 '비공개 합의' 보도에서 무엇이 확인됐고 무엇이 아직 주장·해석 단계인가",
+  "limitations": "직접 실행·실측 없음. 증언 전문과 합의 문서를 직접 확인하지 못했고 공개 기사·성명만 읽고 정리함. 엔비디아·중국 측의 구체적 반론은 보도에 제한적으로만 실림.",
+  "contributions": [
+   {
+    "kind": "comparison",
+    "section": "🔍 매체마다 다르게 설명하는 '합의': 표현 비교",
+    "excerpt": "아래 표는 각 출처가 **누구의 말인지**, **무엇을 근거로 하는지**를 같은 항목으로 맞춰 비교한 것입니다.",
+    "source_ids": [
+     "S1",
+     "S2",
+     "S3",
+     "S4",
+     "S5"
+    ],
+    "added_value": "의회 성명·통신사·탐사 보도·분석 기사가 같은 합의를 서로 다른 표현과 근거로 전한다는 점을 같은 항목(표현·근거·남는 질문)으로 맞춰 비교해 사실과 평가를 구분하게 함"
+   },
+   {
+    "kind": "source_synthesis",
+    "section": "🔌 왜 네트워킹 기술이 쟁점인가: 칩 구매와 딥시크 연결",
+    "excerpt": "이는 기사의 해석이며, 합의 자체가 그 원인이라는 직접 증거는 보도에 제시되지 않았습니다.",
+    "source_ids": [
+     "S1",
+     "S2"
+    ],
+    "added_value": "CBS뉴스의 공시 기반 칩 거래 연표와 테크크런치의 딥시크 보고서 해석을 연결하되, 인과가 입증되지 않은 부분을 분리해 표시"
+   },
+   {
+    "kind": "decision_guide",
+    "section": "🧭 독자별 판단 기준: 이 소식을 어떻게 받아들일까",
+    "excerpt": "새 공시나 문서가 나오기 전까지는 두 층위를 따로 추적하는 편이 안전합니다.",
+    "source_ids": [
+     "S1",
+     "S3",
+     "S4",
+     "S5"
+    ],
+    "added_value": "독자 상황별로 지금 확인된 것·보류할 판단·기다릴 신호를 나눠 서둘러 결론 내리지 않도록 도움"
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 52,
+  "confirmed": 46,
+  "removed": [
+   "중국 시장감독관리총국(SAMR)이 2020년 4월 승인 — 출처(TNW·CBS)에 4월·SAMR 명시 없음, '2020년(조건 공개)·중국 시장 규제당국'으로 수정",
+   "테크크런치 인용 '비밀이다 — 비공개 합의다' — 원문은 \"not a secret — it's a non-public agreement\", '비밀이 아니라 비공개 합의'로 수정",
+   "멜라녹스 기술 '여러 프로세서를 묶어 하나처럼 동작' — 출처 표현으로 교체(CBS: 서버 여러 대 고속 연동, TC: GPU 서버 연결 인피니밴드 장비)",
+   "딥시크 학습 비용 '600만 달러 안팎' — 원문 'just under $6 million', '조금 못 미쳤다'로 수정",
+   "'청문회가 끝나기 전' 위원회 승인 / '12월 17일 공개 청문회'의 '공개' — 출처에 없음, 삭제",
+   "'중국 국영 기업들의 칩 구매' — CBS 원문은 state-controlled companies, '국가 통제 기업'으로 수정; 'CBS뉴스 탐사팀' 표현 삭제"
+  ],
+  "note": "Opus 검증: CBS(S1·S6)·TechCrunch(S2)·하원 중국특위 성명(S3)·TNW(S4)·코리아중앙데일리(S5)를 다시 열어 수치(69억/약 70억 달러, 매출 13억·중국 3억7200만 달러, 7개 조건·2개 비공개, 최소 1800만 달러, H800 약 1000개, 8×400G CX7, 600만 달러 미만)·날짜(12-02 성명, 12-03 상원 은행위 청문회, 12-04·12-07 보도, 12-17 청문회)·이름·인용을 대조. 각 출처 published 가 페이지 날짜와 일치함 확인. TechCrunch 의 '여러 비공개 조항' vs CBS·TNW '7개 중 2개 비공개' 차이를 본문에 구분, 딥시크-합의 인과는 TechCrunch 해석('appeared to')임을 표시. 인물 관련 비난성 발언(불륜·스파이 의혹·'믿지 않는다' 등)은 넣지 않음. 출처 본문 그림은 인물 사진·로고뿐이라 이미지 없음 사유 유지. editorial 발췌 3건 본문 대조."
+ }
+}
