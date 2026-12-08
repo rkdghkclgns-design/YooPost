@@ -1,0 +1,89 @@
+{
+ "topic": "Accenture and Jio to Establish a New Business to Bring Autonomy to Enterprises Worldwide",
+ "source_url": "https://newsroom.accenture.com/news/2026/accenture-and-jio-to-establish-a-new-business-to-bring-autonomy-to-enterprises-worldwide",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Accenture and Jio to Establish a New Business to Bring Autonomy to Enterprises Worldwide",
+   "url": "https://newsroom.accenture.com/news/2026/accenture-and-jio-to-establish-a-new-business-to-bring-autonomy-to-enterprises-worldwide",
+   "publisher": "Accenture Newsroom",
+   "published": "2026-12-02",
+   "official": true
+  },
+  {
+   "id": "S2",
+   "title": "Ambani's Jio takes aim at the U.S. enterprise AI market in $480M venture with Accenture",
+   "url": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
+   "publisher": "TechCrunch",
+   "published": "2026-12-02",
+   "official": false
+  },
+  {
+   "id": "S3",
+   "title": "Accenture and Jio commit $480 million to build autonomous enterprise venture",
+   "url": "https://analyticsindiamag.com/ai-news/accenture-and-jio-commit-480-million-to-build-autonomous-enterprise-venture",
+   "publisher": "Analytics India Magazine",
+   "published": "2026-12-02",
+   "official": false
+  },
+  {
+   "id": "S4",
+   "title": "Accenture, Jio to form new company with $480M investment for AI-led autonomous offerings",
+   "url": "https://yourstory.com/2026/12/accenture-jio-to-form-new-company-with-480-mn-investment-for-ai-led-autonomous-offerings",
+   "publisher": "YourStory",
+   "published": "2026-12-02",
+   "official": false
+  }
+ ],
+ "images": [],
+ "images_none_reason": "공식 발표문의 유일한 그림은 경영진 인물 사진이고 글 내용(구조·수치)을 보여 주는 도표·화면이 없습니다.",
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "인도 Jio 와 Accenture 의 4.8억 달러 자율 운영 AI 합작은 어떤 구조이고, 기업 고객은 도입 전 무엇을 확인해야 하는가",
+  "limitations": "직접 사용·실측 없이 공식 발표문과 매체 보도만 근거로 함. 가격·모델·그룹 밖 고객은 미공개. 비율 계산은 가정 계산임.",
+  "contributions": [
+   {
+    "kind": "calculation",
+    "section": "🧮 숫자로 읽기: 2억 4천만 달러는 큰 베팅인가",
+    "excerpt": "출자 약정 2억 4천만 달러 ÷ 2026 회계연도 매출 약 740억 달러 = 약 **0.32%** 입니다.",
+    "source_ids": [
+     "S1"
+    ],
+    "added_value": "출자액이 Accenture 매출에서 차지하는 비율을 계산하고 비교 한계를 명시"
+   },
+   {
+    "kind": "decision_guide",
+    "section": "🧭 기업 담당자 판단 가이드: 이런 모델이 맞는 곳과 아닌 곳",
+    "excerpt": "발표 내용으로 볼 때 이 모델은 **기존 시스템이 복잡하고, 업무 전환에 사람 손이 필요한 대기업**에 어울려 보입니다.",
+    "source_ids": [
+     "S1",
+     "S2"
+    ],
+    "added_value": "상황별 적합성과 계약 전 확인 질문 제시"
+   },
+   {
+    "kind": "source_synthesis",
+    "section": "🔁 Reliance 먼저: 내부 검증 후 외부 판매 전략",
+    "excerpt": "TechCrunch 는 Reliance 가 이미 AI 분야에서 여러 협력을 맺어 왔다고 정리했습니다.",
+    "source_ids": [
+     "S1",
+     "S2"
+    ],
+    "added_value": "공식 발표의 Reliance 우선 전략과 매체가 정리한 기존 Meta·Google 협력을 연결해 해석"
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 46,
+  "confirmed": 46,
+  "removed": [],
+  "corrected": [
+   "'유선 인터넷 3,000만 명' → 발표문 표기 '고정 브로드밴드(fixed broadband) 3,000만 명 이상'",
+   "'Reliance 통신·유통·에너지 사업에서 먼저 검증' → 발표문은 계열사를 특정하지 않음: 'Reliance 그룹 회사들의 자체 운영용으로 먼저 개발' 로 수정(요약·본문)",
+   "'사업 성과 약속' 주어를 TechCrunch 보도 속 Senthil Ramani 발언으로 바로잡음",
+   "유통 활용 영역을 매체 표기(sourcing·supply chain·stores·digital commerce)에 맞춤",
+   "'5억 명 가입자를 상대하는 Reliance 그룹' → Jio 고객 수임을 명확히"
+  ],
+  "note": "Opus 검증: S1(Accenture 뉴스룸, 'Dec. 2, 2026' 표기)·S2(TechCrunch 2026-12-02)·S3(AIM 'Published 2 Dec 2026')·S4(YourStory 'December 02, 2026')를 다시 열어 대조. 출자 각 2.4억·합계 4.8억 달러, 동등 지분, 2027년 중·하반기 가동, Senthil Ramani(前 chief offerings and products officer) CEO, 현장 투입 엔지니어, 기존 시스템 위 동작, 통신·유통·에너지, 미국·유럽, 인용문(Sweet·Mukesh Ambani·Ramani) 확인. 회사 소개 수치(Accenture 약 814,000명·9,000곳 이상·FY26 약 740억 달러, Jio 542M+·5G 300M+·고정 브로드밴드 30M+(2026-09-30)·매출 ₹1,46,885 크로어·EBITDA ₹76,255·순이익 ₹30,049·특허 출원 7,220건)는 S1 원문에서 직접 확인. Reliance 기존 협력(Meta 1억 달러 JV 2025·Jamnagar 168MW 2026-06·Google 클라우드 리전 2025·Nvidia·2020년부터 Meta/Google 투자)은 S2 단일 출처(본문에 'TechCrunch 는 ... 정리' 로 출처 표시됨). 인용문은 영어 원문 인용과 의역('~취지')을 구분. 계산: 240÷74,000=0.324% → 약 0.32%, 480÷100=4.8배 재계산 일치."
+ }
+}
