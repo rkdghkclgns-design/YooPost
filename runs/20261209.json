@@ -1,8 +1,16 @@
 {
  "started": "2026-12-09T07:04:32+09:00",
- "finished": "2026-12-09T07:57:00+09:00",
+ "finished": "",
  "network": "full",
  "activity_at": "2026-12-09T07:56:35+09:00",
  "category": "AI 논문 분석",
- "phase": "전송 준비"
+ "phase": "전송 준비",
+ "fallback": {
+  "provider": "codex",
+  "status": "writing",
+  "category": "AI 언어 모델",
+  "taken_over": "2026-12-09T08:26:05+09:00",
+  "first_taken_over": "2026-12-09T08:26:05+09:00",
+  "reason": "실행 종료"
+ }
 }
