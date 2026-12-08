@@ -9875,5 +9875,21 @@
    "https://www.havoptic.com/r/claude-code-2.1.339"
   ],
   "draft_id": "20261209_074500_2"
+ },
+ {
+  "date": "2026-12-09",
+  "title": "🏙 Seoul World Model 2, 질문 한 줄이 서울 상공 영상이 되기까지: 27.3%·65.9% 개선의 조건 읽기",
+  "topic": "Seoul World Model 2: Agentic Simulation of a Real City from Ground to Sky (arXiv 2612.05086, 2026-12-03) / Blockchain.News 보도",
+  "category": "AI 논문 분석",
+  "source_url": "https://arxiv.org/abs/2612.05086",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/12/seoul-world-model-2-273659.html"
+  },
+  "sources": [
+   "https://arxiv.org/abs/2612.05086",
+   "https://arxiv.org/html/2612.05086v1",
+   "https://blockchain.news/news/seoul-world-model-2-agentic-city-simulation"
+  ],
+  "draft_id": "20261209_075028_3"
  }
 ]
