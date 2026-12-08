@@ -1,0 +1,92 @@
+{
+ "topic": "Seoul World Model 2: Agentic Simulation of a Real City from Ground to Sky (arXiv 2612.05086, 2026-12-03) / Blockchain.News 보도",
+ "source_url": "https://arxiv.org/abs/2612.05086",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Seoul World Model 2: Agentic Simulation of a Real City from Ground to Sky (arXiv abs)",
+   "url": "https://arxiv.org/abs/2612.05086",
+   "publisher": "arXiv",
+   "published": "2026-12-03",
+   "official": true
+  },
+  {
+   "id": "S2",
+   "title": "Seoul World Model 2 (arXiv HTML v1)",
+   "url": "https://arxiv.org/html/2612.05086v1",
+   "publisher": "arXiv",
+   "published": "2026-12-03",
+   "official": true
+  },
+  {
+   "id": "S3",
+   "title": "Seoul World Model 2: AI Simulates Real City Scenarios from Ground to Sky",
+   "url": "https://blockchain.news/news/seoul-world-model-2-agentic-city-simulation",
+   "publisher": "Blockchain.News",
+   "published": "2026-12-04",
+   "official": false
+  }
+ ],
+ "images": [
+  {
+   "id": "I1",
+   "image_url": "https://arxiv.org/html/2612.05086v1/overview_v3.png",
+   "page_url": "https://arxiv.org/html/2612.05086v1",
+   "caption": "SWM2 에이전트 파이프라인 — 질문 해석에서 영상 생성까지 다섯 단계(남산 홍수 예시)",
+   "credit": "Seoul World Model 2 paper (arXiv 2612.05086)"
+  },
+  {
+   "id": "I2",
+   "image_url": "https://arxiv.org/html/2612.05086v1/model_v3.png",
+   "page_url": "https://arxiv.org/html/2612.05086v1",
+   "caption": "SWM2 모델 구조 — 추론 타워와 비디오 확산 타워, 몇 단계 인과 어텐션 마스크",
+   "credit": "Seoul World Model 2 paper (arXiv 2612.05086)"
+  }
+ ],
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "SWM2 초록의 27.3%·65.9% 개선과 시나리오 성공률 83.3% 는 어떤 설정과 평가 방식의 숫자이며, 어떻게 읽어야 하는가?",
+  "limitations": "직접 실행하지 않았고 arXiv 초록·HTML 본문(부록 포함)·Blockchain.News 기사만 근거로 했다. 코드·모델 공개 상태는 보도로만 확인된다.",
+  "contributions": [
+   {
+    "kind": "calculation",
+    "section": "📊 숫자로 읽기: 27.3%와 65.9%는 어떻게 나왔나",
+    "excerpt": "계산 결과 초록의 27.3%·65.9% 는 모두 **교사 강제(TF) 설정**의 값이고",
+    "source_ids": [
+     "S2",
+     "S1"
+    ],
+    "added_value": "논문 표 2 값으로 감소율을 직접 계산해 초록의 퍼센트가 교사 강제 설정 값임을 밝히고 자기 강제 설정 값(24.7%, 72.0%)을 함께 제시했다."
+   },
+   {
+    "kind": "comparison",
+    "section": "🧪 시뮬레이션 벤치마크 66건에서 '성공'이 뜻하는 것",
+    "excerpt": "31.8% → 83.3%** 입니다. 단순 계산으로 51.5%p 오른 것이고 약 2.6배입니다.",
+    "source_ids": [
+     "S2"
+    ],
+    "added_value": "성공률 상승을 %p·배수로 환산하고, 성공의 정의(여섯 프레임, AI 심판)와 비교 설정 차이를 표로 나눠 우열 단정 범위를 좁혔다. 상용 모델이 성공 점수는 더 높고 SWM2 는 움직임 충실도·보존에서 앞선다는 점도 나눠 보였다."
+   },
+   {
+    "kind": "decision_guide",
+    "section": "🛠 누가 이 결과를 어떻게 써 볼 만한가",
+    "excerpt": "아래 표는 이 논문에서 확인되는 조건만으로 만든 판단 가이드이며, 제 해석이 섞여 있으므로",
+    "source_ids": [
+     "S2",
+     "S3"
+    ],
+    "added_value": "연구 목적별로 논문에서 볼 부분과 주의점을 표로 정리하고 코드 공개 여부를 보도와 구분했다."
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 62,
+  "confirmed": 59,
+  "removed": [
+   "논문의 예시 질문은 남산이 시간당 50·100·140mm 비를 맞으면 어떻게 보일지를 묻는 것입니다. (강우량 수치가 arXiv 본문에 없어 '세 가지 강우 강도'로 바꿈)",
+   "코드는 github.com/naver-ai/seoul-world-model-2 에 안내되어 있지만 (출처 목록의 페이지에서 확인되지 않아 뺌 — 코드 공개는 Blockchain.News 보도로만 표시)",
+   "항공 FID 는 Lyra 2.0 이 56.84, SWM2(TF)가 54.13 로 지표에 따라 순서가 갈린다 (틀림: SWM2 가 더 낮음 — 실제로 Lyra 2.0 이 앞선 항공 카메라 오차로 고침)"
+  ],
+  "note": "Opus 검증(claude-opus-5-5): arXiv abs·HTML v1 전문(표 2·3·12, 부록 D·E·H)과 Blockchain.News 를 다시 열어 수치 대조. 개선율 재계산(TF 27.3%·65.9%, SF 24.7%·72.0%), ablation 비율(2.03배·1.53배·1.09배), 성공률 2.6배 확인. 고침: 항공 FID 비교 오류→항공 카메라 오차(Lyra 2.0 0.0556), 상용 모델이 성공률은 더 높다는 점 추가(0.894~0.955 vs 0.833), 4단계 증류 표현→4단계 학습·4스텝 생성, 보간기 학습 데이터(Waymo·DL3DV·SEKAI·A2D2), GPS-band RoPE 제거 시 카메라 오차는 낮아짐 추가, 부록 H 한계 상세 보강. 출처 published: arXiv 2026-12-03(Submitted 3 Dec 2026), Blockchain.News 2026-12-04(Dec 4, 2026) 일치. 이미지 2개 HTTP 200 image/png, 826px 폭 확인."
+ }
+}
