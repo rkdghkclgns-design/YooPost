@@ -1,0 +1,93 @@
+{
+ "topic": "Neural Override: The Evolution of a Python RAT That Uses AI to Plan Its Own Attacks and Target SCADA Systems (Unit 42, 2026-12-02)",
+ "source_url": "https://unit42.paloaltonetworks.com/neural-override-ai-telegram-rat/",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Neural Override: The Evolution of a Python RAT That Uses AI to Plan Its Own Attacks and Target SCADA Systems",
+   "url": "https://unit42.paloaltonetworks.com/neural-override-ai-telegram-rat/",
+   "publisher": "Palo Alto Networks Unit 42",
+   "published": "2026-12-02",
+   "official": true
+  },
+  {
+   "id": "S2",
+   "title": "Neural Override and CyberAv3ngers: AI Planning and Control-System Impact Are Converging",
+   "url": "https://labs.cloudsecurityalliance.org/research/csa-research-note-neural-override-ai-rat-ics-targeting-20261/",
+   "publisher": "Cloud Security Alliance AI Safety Initiative",
+   "published": "2026-12-03",
+   "official": false
+  },
+  {
+   "id": "S3",
+   "title": "Unit 42 Details Neural Override, a Windows RAT Using LLMs to Plan Attacks",
+   "url": "https://letsdatascience.com/news/unit-42-details-neural-override-a-windows-rat-using-llms-to-4e7221f2",
+   "publisher": "Let's Data Science",
+   "published": "2026-12-03",
+   "official": false
+  },
+  {
+   "id": "S4",
+   "title": "У трояна появился собственный советник. Neural Override поручил нейросети решать, как сильнее навредить жертве",
+   "url": "https://www.securitylab.ru/news/585085.php",
+   "publisher": "SecurityLab.ru",
+   "published": "2026-12-04",
+   "official": false
+  }
+ ],
+ "images": [
+  {
+   "id": "I1",
+   "image_url": "https://unit42.paloaltonetworks.com/wp-content/uploads/2026/12/image2-1815x700.png",
+   "page_url": "https://unit42.paloaltonetworks.com/neural-override-ai-telegram-rat/",
+   "caption": "autopilot_loop() 함수: 300초마다 호스트 정보를 LLM 에 보내 공격 계획을 받는 코드",
+   "credit": "Palo Alto Networks Unit 42"
+  },
+  {
+   "id": "I2",
+   "image_url": "https://unit42.paloaltonetworks.com/wp-content/uploads/2026/12/word-image-226049-190752-4.png",
+   "page_url": "https://unit42.paloaltonetworks.com/neural-override-ai-telegram-rat/",
+   "caption": "scada_attack() 함수: 외부 파일 scada_commander.py 를 호출하는 SCADA 명령",
+   "credit": "Palo Alto Networks Unit 42"
+  }
+ ],
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "Neural Override 보고서에서 실제로 확인된 기능과 아직 확인되지 않은 SCADA 능력은 무엇이고, 조직은 무엇부터 점검해야 하나?",
+  "limitations": "시료를 직접 실행·분석하지 않았고 Unit 42 보고서·CSA 노트·보도의 서술에 의존한다. 점검 우선순위 표는 이 글의 해석이며 보고서 권고의 재구성이다.",
+  "contributions": [
+   {
+    "kind": "source_synthesis",
+    "section": "🔗 CSA 해설과 겹쳐 읽기: 'AI 계획'과 '실제 산업 피해'는 다른 문제",
+    "excerpt": "**\"AI 가 계획하는 악성코드\"와 \"실제로 안전 로직을 바꾸는 공격\"은 아직 한 사건에서 함께 확인되지 않았습니다.**",
+    "source_ids": [
+     "S1",
+     "S2"
+    ],
+    "added_value": "Unit 42 의 악성코드 분석과 CSA 의 CyberAv3ngers 정리를 연결해, AI 관여와 물리적 영향이 한 사건에서 겹치지 않는다는 점을 드러냄"
+   },
+   {
+    "kind": "decision_guide",
+    "section": "🛡 우리 조직의 점검 순서",
+    "excerpt": "아래 표는 보고서와 CSA 노트의 권고를 상황별로 나눈 것으로, 우선순위는 이 글의 해석입니다.",
+    "source_ids": [
+     "S1",
+     "S2"
+    ],
+    "added_value": "권고를 조직 상황별(사무 PC·로그 팀·OT 근처·에이전트 개발팀)로 재배치해 먼저 할 일을 고르게 함"
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 64,
+  "confirmed": 64,
+  "removed": [
+   "보도 두 건은 요약 과정에서 \"세 번째\"나 \"기능 수\" 같은 표현이 조금씩 달랐습니다 (보도에서 확인 안 됨 → 확인된 내용으로 교체)",
+   "FAQ·표의 '특히 Python 프로세스가' 접속 (Unit 42 원문은 '같은 호스트' 기준 → 수정)",
+   "'이란 연계 그룹' 표현 (CSA 원문 표현인 IRGC 사이버전자사령부와 공개적으로 연결된 그룹으로 수정)",
+   "'7월 8일 이후 한 달 가까이 손을 대지 않다가' (원문 근거 없음 → 빌드 일자만 서술)",
+   "DialoGPT 경로를 '명령 해석에 쓰고' 및 '보고서가 눈여겨본 점' (원문 근거 없음 → ask_ai 로컬 우선·OpenRouter 대체 구조로 수정, 해석은 이 글의 것으로 표시)"
+  ],
+  "note": "Opus 검증(claude-opus-5-5): Unit 42 원문(S1, Published December 2, 2026)을 세 차례 다시 열어 빌드 표(빌드 1~6 일자·기능 수·214MB), 'five successive builds' vs 표 6개 빌드, 요약 'around two-thirds' vs 결론 'half', 61개 중 약 27개 스텁·13개 LLM 위임, 300초 autopilot·우크라이나어 프롬프트·v9.3 bot-helper·handle_command 공용 처리기, 랜섬웨어·지속성·Defender 9개 명령·DDoS/XMRig/nmap 판정, scada_commander.py 미발견·192.168.1.0/24 자리표시자·하드코딩 대상 없음, 같은 봇 토큰·OpenRouter 키, Pomoshnik/우크라이나어, manybot.io·your-c2·잘린 모네로 주소, 탐지 권고 대조. CSA 노트(S2, 2026-12-03)에서 CyberAv3ngers 18개월 캠페인·미국 수도/영국 에너지·IRGC 연결·2025~2026 AI 사용 문서화 없음·AA26-231A(2026-08-19, NSA·CISA·FBI·DOE·EPA 공동, snap7 AI 생성 스크립트, 정찰·능력 개발 평가)·추론이라는 단서·권고(포트 목록 포함) 대조. AA26-231A 원문은 직접 읽지 않아 'CSA 노트에 따르면'으로 귀속. S3(2026-12-03)·S4(2026-12-04 MSK) 게시일 페이지와 일치 확인. 이미지 2개 직접 내려받아 PNG 1815x700(Figure 2 autopilot_loop)·1336x258(Figure 4 scada_attack) 확인. 보완: 빌드 3·4 의 42개 새 함수, SystemHelperPeriodic·SystemHelper_backup.py, ask_ai 구조, IRGC 연결, AA26-231A 기관·snap7, CSA 포트·백업 비교 권고 (모두 원문 확인)."
+ }
+}
