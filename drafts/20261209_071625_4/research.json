@@ -1,0 +1,130 @@
+{
+ "topic": "Nano Banana 3 brings precise creative control to your images (Google, 2026-12-08) / TechCrunch·The Decoder·VentureBeat 보도",
+ "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Nano Banana 3 brings precise creative control to your images",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+   "publisher": "Google (Google DeepMind)",
+   "published": "2026-12-08",
+   "official": true
+  },
+  {
+   "id": "S2",
+   "title": "Create comics with Gemini Notebook",
+   "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/comic/",
+   "publisher": "Google",
+   "published": "2026-12-08",
+   "official": true
+  },
+  {
+   "id": "S3",
+   "title": "Google's Nano Banana 3 adds layers to take on pro image editing",
+   "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+   "publisher": "TechCrunch",
+   "published": "2026-12-08",
+   "official": false
+  },
+  {
+   "id": "S4",
+   "title": "Google takes aim at Photoshop with its new Nano Banana 3 image model",
+   "url": "https://the-decoder.com/google-takes-aim-at-photoshop-with-its-new-nano-banana-3-image-model/",
+   "publisher": "The Decoder",
+   "published": "2026-12-08",
+   "official": false
+  },
+  {
+   "id": "S5",
+   "title": "Google's Nano Banana 3 is here and now lets you spot-edit AI images, upscale to 8K, and export SVGs via API",
+   "url": "https://venturebeat.com/technology/googles-nano-banana-3-is-here-and-now-lets-you-spot-edit-ai-images-upscale-to-8k-and-export-svgs-via-api",
+   "publisher": "VentureBeat",
+   "published": "2026-12-08",
+   "official": false
+  }
+ ],
+ "images": [
+  {
+   "id": "I1",
+   "image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/04_-_Transparent_stickers.width-1200.format-webp.webp",
+   "page_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+   "caption": "투명 배경 스티커 — 레이어 분리·투명 배경 기능 예시",
+   "credit": "Google"
+  },
+  {
+   "id": "I2",
+   "image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Consistency.height-605.format-webp.webp",
+   "page_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+   "caption": "같은 안경이 여러 이미지에서 유지되는 일관성 예시",
+   "credit": "Google"
+  },
+  {
+   "id": "I3",
+   "image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/BrandControl.height-605.format-webp.webp",
+   "page_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+   "caption": "참조 이미지로 브랜드 스타일을 유지하는 예시",
+   "credit": "Google"
+  }
+ ],
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "Nano Banana 3의 레이어 분리·SVG 기능은 수정 단계를 얼마나 줄이고, 쓰려면 어디서 얼마가 들며, 구글 자체 점수는 어디까지 믿을 수 있는가?",
+  "limitations": "모델을 직접 실행하지 않았고 구글 블로그와 매체 세 곳의 보도만 정리했다. 가격·모델 카드 한계·벤치마크 점수는 The Decoder·VentureBeat 보도에 의존하며, 레이어를 장 수로 센다는 조건과 형식별 SynthID 보존 여부는 확인하지 못했다.",
+  "contributions": [
+   {
+    "kind": "calculation",
+    "section": "💰 API 가격으로 레이어 한 세트 비용 계산하기",
+    "excerpt": "표준 요금의 1K 이미지를 3~6장 레이어로 받을 때 $0.0336 × 3 = **$0.1008**에서 $0.0336 × 6 = **$0.2016** 사이가 됩니다",
+    "source_ids": [
+     "S4",
+     "S5"
+    ],
+    "added_value": "장당 가격에 레이어 수를 곱해 한 세트 비용 범위를 가정으로 계산하고 제외 비용과 한계를 밝혔다."
+   },
+   {
+    "kind": "comparison",
+    "section": "📊 구글 자체 벤치마크: 어디서 앞서고 어디서 밀리나",
+    "excerpt": "레이어와 SVG에서는 앞서지만 **색 제어에서는 GPT-Image-2.5 Sunburst가 113점 앞서고**",
+    "source_ids": [
+     "S4"
+    ],
+    "added_value": "항목별 점수를 직접 뺄셈해 우열이 항목마다 갈림을 보이고 자체 평가·구버전 비교라는 한계를 붙였다."
+   },
+   {
+    "kind": "decision_guide",
+    "section": "🖼 어디서 누가 쓸 수 있나: 사용 상황별 선택 기준",
+    "excerpt": "**글자와 색을 정밀하게 고쳐야 하는 일**은 SVG가 나오는 Flow·API 쪽이",
+    "source_ids": [
+     "S1"
+    ],
+    "added_value": "작업 상황별로 시작할 제품과 제외 조건을 표로 정리하고 매체 간 제공 범위 불일치를 경고했다."
+   },
+   {
+    "kind": "source_synthesis",
+    "section": "🤝 Adobe·Figma 제휴와 현장 반응을 이어서 읽기",
+    "excerpt": "**'편집 통제력은 올랐지만 사진 같은 자연스러움은 다시 따져 봐야 한다'**가 현재까지 확인된 균형 있는 요약입니다",
+    "source_ids": [
+     "S1",
+     "S4",
+     "S5"
+    ],
+    "added_value": "공식 블로그의 정확도 강조와 두 매체의 직접 시험 결과를 겹쳐 균형 있는 판단을 제시했다."
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 62,
+  "confirmed": 59,
+  "removed": [
+   "점수는 사람의 맞대결 평가와 자동 평가를 합친 Elo 점수입니다 (평가 구성 미확인 → 'Elo 방식으로 표시'로 축소)",
+   "어느 기능에 다른 모델이 쓰이는지는 구글이 밝히지 않았다고 합니다 (VentureBeat는 모델 카드에 일부 확장 기능이 Gemini 4 Hydrogen을 쓴다고 적었다고 보도 — 상충, 삭제)",
+   "Adobe 등 제공 시기는 앱마다 다름 (출처 미확인, 삭제)"
+  ],
+  "corrected": [
+   "구글 표현 '가장 정확한' → '가장 뛰어나고 정밀한'(best and most precise)",
+   "TechCrunch 제공 범위 표현을 미래형 서술로 정정, 구글 블로그는 Flow·AI Studio를 발표일부터 순차 제공으로 적음 확인",
+   "장당 가격 표 출처(VentureBeat 정확값, The Decoder 반올림) 명시"
+  ],
+  "note": "Opus 검증: S1~S5 전부 WebFetch로 다시 열어 대조(모두 열림, published 2026-12-08 페이지 표기와 일치). 가격·벤치마크·모델 카드 한계는 The Decoder·VentureBeat에서 확인, 구글 블로그에 가격 없음 확인. 레이어=이미지 1장 과금은 The Decoder 보도(Google Cloud 기준) 그대로 '가정'으로 표시 유지. 계산 0.0336×3=0.1008, ×6=0.2016, 0.0504×3=0.1512, ×6=0.3024, Elo 차 +112/+99/-113/-58 재계산 일치. 이미지 3개 직접 내려받아 WebP 확인(1200x494, 1075x605, 1075x605; 서버 content-type은 application/octet-stream)."
+ }
+}
