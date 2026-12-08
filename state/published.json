@@ -9857,5 +9857,23 @@
    "https://www.ibtomato.com/ExternalView.aspx?type=1&no=20394"
   ],
   "draft_id": "20261209_073507_7"
+ },
+ {
+  "date": "2026-12-09",
+  "title": "🛠 Claude Code 2.1.339·2.1.340: 로그인·자동 모드·Remote Control 변경, 우리 설정에 걸리는 것은",
+  "topic": "Claude Code 2.1.339–2.1.340 (Anthropic, 2026-12-07~12-08) — 계정·자동 모드·Remote Control·컴퓨터 사용 변경",
+  "category": "AI 도구",
+  "source_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.340",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/12/claude-code-2133921340-remote-control.html"
+  },
+  "sources": [
+   "https://github.com/anthropics/claude-code/releases/tag/v2.1.339",
+   "https://github.com/anthropics/claude-code/releases/tag/v2.1.340",
+   "https://code.claude.com/docs/en/changelog",
+   "https://www.havoptic.com/r/claude-code-2.1.340",
+   "https://www.havoptic.com/r/claude-code-2.1.339"
+  ],
+  "draft_id": "20261209_074500_2"
  }
 ]
