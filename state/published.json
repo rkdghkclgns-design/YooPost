@@ -9789,5 +9789,23 @@
    "https://www.newstopkorea.com/en-us/articles/49460"
   ],
   "draft_id": "20261208_074152_7"
+ },
+ {
+  "date": "2026-12-09",
+  "title": "🎨 Nano Banana 3 레이어 분리, 디자인 수정 단계를 얼마나 줄일까: 가격·한계 계산",
+  "topic": "Nano Banana 3 brings precise creative control to your images (Google, 2026-12-08) / TechCrunch·The Decoder·VentureBeat 보도",
+  "category": "AI 뉴스 리뷰",
+  "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/12/nano-banana-3.html"
+  },
+  "sources": [
+   "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+   "https://blog.google/innovation-and-ai/products/gemini-notebook/comic/",
+   "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+   "https://the-decoder.com/google-takes-aim-at-photoshop-with-its-new-nano-banana-3-image-model/",
+   "https://venturebeat.com/technology/googles-nano-banana-3-is-here-and-now-lets-you-spot-edit-ai-images-upscale-to-8k-and-export-svgs-via-api"
+  ],
+  "draft_id": "20261209_071625_4"
  }
 ]
