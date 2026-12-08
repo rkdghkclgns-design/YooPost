@@ -9807,5 +9807,22 @@
    "https://venturebeat.com/technology/googles-nano-banana-3-is-here-and-now-lets-you-spot-edit-ai-images-upscale-to-8k-and-export-svgs-via-api"
   ],
   "draft_id": "20261209_071625_4"
+ },
+ {
+  "date": "2026-12-09",
+  "title": "🛡️ Neural Override: LLM 이 300초마다 공격을 고르는 RAT, SCADA 모듈은 정말 있었나",
+  "topic": "Neural Override: The Evolution of a Python RAT That Uses AI to Plan Its Own Attacks and Target SCADA Systems (Unit 42, 2026-12-02)",
+  "category": "AI 보안",
+  "source_url": "https://unit42.paloaltonetworks.com/neural-override-ai-telegram-rat/",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/12/neural-override-llm-300-rat-scada.html"
+  },
+  "sources": [
+   "https://unit42.paloaltonetworks.com/neural-override-ai-telegram-rat/",
+   "https://labs.cloudsecurityalliance.org/research/csa-research-note-neural-override-ai-rat-ics-targeting-20261/",
+   "https://letsdatascience.com/news/unit-42-details-neural-override-a-windows-rat-using-llms-to-4e7221f2",
+   "https://www.securitylab.ru/news/585085.php"
+  ],
+  "draft_id": "20261209_072201_5"
  }
 ]
