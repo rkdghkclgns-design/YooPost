@@ -1,0 +1,91 @@
+{
+ "topic": "Claude Code 2.1.339–2.1.340 (Anthropic, 2026-12-07~12-08) — 계정·자동 모드·Remote Control·컴퓨터 사용 변경",
+ "source_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.340",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Claude Code v2.1.339 release notes (GitHub)",
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.339",
+   "publisher": "Anthropic (GitHub)",
+   "published": "2026-12-07",
+   "official": true
+  },
+  {
+   "id": "S2",
+   "title": "Claude Code v2.1.340 release notes (GitHub)",
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.340",
+   "publisher": "Anthropic (GitHub)",
+   "published": "2026-12-08",
+   "official": true
+  },
+  {
+   "id": "S3",
+   "title": "Claude Code changelog 2.1.339–2.1.340",
+   "url": "https://code.claude.com/docs/en/changelog",
+   "publisher": "Anthropic",
+   "published": "2026-12-08",
+   "official": true
+  },
+  {
+   "id": "S4",
+   "title": "Claude Code v2.1.340 | Havoptic",
+   "url": "https://www.havoptic.com/r/claude-code-2.1.340",
+   "publisher": "Havoptic",
+   "published": "2026-12-08",
+   "official": false
+  },
+  {
+   "id": "S5",
+   "title": "Claude Code v2.1.339 | Havoptic",
+   "url": "https://www.havoptic.com/r/claude-code-2.1.339",
+   "publisher": "Havoptic",
+   "published": "2026-12-07",
+   "official": false
+  }
+ ],
+ "images": [],
+ "images_none_reason": "출처는 글자로만 된 changelog·릴리스 노트이며 본문에 제품 화면·도표 그림이 없다.",
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "Claude Code 2.1.339·2.1.340 업데이트에서 내 사용 방식(개인·예약 실행·컨테이너·Windows·관리자)은 무엇부터 점검해야 하는가",
+  "limitations": "두 버전을 직접 설치·실행해 시험하지 않았고 공식 changelog 와 외부 요약을 읽어 정리했다. 자동 모드 안전 점검 종료 뒤 훅 변화 내용, macOS 14 의 백그라운드 컴퓨터 사용 여부는 자료에 없어 확인하지 못했다.",
+  "contributions": [
+   {
+    "kind": "decision_guide",
+    "section": "🧭 내 환경별 점검 순서: 무엇부터 확인할까",
+    "excerpt": "이 두 버전은 항목이 많아서 전부 읽을 시간이 없다면 **내가 어떤 방식으로 쓰는가**에 따라 읽을 곳을 줄이는 것이 낫습니다",
+    "source_ids": [
+     "S1",
+     "S2",
+     "S3"
+    ],
+    "added_value": "항목 수백 개의 changelog 를 사용 방식별 점검 순서로 재배열하고 제외 조건(확인 못 한 부분)을 명시"
+   },
+   {
+    "kind": "source_synthesis",
+    "section": "🔎 두 출처를 겹쳐 읽으면 보이는 것",
+    "excerpt": "공식 changelog 는 항목을 빠짐없이 적지만 길고, 외부 릴리스 추적 사이트 Havoptic 은 같은 릴리스에",
+    "source_ids": [
+     "S3",
+     "S4",
+     "S5"
+    ],
+    "added_value": "공식 원문과 외부 요약을 대조해, 요약 문장이 관리자 기능·새 모델만 앞세우고 업데이트 전 점검이 필요한 동작 변경(mv 확인·MCP 브라우저 차단·Windows 역슬래시·바이너리)은 목록 안에만 있다는 점을 짚음"
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 62,
+  "confirmed": 62,
+  "removed": [
+   "Havoptic 의 2.1.340 요약에는 자동 모드의 MCP 브라우저 동작 차단이나 Remote Control 중단 조건처럼 실제 조치에 필요한 세부 항목이 빠져 있는 경우가 있어 (Havoptic 페이지가 릴리스 노트 전문을 재수록하고 있어 사실과 다름 — 문단 교체)",
+   "Havoptic 은 ... Windows 역슬래시, mv 확인, 컴퓨터 사용의 백그라운드 동작을 '워크플로를 바꿀 수 있는 동작 변경'으로 꼽았습니다 / 2.1.339 요약은 ... 계정 안전장치, 자동 모드 경고, 바이너리 ... 를 앞에 두었습니다 (Havoptic 요약 문장에 없음 — 실제 요약 내용으로 교체)"
+  ],
+  "corrected": [
+   "항목 수 '약 150개·약 70개' → GitHub 릴리스 노트 실제 항목 123개·75개",
+   "소제목 '사흘 사이' → '이틀 사이'(12월 7일·8일)",
+   "'다시 묻지 않음'은 '이 세션은 다른 계정의 것' 대화상자에 붙은 선택으로 정정"
+  ],
+  "note": "Opus 검증: anthropics/claude-code CHANGELOG.md(raw) 2.1.339·2.1.340 전 항목과 대조, GitHub 릴리스 페이지(07 Dec·08 Dec 표시, 2.1.339 항목 123개), code.claude.com changelog 날짜(December 7/8, 2026), Havoptic 두 페이지(released on December 7/8, 2026)를 다시 열어 확인. published 날짜 5개 모두 페이지 표기와 일치."
+ }
+}
