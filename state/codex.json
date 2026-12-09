@@ -32,7 +32,7 @@
    "last_notified": {
     "result": "failed",
     "kind": "result_invalid",
-    "note": "결과 파일 형식이 올바르지 않습니다: result.json"
+    "note": "요청 카테고리와 결과가 맞지 않습니다"
    },
    "finished_at": "2026-12-09T09:47:22+09:00",
    "next_retry_at": "2026-12-09T11:47:22+09:00"
