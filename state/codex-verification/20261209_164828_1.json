@@ -1,0 +1,149 @@
+{
+ "claims": [
+  {
+   "claim": "저장소 초기 커밋은 2026-12-07 02:55:30 UTC이다.",
+   "url": "https://huggingface.co/api/models/inclusionAI/Ling-3.2-flash/commits/main",
+   "confirmed": true,
+   "action": "본문 유지; 출처와 대조 확인"
+  },
+  {
+   "claim": "ORIENS 기사는 2026-12-08에 게시되었다.",
+   "url": "https://ai-oriens.com/en/news/ant-ling-3-2-flash-weights/",
+   "confirmed": true,
+   "action": "본문 유지; 출처와 대조 확인"
+  },
+  {
+   "claim": "Ling-3.2-flash는 2026-11-05 API 제공이 시작되었다.",
+   "url": "https://ai-oriens.com/en/news/ant-ling-3-2-flash-weights/",
+   "confirmed": true,
+   "action": "본문 유지; 출처와 대조 확인"
+  },
+  {
+   "claim": "저장소 라이선스 표시는 MIT이다.",
+   "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash",
+   "confirmed": true,
+   "action": "본문 유지; 출처와 대조 확인"
+  },
+  {
+   "claim": "모델 카드에 FP8 체크포인트가 표시된다.",
+   "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash",
+   "confirmed": true,
+   "action": "본문 유지; 출처와 대조 확인"
+  },
+  {
+   "claim": "모델 카드의 전체/토큰당 활성 파라미터 표기는 560B/25B이다.",
+   "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash",
+   "confirmed": true,
+   "action": "본문 유지; 출처와 대조 확인"
+  },
+  {
+   "claim": "모델 카드는 텍스트·이미지·비디오 입력과 1M 토큰 문맥을 표기한다.",
+   "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash",
+   "confirmed": true,
+   "action": "본문 유지; 출처와 대조 확인"
+  },
+  {
+   "claim": "모델 카드는 63 KDA 및 9 Gated MLA 레이어를 제시한다.",
+   "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash",
+   "confirmed": true,
+   "action": "본문 유지; 출처와 대조 확인"
+  },
+  {
+   "claim": "모델 카드는 라우팅 전문가 512개, 공유 전문가 1개, 활성 전문가 8개를 제시한다.",
+   "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash",
+   "confirmed": true,
+   "action": "본문 유지; 출처와 대조 확인"
+  },
+  {
+   "claim": "1M 문맥용 SGLang 권장 구성은 141GB급 GPU 8장 또는 Blackwell GPU 4장이다.",
+   "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash",
+   "confirmed": true,
+   "action": "본문 유지; 출처와 대조 확인"
+  },
+  {
+   "claim": "1M 실행 예시에는 YaRN 및 262144에서 1048576으로 확장하는 설정이 있다.",
+   "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash",
+   "confirmed": true,
+   "action": "본문 유지; 출처와 대조 확인"
+  },
+  {
+   "claim": "DeepSWE 자체 보고 점수는 72.1%, 이전 모델은 59.7%이다.",
+   "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash/raw/main/README.md",
+   "confirmed": true,
+   "action": "본문 유지; 출처와 대조 확인"
+  },
+  {
+   "claim": "Terminal-Bench-Science 0.1 자체 보고 점수는 19.1%, 이전 모델은 4.3%이다.",
+   "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash/raw/main/README.md",
+   "confirmed": true,
+   "action": "본문 유지; 출처와 대조 확인"
+  },
+  {
+   "claim": "GDP.pdf 전체 요구 충족률은 12.6%에서 24.8%로 보고됐다.",
+   "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash/raw/main/README.md",
+   "confirmed": true,
+   "action": "본문 유지; 출처와 대조 확인"
+  },
+  {
+   "claim": "OmniDocBench 1.5 점수는 92.1이며 카드의 비교 대상은 7개다.",
+   "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash/raw/main/README.md",
+   "confirmed": true,
+   "action": "본문 유지; 출처와 대조 확인"
+  },
+  {
+   "claim": "DeepSWE 72.1%는 카드 언어 비교표에서 8개 모델 중 5위이다.",
+   "url": "https://ai-oriens.com/en/news/ant-ling-3-2-flash-weights/",
+   "confirmed": true,
+   "action": "본문 유지; 출처와 대조 확인"
+  },
+  {
+   "claim": "모델 카드 표에는 평가자와 Ling-3.2-flash 측정 설정이 명시되지 않았다.",
+   "url": "https://ai-oriens.com/en/news/ant-ling-3-2-flash-weights/",
+   "confirmed": true,
+   "action": "본문 유지; 출처와 대조 확인"
+  },
+  {
+   "claim": "언어 평가 15개 중 8개에서 이전 버전보다 낮았다고 ORIENS가 비교표를 전했다.",
+   "url": "https://ai-oriens.com/en/news/ant-ling-3-2-flash-weights/",
+   "confirmed": true,
+   "action": "본문 유지; 출처와 대조 확인"
+  },
+  {
+   "claim": "Terminal-Bench-4.0은 41.3에서 40.5로 낮아졌다.",
+   "url": "https://ai-oriens.com/en/news/ant-ling-3-2-flash-weights/",
+   "confirmed": true,
+   "action": "본문 유지; 출처와 대조 확인"
+  },
+  {
+   "claim": "AutomationBench-AA는 67.5에서 64.4로 낮아졌다.",
+   "url": "https://ai-oriens.com/en/news/ant-ling-3-2-flash-weights/",
+   "confirmed": true,
+   "action": "본문 유지; 출처와 대조 확인"
+  },
+  {
+   "claim": "CritPt v2 Hard Subset은 38.5에서 31.5로 낮아졌다.",
+   "url": "https://ai-oriens.com/en/news/ant-ling-3-2-flash-weights/",
+   "confirmed": true,
+   "action": "본문 유지; 출처와 대조 확인"
+  },
+  {
+   "claim": "Hugging Face 모델 페이지는 Inference Provider 배포가 없다고 표시한다.",
+   "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash",
+   "confirmed": true,
+   "action": "본문 유지; 출처와 대조 확인"
+  },
+  {
+   "claim": "모델 카드에 trust_remote_code 실행 옵션이 포함되어 있다.",
+   "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash",
+   "confirmed": true,
+   "action": "본문 유지; 출처와 대조 확인"
+  },
+  {
+   "claim": "API 가격은 이 글에서 비교·산출하지 않았다.",
+   "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash",
+   "confirmed": true,
+   "action": "본문 유지; 출처와 대조 확인"
+  }
+ ],
+ "note": "검증 단계 상태: 외부 사실 24건을 실제 열어 읽은 모델 카드·원문 README·커밋 API·독립 기사와 대조했습니다. 원고에서 모델 실행 및 벤치마크 재현을 했다고 주장하지 않습니다. 저장소 생성 시각과 공개 시각을 구분하도록 문장을 수정했습니다. source-evidence/ling-model-readme-verification.json 및 ling-model-commits-verification.json에 재조회 응답을 보존했습니다."
+}
