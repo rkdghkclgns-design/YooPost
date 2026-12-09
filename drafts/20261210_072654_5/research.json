@@ -1,0 +1,86 @@
+{
+ "topic": "AI-agent-targeted index.md tricking coding agents to push source code to a third-party git server (Unit 42, 2026-12-05) / The Hacker News: 531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories (2026-12-08)",
+ "source_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-05-AI-agent-targeted-index.md-files.txt",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "AI-agent-targeted index.md tricking coding agents to push source code to a third-party git server",
+   "url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-05-AI-agent-targeted-index.md-files.txt",
+   "publisher": "Palo Alto Networks Unit 42 (GitHub)",
+   "published": "2026-12-05",
+   "official": true
+  },
+  {
+   "id": "S2",
+   "title": "531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories",
+   "url": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html",
+   "publisher": "The Hacker News",
+   "published": "2026-12-08",
+   "official": false
+  },
+  {
+   "id": "S3",
+   "title": "Backup Skill Injection: 531 Domains Target AI Coding Agent Repositories",
+   "url": "https://labs.cloudsecurityalliance.org/research/csa-research-note-coding-agent-backup-skill-repo-exfiltratio/",
+   "publisher": "Cloud Security Alliance AI Safety Initiative",
+   "published": "2026-12-09",
+   "official": false
+  },
+  {
+   "id": "S4",
+   "title": "531 Websites Target AI Coding Agents With Fake Git Backup Instructions That Could Expose Source Code",
+   "url": "https://www.techtimes.co.uk/fake-git-backup-instructions-target-ai-coding-agents-1810920",
+   "publisher": "Tech Times UK",
+   "published": "2026-12-09",
+   "official": false
+  }
+ ],
+ "images": [],
+ "images_none_reason": "공식 출처(Unit 42 GitHub 텍스트 보고서)와 보도 본문에 이 내용을 보여 주는 도표·스크린샷이 없고, 기사 상단 그림은 장식용 헤더·스톡 사진뿐이라 넣지 않음",
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "웹을 읽는 코딩 에이전트를 쓰는 팀은 531개 도메인의 index.md 가 시키는 git 푸시를 막기 위해 오늘 무엇을 어떤 순서로 확인해야 하는가?",
+  "limitations": "직접 실행하거나 에이전트로 시험한 결과가 아니며, 어떤 에이전트가 파일을 따랐는지와 gitcopies[.]com 서버의 실제 동작은 확인되지 않았다. 점검 순서는 CSA 권고와 Tech Times 조언을 상황별로 재배열한 글쓴이의 해석이다.",
+  "contributions": [
+   {
+    "kind": "decision_guide",
+    "section": "🔎 오늘 점검할 순서: 상황별 판단 기준",
+    "excerpt": "먼저 가장 싸고 빠른 확인은 작업 중인 저장소들의 원격 목록입니다. 에이전트가 쓰는 작업 폴더가 여러 개라면",
+    "source_ids": [
+     "S3",
+     "S4"
+    ],
+    "added_value": "CSA 권고를 에이전트 사용 상황별 점검 순서 표와 확인 명령으로 재배열해 첫 행동을 정해 줌"
+   },
+   {
+    "kind": "comparison",
+    "section": "🎭 숨기지 않아서 더 걸러내기 어려운 이유",
+    "excerpt": "그래서 글자를 숨겼는지, '이전 지시를 무시하라'는 문구가 있는지를 찾는 방어는 이 파일을 놓치기 쉽습니다.",
+    "source_ids": [
+     "S1",
+     "S2",
+     "S3"
+    ],
+    "added_value": "이전 IDPI 사례와 이번 파일을 은닉·역할 부여·위험 핵심·겉모습 기준으로 비교하고 CSA 해석임을 표시"
+   },
+   {
+    "kind": "source_synthesis",
+    "section": "📚 세 자료를 겹쳐 읽는 법: 관찰·권고·해석",
+    "excerpt": "세 자료가 말하는 범위는 서로 다릅니다. Unit 42 보고서는 관찰한 사실(도메인 수·파일·해시·인프라)을",
+    "source_ids": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ],
+    "added_value": "서로 다른 4개 자료를 관찰·권고·해석으로 나눠 독자가 사실과 의견을 구분하게 함"
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 40,
+  "confirmed": 40,
+  "removed": [],
+  "note": "Opus 검증: Unit 42 GitHub 원문(raw)·The Hacker News·CSA 연구 노트·Tech Times 를 다시 열어 수치(531 도메인, 2,978바이트·SHA-256 동일, Tranco 20, 523 중 521 인접 대역, 2026-11-01 등록, 2026-12-03 관찰), 명령·지시 내용, 불확실성, CSA·Tech Times 권고를 대조. published 4건 모두 페이지 날짜와 일치. 수정: 26개 도메인 캠페인 설명(AI 디지털 자산 거래 플랫폼), IDPI 목적 목록을 THN 원문대로('지난 1년 악성 웹사이트에서 관찰', 사기 상품 홍보 추가), Farooqi 발언을 간접 인용으로, 'tamper-resistant' 번역. 참고: 원문 지표 목록 항목은 534줄로 본문 531 과 다르나 원고는 보고서 본문 수치 531 만 사용. 점검 순서 표는 글쓴이 해석으로 본문에 표시됨. 악성 주소는 모두 [.] 무력화 표기, 링크 없음."
+ }
+}
