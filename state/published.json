@@ -9907,5 +9907,24 @@
    "https://huggingface.co/api/models/inclusionAI/Ling-3.2-flash/commits/main"
   ],
   "draft_id": "20261209_164828_1"
+ },
+ {
+  "date": "2026-12-10",
+  "title": "🤖 Muse Ember 1.1, 서브에이전트용 작은 모델을 바꿀 때 가격·벤치마크 한계는",
+  "topic": "Muse Ember 1.1: Build for everyday coding and agent workflows with Muse Ember 1.1 (Meta Model API, 2026-12-07) / SiliconANGLE·Unite.AI·TestingCatalog 보도",
+  "category": "AI 언어 모델",
+  "source_url": "https://dev.meta.ai/resources/blog/build-with-muse-ember-1-1",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/12/muse-ember-11.html"
+  },
+  "sources": [
+   "https://dev.meta.ai/resources/blog/build-with-muse-ember-1-1",
+   "https://siliconangle.com/2026/12/08/meta-launches-muse-ember-1-1-with-major-efficiency-improvements/",
+   "https://www.unite.ai/meta-releases-muse-ember-1-1-with-lower-prices-and-higher-agent-scores/",
+   "https://www.testingcatalog.com/meta-launches-muse-ember-1-1-at-half-the-cost-per-task/",
+   "https://research.meta.ai/blog/muse-ember-1.1",
+   "https://artificialanalysis.ai/models/muse-ember-1-1"
+  ],
+  "draft_id": "20261210_070441_1"
  }
 ]
