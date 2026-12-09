@@ -9942,5 +9942,26 @@
    "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/"
   ],
   "draft_id": "20261210_071104_2"
+ },
+ {
+  "date": "2026-12-10",
+  "title": "🎙 Sophon-Realtime v2 논문: 말하면서 생각하는 음성 AI, 결론은 언제 말해야 하나",
+  "topic": "Speak Early, Commit Late: An Anchor-Producer Architecture for Thinking While Speaking in a Full-Duplex Voice Model (Sophon-Realtime v2 Technical Report, arXiv 2612.12517)",
+  "category": "AI 논문 분석",
+  "source_url": "https://arxiv.org/abs/2612.12517",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/12/sophon-realtime-v2-ai.html"
+  },
+  "sources": [
+   "https://arxiv.org/abs/2612.12517",
+   "https://arxiv.org/html/2612.12517",
+   "https://huggingface.co/papers/2612.12517",
+   "https://github.com/adventists-ai/sophon-realtime",
+   "https://glonce.com/sophon-realtime-v2-thinks-while-speaking-lifting-big/",
+   "https://dailyaibrief.com/news/adventists-ai-sophon-realtime-v2-open-voice-model-asab6TRU",
+   "https://aiweekly.co/alerts/sophon-realtime-v2-anchor-producer-split-hits-971-audio",
+   "https://github.com/adventists-ai/sophon-realtime/issues/36"
+  ],
+  "draft_id": "20261210_071548_3"
  }
 ]
