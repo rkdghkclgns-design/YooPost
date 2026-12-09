@@ -7,9 +7,9 @@
  "phase": "전송 준비",
  "fallback": {
   "provider": "codex",
-  "status": "waiting",
+  "status": "writing",
   "category": "AI 언어 모델",
-  "taken_over": "2026-12-09T14:21:01+09:00",
+  "taken_over": "2026-12-09T16:41:01+09:00",
   "first_taken_over": "2026-12-09T08:26:05+09:00",
   "reason": "실행 종료",
   "last_result": "skipped"
