@@ -1,0 +1,110 @@
+{
+ "topic": "Challenger Report: November 2026 Job Cut Plans Rise 71% — AI 사유 감원 20,992건",
+ "source_url": "https://www.challengergray.com/blog/challenger-report-november-2026-job-cut-plans-rise-71/",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Challenger Report: November 2026 Job Cut Plans Rise 71%",
+   "url": "https://www.challengergray.com/blog/challenger-report-november-2026-job-cut-plans-rise-71/",
+   "publisher": "Challenger, Gray & Christmas",
+   "published": "2026-12-03",
+   "official": true
+  },
+  {
+   "id": "S2",
+   "title": "AI-related job cuts resurge in November layoffs",
+   "url": "https://www.cfodive.com/news/ai-related-job-cuts-resurge-november-layoffs/876337/",
+   "publisher": "CFO Dive",
+   "published": "2026-12-03",
+   "official": false
+  },
+  {
+   "id": "S3",
+   "title": "US employers' job cut plans jump from 43,994 to 75,321 in November, the most for the month since 2022",
+   "url": "https://stockanalysis.com/news/us-job-cuts-november-2026/",
+   "publisher": "StockAnalysis",
+   "published": "2026-12-03",
+   "official": false
+  },
+  {
+   "id": "S4",
+   "title": "AI job cuts near 21,000, the highest monthly total since May",
+   "url": "https://www.hcamag.com/us/specialization/recruitment/ai-job-cuts-near-21000-the-highest-monthly-total-since-may/600171",
+   "publisher": "HRD America",
+   "published": "2026-12-07",
+   "official": false
+  }
+ ],
+ "images": [
+  {
+   "id": "I1",
+   "image_url": "https://www.challengergray.com/wp-content/uploads/2026/12/Chart-YTD-Job-Cuts-2026-vs-2025-beige-November-2026-2.png",
+   "page_url": "https://www.challengergray.com/blog/challenger-report-november-2026-job-cut-plans-rise-71/",
+   "caption": "올해와 지난해 누적 감원 비교 차트 (2026년 1~11월 대 2025년)",
+   "credit": "Challenger, Gray & Christmas"
+  },
+  {
+   "id": "I2",
+   "image_url": "https://www.challengergray.com/wp-content/uploads/2026/12/Announced_Hiring_Plans_Nov2026-1-scaled.png",
+   "page_url": "https://www.challengergray.com/blog/challenger-report-november-2026-job-cut-plans-rise-71/",
+   "caption": "2026년 11월 발표 채용 계획 차트",
+   "credit": "Challenger, Gray & Christmas"
+  }
+ ],
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "11월 챌린저 보고서의 'AI 감원 20,992건·28%'는 무엇을 세는 숫자이며, 채용 계획·OECD 조사와 함께 어떻게 읽어야 하는가?",
+  "limitations": "챌린저 보고서 원문과 3개 매체 보도를 읽고 정리했으며 직접 재집계·실측은 하지 않았다. OECD 수치는 CFO Dive 인용으로만 확인했고 원문은 열람하지 못했다(403).",
+  "contributions": [
+   {
+    "kind": "calculation",
+    "section": "🧮 숫자 읽기: 28%와 21%는 서로 다른 분모입니다",
+    "excerpt": "AI를 이유로 든 감원 20,992건은 전체 75,321건의 약 27.9%이고",
+    "source_ids": [
+     "S1",
+     "S2"
+    ],
+    "added_value": "월간 28%와 누적 21%가 서로 다른 분모라는 점을 공개 숫자 나눗셈으로 보여 줘 헤드라인 혼선을 풀어 준다."
+   },
+   {
+    "kind": "calculation",
+    "section": "🛒 같은 달 채용 계획은 얼마나 '진짜 채용'일까",
+    "excerpt": "계절성 채용을 뺀 계획은 678,188건에서 487,400건을 뺀 약 190,788건",
+    "source_ids": [
+     "S1",
+     "S4"
+    ],
+    "added_value": "계절성 채용 72%를 제외하면 채용 계획이 약 19만 건이라는 계산으로 감원과의 단순 비교를 경계하게 한다."
+   },
+   {
+    "kind": "source_synthesis",
+    "section": "⚖ 'AI 때문'이라는 말을 어떻게 읽을까: 집계 방식과 OECD 조사",
+    "excerpt": "CFO Dive 는 OECD 조사를 인용해 AI를 도입한 고용주 중 인력을 줄였다고 답한 곳은 11%였다고 전했습니다",
+    "source_ids": [
+     "S1",
+     "S2"
+    ],
+    "added_value": "챌린저의 AI 언급 감원 계획과 OECD 조사의 AI 도입 기업 인력 감축 비율을 대상·질문 차이를 밝히며 연결해 해석한다."
+   },
+   {
+    "kind": "decision_guide",
+    "section": "🧭 독자 상황별 판단 기준",
+    "excerpt": "먼저 확인할 것은 그 감원이 **'이미 시행된 감원'인지 '계획 발표'인지**입니다",
+    "source_ids": [
+     "S1",
+     "S4"
+    ],
+    "added_value": "독자 유형별로 먼저 볼 지표와 피해야 할 해석을 구분해 헤드라인을 활용하는 기준을 준다."
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 72,
+  "confirmed": 72,
+  "removed": [
+   "2025년에는 연방정부 인력 감축이 숫자를 키웠기 때문입니다. (원문은 워싱턴 DC 지역 감원에 대해서만 연방정부 감축을 언급 → DC 한정 문장으로 수정)",
+   "지난해에는 연방정부 인력 감축이 숫자를 키웠습니다. (FAQ, 같은 이유로 수정)"
+  ],
+  "note": "Opus 검증: 챌린저 원문(S1, Dec 03·©2026)을 다시 열어 감원·AI·이유·지역·업종·채용 수치와 앤디 챌린저 인용문을 하나씩 대조, CFO Dive(2026-12-03)로 16배·5월 이후 최고·기술업계 밖·분류 기준 인용·P&G·Allstate·OECD 수치(CFO Dive 인용으로 표기, 47% 모집단을 'AI 관련 감원 보고 고용주'로 수정) 확인, StockAnalysis(2026-12-03)로 소비재·보험 장기 계획 발언, HRD America(2026-12-07)로 28%·72%·계획 대 실제 해고 한계 확인. 27.9%·20.6%·4.7%·190,788·82%·16배·160%·61%는 파이썬으로 재계산해 일치. 출처 published 날짜 4개 모두 페이지 표기와 일치. 인용 이미지 2개 HTTP 200 image/png 확인. 확인 안 되거나 과장된 주장 2곳(연방정부 감축 일반화) 수정."
+ }
+}
