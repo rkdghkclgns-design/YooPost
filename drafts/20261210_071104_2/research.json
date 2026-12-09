@@ -1,0 +1,110 @@
+{
+ "topic": "Welcome to the agentic workspace: introducing the Gemini agent and minis in Google Workspace (Google Workspace, 2026-12-09) / TechCrunch·VentureBeat 보도",
+ "source_url": "https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Welcome to the agentic workspace: introducing the Gemini agent and minis in Google Workspace",
+   "url": "https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace",
+   "publisher": "Google Workspace Blog",
+   "published": "2026-12-09",
+   "official": true
+  },
+  {
+   "id": "S2",
+   "title": "Google launches its Gemini Agent for Workspace with support for Anthropic, OpenAI, and new 'Minis' for individual employees",
+   "url": "https://venturebeat.com/orchestration/google-launches-its-gemini-agent-for-workspace-with-support-for-anthropic-openai-and-new-minis-for-individual-employees",
+   "publisher": "VentureBeat",
+   "published": "2026-12-09",
+   "official": false
+  },
+  {
+   "id": "S3",
+   "title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
+   "url": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
+   "publisher": "TechCrunch",
+   "published": "2026-12-09",
+   "official": false
+  }
+ ],
+ "images": [
+  {
+   "id": "I1",
+   "image_url": "https://storage.googleapis.com/gweb-cloudblog-publish/images/01_Start_on_tasks_from_the_inbox_-_poster.max-2200x2200.png",
+   "page_url": "https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace",
+   "caption": "Gmail AI Inbox에서 우선 작업을 띄우고 여러 단계 일을 Gemini에 한 번에 넘기는 화면",
+   "credit": "Google"
+  },
+  {
+   "id": "I2",
+   "image_url": "https://storage.googleapis.com/gweb-cloudblog-publish/images/02_Schedule_meetings_-_poster.max-2200x2200.png",
+   "page_url": "https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace",
+   "caption": "회사 간 일정 조율을 Gemini에 맡기되 최종 승인은 사용자가 쥐는 화면",
+   "credit": "Google"
+  },
+  {
+   "id": "I3",
+   "image_url": "https://storage.googleapis.com/gweb-cloudblog-publish/images/Admin_console_for_Gemini.max-2200x2200.png",
+   "page_url": "https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace",
+   "caption": "gemini.admin.google.com에서 Gemini·미니·정책·사용량을 관리하는 관리 콘솔",
+   "credit": "Google"
+  }
+ ],
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "Workspace 관리자가 Gemini 미니, 특히 팀 미니를 켜도 되는지 판단하려면 무엇을 비교하고 계산해야 하는가",
+  "limitations": "직접 실행하지 않고 공식 블로그와 보도만 읽어 정리했다. 가격은 VentureBeat 보도에만 있고 공식 글에는 없다. 팀 미니 추가 요금·실사용 신뢰성은 확인되지 않았다. 선택 기준 표는 해석이다.",
+  "contributions": [
+   {
+    "kind": "comparison",
+    "section": "🧩 개인 미니와 팀 미니, 무엇이 다른가",
+    "excerpt": "같은 조건으로 두 종류를 놓고 보면, 가장 큰 차이는 누가 책임지는 신원인가입니다",
+    "source_ids": [
+     "S1",
+     "S3"
+    ],
+    "added_value": "공식 글의 두 미니 정의를 신원·접근 범위·출시 순서 같은 같은 항목으로 나란히 놓아 책임 주체 차이를 드러냄"
+   },
+   {
+    "kind": "calculation",
+    "section": "💰 요금제와 가용성, 숫자로 계산해 보기",
+    "excerpt": "표의 1년 비용은 VentureBeat가 보도한 월 가격에 12를 곱한 단순 계산입니다",
+    "source_ids": [
+     "S2"
+    ],
+    "added_value": "보도된 월 가격에 12를 곱해 연간·월 결제 1년 비용과 절약액(1인 33.60·52.80달러, 10명 336·528달러)을 가정과 함께 계산"
+   },
+   {
+    "kind": "source_synthesis",
+    "section": "🔍 공식 글과 보도를 겹쳐 읽으면 보이는 차이",
+    "excerpt": "구글은 기능과 통제 구조를 설명하고 매체는 가격·모델 선택·검증 공백을 채워 줍니다",
+    "source_ids": [
+     "S1",
+     "S2",
+     "S3"
+    ],
+    "added_value": "공식 글과 두 매체가 각각 채우는 정보(가격·모델·신원 연동·검증 공백)를 대조해 확인 공백을 드러냄"
+   },
+   {
+    "kind": "decision_guide",
+    "section": "🎯 우리 조직에 맞을까: 상황별 선택 기준",
+    "excerpt": "관리자가 콘솔에서 허용 범위를 먼저 정하고, 작은 그룹 하나에만 팀 미니를 켠 뒤",
+    "source_ids": [
+     "S1",
+     "S2"
+    ],
+    "added_value": "기본값·제외 대상·출시 순서를 상황별 선택·보류 조건으로 바꾸고 추론임을 표시"
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 62,
+  "confirmed": 59,
+  "removed": [
+   "팀 미니 표 '외부 발송' 칸의 해석 문장(외부 행동 전 사용자 확인이 일반 규칙으로 적용) — 공식 글에 근거 없음, '별도 설명 없음'으로 대체",
+   "보안 표 '악성 지시 필터' — 공식 글·보도에서 확인 안 됨",
+   "팀 미니 '크로스 시스템 인수인계' 표현 — 출처에 없음"
+  ],
+  "note": "Opus 검증: 공식 Workspace 블로그·VentureBeat·TechCrunch(모두 2026-12-09 게시 확인)를 다시 열어 대조. 가격(Standard 14/16.80, Plus 22/26.40, Starter 7달러)·Okta·micro-VM·감사 기록은 VentureBeat 본문에서 확인돼 유지(×12 계산은 산식 재확인). 수정: VentureBeat 외부 회의 승인 'Google Chat 경유' → '두 번째 승인'으로, Okta는 '곧'이 아니라 현재 지원·Entra ID 네이티브만 예정으로, 제이미 드 게린 직함·직접 인용 아님으로, 로지텍 Eric Porres 표기, AI Inbox 예시를 원문대로, 데이터 상주 통제를 '추가'로. 인용 이미지 3개 HTTP 200 image/png 확인."
+ }
+}
