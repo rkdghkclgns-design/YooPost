@@ -1,0 +1,116 @@
+{
+ "topic": "Muse Ember 1.1: Build for everyday coding and agent workflows with Muse Ember 1.1 (Meta Model API, 2026-12-07) / SiliconANGLE·Unite.AI·TestingCatalog 보도",
+ "source_url": "https://dev.meta.ai/resources/blog/build-with-muse-ember-1-1",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Build for everyday coding and agent workflows with Muse Ember 1.1",
+   "url": "https://dev.meta.ai/resources/blog/build-with-muse-ember-1-1",
+   "publisher": "Meta Model API",
+   "published": "2026-12-07",
+   "official": true
+  },
+  {
+   "id": "S2",
+   "title": "Meta launches Muse Ember 1.1 with major efficiency improvements",
+   "url": "https://siliconangle.com/2026/12/08/meta-launches-muse-ember-1-1-with-major-efficiency-improvements/",
+   "publisher": "SiliconANGLE",
+   "published": "2026-12-08",
+   "official": false
+  },
+  {
+   "id": "S3",
+   "title": "Meta Releases Muse Ember 1.1 With Lower Prices and Higher Agent Scores",
+   "url": "https://www.unite.ai/meta-releases-muse-ember-1-1-with-lower-prices-and-higher-agent-scores/",
+   "publisher": "Unite.AI",
+   "published": "2026-12-08",
+   "official": false
+  },
+  {
+   "id": "S4",
+   "title": "Meta launches Muse Ember 1.1 at half the cost per task",
+   "url": "https://www.testingcatalog.com/meta-launches-muse-ember-1-1-at-half-the-cost-per-task/",
+   "publisher": "TestingCatalog",
+   "published": "2026-12-09",
+   "official": false
+  },
+  {
+   "id": "S5",
+   "title": "Muse Ember 1.1: Pushing the Intelligence-Efficiency Frontier",
+   "url": "https://research.meta.ai/blog/muse-ember-1.1",
+   "publisher": "Meta AI Research",
+   "published": "2026-12-08",
+   "official": true
+  },
+  {
+   "id": "S6",
+   "title": "Muse Ember 1.1 - Intelligence, Performance & Price Analysis",
+   "url": "https://artificialanalysis.ai/models/muse-ember-1-1",
+   "publisher": "Artificial Analysis",
+   "published": "2026-12-08",
+   "official": false
+  }
+ ],
+ "images": [
+  {
+   "id": "I1",
+   "image_url": "https://dev.meta.ai/media/78",
+   "page_url": "https://dev.meta.ai/resources/blog/build-with-muse-ember-1-1",
+   "caption": "Muse Ember 1.1 벤치마크 비교표 (Ember 1.0·Claude Haiku 5.5·GPT-6 Luna)",
+   "credit": "Meta"
+  }
+ ],
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "반복 작업을 맡기는 작은 서브에이전트 모델을 Muse Ember 1.1로 바꿔도 되는가, 가격·벤치마크·한계를 어떻게 따질까",
+  "limitations": "직접 실행한 시험은 없고 성능·비용 수치는 메타 공식 글(개발자·연구 블로그)과 매체·Artificial Analysis 수치에 근거함. 계산은 가정 기반 예시. 1.0 캐시 입력가($0.004)는 '50% 인하'로 역산한 값.",
+  "contributions": [
+   {
+    "kind": "calculation",
+    "section": "🧮 우리 작업량에 대면 비용은 얼마나 줄까",
+    "excerpt": "월 $0.60 차이이므로 사용량이 작을 때 단가 인하만으로는 큰 의미가 없습니다.",
+    "source_ids": [
+     "S1",
+     "S3",
+     "S4",
+     "S5"
+    ],
+    "added_value": "공식 단가를 월 10M 입력·2M 출력 가정에 곱한 비교와 작업당 비용(0.136→0.077, Haiku 0.411) 비율 계산을 더함"
+   },
+   {
+    "kind": "decision_guide",
+    "section": "🧭 도입 판단 기준: 지금 바꿀 팀과 기다릴 팀",
+    "excerpt": "종합하면 계획·검증은 큰 모델에 두고 반복 실행만 Ember에 넘기는 구조",
+    "source_ids": [
+     "S1",
+     "S2",
+     "S4",
+     "S5"
+    ],
+    "added_value": "벤치마크별 강약과 환각률 상승을 상황별 선택 기준과 제외 조건으로 정리"
+   },
+   {
+    "kind": "comparison",
+    "section": "📊 벤치마크 표 읽기: 오른 곳과 뒤처진 곳",
+    "excerpt": "반면 FrontierCode 2.0.1-AA에서는 Haiku 5.5가 34.9점으로 앞서 메타 자신의 표에서도 Ember 1.1(29.7점)이 1위가 아닙니다.",
+    "source_ids": [
+     "S1",
+     "S3",
+     "S4",
+     "S5"
+    ],
+    "added_value": "메타 표를 같은 조건(최대 추론)에서 1.0·Haiku 5.5·GPT-6 Luna와 한 표로 비교하고 Haiku 우세 항목을 짚음"
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 62,
+  "confirmed": 59,
+  "removed": [
+   "메타가 스스로 '가장 작고 효율적인 모델'로 소개하는 라인입니다. (공식·매체 어디에도 없는 표현 — SiliconANGLE의 '비용에 민감한 작업용 보급형 모델'로 교체)",
+   "GPT-6 Luna의 Personal Superintelligence Index 37.0 (메타 개발자 블로그 표 이미지 37.0과 연구 블로그 표 37.8이 서로 달라 삭제)",
+   "공식 글에는 Ember 1.1의 컨텍스트 창 크기가 명시되지 않았습니다. (메타 연구 블로그 주석·Artificial Analysis에 100만 토큰·출력 최대 512K로 확인되어 수정)"
+  ],
+  "note": "Opus 검증(claude-opus-5-5). S1 개발자 블로그 본문·벤치마크 표 이미지(media/78)를 직접 열어 표 15행 수치 전부 대조, S5 메타 연구 블로그(12-08)에서 AA Index 40.8/$0.077·36.1/$0.136·36.5/$0.411·27.9/$0.152, 서빙 상대비용 1M 프리필 11.9→1.9·디코드 13.1→3.5, 256K≈48K, 캐시 50% 인하, 안전 평가, 1M 컨텍스트 확인. 환각률 17.4→24.2%·정확도 21.1→25.0%는 TestingCatalog(S4)와 Artificial Analysis 모델 페이지(1.1 비환각률 75.83%·정확도 24.97%, 1.0 비환각률 82.64%·정확도 21.07%)로 교차 확인. 1.0 캐시가 $0.004는 '50% 인하' 역산으로 표기. SiliconANGLE 20만 토큰 프리미엄은 기사 원문('200,00' 오타)대로 보도로 표기. 무료 기간은 공식 '11:59pm PST on December 15' + KST 환산 추가. 발표일: 개발자 블로그 Dec 7, 2026 / 연구 블로그·SiliconANGLE·Unite.AI Dec 8 / TestingCatalog 9 Dec 2026 — 페이지 표기와 published 일치. 협력 플랫폼 '용량 제한'은 Google Cloud에 한정해 수정. Arena-3D의 Haiku 5.5는 high 설정임을 추가. 계산(월 $2.00→$1.40, 작업당 43% 감소, 5.3배, 6.3배·3.7배, 24배) 재계산 확인."
+ }
+}
