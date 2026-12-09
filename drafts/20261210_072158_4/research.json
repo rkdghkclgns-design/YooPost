@@ -1,0 +1,91 @@
+{
+ "topic": "This Year, Next Year: 2026 End-of-Year Forecast (WPP Media, 2026-12-07) — 세계 광고 성장률 8.9%→11%, 생성형 검색 광고 98억 달러",
+ "source_url": "https://www.wppmedia.com/is/news/report-this-year-next-year-end-of-year-2026",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "This Year, Next Year: 2026 End-of-Year Forecast",
+   "url": "https://www.wppmedia.com/is/news/report-this-year-next-year-end-of-year-2026",
+   "publisher": "WPP Media",
+   "published": "2026-12-07",
+   "official": true
+  },
+  {
+   "id": "S2",
+   "title": "Ad growth for 2026 gets an upgrade, but resilience will be tested",
+   "url": "https://www.marketingdive.com/news/ad-growth-for-2026-gets-an-upgrade-but-resilience-will-be-tested/876558/",
+   "publisher": "Marketing Dive",
+   "published": "2026-12-07",
+   "official": false
+  },
+  {
+   "id": "S3",
+   "title": "Ad market beats forecasts again as WPP Media lifts 2026 growth to 11%",
+   "url": "https://ppc.land/ad-market-beats-forecasts-again-as-wpp-media-lifts-2026-growth-to-11/",
+   "publisher": "PPC Land",
+   "published": "2026-12-07",
+   "official": false
+  },
+  {
+   "id": "S4",
+   "title": "WPP Media upgrades 2026 global ad growth forecast to 11% from June estimate of 8.9%",
+   "url": "https://www.medianews4u.com/wpp-media-upgrades-2026-global-ad-growth-forecast-to-11-from-june-estimate-of-8-9/",
+   "publisher": "Media News4U",
+   "published": "2026-12-07",
+   "official": false
+  },
+  {
+   "id": "S5",
+   "title": "WPP Media: global ad growth and AI search 2027",
+   "url": "https://news.designrush.com/wpp-media-global-ad-growth-ai-search-2027",
+   "publisher": "DesignRush News",
+   "published": "2026-12-07",
+   "official": false
+  }
+ ],
+ "images": [],
+ "images_none_reason": "공식 보고서 페이지와 보도 본문에서 직접 열어 확인한 관련 도표·스크린샷이 없고 대표 이미지(히어로)뿐이라 넣지 않음",
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "AI 답변 안 광고(생성형 검색 광고)는 전체 광고 시장에서 얼마나 큰 시장이고 얼마나 빨리 커지나?",
+  "limitations": "WPP Media 보고서 페이지와 네 매체 보도(Marketing Dive·PPC Land·Media News4U·DesignRush)만 읽었고 보고서 전문·부록은 보지 못했다. 모두 전망치이며 직접 실행·실측은 없다. 생성형 검색의 정의·방법론은 확인되지 않았다. 전통 검색 정점·OpenAI 광고 매출 추정은 PPC Land 단독(후자는 Indian Television 재인용).",
+  "contributions": [
+   {
+    "kind": "calculation",
+    "section": "🔍 생성형 검색 광고, 98억 달러가 의미하는 것",
+    "excerpt": "2027년 전체 광고가 약 1,123억 달러 늘어날 때 생성형 검색이 늘리는 몫은 약 131억 달러로",
+    "source_ids": [
+     "S1",
+     "S3"
+    ],
+    "added_value": "보고서의 채널별 수치를 나눠 생성형 검색이 2027년 광고 증가분의 약 11.7%를 맡는다는 규모감을 독자 계산으로 제시"
+   },
+   {
+    "kind": "comparison",
+    "section": "🔄 전통 검색과 소셜, 리테일 미디어는 어떻게 달라지나요?",
+    "excerpt": "이 표에서 보이듯 절대 증가액만 따지면 소셜과 리테일 미디어가 여전히 생성형 검색보다 훨씬 큽니다. 소셜은 ",
+    "source_ids": [
+     "S2",
+     "S3"
+    ],
+    "added_value": "같은 2027년 기준으로 소셜·생성형 검색의 절대 증가액을 비교해 가장 빠른 채널과 가장 큰 채널을 구분"
+   },
+   {
+    "kind": "source_synthesis",
+    "section": "🧭 시나리오와 위험: 낙관과 비관 사이",
+    "excerpt": "보고서는 2027년 성장률을 세 갈래로 제시합니다. 기본 시나리오 8.5%, 낙관 9%, 비관 6.9",
+    "source_ids": [
+     "S2",
+     "S3"
+    ],
+    "added_value": "두 매체의 시나리오·총액 수치를 연결하고 2030·2031 표기 차이를 명시"
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 62,
+  "confirmed": 62,
+  "removed": [],
+  "note": "Opus 검증: WPP Media 원문(성장률 8.9→11%, 7.1→8.5%, 소셜 4,539억·34.5%, Intelligence 2,795억, 커머스 2,013억, TV 1,747억, 게임 125억, 생성형 검색 98억→229억·2030년 1,200억 초과, 저자, 업종 목록)과 Marketing Dive(1.3조, 시나리오 8.5/9/6.9%, 2031 6.7%, 2031년 1,200억, 소셜 동영상 1,566억, 리테일 미디어 2,135억, 72시간 1.2%p, 인용문, 정치광고·창작자 지급 제외, 소셜 규제 둔화), PPC Land(총액 1조 3,144억/1조 4,267억/1조 8,864억, 스트리밍·방송 TV, 6월 52억, 전통 검색 2,986억→2,499억, 3.8%p, OpenAI 약 9억 달러) 재확인. Media News4U·DesignRush 추가로 리테일 미디어 1,963억·스트리밍 611억/701억·총액·2030년 표기 교차 확인. 수정: OpenAI 추정은 Indian Television 재인용으로 출처 표기 정정, 72시간 시나리오·인용문은 Marketing Dive 출처 명시, 소셜 둔화 근거 보완, 'scaling faster' 인용 출처 표현 정정, CAGR 서술(65~87%) 정정, 1.6% 비중 기준 명시, 업종명 정확화. 계산값(3.5%, 2.3배, 1,123억, 11.7%, 0.75%, 487억·16%, 540억, 8.8%, CAGR 87%/65%) 재계산 일치."
+ }
+}
