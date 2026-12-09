@@ -2,9 +2,9 @@
  "attempts": {
   "20261209:daily:AI 언어 모델": {
    "at": "2026-12-09T09:36:05+09:00",
-   "status": "writing",
+   "status": "failed",
    "count": 3,
-   "note": "결과 파일 형식이 올바르지 않습니다: result.json",
+   "note": "요청 카테고리와 결과가 맞지 않습니다",
    "skip_ids": [
     "20261209_074454_1"
    ],
@@ -15,40 +15,30 @@
      "topic": "",
      "source_url": "",
      "reason": "KST 2026-12-06~12-09 기간에 발표된 언어 모델 새 출시·업데이트를 공식 원문에서 확인하지 못했습니다. 검색에서 확인된 12월 8일 GLM 5.3 Flash Cybersecurity 언급은 모델 출시 추적 사이트에만 나타났고 Z.ai의 공식 발표 및 기간 내 독립 매체 보도를 확인할 수 없어 후보로 채택하지 않았습니다. 확인 가능한 Qwen4-35B-A3B(12월 4일), MiniMax M4(12월 3일), GLM-5.4(12월 2일)는 brief의 최근 3일 기준보다 오래됐습니다. 따라서 기간을 넓히거나 출처가 불충"
+    },
+    {
+     "title": "",
+     "topic": "",
+     "source_url": "",
+     "reason": "KST 2026-12-06~12-09에 발표된 새 언어 모델 이슈를 공식 원문과 독립 매체 보도에서 확인하지 못했습니다. DR Tulu 2는 독립 보도가 12월 6일에 나왔지만 Ai2 공식 발표일은 12월 1일이며, GLM 5.3 Flash Cybersecurity 등 12월 8일 언급도 이 기간의 공식 모델 발표로 확인되지 않았습니다. 브리프의 최근 3일 발표일 기준을 충족하는 후보가 없어 원고를 작성하지 않았습니다."
+    },
+    {
+     "title": "🤖 Muse Ember 1.1, 에이전트 비용은 낮추고 어디서 검증이 필요할까",
+     "topic": "Muse Ember 1.1: Pushing the Intelligence-Efficiency Frontier — Meta의 Muse Ember 1.1 공개 및 가격·벤치마크 변경",
+     "source_url": "https://research.meta.ai/blog/muse-ember-1-1",
+     "reason": "요청 카테고리와 결과가 맞지 않습니다"
     }
    ],
    "last_notified": {
     "result": "failed",
     "kind": "result_invalid",
     "note": "결과 파일 형식이 올바르지 않습니다: result.json"
-   }
-  }
- },
- "lease": {
-  "owner": "48197418630-1",
-  "at": "2026-12-09T09:36:05+09:00",
-  "expires": "2026-12-09T11:36:05+09:00",
-  "task": {
-   "day": "20261209",
-   "request": "",
-   "kind": "daily",
-   "category": "AI 언어 모델",
-   "topic": "",
-   "reason": "건너뜀: 최근 3일(12-06 이후) 새 언어 모델 발표 없음 — 12-07 항목은 음성·영상 모델뿐, Qwen4-35B-A3B·MiniMax M4 는 12-04 발표로 기간 밖",
-   "previous_attempt": {
-    "at": "2026-12-09T07:44:54+09:00",
-    "finished_at": "2026-12-09T07:44:54+09:00",
-    "status": "skipped",
-    "count": 1,
-    "note": "최근 3일(12-06 이후) 새 언어 모델 발표 없음 — 12-07 항목은 음성·영상 모델뿐, Qwen4-35B-A3B·MiniMax M4 는 12-04 발표로 기간 밖",
-    "skip_ids": [
-     "20261209_074454_1"
-    ]
    },
-   "owner": "48197418630-1",
-   "at": "2026-12-09T09:36:05+09:00"
+   "finished_at": "2026-12-09T09:47:22+09:00",
+   "next_retry_at": "2026-12-09T11:47:22+09:00"
   }
  },
+ "lease": {},
  "recoveries": [
   {
    "key": "20261006:C0C50SP7VV5-1791248113935869:AI 언어 모델",
