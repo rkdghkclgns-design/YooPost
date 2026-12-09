@@ -2,7 +2,7 @@
  "attempts": {
   "20261209:daily:AI 언어 모델": {
    "at": "2026-12-09T12:01:06+09:00",
-   "status": "writing",
+   "status": "failed",
    "count": 4,
    "note": "요청 카테고리와 결과가 맞지 않습니다",
    "skip_ids": [
@@ -27,40 +27,24 @@
      "topic": "Muse Ember 1.1: Pushing the Intelligence-Efficiency Frontier — Meta의 Muse Ember 1.1 공개 및 가격·벤치마크 변경",
      "source_url": "https://research.meta.ai/blog/muse-ember-1-1",
      "reason": "요청 카테고리와 결과가 맞지 않습니다"
+    },
+    {
+     "title": "🤖 SubQ Snap 1.3, 결정 모델의 점수·속도 향상은 우리 작업에도 유효할까",
+     "topic": "SubQ Snap 1.3: A New Pareto Frontier for Decision Models — 2026-12-07 공개, Decision Index·속도·요청 한도 업데이트와 독립 분석의 한계",
+     "source_url": "https://subq.ai/subq-snap-1-3",
+     "reason": "요청 카테고리와 결과가 맞지 않습니다"
     }
    ],
    "last_notified": {
     "result": "failed",
     "kind": "result_invalid",
     "note": "요청 카테고리와 결과가 맞지 않습니다"
-   }
-  }
- },
- "lease": {
-  "owner": "48217559138-1",
-  "at": "2026-12-09T12:01:06+09:00",
-  "expires": "2026-12-09T14:01:06+09:00",
-  "task": {
-   "day": "20261209",
-   "request": "",
-   "kind": "daily",
-   "category": "AI 언어 모델",
-   "topic": "",
-   "reason": "건너뜀: 최근 3일(12-06 이후) 새 언어 모델 발표 없음 — 12-07 항목은 음성·영상 모델뿐, Qwen4-35B-A3B·MiniMax M4 는 12-04 발표로 기간 밖",
-   "previous_attempt": {
-    "at": "2026-12-09T07:44:54+09:00",
-    "finished_at": "2026-12-09T07:44:54+09:00",
-    "status": "skipped",
-    "count": 1,
-    "note": "최근 3일(12-06 이후) 새 언어 모델 발표 없음 — 12-07 항목은 음성·영상 모델뿐, Qwen4-35B-A3B·MiniMax M4 는 12-04 발표로 기간 밖",
-    "skip_ids": [
-     "20261209_074454_1"
-    ]
    },
-   "owner": "48217559138-1",
-   "at": "2026-12-09T12:01:06+09:00"
+   "finished_at": "2026-12-09T12:08:55+09:00",
+   "next_retry_at": "2026-12-09T14:08:55+09:00"
   }
  },
+ "lease": {},
  "recoveries": [
   {
    "key": "20261006:C0C50SP7VV5-1791248113935869:AI 언어 모델",
