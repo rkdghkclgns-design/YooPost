@@ -9891,5 +9891,21 @@
    "https://blockchain.news/news/seoul-world-model-2-agentic-city-simulation"
   ],
   "draft_id": "20261209_075028_3"
+ },
+ {
+  "date": "2026-12-09",
+  "title": "🤖 Ling-3.2-flash 가중치 공개, 직접 운영할 때 성능과 비용은 어떻게 따져야 할까",
+  "topic": "Ling-3.2-flash 가중치 공개 및 MIT 라이선스·모델 카드 벤치마크 공개",
+  "category": "AI 언어 모델",
+  "source_url": "https://huggingface.co/inclusionAI/Ling-3.2-flash",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/12/ling-32-flash.html"
+  },
+  "sources": [
+   "https://huggingface.co/inclusionAI/Ling-3.2-flash",
+   "https://ai-oriens.com/en/news/ant-ling-3-2-flash-weights/",
+   "https://huggingface.co/api/models/inclusionAI/Ling-3.2-flash/commits/main"
+  ],
+  "draft_id": "20261209_164828_1"
  }
 ]
