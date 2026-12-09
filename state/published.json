@@ -9926,5 +9926,21 @@
    "https://artificialanalysis.ai/models/muse-ember-1-1"
   ],
   "draft_id": "20261210_070441_1"
+ },
+ {
+  "date": "2026-12-10",
+  "title": "🤖 구글 Gemini 미니 등장: 팀 미니는 누가 켜고 비용은 어떻게 될까",
+  "topic": "Welcome to the agentic workspace: introducing the Gemini agent and minis in Google Workspace (Google Workspace, 2026-12-09) / TechCrunch·VentureBeat 보도",
+  "category": "AI 도구",
+  "source_url": "https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/12/gemini.html"
+  },
+  "sources": [
+   "https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace",
+   "https://venturebeat.com/orchestration/google-launches-its-gemini-agent-for-workspace-with-support-for-anthropic-openai-and-new-minis-for-individual-employees",
+   "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/"
+  ],
+  "draft_id": "20261210_071104_2"
  }
 ]
