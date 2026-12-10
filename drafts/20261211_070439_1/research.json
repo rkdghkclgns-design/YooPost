@@ -1,0 +1,111 @@
+{
+ "topic": "Gemini Transcribe Live 1 and Gemini Transcribe 1 (Google, 2026-12-10)",
+ "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Introducing Gemini Transcribe Live 1 and Gemini Transcribe 1",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+   "publisher": "Google",
+   "published": "2026-12-10",
+   "official": true
+  },
+  {
+   "id": "S2",
+   "title": "Gemini API pricing",
+   "url": "https://aistudio.google.com/docs/pricing",
+   "publisher": "Google AI Studio",
+   "official": true
+  },
+  {
+   "id": "S3",
+   "title": "Gemini API changelog (December 10, 2026)",
+   "url": "https://aistudio.google.com/docs/changelog",
+   "publisher": "Google AI Studio",
+   "published": "2026-12-10",
+   "official": true
+  },
+  {
+   "id": "S4",
+   "title": "Google releases Gemini Transcribe 1 and Gemini Transcribe Live 1 with lower prices and fewer errors",
+   "url": "https://the-decoder.com/google-releases-gemini-transcribe-1-and-gemini-transcribe-live-1-with-lower-prices-and-fewer-errors/",
+   "publisher": "The Decoder",
+   "published": "2026-12-10",
+   "official": false
+  },
+  {
+   "id": "S5",
+   "title": "Intelligent transcription with Gemini 3.5 Transcribe",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-5-transcribe/",
+   "publisher": "Google",
+   "published": "2026-08-26",
+   "official": true
+  },
+  {
+   "id": "S6",
+   "title": "Audio understanding",
+   "url": "https://aistudio.google.com/docs/audio",
+   "publisher": "Google AI Studio",
+   "official": true
+  }
+ ],
+ "images": [
+  {
+   "id": "I1",
+   "image_url": "https://the-decoder.com/wp-content/uploads/2026/12/gemini_transcribe_AA.jpg",
+   "page_url": "https://the-decoder.com/google-releases-gemini-transcribe-1-and-gemini-transcribe-live-1-with-lower-prices-and-fewer-errors/",
+   "caption": "정확도 숫자 읽기 — Artificial Analysis 단어 오류율 지수(비스트리밍·스트리밍)에서 Gemini Transcribe 1·Live 1의 위치",
+   "credit": "Artificial Analysis / The Decoder"
+  },
+  {
+   "id": "I2",
+   "image_url": "",
+   "page_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+   "caption": "정확도 숫자 읽기 — 구글 공식 글의 Artificial Analysis 스트리밍 정확도 도표(Gemini Transcribe Live 1 2.6%, Gemini 3.5 Transcribe Live 4.0%)",
+   "credit": "Google / Artificial Analysis"
+  }
+ ],
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "이미 전사 모델을 쓰는 팀이 Gemini Transcribe 1·Live 1로 바꿀 이유가 있는가, 공개된 정확도·가격 숫자는 어디까지 믿을 수 있는가",
+  "limitations": "직접 모델을 실행하지 않았고 정확도·지연 수치는 구글 공식 글·Artificial Analysis 도표·The Decoder 보도의 인용이다. 한국어 단독 점수와 15분 초과 녹음의 화자 분리 성능은 확인하지 못했다. 1,000시간 비용은 가격 문서의 분당 혼합 추정치를 곱한 가정 계산이며 실제 청구액과 다를 수 있다. 도표 순위·타사 수치는 The Decoder·구글 공식 글에 실린 Artificial Analysis 도표의 막대 라벨을 읽은 것이다.",
+  "contributions": [
+   {
+    "kind": "calculation",
+    "section": "🧮 가격 변화 계산: 1,000시간을 처리하면 얼마나 줄까",
+    "excerpt": "60,000 × $0.0032 ≈ **$192**, 이전 모델은 60,000 × $0.005 = **$300**이므로 $108 차이입니다",
+    "source_ids": [
+     "S2"
+    ],
+    "added_value": "가격 문서의 분당 혼합 추정치로 1,000시간 처리 비용과 차액을 계산하고, 토큰 단가 인하율(37.5%·28.6%)과 보도의 36%·29%가 기준만 다름을 정리"
+   },
+   {
+    "kind": "comparison",
+    "section": "📊 정확도 숫자 읽기: 3위와 9위는 어떻게 다른가",
+    "excerpt": "Transcribe 1은 '정확도 최상위'라기보다 '이전 대비 크게 개선된 중상위'**로 읽는 편이 안전합니다",
+    "source_ids": [
+     "S1",
+     "S4"
+    ],
+    "added_value": "도표에서 같은 2.2%의 타사 모델과 더 낮은 모델을 확인해 '최상위' 오독을 막고, 스트리밍·비스트리밍 순위를 구분"
+   },
+   {
+    "kind": "decision_guide",
+    "section": "🎯 내 상황에 맞는 선택 기준",
+    "excerpt": "정확도가 최우선인 팀'**은 AA 도표에서 Transcribe 1보다 WER가 낮은 모델이 여럿 있으므로",
+    "source_ids": [
+     "S1",
+     "S2",
+     "S4"
+    ],
+    "added_value": "독자 상황별로 근거와 미확인 부분을 나눈 표와 시험 순서 제시"
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 62,
+  "confirmed": 62,
+  "removed": [],
+  "note": "Opus 검증(claude-opus-5-5): 구글 공식 글(S1, 2026-12-10)·가격 문서(S2)·변경 기록(S3, 12-10 항목 '37% lower', Omni 1.1 Flash 라우팅)·The Decoder(S4, article:published_time 2026-12-10)·3.5 Transcribe 글(S5, 2026-08-26)·오디오 이해 문서(S6, 초당 32토큰)를 다시 열어 대조. AA 도표 수치(1.7%·1.9%·2.2% 동률·2.4%·2.5%·2.6%·4.0%, AA-WER v2.2 구성 50/25/25)는 Decoder 도표 이미지와 구글 공식 글의 AA 스트리밍·배치 도표 이미지를 직접 열어 확인. 가격 인하율 계산(토큰 37.5%/28.6%, 혼합 36%/29%)·1,000시간 계산 재계산 일치. 수정: '8kHz 전화 정확도 개선'→'8kHz 전화 통화용으로 설계'(공식 글은 설계 목적만 명시), '이전 세대와 가장 눈에 띄는 차이'→'새 글에서 강조된 점'(이전 세대 최대 길이 미확인), 초당 32토큰 근거로 S6 추가, 공식 글 AA 도표 I2 추가."
+ }
+}
