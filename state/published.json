@@ -10055,5 +10055,22 @@
    "https://aistudio.google.com/docs/audio"
   ],
   "draft_id": "20261211_070439_1"
+ },
+ {
+  "date": "2026-12-11",
+  "title": "🧩 Gemini in Chrome 스킬 자동 적용, 어떤 스킬까지 켜도 될까: 참조 파일과 판단 기준",
+  "topic": "Get more done in Chrome with 3 updates to skills (Google, 2026-12-10) / TechCrunch: Gemini in Chrome can now automatically apply saved AI skills (2026-12-10)",
+  "category": "AI 도구",
+  "source_url": "https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/12/gemini-in-chrome.html"
+  },
+  "sources": [
+   "https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/",
+   "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
+   "https://developer.chrome.com/blog/skills-in-gemini-in-chrome",
+   "https://support.google.com/chrome/answer/16988996"
+  ],
+  "draft_id": "20261211_071159_2"
  }
 ]
