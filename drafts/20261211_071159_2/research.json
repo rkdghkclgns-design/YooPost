@@ -1,0 +1,96 @@
+{
+ "topic": "Get more done in Chrome with 3 updates to skills (Google, 2026-12-10) / TechCrunch: Gemini in Chrome can now automatically apply saved AI skills (2026-12-10)",
+ "source_url": "https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Get more done in Chrome with 3 updates to skills",
+   "url": "https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/",
+   "publisher": "Google",
+   "published": "2026-12-10",
+   "official": true
+  },
+  {
+   "id": "S2",
+   "title": "Gemini in Chrome can now automatically apply saved AI skills",
+   "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
+   "publisher": "TechCrunch",
+   "published": "2026-12-10",
+   "official": false
+  },
+  {
+   "id": "S3",
+   "title": "Build and import agent skills in Gemini in Chrome",
+   "url": "https://developer.chrome.com/blog/skills-in-gemini-in-chrome",
+   "publisher": "Chrome for Developers",
+   "published": "2026-11-17",
+   "official": true
+  },
+  {
+   "id": "S4",
+   "title": "Customize your Gemini in Chrome experience",
+   "url": "https://support.google.com/chrome/answer/16988996",
+   "publisher": "Google Chrome Help",
+   "official": true
+  }
+ ],
+ "images": [
+  {
+   "id": "I1",
+   "image_url": "https://developer.chrome.com/static/blog/skills-in-gemini-in-chrome/image/skills-library.png",
+   "page_url": "https://developer.chrome.com/blog/skills-in-gemini-in-chrome",
+   "caption": "chrome://skills 의 스킬 라이브러리(Browse skills) 화면 — 대화로 만들기에서 고쳐 쓸 수 있는 기성 스킬과 분류 필터",
+   "credit": "Google (Chrome for Developers)"
+  },
+  {
+   "id": "I2",
+   "image_url": "https://developer.chrome.com/static/blog/skills-in-gemini-in-chrome/image/upload-skill.png",
+   "page_url": "https://developer.chrome.com/blog/skills-in-gemini-in-chrome",
+   "caption": "스킬 파일·폴더·zip 을 올리는 업로드 대화상자 — 폴더로 만들어 가져오기 단계",
+   "credit": "Google (Chrome for Developers)"
+  }
+ ],
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "Gemini in Chrome 이 저장된 스킬을 자동으로 적용하게 된 지금, 어떤 스킬은 켜 두고 어떤 스킬은 수동으로 두어야 하는가?",
+  "limitations": "직접 스킬을 만들어 실행한 결과가 아니라 발표와 공식 문서를 읽은 해석이다. 자동 선택의 정확도와 참조 파일 사용의 일관성은 측정 자료가 없고, 켜기 기준 표와 판단 순서는 글쓴이의 해석이다. 배포 범위는 Google 블로그와 지원 문서가 다르게 설명한다.",
+  "contributions": [
+   {
+    "kind": "decision_guide",
+    "section": "🧭 자동 적용을 켤지 정하는 기준",
+    "excerpt": "판단 순서를 정리하면 이렇습니다. 첫째, 스킬이 **읽고 정리만** 하는지, 무언가를 보내거나 바꾸는지 구분합니다.",
+    "source_ids": [
+     "S1",
+     "S4"
+    ],
+    "added_value": "자동 적용 발표와 지원 문서의 끄기 방법을 스킬 유형별 켜기·수동 기준과 판단 순서로 재구성"
+   },
+   {
+    "kind": "source_synthesis",
+    "section": "🔬 Chrome 은 스킬을 어떻게 고르고 읽는가",
+    "excerpt": "그래서 설명이 비슷한 스킬을 여러 개 만들어 두면 어느 쪽이 선택될지 예측하기 어려워질 수 있습니다.",
+    "source_ids": [
+     "S1",
+     "S3"
+    ],
+    "added_value": "자동 적용 발표와 개발자 문서의 3단계·요청당 한 개 규칙을 연결해 비슷한 설명의 스킬이 겹칠 때의 위험을 해석"
+   },
+   {
+    "kind": "comparison",
+    "section": "⚠️ 한계와 주의사항",
+    "excerpt": "반면 지원 센터 문서는 배포가 단계적이라 아직 보이지 않을 수 있고, **관리형·엔터프라이즈 계정에서는 관리자가 켜지 않으면 스킬을 쓸 수 없다**고 적었습니다.",
+    "source_ids": [
+     "S1",
+     "S4"
+    ],
+    "added_value": "Google 블로그의 전 지역 배포 설명과 지원 문서의 단계적 배포·기업 계정 제한을 대조해 독자의 계정 유형별 확인 지점을 제시"
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 46,
+  "confirmed": 46,
+  "removed": [],
+  "note": "Opus 검증: S1(Google 블로그 2026-12-10)·S2(TechCrunch 2026-12-10)·S3(Chrome 개발자 블로그 2026-11-17)·S4(지원 문서, 페이지에 날짜 없음)를 다시 열어 수치·날짜·메뉴 이름·파일 형식·제한(64자/1024자/100개)·VirusTotal 검사 범위·배포 범위를 하나씩 대조. 요약의 '요청당 한 개'를 문서대로 자동 적용 때로 한정, I1 캡션을 실제 그림(스킬 라이브러리 화면)에 맞게 고치고 라이브러리를 언급한 첫 섹션으로 옮김. 이미지 2개 HTTP 200 image/png 1860x1304 확인. 블로그(전 지역 배포)와 지원 문서(단계적·관리형 계정 제한) 차이를 본문이 명시함 확인. editorial excerpt 3개 본문 일치 확인."
+ }
+}
