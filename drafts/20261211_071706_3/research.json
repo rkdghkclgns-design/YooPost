@@ -1,0 +1,101 @@
+{
+ "topic": "CausalViT: A Native Causal Vision Encoder at Million-Token Scale (arXiv 2612.11463, 2026-12-07) / Hugging Face Papers 2026-12-10 오늘의 논문",
+ "source_url": "https://arxiv.org/abs/2612.11463",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "CausalViT: A Native Causal Vision Encoder at Million-Token Scale (arXiv abstract)",
+   "url": "https://arxiv.org/abs/2612.11463",
+   "publisher": "arXiv",
+   "published": "2026-12-07",
+   "official": true
+  },
+  {
+   "id": "S2",
+   "title": "CausalViT (arXiv HTML v2)",
+   "url": "https://arxiv.org/html/2612.11463v2",
+   "publisher": "arXiv",
+   "published": "2026-12-09",
+   "official": true
+  },
+  {
+   "id": "S3",
+   "title": "CausalViT project page",
+   "url": "https://causalvit.github.io/",
+   "publisher": "CausalViT authors (KlingAI Research)",
+   "published": "",
+   "official": true
+  },
+  {
+   "id": "S4",
+   "title": "Hugging Face Papers: CausalViT (2026-12-10 Paper of the day)",
+   "url": "https://huggingface.co/papers/2612.11463",
+   "publisher": "Hugging Face",
+   "published": "2026-12-10",
+   "official": false
+  }
+ ],
+ "images": [
+  {
+   "id": "I1",
+   "image_url": "https://causalvit.github.io/assets/fig_backbone.png",
+   "page_url": "https://causalvit.github.io/",
+   "caption": "CausalViT 24블록 3:1 하이브리드 구조(KDA·MoTA 블록)",
+   "credit": "CausalViT authors"
+  },
+  {
+   "id": "I2",
+   "image_url": "https://causalvit.github.io/assets/fig_patchselector.png",
+   "page_url": "https://causalvit.github.io/",
+   "caption": "PatchSelector와 D2S-OPD 파이프라인(점수화·GRPO·증류)",
+   "credit": "CausalViT authors"
+  }
+ ],
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "CausalViT의 400만 토큰 효율 주장(56.6배·2.23배)은 어떤 조건의 수치이고, 긴 영상 파이프라인에서 참고할 만한가",
+  "limitations": "논문·프로젝트 페이지의 보고 수치를 읽고 다시 계산한 글이며 직접 실행하지 않았다. 독립 재현·한국어 성능·가중치 공개 여부는 확인되지 않았다.",
+  "contributions": [
+   {
+    "kind": "calculation",
+    "section": "⚙️ 효율 수치 해부: 56.6배와 2.23배는 무엇을 비교한 것인가",
+    "excerpt": "이 수치로 나눗셈을 해 보면 시간은 약 56.6배, 메모리는 약 4.6배",
+    "source_ids": [
+     "S2",
+     "S3"
+    ],
+    "added_value": "1.67초·94.60초, 16.6GiB·76.1GiB 수치에서 시간 약 56.6배·메모리 약 4.6배를 직접 계산해 두 배율을 하나의 효율로 묶으면 안 된다는 점과 40% 유지(토큰 2.5배 감소) 대비 프리필 2.23배의 차이를 짚음"
+   },
+   {
+    "kind": "comparison",
+    "section": "📊 벤치마크 성능: 숫자를 같은 조건으로 다시 계산",
+    "excerpt": "2단계 평균 43.50점은 같은 LLM의 기본 ViT(41.11)보다",
+    "source_ids": [
+     "S2",
+     "S3"
+    ],
+    "added_value": "같은 LLM에서 인코더별 평균 차이와 1단계→2단계 차이를 벤치마크별로 다시 계산해 긴 영상에서 이득이 큰 경향을 짚음"
+   },
+   {
+    "kind": "decision_guide",
+    "section": "🧭 활용 판단 기준: 누가 이 논문을 참고하면 좋을까",
+    "excerpt": "이 논문을 실제 제품에 연결하려는 독자라면 세 가지부터 확인하는 것이 좋",
+    "source_ids": [
+     "S1",
+     "S2",
+     "S3"
+    ],
+    "added_value": "영상 길이·글자 읽기·라이선스·미실행 여부로 독자 상황별 확인 항목과 미확인 사항을 표로 정리함"
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 72,
+  "confirmed": 72,
+  "removed": [
+   "시간 차이가 메모리 차이보다 훨씬 큰 것은, 이 비교에서 DSA 쪽이 길이에 따라 시간이 더 가파르게 늘어난다는 뜻으로 읽을 수 있습니다. (단일 측정점으로는 근거 없는 추론)",
+   "실제 프리필 속도 향상이 2.23배인 것은 토큰 수에 비례하지 않는 비용이 남아 있기 때문으로 해석할 수 있습니다. (근거 없는 추정 → 원인 미확인으로 수정)"
+  ],
+  "note": "Opus 검증: arXiv abs(v1 2026-12-07·v2 2026-12-09, 49명·25쪽·그림12·표10, CC BY-NC-SA 4.0), arXiv HTML v2(24블록 6묶음 3:1, Qwen3.5-0.8B 초기화, KDA·MoTA W=8 k=3 최대72, 연속 시간 인코딩, 20B 쌍·5B 이미지·100만 시간, SigLIP+SuperClass·Muon, 57.6%, GRPO·D2S-OPD 역KL, 표1·2 수치, 단일 층·구현 한정 문구, 한계 절 없음, 0.8B 25% 최적, 77.92 대 77.53 +0.38), 프로젝트 페이지(1.67s·94.60s·16.6/76.1GiB·BF16·배치1, 60~75%, 2.23배@256K, 4B 예산별 점수, 소거 실험, 영상·검색 표), HF Papers(KlingAI Research, 2026-12-10 1위, 추천 153, 작성자 댓글 1개, 연결 모델 없음)를 다시 열어 대조. 본문 차이·평균값(3.40·5.84·6.81·10.62·4.40·2.39·3.97·1.13·1.74·1.21·0.45·2.34·3.37·6.00·14.01·11.91·0.22·1.37·56.6·4.6)을 재계산해 일치 확인. 인용 이미지 2개 HTTP 200 image/png(2051px·2037px) 확인. 2.23배 해석·배율 해석 문장은 추론이라 수정. FAQ 25% 손실 기준(57.85)을 명시."
+ }
+}
