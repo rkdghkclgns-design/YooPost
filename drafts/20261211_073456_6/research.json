@@ -1,0 +1,96 @@
+{
+  "topic": "Can coding agents accelerate social science? (Anthropic, 2026-12-07) / The Next Web·Let's Data Science·Unite.AI 보도",
+  "source_url": "https://www.anthropic.com/research/social-science-rct",
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Can coding agents accelerate social science?",
+      "url": "https://www.anthropic.com/research/social-science-rct",
+      "publisher": "Anthropic",
+      "published": "2026-12-07",
+      "official": true
+    },
+    {
+      "id": "S2",
+      "title": "Anthropic trial finds Claude Code sparked more projects, not more papers",
+      "url": "https://thenextweb.com/news/anthropic-claude-code-social-scientists-trial-projects-not-papers",
+      "publisher": "The Next Web",
+      "published": "2026-12-07",
+      "official": false
+    },
+    {
+      "id": "S3",
+      "title": "Anthropic Trial Finds Claude Code Raised Project Starts, Not Papers",
+      "url": "https://letsdatascience.com/news/anthropic-trial-finds-claude-code-raised-project-starts-not-34b88a0b",
+      "publisher": "Let's Data Science",
+      "published": "2026-12-07",
+      "official": false
+    },
+    {
+      "id": "S4",
+      "title": "Claude Code access raised project starts without clear paper gains",
+      "url": "https://www.unite.ai/claude-code-access-raised-project-starts-without-clear-paper-gains/",
+      "publisher": "Unite.AI",
+      "published": "2026-12-07",
+      "official": false
+    }
+  ],
+  "images": [
+    {
+      "id": "I1",
+      "image_url": "https://assets.claude.com/64b27b2087a485a0ef54655ff12224c0a5d83c5e.png?w=2560&q=70&fm=webp&fit=max",
+      "page_url": "https://www.anthropic.com/research/social-science-rct",
+      "caption": "6개월 뒤 연구 산출량(시작한 프로젝트·논문 제출) 비교 도표 — Figure 5",
+      "credit": "Anthropic"
+    }
+  ],
+  "editorial": {
+    "standard_version": 1,
+    "reader_question": "AI 코딩 에이전트를 무작위로 제공했을 때 실제 연구 산출은 늘었는가, 이 숫자를 우리 조직의 도입 효과 판단에 어떻게 쓸 것인가",
+    "limitations": "직접 실행하거나 재분석하지 않았고 Anthropic 페이지와 보도 3곳의 서술에 기댄다. 대상은 미국·캐나다 정량 사회과학자이며 기업 적용은 해석이다. 논문 증가율은 Anthropic 요약 약 4%, Unite.AI·TNW 3.5%로 표기가 다르고, 연구비 출처는 Anthropic 페이지에 없고 Unite.AI만 MIT Sloan이라 전한다.",
+    "contributions": [
+      {
+        "kind": "calculation",
+        "section": "🧮 직접 계산해 보기: 효과가 어디서 사라지나",
+        "excerpt": "6개월 시점의 정기 사용률은 접근 집단 46%, 대조군 27%로 **19%포인트 차이**입니다. 유료 전환은 31% 대 14%로 17%포인트 차이입니다.",
+        "source_ids": [
+          "S1",
+          "S3"
+        ],
+        "added_value": "사용률 차이·유료 전환 차이·착수 대비 논문 비율을 출처 수치로 계산하고 불확실성을 표시"
+      },
+      {
+        "kind": "comparison",
+        "section": "🕵️ 얼리어답터의 +27%를 그대로 믿으면 안 되는 이유",
+        "excerpt": "같은 도구를 쓰는데도 무작위 접근 집단은 변화가 작고, 선택해서 쓴 집단은 변화가 큽니다.",
+        "source_ids": [
+          "S1",
+          "S3"
+        ],
+        "added_value": "무작위 접근 집단과 비무작위 얼리어답터의 지표를 같은 표에서 비교해 선택 효과를 드러냄"
+      },
+      {
+        "kind": "decision_guide",
+        "section": "🧭 우리 조직에 적용한다면: 상황별 판단 기준",
+        "excerpt": "이 연구는 **같은 시점의 완료 건수와 품질 지표를 함께 요구**하라고 조언하는 셈입니다.",
+        "source_ids": [
+          "S1",
+          "S4"
+        ],
+        "added_value": "연구 결과를 팀 상황별 점검 항목으로 바꾼 해석 표(연구의 직접 기준이 아님을 명시)"
+      }
+    ]
+  },
+  "factcheck": {
+    "claims": 74,
+    "confirmed": 69,
+    "removed": [
+      "아이디어 부족은 약 15%로 가장 드물었습니다 ('가장 드물었다' 미확인 → '약 15%에 그쳤다')",
+      "접근 집단이 AI를 더 쓴 영역은 데이터 정리와 원고 수정 정도였으므로 (본문·FAQ — 원문은 데이터 접근·글쓰기 AI 사용이 대조군과 비슷하다고 서술 → 교체)",
+      "참가자들은 Claude 계정 포함 사실을 알고 있었으므로 사용률이 높게 나왔을 가능성 (저자 한계로 확인 안 됨 → 글쓴이 해석으로 표기, 원문 한계 '좁은 작업 적용' 추가)",
+      "얼리어답터 품질·노력까지 모두 신뢰구간이 0 위 (원문은 프로젝트·논문만 명시 → 한정)",
+      "LLM 채점이 모든 품질 측면을 담지 못한다고 인정 (원문 표현 아님 → '자동 LLM 채점을 한계로 밝힘')"
+    ],
+    "note": "Opus 검증(claude-opus-5-5): S1 Anthropic 페이지(2026-12-07)를 다시 열어 표본(1,208/248/960=400+560)·$200 두 달 Claude Max·2026년 3월 시작·응답률 82/79/70·프로젝트 +14%·논문 약 +4%(0 포함)·품질 +0.02/노력 +0.05 SD·Opus 5.5 6개 기준·단계별 34/25·42/35·39/28·약35/24·사용률 46/27·유료 31/14·80%→30%→46%·대조군 0→16→27·비접근 20→40·얼리어답터 24/27/0.28/0.24·병목 약 60%/약 15%/3분의 1·CLI·워크플로 재설계 예시·하위집단 사용률(51/22/47/26/47/25/47/37, 61/41/66/41 vs 33/18/30/24)·분야 39→72/44/38/35/29/21·2030 89/73/70/36/29·7.9/7.1·6.5/5.3·40/48(유일한 유의 차이)·저자(Wilmers·Lyttelton MIT 프로젝트, Massenkoff 협력, Anthropic 계정·토큰 제공)·사전 등록 원문 대조. S4 Unite.AI(2026-12-07)에서 3.5%·95% CI -6.4~+14.5%·MIT Sloan 자금·23.6%(비사전등록 하위집단)·6%·학과 단위 배정, S3 LDS(2026-12-07)에서 '첫 무작위 평가' 표현, S2 TNW(2026-12-07)에서 400/560·3.5%·24/27% 확인. 제목 '400명'은 Claude Code 접근 배정 인원으로 원문과 일치. 4÷14≈0.29·상황별 표·점검 절차·학과 배정 이유·분야 차이 해석은 글쓴이 해석 표기 유지. 출처 published 4개 모두 페이지 날짜와 일치. 인용 이미지 Figure 5 HTTP 200 image/webp. 기존 'Working with AI'(11-23, 58개 기업 인터뷰) 글과는 다른 연구로 겹침 없음."
+  }
+}
