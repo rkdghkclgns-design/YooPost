@@ -10089,5 +10089,24 @@
    "https://huggingface.co/papers/2612.11463"
   ],
   "draft_id": "20261211_071706_3"
+ },
+ {
+  "date": "2026-12-11",
+  "title": "🏗 Nscale Monarch 공사 단계적 중단, Anthropic 450억 달러 계약과 Nvidia 공시는 어떻게 이어지나",
+  "topic": "Nscale temporarily pausing construction at sprawling Monarch Compute Campus as company seeks to finalize financing for data centers (WV MetroNews, 2026-12-09)",
+  "category": "AI 뉴스 리뷰",
+  "source_url": "https://wvmetronews.com/2026/12/09/nscale-temporarily-pausing-construction-at-sprawling-monarch-compute-campus-as-company-seeks-to-finalize-financing-for-data-centers/",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/12/nscale-monarch-anthropic-450-nvidia.html"
+  },
+  "sources": [
+   "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+   "https://www.nscale.com/press-releases/nscale-and-anyscale-end-acquisition-agreement",
+   "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+   "https://wvmetronews.com/2026/12/09/nscale-temporarily-pausing-construction-at-sprawling-monarch-compute-campus-as-company-seeks-to-finalize-financing-for-data-centers/",
+   "https://thenextweb.com/news/nscale-monarch-campus-pause-anthropic-anyscale-deal-ends",
+   "https://wvmetronews.com/2026/12/09/going-deeper-on-nscale-pause-announcement/"
+  ],
+  "draft_id": "20261211_072204_4"
  }
 ]
