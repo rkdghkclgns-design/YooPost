@@ -10036,5 +10036,24 @@
    "https://www.ibtomato.com/ExternalView.aspx?no=20253&type=1"
   ],
   "draft_id": "20261210_073904_7"
+ },
+ {
+  "date": "2026-12-11",
+  "title": "🎙 Gemini Transcribe 1·Live 1, 36%·29% 싸진 받아쓰기 모델로 바꿔야 할까",
+  "topic": "Gemini Transcribe Live 1 and Gemini Transcribe 1 (Google, 2026-12-10)",
+  "category": "AI 언어 모델",
+  "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/12/gemini-transcribe-1live-1-3629.html"
+  },
+  "sources": [
+   "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+   "https://aistudio.google.com/docs/pricing",
+   "https://aistudio.google.com/docs/changelog",
+   "https://the-decoder.com/google-releases-gemini-transcribe-1-and-gemini-transcribe-live-1-with-lower-prices-and-fewer-errors/",
+   "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-5-transcribe/",
+   "https://aistudio.google.com/docs/audio"
+  ],
+  "draft_id": "20261211_070439_1"
  }
 ]
