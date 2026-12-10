@@ -10125,5 +10125,22 @@
    "https://opencode.ai/docs/config/"
   ],
   "draft_id": "20261211_072953_5"
+ },
+ {
+  "date": "2026-12-11",
+  "title": "🔬 Claude Code를 받은 사회과학자 400명, 6개월 뒤 논문은 늘었나: 프로젝트 +14%, 논문 +4%의 의미",
+  "topic": "Can coding agents accelerate social science? (Anthropic, 2026-12-07) / The Next Web·Let's Data Science·Unite.AI 보도",
+  "category": "AI 인사이트",
+  "source_url": "https://www.anthropic.com/research/social-science-rct",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/12/claude-code-400-6-14-4.html"
+  },
+  "sources": [
+   "https://www.anthropic.com/research/social-science-rct",
+   "https://thenextweb.com/news/anthropic-claude-code-social-scientists-trial-projects-not-papers",
+   "https://letsdatascience.com/news/anthropic-trial-finds-claude-code-raised-project-starts-not-34b88a0b",
+   "https://www.unite.ai/claude-code-access-raised-project-starts-without-clear-paper-gains/"
+  ],
+  "draft_id": "20261211_073456_6"
  }
 ]
