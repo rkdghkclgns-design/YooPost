@@ -1,0 +1,120 @@
+{
+ "topic": "Nscale temporarily pausing construction at sprawling Monarch Compute Campus as company seeks to finalize financing for data centers (WV MetroNews, 2026-12-09)",
+ "source_url": "https://wvmetronews.com/2026/12/09/nscale-temporarily-pausing-construction-at-sprawling-monarch-compute-campus-as-company-seeks-to-finalize-financing-for-data-centers/",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Nscale's Anthropic data center on hold as Nvidia's austerity bites",
+   "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+   "publisher": "TechCrunch",
+   "published": "2026-12-10",
+   "official": false
+  },
+  {
+   "id": "S2",
+   "title": "Nscale and Anyscale end acquisition agreement",
+   "url": "https://www.nscale.com/press-releases/nscale-and-anyscale-end-acquisition-agreement",
+   "publisher": "Nscale",
+   "published": "2026-12-09",
+   "official": true
+  },
+  {
+   "id": "S3",
+   "title": "NVIDIA Form 10-Q for the quarter ended October 25, 2026",
+   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+   "publisher": "SEC / NVIDIA",
+   "published": "2026-12-09",
+   "official": true
+  },
+  {
+   "id": "S4",
+   "title": "Nscale temporarily pausing construction at sprawling Monarch Compute Campus as company seeks to finalize financing for data centers",
+   "url": "https://wvmetronews.com/2026/12/09/nscale-temporarily-pausing-construction-at-sprawling-monarch-compute-campus-as-company-seeks-to-finalize-financing-for-data-centers/",
+   "publisher": "WV MetroNews",
+   "published": "2026-12-09",
+   "official": false
+  },
+  {
+   "id": "S5",
+   "title": "Nscale pauses work on Anthropic's data centre and drops its Anyscale deal",
+   "url": "https://thenextweb.com/news/nscale-monarch-campus-pause-anthropic-anyscale-deal-ends",
+   "publisher": "The Next Web",
+   "published": "2026-12-10",
+   "official": false
+  },
+  {
+   "id": "S6",
+   "title": "Going Deeper on Nscale Pause Announcement",
+   "url": "https://wvmetronews.com/2026/12/09/going-deeper-on-nscale-pause-announcement/",
+   "publisher": "WV MetroNews",
+   "published": "2026-12-09",
+   "official": false
+  }
+ ],
+ "images": [],
+ "images_none_reason": "공식 출처인 Nscale 보도자료는 두 회사 로고 배너뿐이고 SEC 10-Q 는 글자·표뿐이며, 보도 기사(MetroNews·TechCrunch·TNW)의 그림은 기사 대표 사진·로고뿐이라 원고 내용(공사 중단·계약 수치·보증 표)을 보여 주는 본문 그림이 없습니다.",
+ "factcheck": {
+  "claims": 52,
+  "confirmed": 46,
+  "removed": [
+   "MetroNews 논평: 10월 말 Nvidia 신용 지원 논의 보도 → 시점(10월 말)은 출처에 없어 'Bloomberg 인용: 브리지론 Nvidia 보증 협상이 예상보다 길어지고 미해결'로 고침",
+   "MetroNews도 Anyscale 결정을 Monarch 금융과 연결해 설명하지 않았다고 적었다 (본문·FAQ) — 출처에 없는 서술이라 삭제",
+   "TNW가 Bloomberg를 인용해 2027년 1분기 상장을 검토 — TNW의 1분기는 금융 마감 시점이라 삭제, '상장을 이미 미뤘고 3월이 가장 유력'으로 한정",
+   "계약 종료의 지분 보존 효과를 TNW 자체 해석으로 쓴 부분 → TNW가 인용한 Bloomberg 기자 분석으로 고침, '현금 절감 아님' 추론 삭제",
+   "WV MetroNews가 먼저 보도 — 보도 순서 미확인이라 삭제",
+   "EY 연구가 Nscale 의뢰 — 출처는 'Nscale이 8월 공개한 EY 연구'로만 적어 고침; MetroNews '주지사 반응 중심' 서술 삭제(주지사 인용은 이전 보도에 대한 반응)"
+  ],
+  "note": "Opus 검증 (claude-opus-5-5): WV MetroNews 기사·논평, TechCrunch, TNW, Nscale 보도자료를 WebFetch 로 다시 열어 문장 단위로 대조, Nvidia 10-Q 는 SEC 원문 HTML 을 내려받아 보증표(3.5+105.0+9.5=118.0)·에스크로 7.12억(최대 노출액 미반영)·지급 실적 없음·SB Energy(OpenAI 계열, 약 4.25GW)·신생 클라우드 자금 조달 지연 문구·'제3자에 못 팔면 Nvidia 가 용량 구매' 문구·320억 달러 약정을 확인하고, EDGAR 색인에서 제출일 2026-12-09 및 Nscale·Monarch 미언급(0회)을 확인. 460MW 는 MetroNews 기사(S4, Bloomberg 인용)로 출처 정정, 446억·300억·해지(단계 포기)는 MetroNews 논평, 450억·6년·55억·3월·Aker 6.3%·채용 중단은 TNW 로 확인하고 '보도에 따르면/Bloomberg 인용'으로 한정. TechCrunch 의 400억 달러 지분 투자·GPU 재판매 문장은 TechCrunch 본문에 있음을 확인(원 보도는 미확인이라 TechCrunch 서술로만 소개). 계산 45/6=7.5, 1.38/3=0.46, 30/5.5≈5.45, 0.712/3.5≈0.203, 비중 3.0/89.0/8.1% 재계산 일치. 2026-12-10 은 목요일. 모든 출처 published 가 페이지 날짜와 일치. 기존 글(10-29 신용보증 논의, 11-05 Microsoft 옵션, S-1 정정)과 달리 12-09 공사 중단·Anyscale 종료·10-Q 제출이라는 새 사건 중심."
+ },
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "Anthropic의 대형 컴퓨팅 계약이 걸린 Nscale Monarch 공사가 멈췄을 때 확인된 사실과 모르는 것은 무엇인가?",
+  "limitations": "계약서·Nscale-Nvidia 보증 합의 원문은 공개되지 않았고, 일부 숫자(300억·55억 달러, 460MW, 3월 상장 가능성, 해지권)는 Bloomberg 를 인용한 2차 보도(TNW·MetroNews)이며, 계산은 가정 단순 나눗셈임.",
+  "contributions": [
+   {
+    "kind": "calculation",
+    "section": "🏗 Monarch와 Anthropic 계약, 숫자를 다시 계산해 보기",
+    "excerpt": "1.38GW ÷ 3 = 0.46GW(460MW)이므로 두 보도는 같은 물",
+    "source_ids": [
+     "S1",
+     "S4",
+     "S5"
+    ],
+    "added_value": "TechCrunch의 '3분의 1'과 Bloomberg 인용 460MW가 같은 물량인지 나눗셈으로 대조하고, 450억÷6=75억 연 평균도 가정으로 표시"
+   },
+   {
+    "kind": "calculation",
+    "section": "🏦 Nvidia 분기 보고서는 신생 클라우드 금융에 대해 무엇을 적었나",
+    "excerpt": "(0.712 ÷ 3.5 ≈ 0.203)로 계산됩니다. 에스크로는 최대 노",
+    "source_ids": [
+     "S3"
+    ],
+    "added_value": "10-Q 보증 표의 3개 항목 합계 118.0 검증, 신생 클라우드 보증 비중 약 3%와 에스크로 약 20%를 계산"
+   },
+   {
+    "kind": "source_synthesis",
+    "section": "🧭 판단 기준: 이 소식을 우리 계획에 어떻게 반영할까",
+    "excerpt": "서로 다른 두 문서(Nscale 성명, Nvidia 10-Q)를 연결하면",
+    "source_ids": [
+     "S2",
+     "S3",
+     "S4",
+     "S6"
+    ],
+    "added_value": "Nscale 성명·MetroNews와 Nvidia SEC 문서를 연결해 개별 사업자 문제와 업계 공통 위험을 구분"
+   },
+   {
+    "kind": "decision_guide",
+    "section": "🧭 판단 기준: 이 소식을 우리 계획에 어떻게 반영할까",
+    "excerpt": "독자 상황에 따라 확인할 것이 다릅니다. 아래 표는 확인된 사실로 정리한 선택 기준이며 투자 조언이 아닙니다.",
+    "source_ids": [
+     "S1",
+     "S3",
+     "S4",
+     "S5"
+    ],
+    "added_value": "API 사용팀·인프라 계약 검토팀·지역 독자별 확인 항목과 판단 보류 조건을 표로 정리"
+   }
+  ]
+ }
+}
