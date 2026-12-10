@@ -10108,5 +10108,22 @@
    "https://wvmetronews.com/2026/12/09/going-deeper-on-nscale-pause-announcement/"
   ],
   "draft_id": "20261211_072204_4"
+ },
+ {
+  "date": "2026-12-11",
+  "title": "🔒 OpenCode가 공격 도구가 된 ClickFix 캠페인: 에이전트 권한을 어디부터 점검할까",
+  "topic": "ClickFix Campaign Targets Crypto Users with an AI Coding Agent (Microsoft Security Blog, 2026-12-08)",
+  "category": "AI 보안",
+  "source_url": "https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/12/opencode-clickfix.html"
+  },
+  "sources": [
+   "https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/",
+   "https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html",
+   "https://opencode.ai/docs/permissions/",
+   "https://opencode.ai/docs/config/"
+  ],
+  "draft_id": "20261211_072953_5"
  }
 ]
