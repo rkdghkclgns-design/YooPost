@@ -1,0 +1,88 @@
+{
+ "topic": "ClickFix Campaign Targets Crypto Users with an AI Coding Agent (Microsoft Security Blog, 2026-12-08)",
+ "source_url": "https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "ClickFix campaign targets crypto users with an AI coding agent",
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/",
+   "publisher": "Microsoft Security Blog",
+   "published": "2026-12-08",
+   "official": true
+  },
+  {
+   "id": "S2",
+   "title": "Hackers Turn OpenCode AI Coding Agent Into an Attack Tool Using Fake CAPTCHAs",
+   "url": "https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html",
+   "publisher": "The Hacker News",
+   "published": "2026-12-10",
+   "official": false
+  },
+  {
+   "id": "S3",
+   "title": "OpenCode Docs: Permissions",
+   "url": "https://opencode.ai/docs/permissions/",
+   "publisher": "OpenCode",
+   "published": "",
+   "official": true
+  },
+  {
+   "id": "S4",
+   "title": "OpenCode Docs: Config",
+   "url": "https://opencode.ai/docs/config/",
+   "publisher": "OpenCode",
+   "published": "",
+   "official": true
+  }
+ ],
+ "images": [
+  {
+   "id": "I1",
+   "image_url": "https://www.microsoft.com/en-us/security/blog/wp-content/uploads/2026/12/image-8-1024x683.webp",
+   "page_url": "https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/",
+   "caption": "이번 발표: 브라우저 이식·AI 실행기·매시간 갱신 작업으로 이어지는 전체 공격 흐름 다이어그램",
+   "credit": "Microsoft Security Blog (Figure 1)"
+  },
+  {
+   "id": "I2",
+   "image_url": "https://www.microsoft.com/en-us/security/blog/wp-content/uploads/2026/12/image-9.webp",
+   "page_url": "https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/",
+   "caption": "공격은 어떻게 이어졌나: 가짜 CAPTCHA 화면(Run 대화상자에 명령 붙여 넣기 유도)",
+   "credit": "Microsoft Security Blog (Figure 2)"
+  }
+ ],
+ "factcheck": {
+  "claims": 46,
+  "confirmed": 46,
+  "removed": [],
+  "note": "Opus 검증 (claude-opus-5-5): Microsoft 블로그(published_time 2026-12-08)·The Hacker News(Dec 10, 2026)·OpenCode Permissions/Config 문서를 curl로 다시 받아 주장 46개 대조. 수정: ①'귀속 안 됨·시작 시점 불명'의 주체를 Microsoft→The Hacker News 보도로 정정 ②확장 설치 경로를 PDFViewerExt로 정정, 헤드리스 브라우저·원격 디버깅·Secure Preferences 서술을 원문대로 ③도메인 등록일(2026-09-22)은 THN 출처로 분리 ④탐지·쿼리 미검증 문구를 원문 표현에 맞춤 ⑤관리형 설정=macOS MDM 관리형 환경설정으로 구체화, 기본 정책의 .env ask 예외 추가 ⑥표의 '관리형 정책 우회 못함' 단정을 완화. 보완: HOME·USERPROFILE 가짜 프로필 사실(Microsoft) 추가와 전역 설정 위치와의 연결(해석 명시). OPENCODE_CONFIG는 두 문서에 언급 없음(grep 0건)→'확인 못함' 유지. 인용 이미지 Figure 1·2를 curl로 열어 200 image/webp(1024x683, 690x1022) 확인. 침해 지표는 도메인만 defang 형태로 언급, 해시·명령 원문·쿼리는 싣지 않아 방어 설명 수준."
+ },
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "AI 코딩 에이전트가 설치된 PC에서 가짜 CAPTCHA 공격이 어떻게 에이전트를 악용했고, 내 환경에서는 무엇부터 점검해야 하는가",
+  "limitations": "악성 샘플을 직접 실행·재현하지 않았고 Microsoft 블로그·The Hacker News 보도·OpenCode 문서를 읽고 정리했다. 피해 규모·시작 시점·배후는 공개되지 않았으며, OpenCode 문서에 OPENCODE_CONFIG 설명이 없어 관리형 설정과의 우선순위는 확인하지 못했다. 표의 '연결해 볼 점'은 해석이다. HOME 변경과 전역 설정 위치를 잇는 부분도 해석이다.",
+  "contributions": [
+   {
+    "kind": "source_synthesis",
+    "section": "🔗 두 문서를 이으면 보이는 것: 에이전트 권한 설정이 곧 공격 표면",
+    "excerpt": "문서에 따르면 OpenCode는 기본 정책이 모든 동작을 **허용**하고, 규칙이 하나도 맞지 않으면 '묻기",
+    "source_ids": [
+     "S1",
+     "S3",
+     "S4"
+    ],
+    "added_value": "Microsoft가 관측한 '권한 전부 허용' 설정을 OpenCode 문서의 기본 정책·policies·설정 우선순위와 연결해 방어 지점을 제시하고, 문서로 확인되지 않는 부분(OPENCODE_CONFIG)을 명시"
+   },
+   {
+    "kind": "decision_guide",
+    "section": "🛡 우리 환경에서 무엇부터 점검할까: 상황별 판단 기준",
+    "excerpt": "정상적인 CAPTCHA는 Run 대화상자나 PowerShell에 명령을 붙여 넣으라고 요구하지 않습니다",
+    "source_ids": [
+     "S1",
+     "S3"
+    ],
+    "added_value": "개인·개발자·보안 담당자 상황별로 먼저 할 일과 근거 문서를 표로 정리"
+   }
+  ]
+ }
+}
