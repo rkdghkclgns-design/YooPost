@@ -10072,5 +10072,22 @@
    "https://support.google.com/chrome/answer/16988996"
   ],
   "draft_id": "20261211_071159_2"
+ },
+ {
+  "date": "2026-12-11",
+  "title": "🧠 CausalViT 논문 분석: 400만 토큰 영상 인코더, 56.6배 수치는 어디까지 믿을까",
+  "topic": "CausalViT: A Native Causal Vision Encoder at Million-Token Scale (arXiv 2612.11463, 2026-12-07) / Hugging Face Papers 2026-12-10 오늘의 논문",
+  "category": "AI 논문 분석",
+  "source_url": "https://arxiv.org/abs/2612.11463",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/12/causalvit-400-566.html"
+  },
+  "sources": [
+   "https://arxiv.org/abs/2612.11463",
+   "https://arxiv.org/html/2612.11463v2",
+   "https://causalvit.github.io/",
+   "https://huggingface.co/papers/2612.11463"
+  ],
+  "draft_id": "20261211_071706_3"
  }
 ]
