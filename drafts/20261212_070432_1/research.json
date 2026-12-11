@@ -1,0 +1,120 @@
+{
+ "topic": "MAI Code 2.1 — Microsoft AI 코딩 모델 (Artificial Analysis Coding Agent Index 53점, 2026-12-10)",
+ "source_url": "https://artificialanalysis.ai/models/mai-code-2-1",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "MAI Code 2.1 - Intelligence, Performance & Price Analysis",
+   "url": "https://artificialanalysis.ai/models/mai-code-2-1",
+   "publisher": "Artificial Analysis",
+   "published": "2026-12-10",
+   "official": false
+  },
+  {
+   "id": "S2",
+   "title": "MAI Code 2.1: Microsoft's own model matches GPT-6.2 Astra on the public coding index, with no card, no API and no date",
+   "url": "https://hol.org/blog/mai-code-2-1",
+   "publisher": "HOL",
+   "published": "2026-12-10",
+   "official": false
+  },
+  {
+   "id": "S3",
+   "title": "Microsoft MAI Code 2.1 codes just like Astra, but at one-tenth the price",
+   "url": "https://www.techzine.eu/news/applications/146516/microsoft-mai-code-2-1-codes-just-like-astra-but-at-one-tenth-the-price/",
+   "publisher": "Techzine Global",
+   "published": "2026-12-11",
+   "official": false
+  },
+  {
+   "id": "S4",
+   "title": "MAI Code 2.1 Ties GPT-6.2 Astra on Coding Agent Index at $0.52 a Task",
+   "url": "https://i10x.ai/news/mai-code-2-1-coding-agent-index-53-gpt-6-2-astra-price-per-task",
+   "publisher": "i10x",
+   "published": "2026-12-10",
+   "official": false
+  },
+  {
+   "id": "S5",
+   "title": "MAI Code 2 and Code 2 Flash: Everyday coding at scalable prices",
+   "url": "https://microsoft.ai/news/introducing-mai-code-2-and-mai-code-2-flash/",
+   "publisher": "Microsoft AI",
+   "published": "2026-11-17",
+   "official": true
+  },
+  {
+   "id": "S6",
+   "title": "Microsoft says MAI Code 2 matches 98% of GPT-6.1 Sol at 40% of the price",
+   "url": "https://thenextweb.com/news/microsoft-mai-code-2-licensed-weights-ignite",
+   "publisher": "The Next Web",
+   "published": "2026-11-19",
+   "official": false
+  },
+  {
+   "id": "S7",
+   "title": "Microsoft's MAI-Code-2.1 hits Arena's top 13 at 5% of Claude's price",
+   "url": "https://alphasignal.ai/news/microsoft-s-mai-code-2-1-hits-arena-s-top-13-at-5-of-claude-s-price",
+   "publisher": "AlphaSignal",
+   "published": "2026-11-25",
+   "official": false
+  }
+ ],
+ "images": [
+  {
+   "id": "I1",
+   "image_url": "https://i10x.ai/news/wp-content/uploads/2026/12/mai-code-2-1-coding-agent-index-scores.webp",
+   "page_url": "https://i10x.ai/news/mai-code-2-1-coding-agent-index-53-gpt-6-2-astra-price-per-task",
+   "caption": "MAI Code 2.1 벤치마크 성능: 모델별 Coding Agent Index 점수 차트",
+   "credit": "i10x (Artificial Analysis 데이터 기반)"
+  }
+ ],
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "MAI Code 2.1의 'Astra와 같은 점수, 10분의 1 비용'이라는 주장을 팀의 코딩 모델 선택에 어디까지 쓸 수 있는가",
+  "limitations": "직접 실행·테스트 없음. 점수는 Artificial Analysis 단일 측정(매체 보도로 확인, AA 모델 페이지에는 점수·비용 미표시), 비용은 MAI Code 2 프로모션 단가 기반 추정이며 2.1 정식 가격·모델 카드·API는 미공개. Copilot 제공 여부는 매체마다 엇갈림.",
+  "contributions": [
+   {
+    "kind": "calculation",
+    "section": "💰 작업당 비용 계산: 10분의 1은 어떤 조건의 숫자인가",
+    "excerpt": "Techzine은 같은 지수에서 GPT-6.2 Astra의 작업당 비용을 약 5달러로 전하므로 0.52÷5로 계산하면 약 10분의 1이 됩니다. Gemini 4 Neon은 i10x 계산으로 6.86달러라서 0.52÷",
+    "source_ids": [
+     "S2",
+     "S3",
+     "S4"
+    ],
+    "added_value": "서로 다른 출처의 작업당 비용과 점수를 나눠 비용 배수와 점수 비율을 직접 계산하고, 프로모션 단가 가정을 명시함"
+   },
+   {
+    "kind": "decision_guide",
+    "section": "🧭 우리 팀에 맞을까: 상황별 선택 기준",
+    "excerpt": "코드 읽기·질의응답이 많은 팀**이라면 SWE-Atlas-QnA-AA 68%가 의미 있는 신호입니다. 저장소를 이해하고 질문에 답하는 작업에서 Astra(55%)보다 높게 측정됐습",
+    "source_ids": [
+     "S2",
+     "S3",
+     "S4"
+    ],
+    "added_value": "세부 벤치마크 강약을 팀 작업 유형별 선택·제외 기준으로 바꿈"
+   },
+   {
+    "kind": "comparison",
+    "section": "📊 MAI Code 2.1 벤치마크 성능: 53점의 구성",
+    "excerpt": "세부 항목을 보면 **SWE-Atlas-QnA-AA 68%**로 Gemini 4 Neon과 같고(Astra는 55%), **Terminal-Bench 4.1은 54%**로 MAI ",
+    "source_ids": [
+     "S2",
+     "S3",
+     "S4"
+    ],
+    "added_value": "같은 총점 안의 세부 항목 강약과 하네스 차이를 짚어 우열 단정을 피함"
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 58,
+  "confirmed": 56,
+  "removed": [
+   "과제마다 3번 실행합니다. (Coding Agent Index 반복 횟수 — 출처에서 확인 안 됨)",
+   "Coding Agent Index가 GitHub Copilot CLI 안에서 세 묶음의 '평균'을 낸다는 서술 (평균 방식 미확인, 모델마다 자체 하네스에서 측정하는 것으로 고침)"
+  ],
+  "note": "Opus 검증 (claude-opus-5-5). S1~S6 을 다시 열어 수치·날짜·가격·스펙을 하나씩 대조, published 6개 모두 페이지 날짜와 일치. S1(AA 모델 페이지)에는 점수·비용이 없어 해당 수치는 S2·S3·S4 로 확인하고 editorial source_ids 를 수정. 고친 것: 2.1 의 Copilot 제공 여부를 '선택 가능'에서 '보도 엇갈림(hol.org 선택 가능 / Techzine 아직 미제공, GitHub 지원 모델 문서·변경 기록에 2.1 없음)'으로(본문·표·FAQ·맺음말), 턴 수 '4배 가까이'→'약 4배'(208/51), 가격 2배 가정 계산에서 '최대' 삭제·캐시 단가 가정 명시, Claude 계열 점수 '58'→'56~58'. 추가: AlphaSignal(S7, 2026-11-25) 로 MAI-Code-2.1 의 Arena WebDev 1,717점·13위 선등장 사실. Microsoft AI 뉴스 목록(microsoft.ai/news)·모델 페이지·GitHub 변경 기록을 확인했으나 2.1 공식 글은 없어 공식 출처는 S5(MAI Code 2) 하나로 유지. 가격 2배 계산은 본문에 '가정 계산'으로 표시돼 있음. 이미지 I1 은 200 image/webp 1344x768 확인. EGRESS_BLOCKED 출처 없음."
+ }
+}
