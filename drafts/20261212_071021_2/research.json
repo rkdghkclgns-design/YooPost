@@ -1,0 +1,127 @@
+{
+ "topic": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+ "source_url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "CMA launches investigation into Meta preventing rival AI agents being used via WhatsApp",
+   "url": "https://gov.uk/government/news/cma-launches-investigation-into-meta-preventing-rival-ai-agents-being-used-via-whatsapp",
+   "publisher": "UK Competition and Markets Authority",
+   "official": true,
+   "published": "2026-12-09"
+  },
+  {
+   "id": "S2",
+   "title": "Instinct brings its AI agent to Google Messages with RCS support",
+   "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
+   "publisher": "TechCrunch",
+   "official": false,
+   "published": "2026-12-10"
+  },
+  {
+   "id": "S3",
+   "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+   "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+   "publisher": "TechCrunch",
+   "official": false,
+   "published": "2026-12-10"
+  },
+  {
+   "id": "S4",
+   "title": "Meta is banning a Muse rival from WhatsApp in the US and most other countries, founder says",
+   "url": "https://www.engadget.com/2342919/meta-is-banning-instinct-from-whatsapp-in-the-us-and-most-other-countries-founder-says/",
+   "publisher": "Engadget",
+   "official": false,
+   "published": "2026-12-10"
+  },
+  {
+   "id": "S5",
+   "title": "Instinct could lose WhatsApp on December 14, but you can still text it elsewhere",
+   "url": "https://www.digitaltrends.com/social-media/instinct-could-lose-whatsapp-on-december-14-but-you-can-still-text-it-elsewhere/",
+   "publisher": "Digital Trends",
+   "official": false,
+   "published": "2026-12-10"
+  },
+  {
+   "id": "S6",
+   "title": "UK launches investigation into Meta's AI dominance on WhatsApp",
+   "url": "https://www.euronews.com/2026/12/09/uk-launches-investigation-into-metas-ai-dominance-on-whatsapp",
+   "publisher": "Euronews",
+   "official": false,
+   "published": "2026-12-09"
+  },
+  {
+   "id": "S7",
+   "title": "Instinct AI Agent Leaves WhatsApp Dec 14: Where to Text It",
+   "url": "https://geekblog.net/tech-news/instinct-ai-agent-leaves-whatsapp-december-14-rcs-google-messages/",
+   "publisher": "GeekBlog",
+   "official": false,
+   "published": "2026-12-11"
+  },
+  {
+   "id": "S8",
+   "title": "Instinct 공식 홈페이지",
+   "url": "https://instinct.com/",
+   "publisher": "Instinct",
+   "official": true
+  }
+ ],
+ "images": [],
+ "images_none_reason": "공식 출처인 CMA 페이지와 Instinct 홈페이지 본문에 이 글 내용을 보여 주는 도표·화면이 없고, 보도 매체의 사진은 공식 본문 그림이 아니어서 넣지 않음",
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "Instinct 같은 메신저 기반 AI 에이전트가 WhatsApp에서 빠질 때 사용자는 어떤 채널로 무엇을 옮겨야 하는가",
+  "limitations": "Instinct·Meta의 공식 문서와 X 원문은 읽지 못했고 직접 설치·실행하지 않았다. 채널별 세부 기능, 한국 지원 일정, 12월 14일 이후 실제 적용 모습은 확인되지 않았다. RCS는 현재 미국 한정이라는 점이 여러 보도에서 일치한다.",
+  "contributions": [
+   {
+    "kind": "decision_guide",
+    "section": "🛠 내 에이전트를 옮기기 전 점검 순서",
+    "excerpt": "내 지역이 유럽·브라질·튀르키예인지 확인합니다. 해당되면 WhatsApp 이용이 유지된다고 창업자가 밝혔습니다.",
+    "source_ids": [
+     "S3",
+     "S4",
+     "S5",
+     "S7"
+    ],
+    "added_value": "보도별로 흩어진 지역 예외·대체 채널·이전 조언을 사용자 상황별 점검 순서로 재배열"
+   },
+   {
+    "kind": "source_synthesis",
+    "section": "🏛 영국 CMA 조사: 규제 쪽에서는 무슨 일이",
+    "excerpt": "유럽위원회가 올해 6월 Meta에 접근료 폐지와 금지 이전 조건의 무료 접근 복원을 명령했다고 정리했습니다.",
+    "source_ids": [
+     "S1",
+     "S4",
+     "S5",
+     "S6"
+    ],
+    "added_value": "CMA 공식 페이지, Euronews의 정책 경과, Digital Trends의 약관 적용일, Engadget의 Meta 반박을 연결해 타임라인 표로 정리"
+   },
+   {
+    "kind": "comparison",
+    "section": "📱 대체 채널 비교: 어디로 옮길까",
+    "excerpt": "채널마다 지원 지역과 상태가 달라서 우열을 매길 수는 없고, 내 상황에 맞는 조건을 비교하는 정도만 가능합니다.",
+    "source_ids": [
+     "S2",
+     "S3",
+     "S5",
+     "S7"
+    ],
+    "added_value": "채널별 확인된 상태와 확인되지 않은 점을 같은 기준으로 나란히 비교"
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 62,
+  "confirmed": 56,
+  "removed": [
+   "TechCrunch는 Instinct가 소비자가 이미 대화하는 곳으로 찾아가는 전략이고 Meta는 전용 앱 중심이라고 비교했습니다.",
+   "또한 Bloomberg 인터뷰를 인용한 TechCrunch는 Instinct가 자체 앱을 배포하는 흐름을 메신저 의존을 줄이는 대응으로 소개했지만, 이것이 사업 전략의 전환인지는 회사가 밝히지 않았습니다.",
+   "Muse 주된 접점: 전용 앱, WhatsApp·Instagram 등 Meta 서비스 안 (출처에 없음 → CMA 설명 'WhatsApp 안에 눈에 띄게 배치'로 교체)",
+   "창업자 노아 신은 12월 10일 X에 (X 글 날짜 미확인 → 날짜 삭제)",
+   "이 지역에서는 규제 당국이 경쟁 AI 비서를 막는 Meta의 제한에 대응해 왔고 (TechCrunch 귀속 미확인)",
+   "RCS 연동이 미국에 한정되는지에 관한 보도의 엇갈림도 풀리지 않았습니다. (TechCrunch 2건·Digital Trends 모두 현재 미국 한정으로 일치 → 수정)"
+  ],
+  "note": "Opus 검증: S1~S8 을 WebFetch 로 다시 열어 주장 62개 대조. 수정: 유럽위원회 6월 조치를 '잠정 조치'→'접근료 폐지·무료 접근 복원 명령'(Euronews 표현), WhatsApp 금지 방침 '범용'→'제3자 AI 챗봇', Muse 문단 중복 수치 정리·걸프 6개국 명시, Meta 반박 대상 '영국 규제 당국'으로 한정, CMA 검토 대상 '영향받은 제3자 증거'로 정정. 12월 14일: 신은 '제한'이라 썼으나 TechCrunch '제거'·Digital Trends '대부분 나라에서 접근 불가' — Instinct 는 예외 지역(유럽·브라질·튀르키예) 밖에서 이용 종료로 정리. RCS: TechCrunch 2건·Digital Trends·GeekBlog 모두 현재 미국 한정, 해외는 '곧' → 미국 한정으로 확정. Digital Trends 1월 15일 약관 적용을 타임라인에 추가. 모든 출처 published 가 페이지 표기 날짜와 일치(S8 instinct.com 은 날짜 없음, 저작권 표기만 2026). EGRESS_BLOCKED 출처 없음."
+ }
+}
