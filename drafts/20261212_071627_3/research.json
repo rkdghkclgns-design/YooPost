@@ -1,0 +1,107 @@
+{
+ "topic": "ECOS: Exploration-Calibrated On-Policy Self-Distillation (arXiv 2612.09310, 2026-12-06) / Hugging Face Papers·AI Weekly 보도",
+ "source_url": "https://arxiv.org/abs/2612.09310",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "ECOS: Exploration-Calibrated On-Policy Self-Distillation (arXiv abstract)",
+   "url": "https://arxiv.org/abs/2612.09310",
+   "publisher": "arXiv",
+   "published": "2026-12-06",
+   "official": true
+  },
+  {
+   "id": "S2",
+   "title": "ECOS: Exploration-Calibrated On-Policy Self-Distillation (arXiv HTML 본문)",
+   "url": "https://arxiv.org/html/2612.09310",
+   "publisher": "arXiv",
+   "published": "2026-12-06",
+   "official": true
+  },
+  {
+   "id": "S3",
+   "title": "ECOS: Exploration-Calibrated On-Policy Self-Distillation (Hugging Face Papers)",
+   "url": "https://huggingface.co/papers/2612.09310",
+   "publisher": "Hugging Face",
+   "published": "2026-12-06",
+   "official": false
+  },
+  {
+   "id": "S4",
+   "title": "ECOS curbs seed-to-seed collapse in LLM self-distillation",
+   "url": "https://aiweekly.co/alerts/ecos-curbs-seed-to-seed-collapse-in-llm-self-distillation",
+   "publisher": "AI Weekly",
+   "published": "2026-12-09",
+   "official": false
+  },
+  {
+   "id": "S5",
+   "title": "Rethinking On-Policy Self-Distillation for Thinking Models",
+   "url": "https://arxiv.org/abs/2607.05184",
+   "publisher": "arXiv",
+   "published": "2026-07-06",
+   "official": true
+  },
+  {
+   "id": "S6",
+   "title": "Self-Distilled Reasoner: On-Policy Self-Distillation for Large Language Models",
+   "url": "https://arxiv.org/abs/2601.18734",
+   "publisher": "arXiv",
+   "published": "2026-01-26",
+   "official": true
+  }
+ ],
+ "images": [
+  {
+   "id": "I1",
+   "image_url": "https://cdn-uploads.huggingface.co/production/uploads/66f3800367e707182cfabc92/xPumIVQ5gZQBM6TgStjrB.png",
+   "page_url": "https://huggingface.co/papers/2612.09310",
+   "caption": "ECOS 동작 개요: 학생 샘플링, 외삽 타깃 생성, 완료 엔트로피 플럭스로 타깃 보정",
+   "credit": "Huang et al., ECOS (arXiv 2612.09310) — Hugging Face Papers 저자 게시 그림"
+  }
+ ],
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "자기 증류에 보상 외삽을 더하면 왜 시드마다 붕괴하고, ECOS는 어떤 비용으로 이를 고치며 어디까지 믿어도 되는가",
+  "limitations": "논문·요약·보도를 읽고 정리했으며 재현 실험은 하지 않았다. 평가는 Qwen3와 단일 완료문 과제에 한정되고, 선행 연구와의 연결·도입 기준은 글쓴이의 해석이다. 절제 표(54.6)는 시드 3개 평균, 5시드 표(52.2)는 시드 42~46 집계라 두 표를 섞어 계산하지 않았다.",
+  "contributions": [
+   {
+    "kind": "calculation",
+    "section": "📊 정확도 표 읽기: 평균은 오르고 편차는 줄었다",
+    "excerpt": "눈에 띄는 대목은 8B입니다. 외삽을 더한 ExOPSD(67.1)가 일반 OPSD(69.2)보다 오히려 낮아, 외삽이 항상 이득이 아니라는 점을 보여 줍니다.",
+    "source_ids": [
+     "S1",
+     "S2"
+    ],
+    "added_value": "논문 표의 평균 정확도에서 ECOS−ExOPSD, ECOS−OPSD 차이와 표준편차 감소율(약 65%)을 직접 계산해 규모별로 이득이 다름을 보였다."
+   },
+   {
+    "kind": "source_synthesis",
+    "section": "🔗 선행 연구와 엮어 읽기: 외삽 붕괴와 사고 모델의 붕괴는 같은 문제일까",
+    "excerpt": "두 연구는 모델·과제·평가 방식이 달라 같은 현상이라고 단정할 수 없고, ECOS 논문이 사고 모델의 추론 벤치마크에서 검증됐다는 근거도 이 글에서 확인하지 못했습니다.",
+    "source_ids": [
+     "S2",
+     "S5"
+    ],
+    "added_value": "ECOS와 사고 모델 OPSD 논문의 공통 징후(엔트로피·분기 지점 감소)를 표로 대응시키되 비교 조건이 다름을 명시했다."
+   },
+   {
+    "kind": "decision_guide",
+    "section": "🧰 내 학습에 적용해도 될까: 판단 기준",
+    "excerpt": "다만 이것은 논문의 한 설정(Physics-1.7B)에서 나온 결과이며 다른 과제에서 같은 순서가 유지되는지는 보고되지 않았습니다.",
+    "source_ids": [
+     "S2"
+    ],
+    "added_value": "상황별(불안정/안정/검증 불가/결정적 출력/다단계 에이전트) 적용 여부와 근거를 정리하고 모니터링 지표 선택 기준을 제시했다."
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 94,
+  "confirmed": 93,
+  "removed": [
+   "ECOS 공개 코드가 아직 유지되는 곳은 확인되지 않았다는 검색 결과가 있으므로 (Hugging Face Papers 페이지에 공식 GitHub 저장소 AMAP-ML/ECOS 연결이 확인되어 해당 근거 삭제·문장 교체)"
+  ],
+  "note": "Opus 검증: arXiv 초록(2612.09310·2607.05184·2601.18734·2611.12232)과 arXiv HTML 본문 표 1~5·본문 수치, Hugging Face Papers 페이지(저자 요약 댓글·GitHub 연결), AI Weekly 기사를 다시 열어 수치·날짜·이름·스펙을 대조. 표 1·2·3·4·5 수치, 15개 설정·12/15·14/15·7.8·Material-4B −0.3, 1.5%/118스텝/73.5GB, 8.9%(최대 25%)/1.7%, ω 0.05~0.30 모두 일치. 계산값(11.7점·약 65%·20점·표 차이 열) 재계산 확인. 수정: 절제 54.6(시드 3개 평균)과 5시드 52.2(시드 42~46) 집계 차이를 원문 근거로 경고 박스에 명시, AI Weekly 서술을 '초록에 수치 없음'으로 정정, S3 published 를 페이지 표기(Published on Dec 6)에 맞춰 2026-12-06 으로 수정, Hugging Face 저자 게시 개요 그림(3742px, image/png 확인)을 I1 로 추가. EGRESS_BLOCKED 출처 없음(GitHub 저장소 직접 열람은 403 이라 출처로 넣지 않고 HF 페이지 연결만 서술)."
+ }
+}
