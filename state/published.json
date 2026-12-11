@@ -10162,5 +10162,25 @@
    "https://alphasignal.ai/news/microsoft-s-mai-code-2-1-hits-arena-s-top-13-at-5-of-claude-s-price"
   ],
   "draft_id": "20261212_070432_1"
+ },
+ {
+  "date": "2026-12-12",
+  "title": "💬 Instinct, 12월 14일 WhatsApp에서 빠진다: 내 AI 에이전트는 어느 채널로 옮겨야 할까",
+  "topic": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+  "category": "AI 도구",
+  "source_url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/12/instinct-12-14-whatsapp-ai.html"
+  },
+  "sources": [
+   "https://gov.uk/government/news/cma-launches-investigation-into-meta-preventing-rival-ai-agents-being-used-via-whatsapp",
+   "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
+   "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+   "https://www.engadget.com/2342919/meta-is-banning-instinct-from-whatsapp-in-the-us-and-most-other-countries-founder-says/",
+   "https://www.digitaltrends.com/social-media/instinct-could-lose-whatsapp-on-december-14-but-you-can-still-text-it-elsewhere/",
+   "https://geekblog.net/tech-news/instinct-ai-agent-leaves-whatsapp-december-14-rcs-google-messages/",
+   "https://instinct.com/"
+  ],
+  "draft_id": "20261212_071021_2"
  }
 ]
