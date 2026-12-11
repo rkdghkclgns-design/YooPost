@@ -7,12 +7,12 @@
  "phase": "사실 검증",
  "fallback": {
   "provider": "codex",
-  "status": "writing",
+  "status": "waiting",
   "category": "AI 공모주 분석",
   "taken_over": "2026-12-11T19:36:06+09:00",
   "first_taken_over": "2026-12-11T09:01:03+09:00",
   "reason": "실행 종료",
-  "last_result": "skipped"
+  "last_result": "failed"
  },
- "note": "다른 주제 재작성 2회 후 보류: 2026-11-27~2026-12-11 공개분을 task.json의 이전 시도 기록, rejected-candidates.json, brief-7.md의 발행 기록과 대조했습니다. 앞선 5회 시도에서 Anthropic 자료는 14일 기간 밖이며, 제논·인터엑스 등은 이미 기록된 동일 IPO의 일정 또는 발행조건 후속으로 제외됐고, 엠디에스코리아는 AI 기업이 아닌 것으로 확인됐습니다. 이 기록에서 기간·주제 적격성·비중복 조건을 모두 만족하는 다른 AI 공모 이슈가 확인되지 않아 후보를 선정하지 않"
+ "note": "결과 파일 형식이 올바르지 않습니다: result.json"
 }
