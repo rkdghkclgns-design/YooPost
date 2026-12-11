@@ -1,0 +1,105 @@
+{
+ "topic": "Hawley introduces AI Data Center Moratorium bill to protect American families (Moratorium on AI Data Centers Act, 2026-12-09)",
+ "source_url": "https://www.hawley.senate.gov/hawley-introduces-ai-data-center-moratorium-bill-to-protect-american-families/",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Hawley Introduces AI Data Center Moratorium Bill to Protect American Families",
+   "url": "https://www.hawley.senate.gov/hawley-introduces-ai-data-center-moratorium-bill-to-protect-american-families/",
+   "publisher": "Office of Sen. Josh Hawley",
+   "published": "2026-12-09",
+   "official": true
+  },
+  {
+   "id": "S2",
+   "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
+   "url": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
+   "publisher": "TechCrunch",
+   "published": "2026-12-09",
+   "official": false
+  },
+  {
+   "id": "S3",
+   "title": "Hawley proposes conditional one-year pause on AI data center projects",
+   "url": "https://www.unite.ai/hawley-proposes-conditional-one-year-pause-on-ai-data-center-projects/",
+   "publisher": "Unite.AI",
+   "published": "2026-12-09",
+   "official": false
+  },
+  {
+   "id": "S4",
+   "title": "Republican Senator Wants to Freeze AI Data Center Boom as Congress Pushes to Expand It",
+   "url": "https://decrypt.co/383206/republican-senator-freeze-ai-data-center-boom-congress-pushes-expand",
+   "publisher": "Decrypt",
+   "published": "2026-11-12",
+   "official": false
+  },
+  {
+   "id": "S5",
+   "title": "Hawley backs data center moratorium as Washington weighs new restrictions",
+   "url": "https://kutv.com/news/connect-to-congress/hawley-backs-data-center-moratorium-as-washington-weighs-new-restrictions-artificial-intelligence-midterm-elections-electricity-water-usage",
+   "publisher": "KUTV (The National News Desk)",
+   "published": "2026-11-12",
+   "official": false
+  },
+  {
+   "id": "S6",
+   "title": "Moratorium on AI Data Centers Act (bill text, 119th Congress, 2d Session)",
+   "url": "https://www.hawley.senate.gov/wp-content/uploads/2026/12/OFFICIAL-Moratorium-on-AI-Data-Centers-Act.pdf",
+   "publisher": "Office of Sen. Josh Hawley",
+   "published": "2026-12-09",
+   "official": true
+  }
+ ],
+ "images": [],
+ "images_none_reason": "공식 출처(홀리 의원실 보도자료)의 본문에는 로고 외에 그림이 없고 법안 PDF 는 이미지가 아니며, TechCrunch 본문 사진은 Getty 대표 사진이라 인용하지 않음.",
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "홀리 상원의원의 AI 데이터센터 모라토리엄 법안은 무엇을 요구하며, 통과 가능성과 독자가 지켜볼 지점은 무엇인가?",
+  "limitations": "법안 원문(의원실 PDF)은 발의 초안이라 위원회 이름·법안 번호가 빈칸이며 congress.gov 에서 번호를 확인하지 못함. 표결 일정 미확인. 직접 실행·실측 없음. 연평균 증가율은 단순 복리 가정 계산. 여론·전력 수치와 상원 73대 25 표결은 11월 12일 보도 기준.",
+  "contributions": [
+   {
+    "kind": "calculation",
+    "section": "🧮 전력 수요를 숫자로 보면: 왜 요금 문제가 되나요?",
+    "excerpt": "이 계산은 출처의 두 수치를 그대로 쓰고 **연 단위 복리 증가**라는 단순 가정을 더한 것입니다.",
+    "source_ids": [
+     "S4"
+    ],
+    "added_value": "183TWh→426TWh 두 수치로 증가량·배율·연평균 증가율을 계산하고 가정과 한계를 표시"
+   },
+   {
+    "kind": "comparison",
+    "section": "📊 세 가지 접근 비교: 홀리 법안·샌더스 법안·연방 허가 법안",
+    "excerpt": "**핵심 차이**는 홀리 법안이 ‘건설을 멈출지’보다 **‘비용과 정보를 누가 부담하고 공개하느냐’**에 조건을 건다는 점입니다.",
+    "source_ids": [
+     "S1",
+     "S4",
+     "S5",
+     "S6"
+    ],
+    "added_value": "세 입법 흐름을 같은 질문으로 비교하고 확인되지 않은 칸을 구분"
+   },
+   {
+    "kind": "decision_guide",
+    "section": "🧭 독자 상황별 판단 기준",
+    "excerpt": "정리하면 **지금 당장 바뀌는 것은 없고**, 바뀔 수 있는 방향이 구체화됐습니다.",
+    "source_ids": [
+     "S1",
+     "S2",
+     "S5",
+     "S6"
+    ],
+    "added_value": "독자 유형별로 지켜볼 지표와 근거를 제시"
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 46,
+  "confirmed": 44,
+  "removed": [
+   "법안 PDF 원문은 열리지 않아 직접 확인하지 못했다는 점도 미리 밝힙니다. (PDF 를 열어 원문으로 대체)",
+   "또한 Unite.AI 는 별도로 샌더스 의원의 법안 번호를 언급하지 않았으므로 이 글에서도 번호는 쓰지 않습니다. (근거 없는 문장 삭제)"
+  ],
+  "note": "Opus 검증. S1~S5 를 다시 열어 페이지 날짜(모두 published 와 일치: S1·S2·S3 2026-12-09, S4·S5 2026-11-12)와 주장 대조. 작성 단계에서 404 였던 법안 PDF(S6)를 의원실 사이트에서 직접 내려받아 확인 — 20MW 기준, 법 시행일부터 1년, 구속력 있는 요금 보장·수요 공개·취소 시 비용 전가 금지, 제3자 감사인, 국방·연구 시설 제외, 주 법무장관 parens patriae 소송, 위원회·법안 번호 빈칸, 홀리 단독 발의를 원문으로 확인해 Unite.AI(AI 에이전트 저자) 단독 근거를 법안 원문 근거로 교체. 수정: 아모데이 12/8 X 글은 TechCrunch 원문상 캘리포니아 법안(ASSURE Act 등)에 관한 것이라 명시, UMass 조사는 '9월 조사'→'9월 14일 발표(8/21~26 조사)', 핑크 경고 시점 10월(Decrypt '지난달'), 350억 달러는 KUTV 원문대로 송전 요금 조항 설명 보강, 보도자료와 원문의 지방정부 의무 차이 경고. Decrypt(183→426TWh, Pew 60%, 73대 25, GRID Act 2월, 11/11 게시)와 KUTV(거부권·트럼프 발언·350억 달러·공동발의자 20명) 수치 원문 일치. congress.gov 법안 번호는 검색으로 확인되지 않아 '빈칸'으로 기술. 계산(243TWh, 2.33배, 약 15%) 재계산 확인."
+ }
+}
