@@ -10142,5 +10142,25 @@
    "https://www.unite.ai/claude-code-access-raised-project-starts-without-clear-paper-gains/"
   ],
   "draft_id": "20261211_073456_6"
+ },
+ {
+  "date": "2026-12-12",
+  "title": "🤖 MAI Code 2.1, GPT-6.2 Astra와 같은 53점에 작업당 0.52달러: 어디까지 믿을 수 있나",
+  "topic": "MAI Code 2.1 — Microsoft AI 코딩 모델 (Artificial Analysis Coding Agent Index 53점, 2026-12-10)",
+  "category": "AI 언어 모델",
+  "source_url": "https://artificialanalysis.ai/models/mai-code-2-1",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/12/mai-code-21-gpt-62-astra-53-052.html"
+  },
+  "sources": [
+   "https://artificialanalysis.ai/models/mai-code-2-1",
+   "https://hol.org/blog/mai-code-2-1",
+   "https://www.techzine.eu/news/applications/146516/microsoft-mai-code-2-1-codes-just-like-astra-but-at-one-tenth-the-price/",
+   "https://i10x.ai/news/mai-code-2-1-coding-agent-index-53-gpt-6-2-astra-price-per-task",
+   "https://microsoft.ai/news/introducing-mai-code-2-and-mai-code-2-flash/",
+   "https://thenextweb.com/news/microsoft-mai-code-2-licensed-weights-ignite",
+   "https://alphasignal.ai/news/microsoft-s-mai-code-2-1-hits-arena-s-top-13-at-5-of-claude-s-price"
+  ],
+  "draft_id": "20261212_070432_1"
  }
 ]
