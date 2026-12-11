@@ -1,0 +1,84 @@
+{
+ "topic": "F5 AI Guardrails and Red Team SSRF CVE-2026-144435 exploited — CISA KEV (2026-12-09) / The Hacker News: F5 Warns of Two Actively Exploited Flaws",
+ "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "CISA Known Exploited Vulnerabilities Catalog — CVE-2026-144435 F5 AI Guardrails and Red Team (added 2026-12-09)",
+   "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+   "publisher": "CISA",
+   "published": "2026-12-09",
+   "official": true
+  },
+  {
+   "id": "S2",
+   "title": "F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability",
+   "url": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html",
+   "publisher": "The Hacker News",
+   "published": "2026-12-10",
+   "official": false
+  },
+  {
+   "id": "S3",
+   "title": "CVE-2026-144435 & CVE-2026-145717: Two Actively Exploited F5 Vulnerabilities",
+   "url": "https://socprime.com/blog/cve-2026-144435-and-cve-2026-145717-two-actively-exploited-f5-vulnerabilities-threaten-enterprise-and-ai-security-infrastructure/",
+   "publisher": "SOC Prime",
+   "published": "2026-12-10",
+   "official": false
+  },
+  {
+   "id": "S4",
+   "title": "F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability (CVE-2026-144435)",
+   "url": "https://www.defconlevel.com/alert/2026-12-09-f5-ai-guardrails-and-red-team-server-side-request-forgery-vulnerability-cve-2026-144435",
+   "publisher": "DEFCON Level",
+   "published": "2026-12-09",
+   "official": false
+  },
+  {
+   "id": "S5",
+   "title": "NVD CVE-2026-144435 record (CNA: F5, published 2026-12-09)",
+   "url": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-144435",
+   "publisher": "NIST NVD",
+   "published": "2026-12-09",
+   "official": true
+  }
+ ],
+ "images": [],
+ "images_none_reason": "공식 출처인 CISA KEV 목록은 표 형식 글자뿐이며 본문 그림이 없다. The Hacker News 의 그림은 일반 머리 그림(f5-malware.jpg)이라 내용을 보여 주지 않아 쓰지 않는다.",
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "가드레일·레드팀 같은 AI 보안 제품의 악용 확인 결함이 내 환경에 해당하는지 어떤 순서로 가릴까",
+  "limitations": "F5 본사 권고(K000163962·K000163963)와 NVD 웹 상세 페이지는 열리지 않아, NVD API 의 CVE 기록(F5 작성 설명·CVSS·영향 버전·KEV 필드)과 CISA 목록·언론 보도로 확인했다. F5 CVE 기록의 영향 시작 버전은 10.102.0.7, NVD CPE 는 10.102.0 이상으로 적혀 있어 본문은 보도·NVD CPE 의 10.102.0~10.160.5 를 따랐다. 직접 제품을 실행하거나 점검하지 않았다. 점수 차이의 원인, 공격자·규모는 미공개.",
+  "contributions": [
+   {
+    "kind": "decision_guide",
+    "section": "🛠 우리 환경은 해당될까: 판단 기준",
+    "excerpt": "3번에서 설정이 꺼져 있다 해도 업그레이드는 필요합니다. 영향 버전 범위에 들어 있으면 수정 버전으로 올리는 것이 정석입니다",
+    "source_ids": [
+     "S1",
+     "S2",
+     "S3",
+     "S5"
+    ],
+    "added_value": "출처의 조건(버전 범위·비기본 설정·관리자 인증·노출 평가)을 5단계 점검 순서와 제외 조건으로 바꿈"
+   },
+   {
+    "kind": "comparison",
+    "section": "⚖️ 같은 날 공지된 BIG-IP APM 결함과 비교",
+    "excerpt": "APM 결함에는 '필요', AI Guardrails 결함에는 '불필요'로 적혀 있습니다",
+    "source_ids": [
+     "S1",
+     "S2",
+     "S3"
+    ],
+    "added_value": "같은 날 악용 확인된 두 결함의 CVSS·조건·CISA 기한·포렌식 선별 요구를 한 표로 대조해 대응 수준 차이를 보임"
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 42,
+  "confirmed": 42,
+  "removed": [],
+  "note": "Opus 검증 (claude-opus-5-5): CISA KEV 목록(두 CVE 등재일 2026-12-09·기한 12-23/12-12·필요 조치의 인터넷 노출 평가 문구·랜섬웨어 Unknown·포렌식 선별 No/Yes·CWE-918/95), NVD API(F5 CNA 기록: 악용 문구·CVSS 3.1 6.5/4.0 8.5·APM 4.0 9.3·CPE 10.102.0~<10.160.5.1·cisaExploitAdd/ActionDue), The Hacker News·SOC Prime(2026-12-10, 버전·수정 버전·점수·전제 조건·공격자 미공개·대체 완화책 없음·PoC 미확인), DEFCON Level(2026-12-09)을 다시 열어 대조. CVE 번호는 모든 출처에서 일치. 각 출처 published 는 페이지 날짜와 일치(CISA 목록 페이지는 별도 게시일 표시가 없어 해당 항목의 Date Added 2026-12-09 기준). F5 권고 K000163962/K000163963·NVD 웹 페이지는 열리지 않아 NVD API 를 공식 출처(S5)로 추가. 고친 것: F5 영향 문구를 NVD 원문 기준으로, 대체 완화책 문구를 SOC Prime 원문('정상 사용자 접근을 유지하는 대체 완화책 없음')에 맞춤, NVD 점수·버전 대조 추가. EGRESS_BLOCKED 출처 없음."
+ }
+}
