@@ -10220,5 +10220,23 @@
    "https://www.hawley.senate.gov/wp-content/uploads/2026/12/OFFICIAL-Moratorium-on-AI-Data-Centers-Act.pdf"
   ],
   "draft_id": "20261212_072152_4"
+ },
+ {
+  "date": "2026-12-12",
+  "title": "🔒 F5 AI Guardrails SSRF가 실제 악용됐다: 12월 9일 공지, 우리 환경은 해당될까",
+  "topic": "F5 AI Guardrails and Red Team SSRF CVE-2026-144435 exploited — CISA KEV (2026-12-09) / The Hacker News: F5 Warns of Two Actively Exploited Flaws",
+  "category": "AI 보안",
+  "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/12/f5-ai-guardrails-ssrf-12-9.html"
+  },
+  "sources": [
+   "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+   "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html",
+   "https://socprime.com/blog/cve-2026-144435-and-cve-2026-145717-two-actively-exploited-f5-vulnerabilities-threaten-enterprise-and-ai-security-infrastructure/",
+   "https://www.defconlevel.com/alert/2026-12-09-f5-ai-guardrails-and-red-team-server-side-request-forgery-vulnerability-cve-2026-144435",
+   "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-144435"
+  ],
+  "draft_id": "20261212_072755_5"
  }
 ]
