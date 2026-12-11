@@ -10182,5 +10182,24 @@
    "https://instinct.com/"
   ],
   "draft_id": "20261212_071021_2"
+ },
+ {
+  "date": "2026-12-12",
+  "title": "🧯 ECOS: 자기 증류가 시드마다 무너지는 이유와 엔트로피 보정, 수치로 읽기",
+  "topic": "ECOS: Exploration-Calibrated On-Policy Self-Distillation (arXiv 2612.09310, 2026-12-06) / Hugging Face Papers·AI Weekly 보도",
+  "category": "AI 논문 분석",
+  "source_url": "https://arxiv.org/abs/2612.09310",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/12/ecos.html"
+  },
+  "sources": [
+   "https://arxiv.org/abs/2612.09310",
+   "https://arxiv.org/html/2612.09310",
+   "https://huggingface.co/papers/2612.09310",
+   "https://aiweekly.co/alerts/ecos-curbs-seed-to-seed-collapse-in-llm-self-distillation",
+   "https://arxiv.org/abs/2607.05184",
+   "https://arxiv.org/abs/2601.18734"
+  ],
+  "draft_id": "20261212_071627_3"
  }
 ]
