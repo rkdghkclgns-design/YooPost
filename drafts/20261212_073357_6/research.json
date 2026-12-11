@@ -1,0 +1,127 @@
+{
+ "topic": "Interoperable Context — Nvidia, Microsoft, OpenAI, Notion 공개서한 (2026-12-07)",
+ "source_url": "https://interoperable-context.org/letter",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Interoperable Context letter",
+   "url": "https://interoperable-context.org/letter",
+   "publisher": "Interoperable Context (OpenAI·Notion·Microsoft·NVIDIA)",
+   "published": "2026-12-07",
+   "official": true
+  },
+  {
+   "id": "S2",
+   "title": "Nvidia, Microsoft, OpenAI and Notion form AI data interoperability consortium",
+   "url": "https://siliconangle.com/2026/12/07/nvidia-microsoft-openai-and-notion-form-ai-data-interoperability-consortium/",
+   "publisher": "SiliconANGLE",
+   "published": "2026-12-07",
+   "official": false
+  },
+  {
+   "id": "S3",
+   "title": "OpenAI, Microsoft, Nvidia push standards to let enterprises switch AI agents more easily",
+   "url": "https://cio.com/article/4257901/openai-microsoft-nvidia-push-standards-to-let-enterprises-switch-ai-agents-more-easily.html",
+   "publisher": "CIO",
+   "published": "2026-12-08",
+   "official": false
+  },
+  {
+   "id": "S4",
+   "title": "Nvidia, OpenAI, and Microsoft team up on agent interoperability consortium",
+   "url": "https://itpro.com/artificial-intelligence/agentic-ai/nvidia-openai-and-microsoft-team-up-on-agent-interoperability-consortium",
+   "publisher": "ITPro",
+   "published": "2026-12-08",
+   "official": false
+  },
+  {
+   "id": "S5",
+   "title": "Nvidia, OpenAI and Microsoft launch AI agent interoperability initiative",
+   "url": "https://techstrong.ai/articles/nvidia-openai-and-microsoft-launch-ai-agent-interoperability-initiative/",
+   "publisher": "Techstrong.ai",
+   "published": "2026-12-07",
+   "official": false
+  },
+  {
+   "id": "S6",
+   "title": "What is the Model Context Protocol (MCP)?",
+   "url": "https://modelcontextprotocol.io/docs/getting-started/intro",
+   "publisher": "Model Context Protocol",
+   "published": "",
+   "official": true
+  },
+  {
+   "id": "S7",
+   "title": "AGENTS.md",
+   "url": "https://agents.md",
+   "publisher": "AGENTS.md",
+   "published": "",
+   "official": true
+  },
+  {
+   "id": "S8",
+   "title": "Agent Skills Overview",
+   "url": "https://agentskills.io",
+   "publisher": "Agent Skills",
+   "published": "",
+   "official": true
+  }
+ ],
+ "images": [
+  {
+   "id": "I1",
+   "image_url": "https://mintcdn.com/mcp/bEUxYpZqie0DsluH/images/mcp-simple-diagram.png?fit=max&auto=format&n=bEUxYpZqie0DsluH&q=85&s=35268aa0ad50b8c385913810e7604550",
+   "page_url": "https://modelcontextprotocol.io/docs/getting-started/intro",
+   "caption": "MCP 표준 프로토콜 구조: AI 앱과 데이터·도구를 잇는 연결 계층",
+   "credit": "Model Context Protocol"
+  }
+ ],
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "컨텍스트 이동 연합 서한이 에이전트 갈아타기를 실제로 쉽게 만들지, 우리 팀은 지금 무엇을 준비해야 하나",
+  "limitations": "서한은 명세·일정이 없는 의향 선언이며, 직접 여러 제품에서 컨텍스트를 옮겨 본 실험은 하지 않았다. 분석가 발언은 CIO 보도를 통한 의견이다.",
+  "contributions": [
+   {
+    "kind": "comparison",
+    "section": "🔧 서한이 기대는 네 표준의 역할 비교",
+    "excerpt": "서한은 새 규격을 발표한 것이 아니라 이미 있는 **MCP, AGENTS.md, Agent Skills, Agent Plugins**를 기반으로 삼겠다고 했습니다. 각 표준의 역할은 공식 문서와 보도로 다음처럼 나눠 볼 수 있습니다.",
+    "source_ids": [
+     "S2",
+     "S6",
+     "S7",
+     "S8"
+    ],
+    "added_value": "네 표준을 같은 열(역할·배경)로 비교해 서한이 기대는 기반을 한눈에 보게 함"
+   },
+   {
+    "kind": "source_synthesis",
+    "section": "🔍 매체별로 갈린 해석 읽기",
+    "excerpt": "같은 서한을 두고 매체들은 초점을 다르게 잡았습니다. 서로 다른 원문을 연결하면 한 보도만 볼 때 놓치는 점이 보입니다.",
+    "source_ids": [
+     "S2",
+     "S3",
+     "S4",
+     "S5"
+    ],
+    "added_value": "네 매체의 초점 차이와 Techstrong의 재단 협력 공백 지적을 연결"
+   },
+   {
+    "kind": "decision_guide",
+    "section": "🧭 우리 팀은 어떻게 판단할까: 상황별 기준",
+    "excerpt": "서한은 명세가 없으므로 지금 제품을 바꾸라는 신호로 읽기는 어렵습니다.",
+    "source_ids": [
+     "S3",
+     "S6",
+     "S8"
+    ],
+    "added_value": "팀 상황별로 지금 할 일과 보류할 일을 구분"
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 46,
+  "confirmed": 46,
+  "removed": [],
+  "note": "Opus 검증(claude-opus-5-5): 서한(S1)·SiliconANGLE·CIO·ITPro·Techstrong·MCP/AGENTS.md/Agent Skills 공식 문서를 WebFetch로 다시 열어 수치·날짜·이름·참여사·서한 문구를 하나씩 대조. 서한 페이지는 발표일 표기 없이 'Last updated December 7, 2026'만 있어 published 2026-12-07은 이 날짜와 SiliconANGLE의 12-07 '오늘 결성' 보도로 근거함. S6~S8 은 페이지에 날짜 없음. 수정 9건: 서한의 컨텍스트 정의를 실제 예시(지식 베이스·플러그인·스킬·지침·문서/결과물)로 고침, 수동/AI 변환 단점을 SiliconANGLE 설명으로 명시, ITPro의 Notion 언급 위치(본문→제목 아래 요약문), CIO 분석가 수(Counterpoint·JP Data·Omdia·Gartner 4명), Shah의 오픈 표준·메모리 발언을 원문에 맞게 수정, 받는 시스템 권한 검증은 Agarwal이 아닌 CIO 기사 서술로, 컨텍스트 그래프 발언 주체를 Agarwal로, Su의 모니터링 발언 보완. 작성자 참고 사항 확인: Notion Skills API(Techstrong, 10월·GitHub 동기화·ChatGPT/Claude·Agent Skills/Plugins 지원) 확인, Anthropic 부재(SiliconANGLE 'notably absent', ITPro는 Anthropic·Google 협력사 미등재) 확인. 인용 이미지 I1은 MCP 소개 문서 본문 다이어그램(3840x1500 PNG, HTTP 200)으로 MCP 표 문단과 관련 확인. EGRESS_BLOCKED 출처 없음. 품질 보완: 강조 없던 문단 5곳에 형광 강조 추가."
+ }
+}
