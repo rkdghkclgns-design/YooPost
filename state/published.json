@@ -10276,5 +10276,23 @@
    "https://www.wikitree.co.kr/articles/1181650"
   ],
   "draft_id": "20261212_073947_7"
+ },
+ {
+  "date": "2026-12-13",
+  "title": "🤖 GPT-6.3 Astra, 같은 가격에 지속 모드까지: 환각률 상승과 비용을 따져 본 선택 기준",
+  "topic": "Introducing GPT-6.3 Astra (OpenAI, 2026-12-11)",
+  "category": "AI 언어 모델",
+  "source_url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/12/gpt-63-astra.html"
+  },
+  "sources": [
+   "https://openai.com/index/introducing-gpt-6-3-astra/",
+   "https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode/",
+   "https://www.testingcatalog.com/openai-launches-gpt-6-3-astra-with-persistent-mode/",
+   "https://developers.openai.com/api/docs/guides/persistent-reasoning",
+   "https://developers.openai.com/api/docs/models/gpt-6.3-astra"
+  ],
+  "draft_id": "20261213_070434_1"
  }
 ]
