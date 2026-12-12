@@ -1,0 +1,114 @@
+{
+ "topic": "3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications (arXiv 2612.17181, 2026-12-10) / Hugging Face Papers",
+ "source_url": "https://arxiv.org/abs/2612.17181",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications (arXiv abstract)",
+   "url": "https://arxiv.org/abs/2612.17181",
+   "publisher": "arXiv",
+   "published": "2026-12-10",
+   "official": true
+  },
+  {
+   "id": "S2",
+   "title": "3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications (arXiv HTML v1)",
+   "url": "https://arxiv.org/html/2612.17181",
+   "publisher": "arXiv",
+   "published": "2026-12-10",
+   "official": true
+  },
+  {
+   "id": "S3",
+   "title": "Hugging Face Papers: 3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications",
+   "url": "https://huggingface.co/papers/2612.17181",
+   "publisher": "Hugging Face",
+   "published": "2026-12-11",
+   "official": false
+  },
+  {
+   "id": "S4",
+   "title": "Halley-Lab/Awesome-3D-Coding (GitHub README, News)",
+   "url": "https://github.com/Halley-Lab/Awesome-3D-Coding",
+   "publisher": "Halley-Lab (GitHub)",
+   "published": "2026-12-10",
+   "official": true
+  },
+  {
+   "id": "S5",
+   "title": "3D Coding project page (research timeline, benchmark/dataset catalog)",
+   "url": "https://halley-lab.github.io/3d-coding/",
+   "publisher": "Halley-Lab",
+   "published": "2026-12-10",
+   "official": true
+  }
+ ],
+ "images": [
+  {
+   "id": "I1",
+   "image_url": "https://arxiv.org/html/2612.17181v1/landscape.png",
+   "page_url": "https://arxiv.org/html/2612.17181",
+   "caption": "3D 코딩의 전체 구조: 생성·편집, 학습 워크플로, 실행 가능한 표현 사례, 반사실 검증이 있는 응용",
+   "credit": "He et al., arXiv 2612.17181 Figure 1"
+  },
+  {
+   "id": "I2",
+   "image_url": "https://arxiv.org/html/2612.17181v1/fig2_roadmap.png",
+   "page_url": "https://arxiv.org/html/2612.17181",
+   "caption": "3D 코딩의 네 시기(1968~2026) 연대기와 논문 증가 추세",
+   "credit": "He et al., arXiv 2612.17181 Figure 2"
+  }
+ ],
+ "factcheck": {
+  "claims": 62,
+  "confirmed": 62,
+  "removed": [],
+  "corrected": [
+   "실행률·IoU 계산: '같은 모델 쌍(최저·최고)' 가정은 틀림 → 본문·Table 7 확인 결과 6개 프런티어 모델 평균의 텍스트 입력(56.5%·0.112) 대 렌더링 이미지 입력(81.2%·0.217). 표 행 이름과 설명 수정, 평균값 곱 근사라는 경고 추가. 계산값 0.063·0.176·1.9배·2.8배는 재계산으로 확인",
+   "HF 게시자 수치 3.4%(BIM-Edit 324과제)·7.7%(PhySimCode ±20%)·11.75점(BlenderWorld 멀티턴 대 싱글턴)은 논문 본문에서 확인되어 '확인 못함' 서술을 본문 근거 서술로 수정",
+   "1기 '솔리드 커널' → 'solid foundations/CSG'에 맞게 '솔리드 기하(CSG)', 표현 계열 '매개변수형·암시적 CAD' → 2.2절 제목대로 '솔리드 구성·피처(매개변수형 CAD)'",
+   "HistCAD: '같은 모델·같은 이력 설명 입력' 조건 명시(본문)",
+   "맺음말·편집 문단: 편집(Edit) 채널은 71개 중 21%가 검사하므로 '편집을 재는 벤치마크 1개'는 과장 → '새로 추론한 코드에 반사실 편집을 적용해 설계 의도 보존을 재는 벤치마크 1개'로 수정",
+   "한계 박스: 4·7장 미확인 서술 삭제(HTML 판에서 해당 절 확인), 읽은 출처 목록 갱신",
+   "출처 보완: S4 GitHub README(News 'Dec 10, 2026' 공개), S5 프로젝트 페이지(본문이 인용한 연도별 46·96·105·260편, 507/601=84%, 650편) 추가"
+  ],
+  "note": "Opus 검증(claude-opus-5-5). arXiv abs(제출 Thu, 10 Dec 2026, 29명·115쪽·50 datasets·71 benchmarks·4 confounders), arXiv HTML v1 전문 텍스트(21개 기관, 4시기, 8표현, Eq.1·25, 6.1절 RealCADBench, Table 5 10×–100× 지연·재시도, 5.5절 열린 과제, 7.2·7.3절, Table 7 1/71, 9장 7과제, Code-Any-Shape 1/200, HistCAD 52.4/29.0), HF 페이지(Published on Dec 10, Submitted Dec 11, #1 Paper of the day, upvotes 128, 인용 모델·데이터셋 0), 프로젝트 페이지, GitHub README를 직접 내려받아 대조. 그림 I1·I2 URL은 HTTP 200 image/png 840px 확인. published: S1·S2 2026-12-10(arXiv 제출일), S3 2026-12-11(HF 게시일; 페이지의 'Published on Dec 10'은 arXiv 날짜), S4 README News 날짜, S5 페이지 자체에는 날짜 표기가 없어 S4 News의 공개일(2026-12-10)을 씀. 다른 회사 매체 보도는 검색으로 찾지 못함."
+ },
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "3D 코딩 서베이는 무엇을 주장하며, 벤치마크 점수와 편집 가능성은 어디까지 믿을 수 있는가",
+  "limitations": "논문 PDF는 열지 못해 arXiv HTML 판 본문(6.1·7.2·7.3절, Table 5·7 포함)과 초록, HF 페이지, 프로젝트 페이지, GitHub README로 확인했다. 직접 실행한 실험은 없고 인용된 개별 벤치마크 원 논문은 확인하지 않았다. 계산 예시는 6개 모델 평균값을 곱한 근사이며 q0=0 가정이다.",
+  "contributions": [
+   {
+    "kind": "calculation",
+    "section": "🧮 실행률과 품질을 함께 계산해 보기",
+    "excerpt": "조건부 IoU만 보면 0.112에서 0.217로 약 1.9배지만, 실행률을 곱한 값으로 보면 약 0.063에",
+    "source_ids": [
+     "S2"
+    ],
+    "added_value": "논문이 준 RealCADBench 6개 모델 평균(텍스트 입력 대 렌더링 이미지 입력)의 실행률·조건부 IoU와 q_all 식으로 r×IoU를 계산해 조건부 점수만 볼 때와의 차이(1.9배 대 2.8배)를 보였다. q0=0과 평균값 곱 근사라는 가정을 명시했다."
+   },
+   {
+    "kind": "decision_guide",
+    "section": "🧭 상황별 선택 기준",
+    "excerpt": "첫째, 내 작업에서 **나중에 고칠 일**이 얼마나 있는가. 둘째, 쓰려는 모델의 **실행률**이 보고돼 있",
+    "source_ids": [
+     "S1",
+     "S2"
+    ],
+    "added_value": "편집 빈도, 실행률 공개, 점수 산정 방식 세 기준으로 도입 판단 기준과 제외 조건을 제시했다."
+   },
+   {
+    "kind": "source_synthesis",
+    "section": "✏️ 편집 가능성 평가: 반사실 검사 프로토콜",
+    "excerpt": "그런데 논문 Table 7은 71개 벤치마크 가운데 새로 추론한 코드에 반사실 편집을 적용한 것이 **1개뿐",
+    "source_ids": [
+     "S1",
+     "S2",
+     "S3"
+    ],
+    "added_value": "arXiv 초록의 반사실 프로토콜 제안, HTML 본문 Table 7의 1/71(CADEngBench 매개변수 스윕), 7.3절 4단계 프로토콜, HF 게시자 요약 수치(3.4%·7.7%·11.75점)를 본문 문장과 대조해 연결했다."
+   }
+  ]
+ }
+}
