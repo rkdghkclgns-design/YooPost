@@ -1,0 +1,94 @@
+{
+ "topic": "AI safety can't wait (Microsoft, Brad Smith, 2026-12-08) — 백서 'AI Safety Can't Wait: A framework for bold action to protect the public' / Help Net Security·Computerworld 보도",
+ "source_url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "AI safety can't wait",
+   "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
+   "publisher": "Microsoft (Brad Smith)",
+   "published": "2026-12-08",
+   "official": true
+  },
+  {
+   "id": "S2",
+   "title": "AI Safety Can't Wait: A framework for bold action to protect the public (백서 PDF, 표지 DECEMBER 2026)",
+   "url": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/msc/documents/presentations/CSR/AI-Safety-Cant-Wait.pdf",
+   "publisher": "Microsoft",
+   "published": "2026-12-08",
+   "official": true
+  },
+  {
+   "id": "S3",
+   "title": "Microsoft's AI safety framework treats AI agents as insider risks",
+   "url": "https://www.helpnetsecurity.com/2026/12/09/microsoft-ai-safety-framework-reporting/",
+   "publisher": "Help Net Security",
+   "published": "2026-12-09",
+   "official": false
+  },
+  {
+   "id": "S4",
+   "title": "Microsoft says AI safety can't wait; AI agents should be governed as if they were insider threats",
+   "url": "https://cio.com/article/4258308/microsoft-says-ai-safety-cant-wait-ai-agents-should-be-governed-as-if-they-were-insider-threats-2.html",
+   "publisher": "CIO (Computerworld 재게재)",
+   "published": "2026-12-08",
+   "official": false
+  }
+ ],
+ "images": [],
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "Microsoft가 제안한 'AI 에이전트를 내부자 위험으로 다루는 5가지 통제'를 우리 팀의 권한·기록·중단 절차 점검으로 바꾸면 무엇을 봐야 하는가",
+  "limitations": "백서와 블로그 원문을 읽었으나 백서가 인용한 개별 사고의 원출처는 열지 않았고 직접 실행한 시험은 없다. 모든 제안은 업체 작성 정책 입장이며 현행 법이 아니다. 점검 질문·상황별 표·시간 계산은 이 글의 해석이다. 백서 PDF는 표지에 'DECEMBER 2026'만 있어 published 는 '오늘 백서를 공개한다'는 블로그 일자(2026-12-08)로 적었다(PDF 파일 정보의 작성·수정일도 2026-12-08). OpenJDK 약 3시간은 '약 1시간 만에 발견, 그 약 2시간 뒤 익스플로잇'을 더한 해석이다.",
+  "contributions": [
+   {
+    "kind": "decision_guide",
+    "section": "🧭 우리 팀에 적용하기: 상황별 판단 기준",
+    "excerpt": "규제가 시행되기를 기다릴 필요가 없는 부분이 있습니다. 위 5가지 통제는 법이 아니라 설정과 절차로 오늘 점검할 수 있습니다.",
+    "source_ids": [
+     "S1",
+     "S2",
+     "S3"
+    ],
+    "added_value": "정책 제안을 팀 상황(공용 계정, 코딩 에이전트, 외부 입력, 자기 요약 로그, 중단 절차)별 점검 우선순위와 이유로 바꾸고 붙여넣기용 점검 지시문을 제시했다."
+   },
+   {
+    "kind": "source_synthesis",
+    "section": "🤖 에이전트를 '내부자 위험'으로 보라: 5가지 통제",
+    "excerpt": "백서가 나열한 계층형 통제를 표로 옮기면 다음과 같습니다. 마지막 열은 백서 문장이 아니라 이 글이 덧붙인 점검 질문(해석)입니다.",
+    "source_ids": [
+     "S1",
+     "S2",
+     "S3"
+    ],
+    "added_value": "백서의 계층형 통제 목록과 Help Net Security의 '모델 밖 인프라가 한도를 강제' 요약을 연결해 통제별 요구와 점검 질문을 한 표로 맞췄다."
+   },
+   {
+    "kind": "calculation",
+    "section": "⏱ 72시간 사고 보고와 비용 계산",
+    "excerpt": "이 계산은 단순 합산이며, 두 수치가 같은 조건에서 측정됐는지는 확인하지 못했습니다.",
+    "source_ids": [
+     "S2",
+     "S3"
+    ],
+    "added_value": "72시간 기한을 구체적 시각으로 환산하고 OpenJDK 사례의 발견·익스플로잇 시간을 합산해 조건과 한계를 함께 표시했다."
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 48,
+  "confirmed": 48,
+  "removed": [],
+  "corrected": [
+   "Irregular가 Anthropic·Google·Meta·OpenAI용으로 운영한 평가 환경의 설정 오류를 'Google·Meta·OpenAI 샌드박스'로 적은 것을 백서 표대로 고침",
+   "'소형·비프런티어 모델과 오픈 웨이트 모델 제외'를 블로그 문장대로 '진짜 프런티어가 아닌 모델(오픈 웨이트 포함)에는 정부 평가 의무를 두지 않음'으로 고침 (본문·FAQ)",
+   "5가지 통제 표의 '단계적 개입' 요구를 백서 문장(가장 덜 파괴적인 조치부터 단계적 개입, 최후 수단은 안전 브레이크)으로 고치고, 맺음 해석의 목록 출처를 '안전 브레이크 조치 목록'으로 바로잡음",
+   "'앞의 사례' → 사례 표가 뒤 장에 있으므로 '다음 장의 사례'로 고침",
+   "Help Net Security 직접 인용처럼 보이던 요약을 의역으로 바꿈, OpenJDK 수치의 출처에 백서 주석(XVIII) 추가",
+   "백서의 '소규모 기업·오픈 웨이트 부담' 문장을 백서(기준 조정)·블로그(오픈 웨이트)로 나눠 적고 '대응 역량이 예방만큼 중요' 과장 표현 삭제",
+   "'팀 단위로 옮길 수 있는 것은 두 번째 파트뿐' → 표와 맞게 '주로 두 번째 파트'"
+  ],
+  "note": "Opus 검증: 블로그(S1)·백서 PDF 65쪽 전문(S2)·Help Net Security(S3)·CIO/Computerworld(S4)를 2026-12-13 KST 다시 내려받아 수치·날짜·이름·주장 48개를 원문과 대조. 발표일: S1 페이지 'Dec 8, 2026'·article:published_time 2026-12-08, S3 페이지 'December 9, 2026', S4 페이지 'Dec 8, 2026', S2 표지 'DECEMBER 2026'(+PDF 메타 작성일 2026-12-08). 72시간 기한(월 09:00 + 72시간 = 목 09:00)과 OpenJDK 약 1시간+약 2시간=약 3시간 계산 재확인. 65쪽은 CIO 기사와 PDF 쪽수로 확인. 캐나다 AISI 7/8건·OpenJDK 수치는 백서 주석 XXIX·XVIII 과 S3 양쪽에서 확인. EGRESS_BLOCKED/403 출처 없음."
+ },
+ "images_none_reason": "블로그 본문의 유일한 사진은 대표 이미지(og:image, 무대 사진)라 쓸 수 없고, 백서는 PDF 문서이며 Help Net Security·CIO 기사에는 원고 내용과 관련된 본문 그림이 없다."
+}
