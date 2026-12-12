@@ -10329,5 +10329,22 @@
    "https://halley-lab.github.io/3d-coding/"
   ],
   "draft_id": "20261213_071510_3"
+ },
+ {
+  "date": "2026-12-13",
+  "title": "🔍 구글이 머코 작업을 멈췄다는 보도: 중국 데이터 판매 논란과 AI 데이터 벤더 점검 기준",
+  "topic": "Google may have paused its work with data labeling startup Mercor (TechCrunch, 2026-12-12) / TokenPost: Google Pauses Work With $20 Billion AI Data-Labeling Startup Mercor (2026-12-11)",
+  "category": "AI 뉴스 리뷰",
+  "source_url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/12/ai.html"
+  },
+  "sources": [
+   "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+   "https://www.tokenpost.com/news/business/73552",
+   "https://www.micro1.ai/blog/protecting-the-american-data-moat",
+   "https://www.forbes.com.au/news/innovation/mercor-and-micro1-billionaire-ceos-clash-over-selling-ai-training-data-to-china/"
+  ],
+  "draft_id": "20261213_072141_4"
  }
 ]
