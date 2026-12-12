@@ -10311,5 +10311,23 @@
    "https://www.havoptic.com/tools/claude-code/index.md"
   ],
   "draft_id": "20261213_070906_2"
+ },
+ {
+  "date": "2026-12-13",
+  "title": "🧊 3D Coding 서베이: 3D를 코드로 쓰면 편집이 쉬워질까, 벤치마크 점수는 얼마나 믿을까",
+  "topic": "3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications (arXiv 2612.17181, 2026-12-10) / Hugging Face Papers",
+  "category": "AI 논문 분석",
+  "source_url": "https://arxiv.org/abs/2612.17181",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/12/3d-coding-3d.html"
+  },
+  "sources": [
+   "https://arxiv.org/abs/2612.17181",
+   "https://arxiv.org/html/2612.17181",
+   "https://huggingface.co/papers/2612.17181",
+   "https://github.com/Halley-Lab/Awesome-3D-Coding",
+   "https://halley-lab.github.io/3d-coding/"
+  ],
+  "draft_id": "20261213_071510_3"
  }
 ]
