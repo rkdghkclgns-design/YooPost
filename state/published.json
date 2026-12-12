@@ -10346,5 +10346,22 @@
    "https://www.forbes.com.au/news/innovation/mercor-and-micro1-billionaire-ceos-clash-over-selling-ai-training-data-to-china/"
   ],
   "draft_id": "20261213_072141_4"
+ },
+ {
+  "date": "2026-12-13",
+  "title": "🔒 Microsoft 'AI Safety Can't Wait', AI 에이전트를 내부자 위험으로 보라는 5가지 통제는 우리 팀에 무엇을 요구할까",
+  "topic": "AI safety can't wait (Microsoft, Brad Smith, 2026-12-08) — 백서 'AI Safety Can't Wait: A framework for bold action to protect the public' / Help Net Security·Computerworld 보도",
+  "category": "AI 보안",
+  "source_url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/12/microsoft-ai-safety-cant-wait-ai-5.html"
+  },
+  "sources": [
+   "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
+   "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/msc/documents/presentations/CSR/AI-Safety-Cant-Wait.pdf",
+   "https://www.helpnetsecurity.com/2026/12/09/microsoft-ai-safety-framework-reporting/",
+   "https://cio.com/article/4258308/microsoft-says-ai-safety-cant-wait-ai-agents-should-be-governed-as-if-they-were-insider-threats-2.html"
+  ],
+  "draft_id": "20261213_072701_5"
  }
 ]
