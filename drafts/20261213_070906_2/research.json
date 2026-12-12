@@ -1,0 +1,91 @@
+{
+ "topic": "Claude Code changelog 2.1.341–2.1.346 (Anthropic, 2026-12-09~12-11) — 샌드박스·로그인·자동 모드·OpenTelemetry 변경",
+ "source_url": "https://code.claude.com/docs/en/changelog",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Claude Code changelog (2.1.346, 2026-12-11 / 2.1.345 / 2.1.341)",
+   "url": "https://code.claude.com/docs/en/changelog",
+   "publisher": "Anthropic",
+   "published": "2026-12-11",
+   "official": true
+  },
+  {
+   "id": "S2",
+   "title": "Claude Code v2.1.346 | Havoptic",
+   "url": "https://www.havoptic.com/r/claude-code-2.1.346",
+   "publisher": "Havoptic",
+   "published": "2026-12-11",
+   "official": false
+  },
+  {
+   "id": "S3",
+   "title": "Claude Code v2.1.345 | Havoptic",
+   "url": "https://www.havoptic.com/r/claude-code-2.1.345",
+   "publisher": "Havoptic",
+   "published": "2026-12-10",
+   "official": false
+  },
+  {
+   "id": "S4",
+   "title": "Latest Claude Code Version v2.1.346 & Changelog | Havoptic",
+   "url": "https://www.havoptic.com/tools/claude-code/index.md",
+   "publisher": "Havoptic",
+   "published": "2026-12-11",
+   "official": false
+  }
+ ],
+ "images": [],
+ "images_none_reason": "공식 changelog와 추적 사이트 모두 글자 목록뿐이며 본문에 도표·화면 그림이 없음",
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "Claude Code 2.1.341~2.1.346으로 올리기 전에 내 환경에서 무엇부터 점검해야 하는가",
+  "limitations": "직접 설치·실행하지 않고 공식 changelog와 Havoptic 페이지를 읽어 정리함. 2.1.342~2.1.344는 확인하지 못함. 항목 수 합계와 업데이트 간격 어림은 제 계산·가정.",
+  "contributions": [
+   {
+    "kind": "calculation",
+    "section": "🛠 업데이트 전 점검 시나리오: 규모와 빈도 어림하기",
+    "excerpt": "2.1.341은 개선 10건·버그 수정 56건, 2.1.345는 개선 11건·버그 수정 52건, 2.1.346은 개선 5건·버그 수정 58건입니다.",
+    "source_ids": [
+     "S1"
+    ],
+    "added_value": "헤더 숫자를 더해 업데이트 규모를 계산하고 건수가 위험도가 아님을 밝힘"
+   },
+   {
+    "kind": "calculation",
+    "section": "🛠 업데이트 전 점검 시나리오: 규모와 빈도 어림하기",
+    "excerpt": "주 1회 업데이트하는 팀은 한 번에 약 4개 릴리스(7일 ÷ 1.8일 ≈ 3.9)를 건너뛰는 셈입니다.",
+    "source_ids": [
+     "S2",
+     "S3"
+    ],
+    "added_value": "추적 사이트의 평균 간격을 가정해 업데이트 주기별 누적 변경량을 어림"
+   },
+   {
+    "kind": "decision_guide",
+    "section": "🛠 업데이트 전 점검 시나리오: 규모와 빈도 어림하기",
+    "excerpt": "업데이트를 미루고 시험 환경에서 먼저 돌리는 편이 안전합니다. 이는 changelog의 표시를 기준으로 한 제 해석이며",
+    "source_ids": [
+     "S1"
+    ],
+    "added_value": "사용자 유형별로 먼저 볼 항목과 미룰 조건을 구분"
+   },
+   {
+    "kind": "source_synthesis",
+    "section": "🤖 자동 모드와 에이전트 작업 흐름의 변화",
+    "excerpt": "세 변경을 이어 읽으면 자동 모드가 '승인 경로를 만들어 내는 방법'을 차례로 닫는 방향으로 보입니다.",
+    "source_ids": [
+     "S1",
+     "S2"
+    ],
+    "added_value": "세 버전의 자동 모드 항목을 연결해 방향성을 해석하고 해석임을 표시"
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 62,
+  "confirmed": 62,
+  "removed": [],
+  "note": "Opus 검증(claude-opus-5-5): 공식 changelog(code.claude.com/docs/en/changelog.md)를 다시 받아 2.1.346(Dec 11)·2.1.345(Dec 10)·2.1.341(Dec 9) 항목과 헤더 수(개선 10/11/5, 버그 수정 56/52/58), 2.1.339(Dec 7)·2.1.340(Dec 8) 날짜, 공식 목록에 2.1.342~344가 없음을 대조. Havoptic 2.1.346/2.1.345 페이지(article:published_time 2026-12-11/2026-12-10)의 280번째·18개/한 달·1.8일 간격, 색인 페이지(As of December 11, 2026 최신 v2.1.346)를 확인. 고친 것: GIT_SSL_CAINFO는 2.1.283부터 적용된 변경으로 2.1.345 changelog에 실린 안내임을 명시, sandbox-runtime PATH 변경이 Linux 한정이 아님을 명시, 'Havoptic이 경고로 뽑았다'를 요약에서 짚었다로 정정, S4 제목을 페이지 실제 제목으로 수정, 맺음말 문장 다듬기·형광 강조 보완. 합계 26/166·7÷1.8≈3.9는 계산으로 재확인(해석·가정으로 표시됨). 출처 published 4개 모두 페이지 날짜와 일치. EGRESS_BLOCKED 출처 없음."
+ }
+}
