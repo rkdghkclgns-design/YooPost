@@ -10470,5 +10470,23 @@
    "https://www.newsweek.com/trump-account-stocks-gifts-explained-as-michael-dell-defends-rule-12542672"
   ],
   "draft_id": "20261214_072841_4"
+ },
+ {
+  "date": "2026-12-14",
+  "title": "🔒 orjson 미패치 코드 실행 결함, 126일 만에 공개: 우리 Python 서비스는 무엇부터 점검할까",
+  "topic": "Unpatched critical vulnerabilities in orjson (Trail of Bits·OpenAI, 2026-12-10) / The Hacker News·InfoWorld 보도",
+  "category": "AI 보안",
+  "source_url": "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/12/orjson-126-python.html"
+  },
+  "sources": [
+   "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/",
+   "https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html",
+   "https://www.infoworld.com/article/4259703/unpatched-orjson-flaws-expose-python-apps-to-code-execution-and-forged-tokens-2.html",
+   "https://kb.cert.org/vuls/id/691395",
+   "https://www.openwall.com/lists/oss-security/2026/12/11/1"
+  ],
+  "draft_id": "20261214_073619_5"
  }
 ]
