@@ -10433,5 +10433,23 @@
    "https://chatthing.ai/blog/custom-gpts-retiring"
   ],
   "draft_id": "20261214_071006_2"
+ },
+ {
+  "date": "2026-12-14",
+  "title": "🧠 NVIDIA nanolize: 저장소를 절반 토큰으로 다시 쓰면 코딩 에이전트 비용이 정말 줄까",
+  "topic": "Nanolize Code with Agents (NVIDIA, arXiv 2612.10354)",
+  "category": "AI 논문 분석",
+  "source_url": "https://arxiv.org/abs/2612.10354",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/12/nvidia-nanolize.html"
+  },
+  "sources": [
+   "https://arxiv.org/abs/2612.10354",
+   "https://arxiv.org/html/2612.10354",
+   "https://aiweekly.co/alerts/nanolize-rewrites-nine-repos-from-scratch-cuts-tokens-453",
+   "https://explainx.ai/blog/nvidia-nanolize-rewrite-repo-half-tokens-coding-agents-december-2026",
+   "https://alphasignal.ai/repo/nvidia-s-nanolize-shrinks-codebases-by-94-8-so-ai-agents-work-faster"
+  ],
+  "draft_id": "20261214_072100_3"
  }
 ]
