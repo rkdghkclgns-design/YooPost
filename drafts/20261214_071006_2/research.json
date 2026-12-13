@@ -1,0 +1,86 @@
+{
+ "topic": "Custom GPT retirement and migration FAQ (OpenAI Help Center, 2026-12-12 수정·2026-12-11 표준 종료) — GrowthEngineer·PPC Land·Chat Thing 보도",
+ "source_url": "https://help.openai.com/en/articles/20001519",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Custom GPT retirement and migration FAQ",
+   "url": "https://help.openai.com/en/articles/20001519",
+   "publisher": "OpenAI Help Center",
+   "published": "2026-12-12",
+   "official": true
+  },
+  {
+   "id": "S2",
+   "title": "OpenAI retires custom GPTs today, moving builders to ChatGPT plugins",
+   "url": "https://growthengineer.ai/news/openai-retires-custom-gpts-today-migrates-to-plugins",
+   "publisher": "GrowthEngineer.ai",
+   "published": "2026-12-11",
+   "official": false
+  },
+  {
+   "id": "S3",
+   "title": "Custom GPTs face a December 11 shutdown as OpenAI moves them to plugins",
+   "url": "https://ppc.land/custom-gpts-face-a-december-11-shutdown-as-openai-moves-them-to-plugins/",
+   "publisher": "PPC Land",
+   "published": "2026-12-08",
+   "official": false
+  },
+  {
+   "id": "S4",
+   "title": "Custom GPTs retire on 11 December: what changes and what to do",
+   "url": "https://chatthing.ai/blog/custom-gpts-retiring",
+   "publisher": "Chat Thing",
+   "published": "2026-11-24",
+   "official": false
+  }
+ ],
+ "images": [],
+ "images_none_reason": "공식 출처인 OpenAI 도움말 문서는 글자 중심이고 본문에 제품 화면·도표 그림이 없어 인용할 이미지가 없음",
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "맞춤형 GPT를 플러그인으로 옮기면 어디까지 그대로 가고 무엇을 다시 만들어야 하며, 내 상황에는 무엇이 맞는가",
+  "limitations": "직접 GPT를 이전하거나 플러그인 응답을 비교하지 않았고 문서·기사 대조와 날짜 계산만 했음. OpenAI 도움말에는 작성일이 없고 'Updated: yesterday' 표시만 있어 페이지 정보의 수정일(2026-12-12)을 출처 날짜로 적음. 기업 일정은 Enterprise 안내 기준이며 개인 계정 일정은 문서에 없음. Chat Thing은 자사 서비스 홍보 글이라 판단 근거로 쓰지 않음.",
+  "contributions": [
+   {
+    "kind": "comparison",
+    "section": "🔁 플러그인으로 옮기면 가는 것, 안 가는 것",
+    "excerpt": "외부 시스템에서 데이터를 가져오거나 쓰던 GPT라면 옮긴 즉시 그 기능이 빠집니다",
+    "source_ids": [
+     "S1",
+     "S2",
+     "S3"
+    ],
+    "added_value": "흩어진 문서 설명을 구성 요소별 이전 여부 표로 묶고, 액션 재구축이 번역이 아니라 재설계에 가깝다는 위험을 짚음"
+   },
+   {
+    "kind": "decision_guide",
+    "section": "🧭 누구에게 플러그인이 맞고, 누구에게는 맞지 않나",
+    "excerpt": "옮길지 말지는 '누가 쓰는가'로 갈립니다. 아래 표는 OpenAI 도움말의 프로젝트 안내, GrowthEngineer의 공유 규칙",
+    "source_ids": [
+     "S1",
+     "S2",
+     "S4"
+    ],
+    "added_value": "개인·팀·외부 공개·사용만 하는 경우로 나눠 권장 방향과 제외 조건을 제시하고 홍보성 출처의 의견을 구분"
+   },
+   {
+    "kind": "calculation",
+    "section": "🗓 날짜를 계산해 보면 보이는 준비 기간",
+    "excerpt": "출처에 나온 날짜로 직접 일수를 셌습니다. 모두 단순 날짜 계산이며, 일정은 워크스페이스마다 다를 수 있다는 OpenAI의 단서가 붙습니다",
+    "source_ids": [
+     "S1",
+     "S2",
+     "S3"
+    ],
+    "added_value": "공지 91일·이전 목표 80일·만들기 종료 46일·deferral 79일을 계산하고 출처 간 날짜 불일치(2월 11일/28일, 9월 17일/22일)를 최신 공식 문서 기준으로 정리"
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 54,
+  "confirmed": 54,
+  "removed": [],
+  "note": "Opus 검증(claude-opus-5-5): 수치·날짜·이름·권한명·이전 규칙 54개를 S1(OpenAI 도움말)·S2·S3·S4를 다시 열어 대조, 날짜 계산 91·80·46·79·3일 재계산 일치. 고침 4건: S1 published 2026-12-11→2026-12-12(페이지 'Updated: yesterday', updatedAt 2026-12-12T10:31Z)와 본문·한계 문구 수정, '프로젝트는 액션·공유 설정이 없음'→'프로젝트로 넘어가지 않음', '옛 링크 리디렉션' 표현을 문서 문장(링크는 접근 권한이 있을 때만 플러그인 정보를 엶)으로 교체, 종료일 인용문을 원문에 맞게 수정. 출처 published 확인: S2 2026-12-11·S3 2026-12-08·S4 2026-11-24 페이지 표기와 일치. 막힌 출처 없음(PPC Land는 curl 차단이나 WebFetch로 읽음)."
+ }
+}
