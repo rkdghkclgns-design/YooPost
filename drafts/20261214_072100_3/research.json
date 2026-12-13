@@ -1,0 +1,121 @@
+{
+ "topic": "Nanolize Code with Agents (NVIDIA, arXiv 2612.10354)",
+ "source_url": "https://arxiv.org/abs/2612.10354",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Nanolize Code with Agents",
+   "url": "https://arxiv.org/abs/2612.10354",
+   "publisher": "arXiv (NVIDIA 연구진)",
+   "published": "2026-12-07",
+   "official": true
+  },
+  {
+   "id": "S2",
+   "title": "Nanolize Code with Agents (arXiv HTML 전문)",
+   "url": "https://arxiv.org/html/2612.10354",
+   "publisher": "arXiv (NVIDIA 연구진)",
+   "published": "2026-12-07",
+   "official": true
+  },
+  {
+   "id": "S3",
+   "title": "Nanolize Rewrites Nine Repos From Scratch, Cuts Tokens 45.3%",
+   "url": "https://aiweekly.co/alerts/nanolize-rewrites-nine-repos-from-scratch-cuts-tokens-453",
+   "publisher": "AI Weekly",
+   "published": "2026-12-08",
+   "official": false
+  },
+  {
+   "id": "S4",
+   "title": "NVIDIA nanolize: rewrite a repo with half the tokens for coding agents",
+   "url": "https://explainx.ai/blog/nvidia-nanolize-rewrite-repo-half-tokens-coding-agents-december-2026",
+   "publisher": "explainx.ai",
+   "published": "2026-12-08",
+   "official": false
+  },
+  {
+   "id": "S5",
+   "title": "NVIDIA's Nanolize Shrinks Codebases by 94.8% so AI Agents Work Faster",
+   "url": "https://alphasignal.ai/repo/nvidia-s-nanolize-shrinks-codebases-by-94-8-so-ai-agents-work-faster",
+   "publisher": "AlphaSignal",
+   "published": "2026-12-10",
+   "official": false
+  }
+ ],
+ "images": [
+  {
+   "id": "I1",
+   "image_url": "https://arxiv.org/html/2612.10354v1/fig_firewall.png",
+   "page_url": "https://arxiv.org/html/2612.10354",
+   "caption": "방화벽 설계: 테스트 설계·코드 재작성·검증이 방화벽을 사이에 두고 나뉘는 구조",
+   "credit": "Chen et al., NVIDIA, arXiv 2612.10354 Figure 3"
+  },
+  {
+   "id": "I2",
+   "image_url": "https://arxiv.org/html/2612.10354v1/fig_overview.png",
+   "page_url": "https://arxiv.org/html/2612.10354",
+   "caption": "nanolize 작동 방식: 네 가지 역할, 40개 점검 도구, 5단계 파이프라인 개요",
+   "credit": "Chen et al., NVIDIA, arXiv 2612.10354 Figure 1"
+  },
+  {
+   "id": "I3",
+   "image_url": "https://arxiv.org/html/2612.10354v1/fig_task.png",
+   "page_url": "https://arxiv.org/html/2612.10354",
+   "caption": "계산해 보기: 원본과 nano 저장소에서 고정된 과제를 돌려 비용을 비교하는 평가 구성",
+   "credit": "Chen et al., NVIDIA, arXiv 2612.10354 Figure 6"
+  }
+ ],
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "코드를 절반 가까이 줄여 다시 쓰면 코딩 에이전트의 토큰 비용이 우리 팀에서도 줄어들고, 재작성 비용은 언제 회수되는가",
+  "limitations": "직접 실행하지 않았고 모든 수치는 저자 자체 보고입니다. 재작성 비용은 논문 표1의 달러 값이지만 토큰 단가는 논문에 없어 손익분기는 명시한 가정 예시입니다. 절감 토큰은 Detectron2 이해 과제 하나의 값입니다. 독립 재현은 확인되지 않았습니다.",
+  "contributions": [
+   {
+    "kind": "calculation",
+    "section": "🧮 계산해 보기: 재작성 비용은 몇 번의 작업으로 회수될까",
+    "excerpt": "468.85 ÷ 1.624 ≈ 288.6이므로 **약 289번의 이해 과제** 뒤에 본전입니다.",
+    "source_ids": [
+     "S2",
+     "S4"
+    ],
+    "added_value": "논문 표1의 재작성 비용과 보도된 작업당 절감 토큰을 결합해, 토큰 단가 가정별 손익분기 작업 수를 계산"
+   },
+   {
+    "kind": "comparison",
+    "section": "📊 실험 결과: 23개 저장소 숫자를 같은 눈높이로 읽기",
+    "excerpt": "AlphaSignal은 공개 사례의 감소 폭을 36.0%~94.8%로 전했는데, 94.8%는 일부 기능만 남긴 llama.cpp 사례입니다.",
+    "source_ids": [
+     "S2",
+     "S3",
+     "S5"
+    ],
+    "added_value": "논문 표1·표2의 묶음별 범위와 매체 인용 범위를 대조해 전체 기능·일부 기능 기준 차이를 드러냄"
+   },
+   {
+    "kind": "decision_guide",
+    "section": "🧭 우리 팀에 맞을까: 쓸 때와 피할 때",
+    "excerpt": "후보가 됩니다. 반대로 한두 번 쓰고 버릴 저장소는 회수가 어렵습니다.",
+    "source_ids": [
+     "S2",
+     "S4"
+    ],
+    "added_value": "반복 작업 여부·테스트 밀도·성능 민감도로 도입 후보와 제외 조건을 구분"
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 80,
+  "confirmed": 78,
+  "removed": [
+   "재작성 총비용 숫자는 확인되지 않았다(논문 표1에 Detectron2 468.85달러 등 비용이 있어 수정)",
+   "컨트롤러는 고정된 대본이 없다(논문: 일상 단계는 기본 순서로 자동 진행, 판단 지점에서만 선택 — 수정)",
+   "검증자가 '두 저장소의 결과'를 본다(원문 근거 없음 — 역할 설명으로 교체)",
+   "React 52/52 '그룹'(논문은 검사 52/52 — 수정)",
+   "llm-awq '재작성 가능한 코드만 해당'(원문: CUDA 확장 원본 유지·화이트리스트는 분자·분모 제외 — 수정)",
+   "36.0%~59.2% 범위를 AI Weekly만의 기술로 소개(논문 본문 수치 — 출처 수정)",
+   "explainx.ai의 '보고서를 읽은 뒤' 권고와 '업스트림 변경 유지 비용' 열린 질문(원문에 없음 — 삭제·수정)"
+  ],
+  "note": "Opus 검증(claude-opus-5-5): arXiv abs·HTML 전문(표1·표2·3.2절·결론)을 다시 열어 수치·저자·소속·제출일(2026-12-07, citation_date 일치) 확인, AI Weekly(2026-12-08)·explainx.ai(2026-12-08)·AlphaSignal(2026-12-10, datePublished 일치) 재확인. 손익분기 계산은 스크립트로 재계산. 그림 3개 HTTP 200 image/png, 가로 759~902px 확인. EGRESS_BLOCKED 출처 없음. 80개 주장 중 5개는 원문에 맞게 고쳐 확인 수에 포함, 원문에 없던 2개는 삭제."
+ }
+}
