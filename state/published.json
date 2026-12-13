@@ -10416,5 +10416,22 @@
    "https://hol.org/blog/bienenelfe-mini"
   ],
   "draft_id": "20261214_070443_1"
+ },
+ {
+  "date": "2026-12-14",
+  "title": "🔄 ChatGPT 맞춤형 GPT 종료 이후: 플러그인으로 옮기면 남는 것과 다시 만들 것",
+  "topic": "Custom GPT retirement and migration FAQ (OpenAI Help Center, 2026-12-12 수정·2026-12-11 표준 종료) — GrowthEngineer·PPC Land·Chat Thing 보도",
+  "category": "AI 도구",
+  "source_url": "https://help.openai.com/en/articles/20001519",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/12/chatgpt-gpt.html"
+  },
+  "sources": [
+   "https://help.openai.com/en/articles/20001519",
+   "https://growthengineer.ai/news/openai-retires-custom-gpts-today-migrates-to-plugins",
+   "https://ppc.land/custom-gpts-face-a-december-11-shutdown-as-openai-moves-them-to-plugins/",
+   "https://chatthing.ai/blog/custom-gpts-retiring"
+  ],
+  "draft_id": "20261214_071006_2"
  }
 ]
