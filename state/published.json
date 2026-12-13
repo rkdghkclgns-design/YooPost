@@ -10399,5 +10399,22 @@
    "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=04096726645677208"
   ],
   "draft_id": "20261213_074123_7"
+ },
+ {
+  "date": "2026-12-14",
+  "title": "🤖 Bienenelfe-Mini 공개: 활성 0.65B 연구용 MoE, 받아 볼 만한 사람은 누구일까",
+  "topic": "Bienenelfe-Mini: A Capable MoE for Research (Aleph Alpha, 2026-12-12)",
+  "category": "AI 언어 모델",
+  "source_url": "https://aleph-alpha.com/en/blog/bienenelfe-mini/",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/12/bienenelfe-mini-065b-moe.html"
+  },
+  "sources": [
+   "https://aleph-alpha.com/en/blog/bienenelfe-mini/",
+   "https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini",
+   "https://ultrathink.ai/news/aleph-alpha-releases-bienenelfe-mini",
+   "https://hol.org/blog/bienenelfe-mini"
+  ],
+  "draft_id": "20261214_070443_1"
  }
 ]
