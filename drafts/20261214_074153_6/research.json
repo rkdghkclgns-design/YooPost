@@ -1,0 +1,127 @@
+{
+ "topic": "State of AI 2026 — OpenRouter 연례 보고서 (3.13 quadrillion tokens, 2025-12~2026-11)",
+ "source_url": "https://openrouter.ai/state-of-ai/2026",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "State of AI, 2026 (OpenRouter, Peter Walker)",
+   "url": "https://openrouter.ai/state-of-ai/2026",
+   "publisher": "OpenRouter",
+   "published": "2026-12-08",
+   "official": true,
+   "date_note": "원문 페이지에는 'Published December 2026'(일자 없음)만 적혀 있고 메타 태그 발표일도 없음. 12월 8일은 i-SCOOP(S3) 기사 본문 'the annual usage report OpenRouter published on 8 December'로 확인 (LetsDataScience S2 기사도 12월 8일자)."
+  },
+  {
+   "id": "S2",
+   "title": "OpenRouter report finds agents sent 79% of tokens by November",
+   "url": "https://letsdatascience.com/news/openrouter-report-finds-agents-sent-79-of-tokens-by-november-1de0b84b",
+   "publisher": "LetsDataScience",
+   "published": "2026-12-08",
+   "official": false
+  },
+  {
+   "id": "S3",
+   "title": "OpenRouter State of AI 2026 (i-SCOOP)",
+   "url": "https://www.i-scoop.eu/openrouter-state-of-ai-2026/",
+   "publisher": "i-SCOOP",
+   "published": "2026-12-09",
+   "official": false
+  },
+  {
+   "id": "S4",
+   "title": "The State of AI Usage in 2026",
+   "url": "https://llmgateway.io/blog/state-of-ai-usage-2026",
+   "publisher": "LLM Gateway",
+   "published": "2026-12-09",
+   "official": false
+  },
+  {
+   "id": "S5",
+   "title": "December 2026 Ramp AI Index: Busting myths on business AI spend",
+   "url": "https://ramp.com/data/ai-index-dec-2026",
+   "publisher": "Ramp",
+   "published": "2026-12-09",
+   "official": false
+  },
+  {
+   "id": "S6",
+   "title": "Stripe agrees to acquire OpenRouter to help businesses optimize token routing and usage",
+   "url": "https://stripe.com/newsroom/news/stripe-agrees-to-acquire-openrouter",
+   "publisher": "Stripe",
+   "published": "2026-08-19",
+   "official": true
+  }
+ ],
+ "images": [
+  {
+   "id": "I1",
+   "image_url": "https://datawrapper.dwcdn.net/9Orxb/full.png",
+   "page_url": "https://ramp.com/data/ai-index-dec-2026",
+   "caption": "Ramp 12월 지수: 11월 모델 공급자별 토큰 지출 전월 대비 변화 (OpenAI -6.2%, Anthropic +5.5%, 전체 +0.6%)",
+   "credit": "Ramp AI Index"
+  },
+  {
+   "id": "I2",
+   "image_url": "https://datawrapper.dwcdn.net/QQCHA/full.png",
+   "page_url": "https://ramp.com/data/ai-index-dec-2026",
+   "caption": "Ramp 12월 지수: AI 지출을 시작한 뒤 개월 수에 따른 프런티어 모델 지출 비중",
+   "credit": "Ramp AI Index"
+  }
+ ],
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "토큰 사용량이 52배 늘었는데 지출은 8.4배만 늘었다면, AI를 쓰는 팀은 무엇을 기준으로 비용을 계획해야 하는가",
+  "limitations": "모두 공개 보고서·기사를 읽고 정리한 것이며 직접 실행·측정한 값은 없다. 세 자료는 각각 한 플랫폼의 관찰(OpenRouter·LLM Gateway 트래픽, Ramp 미국 기업 지출)이라 시장 전체로 일반화할 수 없고 서로 직접 비교도 불가하다. 캐싱·요청당 비용 계산은 보고서 수치를 조합한 단순 가정 계산이다.",
+  "contributions": [
+   {
+    "kind": "calculation",
+    "section": "💸 토큰 52배, 지출 8.4배: 가격 84% 하락의 계산",
+    "excerpt": "여기에 10월 요청당 토큰(86,200 대 약 3,500)을 곱하면 에이전트 요청은 약 $0.0103, 사람",
+    "source_ids": [
+     "S1"
+    ],
+    "added_value": "토큰당 가격과 요청당 토큰을 곱해 에이전트 요청이 사람 요청보다 약 7배 비싸다는 보고서에 없는 환산을 제시하고, 기간이 섞인 한계를 밝힘"
+   },
+   {
+    "kind": "source_synthesis",
+    "section": "🔁 두 게이트웨이 데이터를 겹쳐 읽기",
+    "excerpt": "한 곳의 수치였다면 플랫폼 특성으로 치부할 수 있지만, 두 곳이 같은 방향이면 구조적 변화일 가능성이 커집니",
+    "source_ids": [
+     "S1",
+     "S4"
+    ],
+    "added_value": "서로 다른 두 게이트웨이의 보고서에서 같은 방향의 구조 변화를 확인하고, 정의·기간 차이로 우열 비교는 하지 않는다고 구분함"
+   },
+   {
+    "kind": "decision_guide",
+    "section": "🧭 상황별 선택 가이드: 우리 팀은 무엇을 볼까",
+    "excerpt": "셋째, 모델을 바꾸는 일을 설정 변경으로 처리할 수 있게 구조를 정리합니다. 이는 OpenRouter 수치에",
+    "source_ids": [
+     "S1",
+     "S3"
+    ],
+    "added_value": "보고서 수치를 팀 상황별(개발·운영·재무·규제) 점검 지표와 제외 조건으로 바꾼 판단 기준과 첫 행동 3가지 제시"
+   },
+   {
+    "kind": "source_synthesis",
+    "section": "🧾 카드 지출 데이터와 맞춰 보기: Ramp 12월 지수",
+    "excerpt": "서로 독립된 두 시선에서 같은 신호(지출이 사용량보다 느리게 늘어남)가 보인다는 정도로 읽는 것이 정직합니다",
+    "source_ids": [
+     "S1",
+     "S5"
+    ],
+    "added_value": "API 라우팅 트래픽(OpenRouter)과 미국 기업 카드 지출(Ramp)이라는 측정 대상이 다른 두 자료에서 10~11월 지출 둔화라는 같은 방향의 신호를 찾되, 한쪽이 다른 쪽을 입증하지 않는다는 한계를 구분함"
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 98,
+  "confirmed": 95,
+  "removed": [
+   "평균 가격의 끝점도 측정 주에 따라 $0.14와 $0.17로 다르게 나타납니다. ($0.17 은 S1·S2 어디에도 없음 → 삭제, 보고서 내부 불일치(공급자 78→131 vs 65→108, 84% vs 82%) 설명으로 교체)",
+   "12월 8일 발표라는 날짜는 LetsDataScience와 i-SCOOP 보도에서 확인했습니다. (LetsDataScience 는 발표일을 적지 않음 → i-SCOOP 만 근거로 수정)",
+   "중국에서 만든 오픈 웨이트 모델도 유럽 인프라나 자체 서버에서 돌릴 수 있습니다. ('자체 서버' 부분 출처 문구 없음 → i-SCOOP·S1 문구대로 수정)"
+  ],
+  "note": "Opus 검증(claude-opus-5-5): post.json 의 수치·날짜·이름 주장을 뽑아 S1(OpenRouter 원문 curl 전문)·S4(LLM Gateway)·S5(Ramp)를 다시 내려받아 대조, S2·S3 는 curl 403 이라 WebFetch 로 다시 읽어 확인, Stripe 인수 합의는 Stripe 뉴스룸(S6, 2026-08-19)으로 추가 확인. 수정: LLM Gateway 발표를 '같은 날'→'다음 날(12월 9일)', 코딩 지출 비교 기준 '1년 전'→'2025년 12월 1일 주', '11월 2주'→'11월 9일 주', '1월 74%'→'1월 중순 Opus 4.5 74%', DeepSeek·Moonshot 비중을 '오픈 웨이트 내 비중'으로 명시, Ramp 집계 범위를 '직원당 AI 지출' 정의로 정정, 에이전트·사람 가격 기준 주(1월 5일 주→11월 9일 주) 명시. 필자 계산 3문단(8.4÷52 검산, 캐시 61% 감소, 요청당 $0.0103 vs $0.0014 ≈ 7배)은 '(필자 계산)' 표시 및 재계산 확인. 발표일: S1 페이지에는 'December 2026'만 있어 published 2026-12-08 은 S3 기사로 확인한 날짜임을 date_note·본문에 밝힘. 보고서 내부 불일치(공급자 수 78→131 vs 65→108, 3개월 미만 모델 84%(11월, 제목) vs 82%(10월, 본문), 3.1 vs 3.13경)는 본문 한계 문단에 명시. Ramp 본문은 프런티어 비중 '21개월째 64%'라고 적었으나 같은 글 차트는 21개월째 약 60%·20개월 무렵 최고점으로 보여, 본문 수치임을 밝히고 차트와의 차이를 표시. 인용 이미지 2개(Ramp 본문 Datawrapper 차트 PNG, HTTP 200 image/png 1220px)를 추가."
+ }
+}
