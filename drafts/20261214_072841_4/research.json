@@ -1,0 +1,106 @@
+{
+ "topic": "Anthropic cofounder Tom Brown to gift Anthropic shares to nearly 20 million children via Trump Accounts (CNBC, 2026-12-11) / Fortune·SF Standard·Daily Wire 보도",
+ "source_url": "https://www.cnbc.com/2026/12/11/anthropic-trump-accounts.html",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Anthropic co-founder Tom Brown to donate shares to nearly 20 million children through Trump Accounts",
+   "url": "https://www.cnbc.com/2026/12/11/anthropic-trump-accounts.html",
+   "publisher": "CNBC",
+   "published": "2026-12-11",
+   "official": false
+  },
+  {
+   "id": "S2",
+   "title": "His dad grew up with 'little money for savings.' Now Anthropic cofounder Tom Brown is giving stock to nearly 20 million kids",
+   "url": "https://fortune.com/2026/12/11/dad-little-money-savings-anthropic-cofounder-tom-brown-stock-20-million-kids/",
+   "publisher": "Fortune",
+   "published": "2026-12-11",
+   "official": false
+  },
+  {
+   "id": "S3",
+   "title": "Anthropic cofounder pledges to give shares of company to millions of kids",
+   "url": "https://sfstandard.com/2026/12/11/tom-brown-anthropic-shares-donate-kids-trump-accounts/",
+   "publisher": "The San Francisco Standard",
+   "published": "2026-12-11",
+   "official": false
+  },
+  {
+   "id": "S4",
+   "title": "Another tech billionaire has a gift for kids with Trump Accounts",
+   "url": "https://www.dailywire.com/news/another-tech-billionaire-has-a-gift-for-kids-with-trump-accounts",
+   "publisher": "The Daily Wire",
+   "published": "2026-12-11",
+   "official": false
+  },
+  {
+   "id": "S5",
+   "title": "Treasury and IRS to Accept Philanthropic Stock Contributions for Trump Accounts",
+   "url": "https://home.treasury.gov/news/press-releases/sb0552",
+   "publisher": "U.S. Department of the Treasury",
+   "published": "2026-07-02",
+   "official": true
+  },
+  {
+   "id": "S6",
+   "title": "Trump Account stocks gifts explained as Michael Dell defends rule",
+   "url": "https://www.newsweek.com/trump-account-stocks-gifts-explained-as-michael-dell-defends-rule-12542672",
+   "publisher": "Newsweek",
+   "published": "2026-10-08",
+   "official": false
+  }
+ ],
+ "images": [],
+ "images_none_reason": "출처 페이지 본문에 실린 그림은 기자 사진·인물 사진뿐이고, 원고 내용(금액 역산·출생연도 대상)을 보여 주는 제품 화면·도표·차트는 없습니다. 공식 출처인 재무부 보도자료도 글자뿐입니다.",
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "브라운의 24억 달러 선물은 아이 한 명에게 실제로 얼마이고, 내 아이는 대상이며 무엇이 아직 불확실한가?",
+  "limitations": "브라운의 X 게시글 원문과 Federal Register 임시 규정 원문은 직접 열어 보지 못했고 언론 보도 인용에 의존했다(5년 보유 요건은 CNBC·Newsweek 보도로 확인). 총 주식 수·도착 시기·계좌 청구 필요 여부는 공개되지 않았다. 직접 사용·실측은 없고 약 2,000만 주는 보도 수치에서 역산한 추정이다.",
+  "contributions": [
+   {
+    "kind": "calculation",
+    "section": "🔢 24억 달러는 어떻게 나온 숫자인가요? 검산해 보기",
+    "excerpt": "반대로 8%를 그대로 곱하면 약 1,930만 주, 주가를 곱하면 약 23억 달러로 보도된 24억 달러보다 조금 작습니다.",
+    "source_ids": [
+     "S1",
+     "S3"
+    ],
+    "added_value": "보도에 없는 총 주식 수를 가치와 주가에서 역산(약 2,000만 주)하고, SF Standard의 8%·2억 4,100만 주로 거꾸로 계산하면 약 23억 달러가 나와 매체 수치가 반올림 근사치임을 드러냈다."
+   },
+   {
+    "kind": "comparison",
+    "section": "📅 출생연도로 보는 '누가 무엇을 받나'",
+    "excerpt": "이번 기증은 재무부의 1,000달러 시드와 대상 연도가 다릅니다. CNBC는 시드 대상을 2025~2028년생으로 적었고",
+    "source_ids": [
+     "S1",
+     "S4"
+    ],
+    "added_value": "기사에 흩어진 출생연도 범위를 한 표로 겹쳐 독자가 자기 자녀의 해당 여부를 바로 가늠하게 했다."
+   },
+   {
+    "kind": "decision_guide",
+    "section": "🧭 이 소식을 읽는 부모와 독자를 위한 확인 순서",
+    "excerpt": "브라운의 게시글은 도착 시기를 밝히지 않았기 때문에, 당장 부모가 할 일은 많지 않습니다.",
+    "source_ids": [
+     "S1",
+     "S3",
+     "S4"
+    ],
+    "added_value": "확인된 사실과 미확인 사항을 나눠 부모가 지금 확인할 항목과 기다릴 항목을 순서로 정리했다."
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 52,
+  "confirmed": 47,
+  "removed": [
+   "브라운이 'We believe all Americans should benefit from this technology'라고 쓰고 더 많은 리더의 참여를 바랐다 (원문 문구·참여 호소 미확인 → SF Standard 인용 범위로 축소)",
+   "브라운이 트럼프 행정부와의 긴장을 완화하는 데 기여한 것으로 알려졌다 (CNBC에 없음)",
+   "재무부 시드(2025~2028년생)는 계좌 청구가 필요하다 (출처 없음)",
+   "CNBC는 시드와 선물의 출생 범위가 서로 다르다고 짚었다 (CNBC는 두 범위를 나열만 함)",
+   "12월 11일 발표는 베선트의 예고를 브라운이 직접 확인한 것으로 보도되었다 (Fortune에 명시 없음 → CNBC의 11월 20일 언급으로 대체)"
+  ],
+  "note": "Opus 검증(claude-opus-5-5): CNBC·Fortune·SF Standard·Daily Wire·재무부 보도자료를 다시 열어 수치(2천만 명, 2022~2026년생, 119.76달러, 24억 달러, 2억 4,100만 주·8%, 7,200만/6,000만/400만 계좌, 1,000달러 시드 2025~2028년생, 연 5,000달러 한도, WSJ 75%, 델 250달러×2,500만=62.5억, IPO 935억 달러, 숏웰 200만 계좌·중위소득 5.7만 달러 이하)를 대조. 각 출처 published 를 페이지 표시일·메타(datePublished)와 대조해 일치 확인. '최소 5년 보유'는 CNBC 외에 Newsweek(2026-10-08, 재무부 관계자 인용)를 S6로 추가해 교차 확인(Federal Register 원문·브라운 X 게시글은 직접 못 읽음 — 보도 인용임을 본문에 명시). 2천만 주는 역산 추정으로 표기하고, SF Standard 8%×2.41억 주×119.76달러≈23억 달러로 보도치 24억 달러와의 반올림 차이를 본문에 추가. Daily Wire 본문 2022~2024 vs 게시글 2022~2026 불일치는 본문에 유지·명시. 수정: 숏웰 약속(200만 명 이상→계좌 200만 개, 중위소득 기준 추가), '같은 달 베선트 예고'→'11월', 보호예수 언급 귀속 정정, 미확인 사항 귀속 정정."
+ }
+}
