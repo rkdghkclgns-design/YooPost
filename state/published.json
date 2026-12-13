@@ -10488,5 +10488,24 @@
    "https://www.openwall.com/lists/oss-security/2026/12/11/1"
   ],
   "draft_id": "20261214_073619_5"
+ },
+ {
+  "date": "2026-12-14",
+  "title": "📊 OpenRouter 3.13경 토큰 보고서: 토큰 52배, 지출 8.4배 — 에이전트 시대 AI 비용 읽는 법",
+  "topic": "State of AI 2026 — OpenRouter 연례 보고서 (3.13 quadrillion tokens, 2025-12~2026-11)",
+  "category": "AI 인사이트",
+  "source_url": "https://openrouter.ai/state-of-ai/2026",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/12/openrouter-313-52-84-ai.html"
+  },
+  "sources": [
+   "https://openrouter.ai/state-of-ai/2026",
+   "https://letsdatascience.com/news/openrouter-report-finds-agents-sent-79-of-tokens-by-november-1de0b84b",
+   "https://www.i-scoop.eu/openrouter-state-of-ai-2026/",
+   "https://llmgateway.io/blog/state-of-ai-usage-2026",
+   "https://ramp.com/data/ai-index-dec-2026",
+   "https://stripe.com/newsroom/news/stripe-agrees-to-acquire-openrouter"
+  ],
+  "draft_id": "20261214_074153_6"
  }
 ]
