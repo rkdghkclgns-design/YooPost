@@ -1,0 +1,149 @@
+{
+ "topic": "Perplexity raises at $35 billion valuation with participation from Nvidia (TechCrunch, 2026-12-14) / Investing.com·MLQ·AI Weekly·Parameter 보도 — CEO 연말 업데이트",
+ "source_url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Perplexity raises at $35 billion valuation with participation from Nvidia",
+   "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+   "publisher": "TechCrunch",
+   "published": "2026-12-14",
+   "official": false
+  },
+  {
+   "id": "S2",
+   "title": "Perplexity CEO unveils $35B valuation, Nvidia backing in year-end business update",
+   "url": "https://www.investing.com/news/stock-market-news/perplexity-ceo-unveils-35b-valuation-nvidia-backing-in-yearend-business-update-5085682",
+   "publisher": "Investing.com",
+   "published": "2026-12-14",
+   "official": false
+  },
+  {
+   "id": "S3",
+   "title": "Perplexity closes Nvidia-backed round at a $35 billion valuation",
+   "url": "https://mlq.ai/news/perplexity-closes-nvidia-backed-round-at-a-35-billion-valuation/",
+   "publisher": "MLQ.ai",
+   "published": "2026-12-14",
+   "official": false
+  },
+  {
+   "id": "S4",
+   "title": "Perplexity Closes Round at $35B Valuation With Nvidia Backing",
+   "url": "https://aiweekly.co/alerts/perplexity-closes-round-at-35b-valuation-with-nvidia-backing",
+   "publisher": "AI Weekly",
+   "published": "2026-12-14",
+   "official": false
+  },
+  {
+   "id": "S5",
+   "title": "Nvidia-Backed Perplexity Hits $35 Billion Value as Revenue Jumps 4.5 Times",
+   "url": "https://parameter.io/nvidia-backed-perplexity-hits-35-billion-value-as-revenue-jumps-4-5-times/",
+   "publisher": "Parameter",
+   "published": "2026-12-14",
+   "official": false
+  },
+  {
+   "id": "S6",
+   "title": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
+   "url": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
+   "publisher": "NVIDIA Blog",
+   "published": "2026-12-08",
+   "official": true
+  },
+  {
+   "id": "S7",
+   "title": "Pre-built teammates get work started faster",
+   "url": "https://www.perplexity.ai/hub/blog/pre-built-teammates-get-work-started-faster",
+   "publisher": "Perplexity",
+   "published": "2026-12-07",
+   "official": true
+  },
+  {
+   "id": "S8",
+   "title": "Teammates now work together, and with your whole team",
+   "url": "https://www.perplexity.ai/hub/blog/multiplayer-teammates",
+   "publisher": "Perplexity",
+   "published": "2026-12-09",
+   "official": true
+  },
+  {
+   "id": "S9",
+   "title": "Introducing the browser in the Agent API",
+   "url": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api",
+   "publisher": "Perplexity",
+   "published": "2026-12-10",
+   "official": true
+  }
+ ],
+ "images": [
+  {
+   "id": "I1",
+   "image_url": "https://cdn.sanity.io/images/aqo64vfr/production/d6fc5302659decf76b02ced4a3f8daa68c52ac6e-2640x1480.png?w=2640&q=80&fit=max&auto=format",
+   "page_url": "https://www.perplexity.ai/hub/blog/pre-built-teammates-get-work-started-faster",
+   "caption": "미리 만든 Teammates 역할 갤러리: 기업 도입 검토 때 볼 에이전트 역할 목록",
+   "credit": "Perplexity 공식 블로그"
+  },
+  {
+   "id": "I2",
+   "image_url": "https://cdn.sanity.io/images/aqo64vfr/production/f680870277fcea655ec1d9a1913b9c2fa63aec09-1800x1200.jpg?w=1800&q=80&fit=max&auto=format",
+   "page_url": "https://www.perplexity.ai/hub/blog/multiplayer-teammates",
+   "caption": "Teammates가 함께 일하는 공유 프로젝트: 동료와 에이전트가 한 스레드에서 협업하는 화면",
+   "credit": "Perplexity 공식 블로그"
+  }
+ ],
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "Perplexity가 공개한 350억 달러 평가액과 사업 지표만으로 어디까지 말할 수 있고, NVIDIA와의 관계는 어디까지 확인되는가",
+  "limitations": "CEO의 원문 게시물(X·링크드인)은 직접 읽지 못해 이를 인용한 TechCrunch·Investing.com·MLQ·AI Weekly·Parameter 보도에 의존했고, 직접 제품을 실행하지 않았으며 계산은 출처 수치를 단순히 나누거나 곱한 참고값입니다.",
+  "contributions": [
+   {
+    "kind": "calculation",
+    "section": "🧮 평가액과 매출 숫자를 직접 계산해 보면",
+    "excerpt": "표의 결과는 **출처에 적힌 숫자를 제가 단순히 나누거나 곱한 값**일 뿐이며, 회사가 밝힌 지표가 아닙니다",
+    "source_ids": [
+     "S1",
+     "S3",
+     "S4"
+    ],
+    "added_value": "출처의 평가액·직전 평가액·연환산 매출·증가율로 배수를 계산(1.75배는 AI Weekly 75%와 대조)하고, 시점이 다른 값끼리의 매출 배수는 계산하지 않음"
+   },
+   {
+    "kind": "source_synthesis",
+    "section": "🔗 NVIDIA는 투자자이자 공급사, 두 공식 자료를 겹쳐 읽기",
+    "excerpt": "**NVIDIA는 이 회사의 투자자이면서 동시에 GPU 공급사이자 모델 협력 상대**입니다",
+    "source_ids": [
+     "S2",
+     "S4",
+     "S6"
+    ],
+    "added_value": "NVIDIA 공식 블로그와 CEO 업데이트 보도를 연결해 역할 세 가지를 구분하고 인과 단정을 피함"
+   },
+   {
+    "kind": "decision_guide",
+    "section": "🧭 독자 상황별로 이 소식을 읽는 기준",
+    "excerpt": "새 기능이나 가격표가 아니라 투자 소식이므로 독자의 상황에 따라 읽을 부분이 다릅니다",
+    "source_ids": [
+     "S1",
+     "S7",
+     "S8"
+    ],
+    "added_value": "도입 검토·투자 동향·NVIDIA 추적·일반 사용자별로 볼 지표와 제외 조건을 정리"
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 64,
+  "confirmed": 58,
+  "removed": [
+   "Investing.com은 X(옛 트위터) 발표를 근거로 보도 (Investing.com 은 채널을 적지 않음 — X 근거는 MLQ·AI Weekly로 수정)",
+   "The Information은 NVIDIA가 300억 달러+ 평가액 투자를 논의 중이라고 전함 (출처들이 The Information 으로 귀속하지 않음 — '8월 보도'로 수정, Investing.com·Parameter)",
+   "MLQ는 Bloomberg가 8월에 보도 / 직전 라운드 '올해 8월' (MLQ 는 연도 없이 '8월에 200억 달러로 평가' — 연도 삭제)",
+   "사용량 기반 외 나머지는 구독 등으로 추정 (작성자 추정·출처 없음 — '나머지 구성은 출처에 없음'으로 교체)",
+   "매출 배수(평가액÷연환산 매출) 35,000÷750 = 약 46.7배 이하 (시점이 다른 값을 나눈 작성자 계산 — 표 행·설명 문단·경고 문구 삭제)",
+   "Nemotron 연합이 '2026년 3월 16일' GTC에서 발표 (MLQ 는 연도 없이 3월 16일 — 날짜 삭제)",
+   "TechCrunch와 AI Weekly 모두 규모·공동 투자자 비공개라고 적음 (TechCrunch 는 규모만 — 출처별로 나눠 수정)",
+   "출처 S7 Perplexity Blog 목록 페이지 published 2026-12-14 (목록 맨 위 글 날짜 — 목록 페이지를 빼고 12/7·12/9·12/10 개별 글로 교체)"
+  ],
+  "note": "Opus 검증(claude-opus-5-5): TechCrunch(12:41 PM PST Dec 14, 2026)·Investing.com(Published Dec 14, 2026)·MLQ(Dec 14, 2026)·AI Weekly(Dec 14, 2026 18:39 UTC)·Parameter(December 14, 2026)·NVIDIA 블로그(December 8, 2026)·Perplexity 블로그 개별 글 3개(Dec 7/9/10, 2026)를 다시 열어 페이지 날짜와 published 대조·수치 대조. 지표(4.5배·47%·19%p·사용량 기반 절반 이상·48%·포천100 52곳·1경 토큰·74%)는 Investing.com·MLQ·AI Weekly·Parameter 4곳 일치, 48%·52곳·1경·74%는 TechCrunch 에도 있음. 2026-12-14 월요일 확인. 작성자 계산값: 35÷20=1.75배는 AI Weekly '75% more than at its last known round'와 일치해 유지, 750÷250>3배(MLQ 가 전한 The Information 수치) 유지, 1경×0.74=0.74경 이상은 산술 확인 후 유지, 46.7배는 시점 불일치로 삭제. CEO X·링크드인 원문은 출처에 넣지 않음(막힌 출처 없음 — 모든 주장은 열린 보도로 확인). 대표 원문(TechCrunch)은 공식 발표가 아니므로 공식 출처로 NVIDIA 블로그(S6)와 Perplexity 블로그 개별 글(S7~S9)을 둠. 인용 이미지 2개(Perplexity 블로그 본문 FIG.01 갤러리·공유 프로젝트 스레드 화면) 200 image/png·image/jpeg 확인, 본문 image 블록 추가."
+ }
+}
