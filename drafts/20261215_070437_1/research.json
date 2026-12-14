@@ -1,0 +1,139 @@
+{
+ "topic": "DeepSeek-V4.1-Flash-1214: More autonomy. Less effort. (DeepSeek, 2026-12-14) / VentureBeat·TestingCatalog·Interconnects 보도",
+ "source_url": "https://api-docs.deepseek.com/news/news261214",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "DeepSeek-V4.1-Flash-1214: More autonomy. Less effort.",
+   "url": "https://api-docs.deepseek.com/news/news261214",
+   "publisher": "DeepSeek",
+   "published": "2026-12-14",
+   "official": true
+  },
+  {
+   "id": "S2",
+   "title": "DeepSeek-V4.1-Flash-1214 모델 카드",
+   "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "publisher": "DeepSeek (Hugging Face)",
+   "official": true
+  },
+  {
+   "id": "S3",
+   "title": "DeepSeek V4.1-Flash-1214 arrives as open weights under MIT License with autonomous desktop control",
+   "url": "https://venturebeat.com/technology/deepseek-v4-1-flash-1214-arrives-as-open-weights-under-mit-license-with-autonomous-desktop-control",
+   "publisher": "VentureBeat",
+   "published": "2026-12-14",
+   "official": false
+  },
+  {
+   "id": "S4",
+   "title": "DeepSeek releases V4.1-Flash-1214 with better computer use",
+   "url": "https://www.testingcatalog.com/deepseek-releases-v4-1-flash-1214-with-better-computer-use/",
+   "publisher": "TestingCatalog",
+   "published": "2026-12-14",
+   "official": false
+  },
+  {
+   "id": "S5",
+   "title": "Latest open artifacts (#26): New DeepSeek Today!, Thinking Machines on top, and finally getting Qwen 4 amid regulatory uncertainty",
+   "url": "https://interconnects.ai/p/latest-open-artifacts-26-new-deepseek",
+   "publisher": "Interconnects",
+   "published": "2026-12-14",
+   "official": false
+  },
+  {
+   "id": "S6",
+   "title": "DeepSeek API 업데이트 내역 (DeepSeek-V4.1-Flash-1214, 2026-12-14)",
+   "url": "https://api-docs.deepseek.com/updates/",
+   "publisher": "DeepSeek",
+   "published": "2026-12-14",
+   "official": true
+  },
+  {
+   "id": "S7",
+   "title": "DeepSeek API 요금 (Models & Pricing)",
+   "url": "https://api-docs.deepseek.com/quick_start/pricing",
+   "publisher": "DeepSeek",
+   "official": true
+  },
+  {
+   "id": "S8",
+   "title": "deepseek-ai/DeepSeek-V4.1-Flash — vLLM serving recipe",
+   "url": "https://recipes.vllm.ai/deepseek-ai/DeepSeek-V4.1-Flash.md",
+   "publisher": "vLLM",
+   "official": false
+  }
+ ],
+ "images": [
+  {
+   "id": "I1",
+   "image_url": "https://api-docs.deepseek.com/img/v4.1_261214_perf_time_en.png",
+   "page_url": "https://api-docs.deepseek.com/news/news261214",
+   "caption": "병렬 도구 호출로 DeepSWE v1.1·Terminal-Bench 4.1의 성능-소요 시간 파레토 경계가 좋아진 모습",
+   "credit": "DeepSeek"
+  },
+  {
+   "id": "I2",
+   "image_url": "https://api-docs.deepseek.com/img/v4.1_261214_rsi_bench_en.png",
+   "page_url": "https://api-docs.deepseek.com/news/news261214",
+   "caption": "내부 벤치마크 Internal-RSI-Infra-Bench·Internal-Ascend-Kernel-Bench 결과",
+   "credit": "DeepSeek"
+  }
+ ],
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "10월 DeepSeek-V4.1-Flash-1017을 쓰던 팀이 1214로 바꿀 만한가, 가격과 호스팅 조건까지 따지면 어떤 팀에 맞는가",
+  "limitations": "직접 실행·실측 없음. 벤치마크는 DeepSeek 자체 발표값이며 독립 검증 없음. 가격·피크 시간은 DeepSeek 공식 요금 문서로 확인, 하드웨어(H200 4장)는 VentureBeat 보도와 vLLM 레시피(0909 체크포인트 기준 검증)에 근거.",
+  "contributions": [
+   {
+    "kind": "comparison",
+    "section": "📊 벤치마크 비교: 1017에서 1214로 얼마나 올랐나",
+    "excerpt": "1017의 이 과학 지표 점수가 워낙 낮았기 때문에 배수는 크게 보이고, 절대 점수로는 비교 대상 상용 모델에 못 미칩니다.",
+    "source_ids": [
+     "S1",
+     "S2"
+    ],
+    "added_value": "공개된 두 점수의 차이와 배수를 계산해 지표별 변화 폭과 1017 기저 점수가 낮아 배수가 커 보이는 점을 구분했습니다."
+   },
+   {
+    "kind": "calculation",
+    "section": "💰 가격과 자체 호스팅 비용 계산",
+    "excerpt": "입력 10×$0.15=$1.50, 출력 2×$0.60=$1.20이라 합계 **$2.70**입니다",
+    "source_ids": [
+     "S7",
+     "S3",
+     "S4"
+    ],
+    "added_value": "공개 단가로 가정 사용량의 월 비용을 비피크·피크로 계산해 규모별 API 대 자체 호스팅 판단을 도왔습니다."
+   },
+   {
+    "kind": "decision_guide",
+    "section": "💡 어떤 팀이 1214로 바꿀까: 선택 기준",
+    "excerpt": "과학·수학 추론이 중심인 팀: 표에서 GPT 6.2 Sol과 Claude Opus 5.5의 점수가 크게 높아 1214만으로는 부족할 수 있습니다.",
+    "source_ids": [
+     "S2",
+     "S3"
+    ],
+    "added_value": "독자 상황별로 도입 우선순위와 보류 조건을 구분했습니다."
+   },
+   {
+    "kind": "source_synthesis",
+    "section": "📊 경쟁 모델과의 비교",
+    "excerpt": "VentureBeat는 12월 11일 출시된 OpenAI의 플래그십 GPT-6.3 Astra와 비교하면 과학 추론에서 격차가 크다고 짚었습니다.",
+    "source_ids": [
+     "S2",
+     "S3"
+    ],
+    "added_value": "모델 카드 표와 매체 보도를 연결하되 출처별 조건이 다름을 표시했습니다."
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 64,
+  "confirmed": 63,
+  "removed": [
+   "H200 2장은 실패했으며, 소비자용 GPU로 실시간 서빙하는 것은 현실적이지 않다고 합니다. (VentureBeat 단독, vLLM 레시피에서 확인 안 됨)"
+  ],
+  "note": "Opus 검증(claude-opus-5-5): S1~S6 전부 다시 열어 확인, published 날짜 페이지 표기와 일치(S1 2026/12/14, S3 2026-12-14 9:32 PT, S4·S5 14 Dec 2026, S6 2026-12-14; S2 모델 카드는 페이지에 날짜 없음). 막힌(EGRESS_BLOCKED) 출처 없음. 수정: 'SWE-sweep이 가장 작게 오름'으로 정정(OSWorld 아님), Interconnects는 병렬 도구 호출·컴퓨터 사용을 다루지 않아 '세 매체 모두' 문장 수정, 벤치마크 자체 발표값 명시 보강, 가격·피크 시간을 공식 요금 문서(S7)로 확인·출처 변경, 하드웨어는 HF 저장소(48조각 약 510GB)·vLLM 레시피(S8, H200 4장 TP4는 0909 체크포인트 기준)로 교차 확인·단서 추가, 연방 제한 문장을 FASCSA 명령 No. 2026-01(2026-10-20 관보)로 구체화, 비교 문단의 '오픈 웨이트 모델들과 대등하거나 앞섬' 과장 수정. 계산값(배수·월 비용) 재계산 일치. 이미지 2개 HTTP 200 image/png 확인."
+ }
+}
