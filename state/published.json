@@ -10586,5 +10586,24 @@
    "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api"
   ],
   "draft_id": "20261215_072420_4"
+ },
+ {
+  "date": "2026-12-15",
+  "title": "🔒 NemesIIS로 정부 서버 81대 침입: 패치한 IIS 서버에 지금 남은 점검 항목",
+  "topic": "ARTEX NemesIIS Campaign Compromised 81 U.S. Government Servers (Infrawatch, 2026-12-11)",
+  "category": "AI 보안",
+  "source_url": "https://infrawatch.com/blog/artex-us-government-servers-nemesiis",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/12/nemesiis-81-iis.html"
+  },
+  "sources": [
+   "https://infrawatch.com/blog/artex-us-government-servers-nemesiis",
+   "https://www.helpnetsecurity.com/2026/12/14/nemesiis-attacks-escalate-to-ransomware/",
+   "https://www.esecurityplanet.com/threats/news-nemesiis-us-government-server-backdoors/",
+   "https://therecord.media/cisa-says-numerous-attacks-on-govs-artEx-cairn-aofs",
+   "https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/",
+   "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/"
+  ],
+  "draft_id": "20261215_073030_5"
  }
 ]
