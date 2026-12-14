@@ -1,0 +1,95 @@
+{
+ "topic": "Meet the new Gemini agent, built to stay steps ahead (Google, 2026-12-14) / TechCrunch·Engadget·Android Authority 보도",
+ "source_url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Meet the new Gemini agent, built to stay steps ahead",
+   "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+   "publisher": "Google",
+   "published": "2026-12-14",
+   "official": true
+  },
+  {
+   "id": "S2",
+   "title": "Google's new Gemini agent takes on Muse and Instinct",
+   "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+   "publisher": "TechCrunch",
+   "published": "2026-12-14",
+   "official": false
+  },
+  {
+   "id": "S3",
+   "title": "Google Gemini Agent takes a page from the Muse playbook",
+   "url": "https://www.engadget.com/2345654/google-gemini-agent-takes-a-page-from-the-muse-playbook/",
+   "publisher": "Engadget",
+   "published": "2026-12-14",
+   "official": false
+  },
+  {
+   "id": "S4",
+   "title": "Google takes on ChatGPT Dots and Claude Duet with its free Gemini Agent",
+   "url": "https://www.androidauthority.com/google-gemini-agent-launch-3746276/",
+   "publisher": "Android Authority",
+   "published": "2026-12-14",
+   "official": false
+  },
+  {
+   "id": "S5",
+   "title": "Google brings agentic AI to Gemini, starting with businesses",
+   "url": "https://techcrunch.com/2026/10/08/google-brings-agentic-ai-to-gemini-starting-with-businesses/",
+   "publisher": "TechCrunch",
+   "published": "2026-10-08",
+   "official": false
+  },
+  {
+   "id": "S6",
+   "title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
+   "url": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
+   "publisher": "TechCrunch",
+   "published": "2026-12-09",
+   "official": false
+  }
+ ],
+ "images": [],
+ "images_none_reason": "공식 발표 페이지(blog.google) 본문에 기능을 보여 주는 도표·스크린샷이 없음 — 본문 이미지는 '저자 소개'의 Josh Woodward 사진뿐이고, 상단 영상은 다른 글(Gemini 4 과학 가속)에서 쓰인 일반 렌더링, 나머지는 관련 글 썸네일. 보도 기사의 그림은 공식 출처가 아니므로 쓰지 않음",
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "무료로 열린 Gemini 에이전트를 내 국가·계정·구독 조건에서 어디까지 믿고 맡길 수 있는가",
+  "limitations": "직접 실행하지 않았고 공식 블로그·보도에 적힌 내용만 정리함. 사용량 한도, '대상 사용자' 기준, 한국어 Gemini Live 지원 범위는 미확인.",
+  "contributions": [
+   {
+    "kind": "source_synthesis",
+    "section": "⚖ 매체별로 다르게 적힌 부분: 무엇을 믿고 인용할까",
+    "excerpt": "TechCrunch는 안드로이드·미국 기능으로 적었고 구글 블로그는 미국 모바일 베타이며",
+    "source_ids": [
+     "S1",
+     "S2"
+    ],
+    "added_value": "공식 블로그 각주와 보도의 조건 차이를 대조해 인용 기준을 제시"
+   },
+   {
+    "kind": "decision_guide",
+    "section": "🧭 우리 상황별 판단표: 지금 써 볼 사람과 기다릴 사람",
+    "excerpt": "직장·학교 계정에서의 적용 여부는 밝히지 않았으므로, 회사 메일과 문서를 연결하기 전에 조직 정책부터 확인해야 합니다",
+    "source_ids": [
+     "S1",
+     "S2"
+    ],
+    "added_value": "국가·결제·문자·업무 계정 상황별 선택 기준과 제외 조건 제시"
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 52,
+  "confirmed": 52,
+  "removed": [
+   "TechCrunch는 구글 외에도 Meta의 Muse, OpenAI의 Dot, 스타트업 Instinct가 비슷한 소비자용 에이전트를 내놓았다고 적었습니다. (TechCrunch 원문에 Meta·'스타트업' 표현 없음 → 원문대로 수정)",
+   "TechCrunch는 이 기업용 에이전트가 10월에 나왔다고 정리했습니다. (12/14 기사 본문엔 날짜 없음 → TechCrunch 2026-10-08 기사(S5)로 교체)",
+   "TechCrunch는 ... 어느 것이 어디서 되는지 구분하기 어렵다고 (원문: 구글 에이전트 라인업이 헷갈린다 → 표현 수정)",
+   "Engadget은 ... 상업적 색채를 지적했습니다. (원문 'seem to revolve around shopping' 수준으로 완화)",
+   "기록과 연결 앱을 따로 끌 수 있는 (원문 'independent control' → '각각 독립적으로 관리'로 수정)"
+  ],
+  "note": "Opus 검증(claude-opus-5-5): blog.google 원문 HTML(article:published_time 2026-12-14, 각주 1~4 원문 대조), TechCrunch(WebFetch, 2026-12-14 09:00 PST), Engadget(2026-12-14 1:52pm EST), Android Authority(2026-12-14 2:12pm ET) 재열람·발행일 일치 확인. 각주 3 'Calling … U.S., CA, AU and NZ' 확인(한국 제외, 보도는 통화 국가 미기재), 각주 4 'Only available on mobile in the U.S. for Google AI subscribers'·본문 'Rolling out in beta on Android soon' 확인 → Messages '곧' 출시로 정정. 한국: Agent 탭 무료(eligible users, 며칠간 순차 적용), 전화·Google Pay·Messages 대상 아님으로 보완. 10월 기업용 출시·12월 9일 미니 발표는 TechCrunch 원기사(S5·S6) 추가로 확인. S4 제목을 페이지 제목으로 정정. EGRESS_BLOCKED 출처 없음. 사용량 한도는 4개 출처 모두 언급 없음 확인. 본문 그림 없음 재확인(저자 사진·무관 영상·관련글 썸네일뿐)."
+ }
+}
