@@ -1,0 +1,129 @@
+{
+ "topic": "ARTEX NemesIIS Campaign Compromised 81 U.S. Government Servers (Infrawatch, 2026-12-11)",
+ "source_url": "https://infrawatch.com/blog/artex-us-government-servers-nemesiis",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "ARTEX NemesIIS Campaign Compromised 81 U.S. Government Servers",
+   "url": "https://infrawatch.com/blog/artex-us-government-servers-nemesiis",
+   "publisher": "Infrawatch",
+   "published": "2026-12-11",
+   "official": true
+  },
+  {
+   "id": "S2",
+   "title": "NemesIIS attacks escalate to ransomware, AI-driven intrusions at US government servers",
+   "url": "https://www.helpnetsecurity.com/2026/12/14/nemesiis-attacks-escalate-to-ransomware/",
+   "publisher": "Help Net Security",
+   "published": "2026-12-14",
+   "official": false
+  },
+  {
+   "id": "S3",
+   "title": "NemesIIS Hit 81 U.S. Government Servers, Researchers Say",
+   "url": "https://www.esecurityplanet.com/threats/news-nemesiis-us-government-server-backdoors/",
+   "publisher": "eSecurity Planet",
+   "published": "2026-12-14",
+   "official": false
+  },
+  {
+   "id": "S4",
+   "title": "NemesIIS exploitation targets ASP.NET machine keys",
+   "url": "https://www.sophos.com/en-gb/blog/nemesiis-exploitation-targets-asp-net-machine-keys",
+   "publisher": "Sophos",
+   "published": "2026-12-09",
+   "official": false
+  },
+  {
+   "id": "S5",
+   "title": "CISA says it has responded to numerous attacks on governments using ARTEX-style AI frameworks",
+   "url": "https://therecord.media/cisa-says-numerous-attacks-on-govs-artEx-cairn-aofs",
+   "publisher": "The Record",
+   "published": "2026-12-01",
+   "official": false
+  },
+  {
+   "id": "S6",
+   "title": "Beyond patching: Protecting your business against AI-enabled attacks like ARTEX",
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/",
+   "publisher": "Microsoft Security Blog",
+   "published": "2026-12-11",
+   "official": true
+  },
+  {
+   "id": "S7",
+   "title": "Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance",
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/",
+   "publisher": "Microsoft Security Blog",
+   "published": "2026-12-11",
+   "official": true
+  }
+ ],
+ "images": [
+  {
+   "id": "I1",
+   "image_url": "https://www.microsoft.com/en-us/security/blog/wp-content/uploads/2026/12/image-20.webp",
+   "page_url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/",
+   "caption": "NemesIIS(CVE-2026-142748)와 CVE-2026-105519 공격 흐름: 인터넷 탐색부터 IIS 작업자 프로세스 코드 실행, 웹셸·머신 키 탈취까지",
+   "credit": "Microsoft Security Blog (그림 1)"
+  },
+  {
+   "id": "I2",
+   "image_url": "https://images.contentstack.io/v3/assets/blt38f1f401b66100ad/blt879d687a56a4e64d/6b19c1dd9759ba2595710f07/NemesIIS2612fig2.png",
+   "page_url": "https://www.sophos.com/en-gb/blog/nemesiis-exploitation-targets-asp-net-machine-keys",
+   "caption": "패치 이후 위험: 침투 뒤 ASP.NET 머신 키를 찾는 공격 명령 예시",
+   "credit": "Sophos (Figure 2)"
+  }
+ ],
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "NemesIIS 사건에서 무엇이 새로 확인됐고, 패치한 IIS 서버는 지금 무엇을 점검해야 하는가",
+  "limitations": "직접 실행·재현하지 않았고 Infrawatch 평가와 Microsoft·Sophos 발표, 매체 보도를 정리한 것이다. 비율·건수 계산(단계별 SYSTEM 권한 비율, 분당 작업 수, 서버당 웹셸 수)은 보고서 수치로 한 단순 계산이다. 점검 기준은 출처 권고를 묶은 것이다.",
+  "contributions": [
+   {
+    "kind": "calculation",
+    "section": "📊 피해 규모 분해: 어느 기관에 얼마나 들어갔나",
+    "excerpt": "연방은 11대 중 7대(약 64%), 주는 16대 중 5대(약 31%), 지방은 ",
+    "source_ids": [
+     "S1"
+    ],
+    "added_value": "Infrawatch 표의 서버·SYSTEM 권한 수치로 정부 단계별 비율을 계산해 위험 편차를 보여 줌"
+   },
+   {
+    "kind": "decision_guide",
+    "section": "🛠 우리 서버 점검 기준: 상황별 판단표",
+    "excerpt": "먼저 조직에 **닷넷 프레임워크 3.5 또는 4.6.2~4.8.1을 쓰는 IIS ",
+    "source_ids": [
+     "S1",
+     "S3",
+     "S4",
+     "S7"
+    ],
+    "added_value": "흩어진 권고를 서버 상황별 우선순위로 재구성"
+   },
+   {
+    "kind": "source_synthesis",
+    "section": "🔁 패치 이후 위험: 머신 키와 랜섬웨어",
+    "excerpt": "Sophos의 12월 9일 글(12월 10일 갱신)도 같은 방향입니다. 공격자가 ",
+    "source_ids": [
+     "S1",
+     "S4"
+    ],
+    "added_value": "Infrawatch의 키 추출 설명과 Sophos의 ViewState 위조 설명을 연결해 패치 후 위험을 설명"
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 64,
+  "confirmed": 58,
+  "removed": [
+   "영국 위협 인텔리전스 업체 Infrawatch (본사 국가가 출처에 없음 → '영국' 삭제)",
+   "연방 6곳은 부처 세 곳 소속 ... 연방 법원 세 곳(그중 하나는 순회 항소법원) (원문: 연방기관 7곳 중 6곳이 3개 부처 소속, 법원 종류는 보고서 안에서 서로 달라 삭제 → 수정)",
+   "Infrawatch는 중국어 메모를 언어적 단서일 뿐이라고 선을 긋고 (원문에 없음 → '귀속하지 않음'으로 수정)",
+   "14:05부터는 홈 디렉터리까지 노출 (보고서 본문 14:05·표 14:08 불일치 → '오후 2시께')",
+   "연방 정부의 공식 피해 집계도 아직 나오지 않았습니다 (출처 없음 → '정부가 확인한 집계가 아닌 연구자 평가'로 수정)",
+   "키를 바꾸면 기존 세션이 무효가 되므로 서비스 영향도 미리 알려 두어야 합니다 (출처 없는 권고 → Microsoft 증거 보존·Sophos 세션 무효화 권고로 교체)"
+  ],
+  "note": "Opus 검증(claude-opus-5-5): S1 Infrawatch·S2 Help Net·S3 eSecurity Planet·S4 Sophos·S5 The Record 를 다시 열어 수치·날짜·CVE·시각을 대조, published 날짜 모두 페이지 표기와 일치. CVE-2026-142748·12월 8일 패치·81대/65개 기관/SYSTEM 31대 표·144/92/123 웹셸·1,386대·3726→4654·23 변형·363건·51만/11만 대 확인. Microsoft 12월 11일 블로그 2건(S6·S7)을 직접 열어 Help Net 재인용을 원문 인용으로 바꿈. '민감 데이터 유출 미확정'은 카운티 토지기록 서버 비밀정보 유출 사례를 반영해 '전반 유출은 입증 안 됨'으로 수정, 363건은 '대상마다'→'한 대상에', Huntress 재감염은 '패치 전 격리 해제 서버'로 수정. 작성자 계산(64%·31%·35%·38%, 928/765분≈1.2건, 123/81≈1.5개) 재계산 일치, 계산임을 본문에 표시. 점검 판단표 각 행은 S1·S2·S3·S4·S7 권고와 대조. EGRESS_BLOCKED 출처 없음. images_none_reason 은 타당하지 않아(Microsoft·Sophos 본문 도표 존재) 본문 그림 2개를 직접 내려받아 확인(image/webp 975x548, image/png 1894x336) 후 추가."
+ }
+}
