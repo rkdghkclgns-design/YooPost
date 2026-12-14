@@ -10507,5 +10507,26 @@
    "https://stripe.com/newsroom/news/stripe-agrees-to-acquire-openrouter"
   ],
   "draft_id": "20261214_074153_6"
+ },
+ {
+  "date": "2026-12-15",
+  "title": "🤖 DeepSeek-V4.1-Flash-1214, 10월 버전에서 바꿀 만한가: 벤치마크·가격·호스팅 조건 비교",
+  "topic": "DeepSeek-V4.1-Flash-1214: More autonomy. Less effort. (DeepSeek, 2026-12-14) / VentureBeat·TestingCatalog·Interconnects 보도",
+  "category": "AI 언어 모델",
+  "source_url": "https://api-docs.deepseek.com/news/news261214",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/12/deepseek-v41-flash-1214-10.html"
+  },
+  "sources": [
+   "https://api-docs.deepseek.com/news/news261214",
+   "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "https://venturebeat.com/technology/deepseek-v4-1-flash-1214-arrives-as-open-weights-under-mit-license-with-autonomous-desktop-control",
+   "https://www.testingcatalog.com/deepseek-releases-v4-1-flash-1214-with-better-computer-use/",
+   "https://interconnects.ai/p/latest-open-artifacts-26-new-deepseek",
+   "https://api-docs.deepseek.com/updates/",
+   "https://api-docs.deepseek.com/quick_start/pricing",
+   "https://recipes.vllm.ai/deepseek-ai/DeepSeek-V4.1-Flash.md"
+  ],
+  "draft_id": "20261215_070437_1"
  }
 ]
