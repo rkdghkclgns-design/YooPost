@@ -10605,5 +10605,22 @@
    "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/"
   ],
   "draft_id": "20261215_073030_5"
+ },
+ {
+  "date": "2026-12-15",
+  "title": "📊 EY 직원 2만 1,500명 조사: AI 사용 95%인데 업무 재설계는 35%, 어느 격차부터 볼까",
+  "topic": "EY study finds AI is everywhere, but value is lost where work hasn't been redesigned (EY 2026 Work Reimagined, 2026-12-09) / The Register 보도",
+  "category": "AI 인사이트",
+  "source_url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/12/ey-2-1500-ai-95-35.html"
+  },
+  "sources": [
+   "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+   "https://www.ey.com/en_gl/insights/workforce/work-reimagined-survey",
+   "https://www.theregister.com/a/5315621",
+   "https://www.ey.com/en_gl/newsroom/2025/11/ey-survey-reveals-companies-are-missing-out-on-up-to-40-percent-of-ai-productivity-gains-due-to-gaps-in-talent-strategy"
+  ],
+  "draft_id": "20261215_073832_6"
  }
 ]
