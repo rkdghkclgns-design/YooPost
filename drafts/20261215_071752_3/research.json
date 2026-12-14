@@ -1,0 +1,110 @@
+{
+ "topic": "LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence (arXiv 2612.16318, inclusionAI, 2026-12-10) / Hugging Face Papers 2026-12-14 일간 1위",
+ "source_url": "https://arxiv.org/abs/2612.16318",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence (arXiv abstract)",
+   "url": "https://arxiv.org/abs/2612.16318",
+   "publisher": "arXiv / LingSante Team (inclusionAI)",
+   "published": "2026-12-10",
+   "official": true
+  },
+  {
+   "id": "S2",
+   "title": "LingSante-3.1-flash (arXiv HTML 전문)",
+   "url": "https://arxiv.org/html/2612.16318",
+   "publisher": "arXiv / LingSante Team (inclusionAI)",
+   "published": "2026-12-10",
+   "official": true
+  },
+  {
+   "id": "S3",
+   "title": "Hugging Face Papers: LingSante-3.1-flash (2026-12-14 일간 논문 #1)",
+   "url": "https://huggingface.co/papers/2612.16318",
+   "publisher": "Hugging Face",
+   "published": "2026-12-14",
+   "official": false
+  },
+  {
+   "id": "S4",
+   "title": "LingSante-3.1-flash medical model (MindStudio)",
+   "url": "https://www.mindstudio.ai/blog/lingsante-3-1-flash-medical-model",
+   "publisher": "MindStudio",
+   "published": "2026-11-24",
+   "official": false
+  }
+ ],
+ "images": [
+  {
+   "id": "I1",
+   "image_url": "https://arxiv.org/html/2612.16318v1/figures/score_zhu.png",
+   "page_url": "https://arxiv.org/html/2612.16318",
+   "caption": "벤치마크 요약: LingSante-3.1-flash와 비교 모델 성능",
+   "credit": "LingSante Team, arXiv 2612.16318"
+  },
+  {
+   "id": "I2",
+   "image_url": "https://arxiv.org/html/2612.16318v1/figures/f-pipeline.png",
+   "page_url": "https://arxiv.org/html/2612.16318",
+   "caption": "학습 파이프라인: 사전학습·중간학습, SFT, 전문가 강화학습, MOPD",
+   "credit": "LingSante Team, arXiv 2612.16318"
+  },
+  {
+   "id": "I3",
+   "image_url": "https://arxiv.org/html/2612.16318v1/f-mopd-capability-trajectories-middle-stage.png",
+   "page_url": "https://arxiv.org/html/2612.16318",
+   "caption": "MOPD 학습 중 능력 변화: 원래 스케줄과 조정된 스케줄의 지도 신호와 성능",
+   "credit": "LingSante Team, arXiv 2612.16318"
+  }
+ ],
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "LingSante-3.1-flash의 보고 점수는 어디서 강하고 어디서 약하며, 어떤 용도에 후보로 둘 만한가",
+  "limitations": "모델을 직접 실행하지 않았고 점수는 저자 보고 값이다. 논문에는 별도 한계 절이 없으며(향후 과제 절에서 전문가 수준 추론의 격차를 인정), 독립 재현은 확인하지 못했다.",
+  "contributions": [
+   {
+    "kind": "comparison",
+    "section": "📊 벤치마크 비교: 어디서 앞서고 어디서 뒤지나",
+    "excerpt": "표의 차이 열은 출처 표의 점수를 제가 빼서 구한 값입니다. 의료 에이전트와 검색 계열에서는 근소하게 앞서고, 어려운 전문가 수준 문제와 코딩 에이전트에서는 크게 뒤처집니다. 논문도 일부 벤치마크에서 다른 모델이 더 높다고 인정합니다.",
+    "source_ids": [
+     "S2"
+    ],
+    "added_value": "점수를 최고 비교 모델과의 차이(-40.7까지)로 환산해 강점·약점 영역을 한눈에 구분하게 함"
+   },
+   {
+    "kind": "calculation",
+    "section": "🧮 절제 실험 숫자를 다시 계산해 보기",
+    "excerpt": "논문이 제시한 전후 수치에서 향상 폭을 계산하면 어느 요소가 크게 기여했는지 감을 잡을 수 있습니다. E-MOPD는 같은 학습 시점에서 보고된 15개 평가 중 11개에서 기본 MOPD를 앞섰고 1개는 동률, 3개는 졌습니다. 승률로 보면 11/15, 약 73%입니다.",
+    "source_ids": [
+     "S2"
+    ],
+    "added_value": "11/15 약 73%와 항목별 향상 폭(+12.72 등)을 계산해 기여 크기를 비교"
+   },
+   {
+    "kind": "decision_guide",
+    "section": "🛠 우리 팀에 맞는 선택 기준",
+    "excerpt": "560B 모델을 직접 돌리려면 인프라 비용을 먼저 따져야 합니다. 활성 파라미터가 25B라도 전체 가중치를 메모리에 올려야 합니다. MindStudio가 옮긴 모델 카드의 참고 구성은 H200 GPU 8장(TP8+EP8) 또는 GB300 4장이어서, 단일 GPU나 개인 장비용 모델이 아닙니다.",
+    "source_ids": [
+     "S2",
+     "S4"
+    ],
+    "added_value": "용도별 근거 벤치마크와 제외 조건(임상 단독 사용)을 정리"
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 72,
+  "confirmed": 65,
+  "removed": [
+   "Hugging Face Papers에도 12월 11일자로 소개됐습니다. (페이지는 Published on Dec 10 · Submitted on Dec 14 — 12월 14일로 수정)",
+   "반복을 감지하는 RA-Toggle을 쓰면 … 길이를 보정한 HealthBench Professional 점수는 61.90에서 64.87로 올랐다 (61.90→64.87은 RA-Toggle이 아닌 쌍대 길이 제어 실행의 결과 — 분리해 수정)",
+   "Tau3-Banking은 53.61로 중간입니다 (9개 중 3위로 수정)",
+   "제가 읽은 논문 본문에는 … 미래 연구 절 중간에서 내용이 끊겨 있었습니다 (전문을 다시 읽어 향후 과제 절 내용으로 교체)",
+   "즉 이번 논문의 12월 공개는 모델 카드 수치를 학습 방법과 함께 풀어 보여 준 것으로 볼 수 있습니다 (InclusionMed 수치는 논문 표에 없음 — 삭제·교체)",
+   "표: Hugging Face Papers = 벤치마크 표, MOPD·E-MOPD 설명, 절제 실험 (HF 페이지는 초록·점수표 그림뿐 — arXiv 본문으로 출처 수정)",
+   "같은 회사의 이후 버전과의 비교 (이후 버전 존재가 확인되지 않아 문장 교체)"
+  ],
+  "note": "Opus 검증(claude-opus-5-5): arXiv abs/HTML 전문, HF Papers, MindStudio 를 curl 로 다시 받아 Table 1(34개 벤치마크)·Table 2·Table 3·7.2~7.3절·9절과 대조. 작성자 계산값 확인: 차이 열 7개(+1.54,+0.20,+2.00,-2.83,-14.08,-24.65,-40.7) 모두 표와 일치, E-MOPD 11/15≈73% 일치(7.3절), 절제 향상 폭 6개(+6.27,+5.00,+0.97,+7.43,+12.72,+4.24) 일치. 발표일: arXiv 'Submitted on 10 Dec 2026' 일치, HF 페이지 'Published on Dec 10 · Submitted on Dec 14 · #1 Paper of the day' → S3 published 2026-12-11 을 2026-12-14 로 정정(KST 2026-12-15 기준 7일 안), MindStudio 2026-11-24 메타·본문 일치(배경 출처). HF 페이지는 초록·점수표 그림뿐이라 본문 내용 출처를 S2 로 옮김. 모든 이미지 URL 200 image/png(≥583px 높이, 폭 1707px 이상) 확인. 막힌 출처 없음."
+ }
+}
