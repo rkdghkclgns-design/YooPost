@@ -10547,5 +10547,22 @@
    "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/"
   ],
   "draft_id": "20261215_071106_2"
+ },
+ {
+  "date": "2026-12-15",
+  "title": "🧬 LingSante-3.1-flash 논문: 의료 AI 560B 오픈 모델, 어디까지 믿을 수 있을까",
+  "topic": "LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence (arXiv 2612.16318, inclusionAI, 2026-12-10) / Hugging Face Papers 2026-12-14 일간 1위",
+  "category": "AI 논문 분석",
+  "source_url": "https://arxiv.org/abs/2612.16318",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/12/lingsante-31-flash-ai-560b.html"
+  },
+  "sources": [
+   "https://arxiv.org/abs/2612.16318",
+   "https://arxiv.org/html/2612.16318",
+   "https://huggingface.co/papers/2612.16318",
+   "https://www.mindstudio.ai/blog/lingsante-3-1-flash-medical-model"
+  ],
+  "draft_id": "20261215_071752_3"
  }
 ]
