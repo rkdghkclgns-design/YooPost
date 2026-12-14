@@ -10564,5 +10564,27 @@
    "https://www.mindstudio.ai/blog/lingsante-3-1-flash-medical-model"
   ],
   "draft_id": "20261215_071752_3"
+ },
+ {
+  "date": "2026-12-15",
+  "title": "💰 Perplexity 350억 달러 평가, 공개된 숫자 7개로 읽는 엔터프라이즈 전환과 NVIDIA 관계",
+  "topic": "Perplexity raises at $35 billion valuation with participation from Nvidia (TechCrunch, 2026-12-14) / Investing.com·MLQ·AI Weekly·Parameter 보도 — CEO 연말 업데이트",
+  "category": "AI 뉴스 리뷰",
+  "source_url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/12/perplexity-350-7-nvidia.html"
+  },
+  "sources": [
+   "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+   "https://www.investing.com/news/stock-market-news/perplexity-ceo-unveils-35b-valuation-nvidia-backing-in-yearend-business-update-5085682",
+   "https://mlq.ai/news/perplexity-closes-nvidia-backed-round-at-a-35-billion-valuation/",
+   "https://aiweekly.co/alerts/perplexity-closes-round-at-35b-valuation-with-nvidia-backing",
+   "https://parameter.io/nvidia-backed-perplexity-hits-35-billion-value-as-revenue-jumps-4-5-times/",
+   "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
+   "https://www.perplexity.ai/hub/blog/pre-built-teammates-get-work-started-faster",
+   "https://www.perplexity.ai/hub/blog/multiplayer-teammates",
+   "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api"
+  ],
+  "draft_id": "20261215_072420_4"
  }
 ]
