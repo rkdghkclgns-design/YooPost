@@ -1,0 +1,102 @@
+{
+ "topic": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation (arXiv 2612.15631, 2026-12-09) / Alibaba Cloud(Qwen-Image Team)·Let's Data Science·Complete AI Training 보도",
+ "source_url": "https://arxiv.org/abs/2612.15631",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation (arXiv 2612.15631)",
+   "url": "https://arxiv.org/abs/2612.15631",
+   "publisher": "arXiv",
+   "published": "2026-12-09",
+   "official": true
+  },
+  {
+   "id": "S2",
+   "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
+   "url": "https://www.alibabacloud.com/blog/qwen-svg-unified-vision-language-audio-generation-via-pure-code-representation_603875",
+   "publisher": "Alibaba Cloud Community",
+   "published": "2026-12-11",
+   "official": true
+  },
+  {
+   "id": "S3",
+   "title": "Qwen-SVG: Generating Vision, Language and Audio as Code",
+   "url": "https://letsdatascience.com/news/qwen-team-publishes-qwen-svg-generating-vision-language-and-d799d5f2",
+   "publisher": "Let's Data Science",
+   "published": "2026-12-10",
+   "official": false
+  },
+  {
+   "id": "S4",
+   "title": "Qwen introduces SVG, a unified model that generates text, images, video, and audio through executable code",
+   "url": "https://completeaitraining.com/news/qwen-introduces-svg-a-unified-model-that-generates-text/",
+   "publisher": "Complete AI Training",
+   "published": "2026-12-13",
+   "official": false
+  },
+  {
+   "id": "S5",
+   "title": "Qwen-SVG (Hugging Face Papers)",
+   "url": "https://huggingface.co/papers/2612.15631",
+   "publisher": "Hugging Face",
+   "published": "2026-12-09",
+   "official": false
+  },
+  {
+   "id": "S6",
+   "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation (arXiv HTML v1)",
+   "url": "https://arxiv.org/html/2612.15631",
+   "publisher": "arXiv",
+   "published": "2026-12-09",
+   "official": true
+  }
+ ],
+ "images": [
+  {
+   "id": "I1",
+   "image_url": "https://arxiv.org/html/2612.15631v1/AudioSVG_C_DCT_Leadership_English_v6.png",
+   "page_url": "https://arxiv.org/html/2612.15631",
+   "caption": "CodeAudio가 파형을 64 ms 창·32 ms hop으로 나누고 C-DCT 코사인 계수를 코드로 적는 과정 (CodeAudio는 어떻게 소리를 코드로 바꾸나, 논문 Figure 7)",
+   "credit": "Qwen-Image Team, arXiv 2612.15631 (CC BY 4.0)"
+  }
+ ],
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "Qwen-SVG의 코드 기반 멀티모달 생성은 무엇이 새롭고, 공개 자료로 어디까지 믿을 수 있는가?",
+  "limitations": "직접 실행·청취하지 않았고 정량 벤치마크·학습 방식·복원 품질은 자료에 없음. 계산은 공개 수치로 한 단순 산술.",
+  "contributions": [
+   {
+    "kind": "calculation",
+    "section": "🧮 숫자로 검산하기: 107줄과 73,168샘플",
+    "excerpt": "**창이 절반씩 겹친다**는 점이 중요합니다. 겹친 구간을 더해 이어 붙이므로 창 경계에서 소리가 끊기지 않",
+    "source_ids": [
+     "S2",
+     "S3",
+     "S6"
+    ],
+    "added_value": "16 kHz·64 ms·32 ms(만다린 음성 예시·논문 N=512)와 73,168샘플(다른 오디오 예시)로 창 1,024샘플·hop 512샘플·약 4.573초(16 kHz 가정) 등을 재계산하고 가정과 한계를 표시"
+   },
+   {
+    "kind": "decision_guide",
+    "section": "🧭 누구에게 맞는 연구인가: 판단 기준",
+    "excerpt": "정리하면 이 연구는 **성능 경쟁보다 표현 방식의 제안**에 가깝습니다. 벤치마크가 공개되기 전까지는 '코드",
+    "source_ids": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ],
+    "added_value": "상황별로 지켜볼지·보류할지 기준을 제시"
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 48,
+  "confirmed": 46,
+  "removed": [
+   "'사용 설명: 설치·빌드 안내 없음' (한계 표) — 근거 출처 없음(GitHub README 접속 불가, LDS 기사에도 없음) → 공식 블로그의 'SVG 내려받아 브라우저로 열기' 안내로 교체",
+   "FAQ '설치·빌드 안내와 API는 확인되지 않았습니다' — 설치·빌드 부분 삭제, API·모델 다운로드는 LDS 보도 근거로 유지"
+  ],
+  "note": "Opus 검증 (claude-opus-5-5). arXiv abs·HTML v1(S1·S6), Alibaba Cloud 블로그(S2), Complete AI Training(S4), Hugging Face Papers(S5)는 curl, Let's Data Science(S3)는 WebFetch로 다시 열어 대조. 수정: ① 저자 표기를 arXiv HTML의 'Qwen-Image Team'·교신 주소 alibaba-inc.com 근거로 정리(소속 단정 대신 근거 명시) ② 107줄·73,168샘플 예시는 만다린 음성(16 kHz·64/32 ms) 예시와 다른 오디오 예시이므로 16 kHz 가정 계산으로 명시 ③ 9개 작업 입력 수 정정(자연어만 5·픽셀 동반 4, 원고는 6·3) ④ '초기 탐색·현실 복잡성' 인용은 arXiv 논문이 아니라 공식 블로그 결론이므로 출처 표기 수정 ⑤ HF Papers published 를 페이지의 'Published on Dec 9'에 맞춤(등록은 Dec 11). 재계산: 16000×0.064=1,024, 16000×0.032=512, 73168/16000=4.573초, 73168/512≈142.9→약 143, 73168/107≈683.8→약 684, 9.536/0.032=298 모두 맞음. arXiv HTML에 표·학습 방식·정량 평가 없음 확인. 이미지 I1은 블로그 OSS 대신 arXiv HTML 본문 Figure 7(PNG, HTTP 200 image/png, 1469×602)로 교체. 각 출처 published 는 페이지 날짜와 일치(S1·S6 2026-12-09, S2 December 11, 2026, S3 December 10, 2026, S4 article:published_time 2026-12-13)."
+ }
+}
