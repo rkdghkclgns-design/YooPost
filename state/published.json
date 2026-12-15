@@ -10676,5 +10676,24 @@
    "https://stockanalysis.com/news/openai-skydive-voice-computer-control/"
   ],
   "draft_id": "20261216_071009_2"
+ },
+ {
+  "date": "2026-12-16",
+  "title": "🧩 Qwen-SVG 논문: 이미지·영상·소리를 한 SVG 코드로 만든다면, 어디까지 믿을 수 있을까",
+  "topic": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation (arXiv 2612.15631, 2026-12-09) / Alibaba Cloud(Qwen-Image Team)·Let's Data Science·Complete AI Training 보도",
+  "category": "AI 논문 분석",
+  "source_url": "https://arxiv.org/abs/2612.15631",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/12/qwen-svg-svg.html"
+  },
+  "sources": [
+   "https://arxiv.org/abs/2612.15631",
+   "https://www.alibabacloud.com/blog/qwen-svg-unified-vision-language-audio-generation-via-pure-code-representation_603875",
+   "https://letsdatascience.com/news/qwen-team-publishes-qwen-svg-generating-vision-language-and-d799d5f2",
+   "https://completeaitraining.com/news/qwen-introduces-svg-a-unified-model-that-generates-text/",
+   "https://huggingface.co/papers/2612.15631",
+   "https://arxiv.org/html/2612.15631"
+  ],
+  "draft_id": "20261216_071545_3"
  }
 ]
