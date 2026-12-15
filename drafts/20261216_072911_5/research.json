@@ -1,0 +1,139 @@
+{
+ "topic": "GitLab Pushes a Prompt Injection to Every Instance (Mubelotix, 2026-12-10) / The Hacker News: GitLab Quietly Shipped Hidden Instructions for AI Agents (2026-12-11)",
+ "source_url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "GitLab Pushes a Prompt Injection to Every Instance",
+   "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
+   "publisher": "DeraPage's Blog (Mubelotix)",
+   "published": "2026-12-10",
+   "official": false
+  },
+  {
+   "id": "S2",
+   "title": "GitLab Quietly Shipped Hidden Instructions for AI Agents, Pointing Them to a File It Controls",
+   "url": "https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html",
+   "publisher": "The Hacker News",
+   "published": "2026-12-11",
+   "official": false
+  },
+  {
+   "id": "S3",
+   "title": "Embed AI Context in Issue/Work Item HTML (!240378)",
+   "url": "https://gitlab.com/gitlab-org/gitlab/-/merge_requests/240378",
+   "publisher": "GitLab",
+   "published": "2026-06-12",
+   "official": true
+  },
+  {
+   "id": "S4",
+   "title": "Updated AI context to recommend instead of require (!280416)",
+   "url": "https://gitlab.com/gitlab-org/gitlab/-/merge_requests/280416",
+   "publisher": "GitLab",
+   "published": "2026-12-10",
+   "official": true
+  },
+  {
+   "id": "S5",
+   "title": "An AI agent warned a developer about a possible prompt injection. It turned out that the hidden instructions were added by the GitLab platform itself",
+   "url": "https://dev.ua/en/news/gitlab-prykhovani-instruktsii-1796994068",
+   "publisher": "dev.ua",
+   "published": "2026-12-11",
+   "official": false
+  },
+  {
+   "id": "S6",
+   "title": "531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories",
+   "url": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html",
+   "publisher": "The Hacker News",
+   "published": "2026-12-08",
+   "official": false
+  },
+  {
+   "id": "S7",
+   "title": "Security threats (GitLab Duo Agent Platform)",
+   "url": "https://docs.gitlab.com/user/duo_agent_platform/security_threats/",
+   "publisher": "GitLab Docs",
+   "published": "",
+   "official": true
+  }
+ ],
+ "images": [
+  {
+   "id": "I1",
+   "image_url": "https://blog.dera.page/images/gitlab-reply.png",
+   "page_url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
+   "caption": "GitLab 엔지니어링 매니저가 Reddit 댓글로 glab '필수' 표현이 너무 강했다고 답하고 MR !280416을 알린 화면 (커뮤니티 반응과 남은 쟁점)",
+   "credit": "Mubelotix, DeraPage's Blog"
+  }
+ ],
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "GitLab 19.2+의 숨김 AI 안내 블록은 무엇이고, 에이전트를 쓰는 팀은 무엇을 점검해야 하는가",
+  "limitations": "원문 페이지·MR·보도를 읽고 정리했으며 직접 GitLab 인스턴스를 실행해 블록을 재현하거나 nginx 우회책을 시험하지 않았다. 실제 악용 사례는 확인되지 않았고 새 문구의 배포 시점은 미공개다.",
+  "contributions": [
+   {
+    "kind": "calculation",
+    "section": "📊 숫자로 읽기: 지시문은 얼마나 잘 먹히는가",
+    "excerpt": "이 값을 단순 계산하면 소규모 저장소는 +60%포인트(72−12), 약 6배이고 대형 저장소는 +15%포인트(28−13), 약",
+    "source_ids": [
+     "S3",
+     "S2"
+    ],
+    "added_value": "MR의 12→72%, 13→28% 수치를 +60/+15%포인트·약 6배/2.2배로 계산하고, 5/5·0/5 시험과 조건이 달라 우열을 가릴 수 없음을 구분"
+   },
+   {
+    "kind": "comparison",
+    "section": "🧩 공격형 인젝션과 무엇이 같고 다른가",
+    "excerpt": "는 것입니다. GitLab 자신의 보안 문서도 프롬프트 인젝션을 \"데이터에 숨겨진 악성 지시가 AI 에이전트로 하여금 원래 지시 대신 ",
+    "source_ids": [
+     "S2",
+     "S1",
+     "S6",
+     "S7"
+    ],
+    "added_value": "GitLab 숨김 블록과 531개 도메인 인젝션 캠페인을 지시를 두는 방식·주체·의도·끌 수 있는지·확인된 피해로 비교"
+   },
+   {
+    "kind": "decision_guide",
+    "section": "✅ 상황별 점검 기준: 우리 조직은 무엇을 봐야 하나",
+    "excerpt": "하라는 것이 공통 권고입니다. GitLab 문서도 최소 권한, 읽기 전용 에이전트와 쓰기 전용 에이전트의 분리, 신뢰 조건 한",
+    "source_ids": [
+     "S2",
+     "S7"
+    ],
+    "added_value": "운영 상황별(설치형·그룹 지침·쓰기 권한 에이전트·Duo)로 먼저 할 일을 정리"
+   },
+   {
+    "kind": "source_synthesis",
+    "section": "⚠ 무엇이 문제로 지적됐나: 제3자 파일을 가리키는 링크",
+    "excerpt": "고 쓰고, 설치 항목이 바이너리를 내려받으라고 안내한다고 덧붙입니다. 반면 The Hacker News는 링크된 파일이 변조됐",
+    "source_ids": [
+     "S1",
+     "S2"
+    ],
+    "added_value": "연구자의 '12번 변경' 주장과 THN의 '변조·악용 미확인' 보도를 나란히 놓아 구조적 위험과 실제 피해를 구분"
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 58,
+  "confirmed": 58,
+  "removed": [],
+  "corrected": [
+   "531개 캠페인: '페이지에 지시문을 숨겨' → Unit 42 는 /index.md 에 지시를 숨기지 않았다고 밝힘 — '/index.md 백업 스킬 위장'으로 수정, 비교표 '숨기는 방식' 행 수정, '확정된 유출 보고 없음' → '에이전트가 따랐는지 불명확'(S6)",
+   "!280416 병합 시점: 생성 2026-12-10T20:18Z, 병합 2026-12-11T02:49Z (GitLab API) — 'UTC 12월 11일, 약 6시간 반 뒤'로 명시",
+   "'MR 논의에 따르면' 인용 출처 → 블로그는 MR 출처를 밝히지 않아 'GitLab 측 문구'로 수정",
+   "'정확도' → MR 은 LLM 심사 체크포인트 점수(조건당 5회)라 '답변 점수'로 수정, CONTRIBUTING.md '링크 표' → '목차 역할'",
+   "평가 하네스 'glab 추천만 점수화' → '체크포인트로 glab 추천 여부를 점수화'(블로그 표현)",
+   "dev.ua: 'Reddit 이용자가 경고' → Mubelotix 가 Reddit 에 알리고 우려한 것으로 수정",
+   "이미지 답변 내용·캡션을 스크린샷 원문(740x314 PNG)과 맞춤",
+   "맺음말 '끌 수 없으며' → '끄는 공식 설정이 확인되지 않으며', 비교표 옵트아웃 행 완화",
+   "GitLab 문서 프롬프트 인젝션 정의 문구를 원문에 맞춤, 탐지 설정에 '검사 안 함' 옵션 추가",
+   "S5 제목을 페이지의 실제 영문 제목으로 수정",
+   "'보도된 수치로 계산' → 'MR에 공개된 수치로 계산'; 강조 없는 문단 10곳에 확인된 핵심 구절 형광 강조 추가"
+  ],
+  "note": "Opus 검증 (claude-opus-5-5): S1~S7 전부 다시 열어 확인(모두 HTTP 200, EGRESS_BLOCKED 없음). published 대조: S1 article:published_time 2026-12-10, S2 datePublished 2026-12-11, S3 MR 생성 Jun 12 2026(API created_at 2026-06-12, 병합 2026-07-08 마일스톤 19.2), S4 MR 생성 Dec 10 2026(API created_at 2026-12-10T20:18Z, merged_at 2026-12-11T02:49Z), S5 datePublished 2026-12-11, S6 datePublished 2026-12-08, S7 날짜 없음 — 모두 일치. MR !240378 수치 12→72%·13→28% 원문 확인, 계산 +60%p·6배, +15%p·약 2.2배(28/13=2.15) 정확. 5/5·0/5 는 THN(후속 MR 평가). '19.2 이상'은 블로그·THN·!240378 마일스톤 19.2 로 확인. 관리자가 끌 수 없다는 주장은 연구자(CE 19.2.9 시험)·THN(문서 검색에서도 없음)·dev.ua 보도로 확인, 본문에서는 '보도/확인 안 됨'으로 표현. 이미지 I1 은 S1 본문 'GitLab's reply' 스크린샷(PNG 740x314), 본문 '커뮤니티 반응' 문단과 일치. editorial v1 contributions 4개 excerpt 본문 대조."
+ }
+}
