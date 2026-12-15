@@ -1,0 +1,109 @@
+{
+ "topic": "Sakana Code and Fugu Max v2: Closing the Loop for Evolving Agents (Sakana AI, 2026-12-15)",
+ "source_url": "https://sakana.ai/sakana-code-release/",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Sakana Code and Fugu Max v2: Closing the Loop for Evolving Agents",
+   "url": "https://sakana.ai/sakana-code-release/",
+   "publisher": "Sakana AI",
+   "published": "2026-12-15",
+   "official": true
+  },
+  {
+   "id": "S2",
+   "title": "Sakana AI Releases Open-Source Coding Agent and Fugu Max V2",
+   "url": "https://www.unite.ai/sakana-ai-releases-open-source-coding-agent-and-fugu-max-v2/",
+   "publisher": "Unite.AI",
+   "published": "2026-12-15",
+   "official": false
+  },
+  {
+   "id": "S3",
+   "title": "Sakana AI open-sources coding agent, launches Fugu Max v2",
+   "url": "https://aiweekly.co/alerts/sakana-ai-open-sources-coding-agent-launches-fugu-max-v2",
+   "publisher": "AI Weekly",
+   "published": "2026-12-15",
+   "official": false
+  },
+  {
+   "id": "S4",
+   "title": "Sakana Code and Fugu Max v2: Price, Benchmarks, EU Status",
+   "url": "https://i10x.ai/news/sakana-code-open-source-fugu-max-v2-price-eu-availability-benchmarks",
+   "publisher": "i10X News",
+   "published": "2026-12-15",
+   "official": false
+  },
+  {
+   "id": "S5",
+   "title": "Sakana Code: Open-Source Coding Agent, Fugu Max v2 $1/$4.5",
+   "url": "https://explainx.ai/blog/sakana-code-fugu-max-v2-open-source-coding-agent-december-2026",
+   "publisher": "explainx.ai",
+   "published": "2026-12-15",
+   "official": false
+  }
+ ],
+ "images": [
+  {
+   "id": "I1",
+   "image_url": "https://sakana.ai/assets/sakana-code-release/pareto-terminal-bench-4-0.png",
+   "page_url": "https://sakana.ai/sakana-code-release/",
+   "caption": "모델 벤치마크 Terminal-Bench 4.0 점수와 작업당 비용(파레토 차트)",
+   "credit": "Sakana AI"
+  },
+  {
+   "id": "I2",
+   "image_url": "https://sakana.ai/assets/sakana-code-release/harness-en-summary.png",
+   "page_url": "https://sakana.ai/sakana-code-release/",
+   "caption": "하네스 비교 Sakana Code·Codex·Pi 5개 벤치마크 평균 요약",
+   "credit": "Sakana AI"
+  }
+ ],
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "가격이 내려가고 점수가 높다는 Fugu Max v2와 Sakana Code로 코딩 에이전트를 바꿔도 되는가?",
+  "limitations": "Sakana Code를 직접 실행하지 않았고 모든 벤치마크는 사카나 자체 측정이다. 비교 모델 점수는 설정이 서로 다르다. 한국 제공 여부는 확인하지 못했다.",
+  "contributions": [
+   {
+    "kind": "comparison",
+    "section": "🧪 하네스 비교: Sakana Code vs Codex vs Pi",
+    "excerpt": "xhigh에서 Sakana Code는 Pi보다 2.0%p, Codex보다 2.9%p 높습니다.",
+    "source_ids": [
+     "S1",
+     "S5"
+    ],
+    "added_value": "하네스 간 점수 차를 %p로 계산하고 high에서는 Codex가 0.1%p 높다는 점을 드러내 격차가 작음을 보여 줌"
+   },
+   {
+    "kind": "calculation",
+    "section": "💰 가격 계산: v1 대비 인하와 10달러 크레딧",
+    "excerpt": "xhigh의 작업당 $0.57이면 10 ÷ 0.57 ≈ 17.5, 곧 약 17개 작업이고",
+    "source_ids": [
+     "S1",
+     "S4"
+    ],
+    "added_value": "공식 작업당 비용으로 $10 크레딧을 작업 수로 환산하고 가정임을 표시"
+   },
+   {
+    "kind": "decision_guide",
+    "section": "🧭 누가 써볼 만한가: 선택 기준과 제외 조건",
+    "excerpt": "**내 코드 저장소에서 같은 결과가 나올지는 직접 시험하기 전에는 알 수 없습니다.**",
+    "source_ids": [
+     "S2",
+     "S4",
+     "S5"
+    ],
+    "added_value": "OS·지역·데이터 민감도별 도입 판단과 제외 조건 제시"
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 58,
+  "confirmed": 56,
+  "removed": [
+   "API 형태: OpenAI 호환 API 하나로 여러 모델에 작업 분배 (날짜가 적힌 출처에서 확인 안 됨 → '구성 방식: 열린·닫힌·맞춤 모델 오케스트레이션'으로 교체)",
+   "응답 도중 경로 재설정은 ... 서드파티 모델 생태계 전체에 대한 의존까지 없애지는 못한다는 분석 (표현 과장 → explainx 원문대로 '여전히 서드파티 모델에 기댄다'로 수정)"
+  ],
+  "note": "Opus 검증(claude-opus-5-5): S1 공식 글·S2~S5를 다시 열어 가격(v2 $1/$4.5/$0.1, v1 $2/$6/$0.25 — S2·S4 및 sakana.ai/fugu 공식 페이지 일치), 모델 벤치마크 8종·비교 모델 점수·비용, 하네스 표 10행·개별 점수, 크레딧, 지원 OS, 라이선스, EU·EEA, 데이터 처리 대조. 수정: '나머지는 근소한 2위'→공식 표현(3개 2위, TB-Science는 GPT-6.2 Astra만 확실히 높음, 본문·FAQ), 비교 점수 출처에 Zapier 추가, 두 Terminal-Bench 4.0 표 차이 근거(mini-swe-agent) 명시, 라우팅 불투명 주장을 i10x 출처로 명시, 제목 '비용 절반'→'입력 단가 절반'(출력 -25%). 모든 출처 published 2026-12-15 페이지 날짜 일치. 이미지 2개 HTTP 200 image/png, 1440px·1584px 폭. EGRESS_BLOCKED 출처 없음."
+ }
+}
