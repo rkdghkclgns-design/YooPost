@@ -10714,5 +10714,25 @@
    "https://competitionandmarkets.blog.gov.uk/2026/11/24/cma-statement-on-uk-launch-of-meta-muse/"
   ],
   "draft_id": "20261216_072301_4"
+ },
+ {
+  "date": "2026-12-16",
+  "title": "🔒 GitLab 숨김 AI 지시문 논란: 에이전트를 쓴다면 무엇을 점검할까",
+  "topic": "GitLab Pushes a Prompt Injection to Every Instance (Mubelotix, 2026-12-10) / The Hacker News: GitLab Quietly Shipped Hidden Instructions for AI Agents (2026-12-11)",
+  "category": "AI 보안",
+  "source_url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/12/gitlab-ai.html"
+  },
+  "sources": [
+   "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
+   "https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html",
+   "https://gitlab.com/gitlab-org/gitlab/-/merge_requests/240378",
+   "https://gitlab.com/gitlab-org/gitlab/-/merge_requests/280416",
+   "https://dev.ua/en/news/gitlab-prykhovani-instruktsii-1796994068",
+   "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html",
+   "https://docs.gitlab.com/user/duo_agent_platform/security_threats/"
+  ],
+  "draft_id": "20261216_072911_5"
  }
 ]
