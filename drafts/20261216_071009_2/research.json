@@ -1,0 +1,114 @@
+{
+ "topic": "Meet Skydive (OpenAI, 2026-12-14) / 9to5Mac·Stockanalysis 보도",
+ "source_url": "https://openai.com/index/meet-skydive/",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Meet Skydive",
+   "url": "https://openai.com/index/meet-skydive/",
+   "publisher": "OpenAI",
+   "published": "2026-12-14",
+   "official": true
+  },
+  {
+   "id": "S2",
+   "title": "Using Skydive on your Mac",
+   "url": "https://help.openai.com/en/articles/20001745-using-skydive-on-your-mac",
+   "publisher": "OpenAI Help Center",
+   "published": "",
+   "official": true
+  },
+  {
+   "id": "S3",
+   "title": "Addendum to GPT-6 Astra System Card: GPT-6.1 Terra (Skydive appendix)",
+   "url": "https://deploymentsafety.openai.com/gpt-6-1-terra/skydive",
+   "publisher": "OpenAI Deployment Safety Hub",
+   "published": "2026-10-26",
+   "official": true
+  },
+  {
+   "id": "S4",
+   "title": "OpenAI launches Skydive, a new way to control your Mac by voice with ChatGPT",
+   "url": "https://9to5mac.com/2026/12/14/openai-launches-skydive-a-new-way-to-control-your-mac-by-voice-with-chatgpt/",
+   "publisher": "9to5Mac",
+   "published": "2026-12-14",
+   "official": false
+  },
+  {
+   "id": "S5",
+   "title": "OpenAI's Skydive lets ChatGPT run your Mac by voice, cutting task times from 11 minutes to 2",
+   "url": "https://stockanalysis.com/news/openai-skydive-voice-computer-control/",
+   "publisher": "StockAnalysis",
+   "published": "2026-12-14",
+   "official": false
+  }
+ ],
+ "images": [
+  {
+   "id": "I1",
+   "image_url": "https://images.ctfassets.net/kftzwdyauwt9/2LaaQFnFdEFT1Zd8U65sKK/8fed9d66c4e8fb2bf42c392b73e89992/skydive-chatgpt-entry-point.png?w=3840&q=90&fm=webp",
+   "page_url": "https://openai.com/index/meet-skydive/",
+   "caption": "ChatGPT 사이드바에 표시된 Skydive 아이콘",
+   "credit": "OpenAI"
+  },
+  {
+   "id": "I2",
+   "image_url": "https://images.ctfassets.net/kftzwdyauwt9/35OzUnA9owtrPsmfmbPxpu/d9ef0a7d9b3cd5f7edef946549aba5ec/meet-skydive-filmstrip-desktop-light.png?w=3840&q=90&fm=webp",
+   "page_url": "https://openai.com/index/meet-skydive/",
+   "caption": "스크린샷을 한 장씩 주고받는 기존 방식과 실시간 영상·오디오를 스트리밍하는 Skydive 비교",
+   "credit": "OpenAI"
+  }
+ ],
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "Skydive의 속도 수치와 한도·권한·안전장치를 보면 Mac 작업을 맡겨도 되는 조건은 무엇인가",
+  "limitations": "직접 실행하지 않았고 모든 속도·정확도 수치는 OpenAI 자체 측정이다. 정확도 수치와 Windows 출시일은 확인되지 않았다. macOS 26 요구·설정 순서·알림 단계는 날짜가 없는 도움말 기준이다.",
+  "contributions": [
+   {
+    "kind": "comparison",
+    "section": "📊 공식 수치 읽기: 17배, 26배, 11분에서 2분",
+    "excerpt": "17배·26배는 화면의 새 정보에 반응하는 속도**이고, **11분→2분은 벤치마크 작업 전체의 소요 시간",
+    "source_ids": [
+     "S1",
+     "S5"
+    ],
+    "added_value": "서로 달라 보이는 배수와 분 단위 수치가 다른 지표임을 구분"
+   },
+   {
+    "kind": "calculation",
+    "section": "💳 누가 쓸 수 있고, 한도는 얼마나 되나",
+    "excerpt": "약 9배 넘게 빨리 한도를 씁니다(25÷2.7≈9.3, 이 글의 계산)",
+    "source_ids": [
+     "S1"
+    ],
+    "added_value": "Fastest의 한도 소진 속도를 Default와 비교해 환산"
+   },
+   {
+    "kind": "decision_guide",
+    "section": "🛠 켜기 전에: 권한 설정과 도입 판단 기준",
+    "excerpt": "직접 써 본 결과가 아니라 한도·권한·안전장치 정보를 조합한 해석입니다",
+    "source_ids": [
+     "S1",
+     "S2",
+     "S3"
+    ],
+    "added_value": "플랜·지역·작업 민감도별 도입 판단 기준표"
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 67,
+  "confirmed": 59,
+  "removed": [
+   "Stockanalysis는 속도와 정확도 주장이 ... 독립적으로 검증되지 않았다고 밝혔습니다 (S5에 '독립 검증되지 않았다'는 문장 없음 — 'OpenAI 자체 테스트' 로 수정)",
+   "백그라운드 듣기도 포함됩니다 (S1은 '행동하는 동안·듣는 동안'만 언급)",
+   "ChatGPT Work·Codex와 같은 한도 (S1은 ChatGPT·Codex 한도 — 'ChatGPT Work' 삭제, 본문·표·FAQ 모두)",
+   "10~40%와 60~90% 구간의 알림은 ... 요금이 붙지 않습니다 (S2: 20초 뒤 사라지고 작업을 멈추지 않음으로 수정)",
+   "Skydive가 멈추고 듣기를 중단한 뒤 (S2에 '듣기 중단' 없음)",
+   "많은 결과가 차트로만 제시됩니다 (S3는 수치를 본문·표로도 제시 — 평가 범위 한정 문구로 교체)",
+   "Stockanalysis는 컴퓨터 제어 속도 경쟁의 한 장면으로 다뤘습니다 / 두 매체 모두 OpenAI 자체 수치라는 점을 전했습니다 (9to5Mac엔 수치 없음)",
+   "맞춤 설정 예시 코드블록 (공식 문구가 아닌 지어낸 설정 — 삭제, 도움말 예시 'Use Apple Mail for email' 만 인용)"
+  ],
+  "note": "Opus 검증(claude-opus-5-5): S1~S5 를 WebFetch 로 다시 열어 수치·날짜·플랜·한도표·안전 수치 대조. 수정: 17·26배를 '응답 속도'로 명시, 10배/5배/17·26배 지표 설명을 OpenAI 발표문 기준으로, 자동검토 0%·허니팟 '시도 없음' 구분, 레드팀 재확인은 '안전장치 업데이트 뒤', 치명 탈옥 '완화' 표현을 S3 원문대로, 데이터 학습 미사용 근거를 S2·S4 로, 출시 모델(GPT-6.1 Terra)은 S4 기준으로 명시. 25÷2.7≈9.26('약 9배 넘게') 및 11-2=9분 계산 확인. S3 published 는 페이지 표기 'Published October 26, 2026'(12-14 변경 기록에 Skydive 부록 추가)로 고침. S2 는 '몇 분 전 업데이트' 상대 시각만 있어 published 비움. 인용 이미지 I1 3840x2160, I2 1650x993 (HTTP 200 image/webp) 확인. EGRESS_BLOCKED 출처 없음."
+ }
+}
