@@ -10640,5 +10640,23 @@
    "https://www.newstomato.com/ReadNews.aspx?no=1324129"
   ],
   "draft_id": "20261215_074409_7"
+ },
+ {
+  "date": "2026-12-16",
+  "title": "🐡 Sakana Code·Fugu Max v2, 입력 단가 절반으로 코딩 에이전트를 바꿔도 될까?",
+  "topic": "Sakana Code and Fugu Max v2: Closing the Loop for Evolving Agents (Sakana AI, 2026-12-15)",
+  "category": "AI 언어 모델",
+  "source_url": "https://sakana.ai/sakana-code-release/",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/12/sakana-codefugu-max-v2.html"
+  },
+  "sources": [
+   "https://sakana.ai/sakana-code-release/",
+   "https://www.unite.ai/sakana-ai-releases-open-source-coding-agent-and-fugu-max-v2/",
+   "https://aiweekly.co/alerts/sakana-ai-open-sources-coding-agent-launches-fugu-max-v2",
+   "https://i10x.ai/news/sakana-code-open-source-fugu-max-v2-price-eu-availability-benchmarks",
+   "https://explainx.ai/blog/sakana-code-fugu-max-v2-open-source-coding-agent-december-2026"
+  ],
+  "draft_id": "20261216_070446_1"
  }
 ]
