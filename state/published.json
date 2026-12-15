@@ -10695,5 +10695,24 @@
    "https://arxiv.org/html/2612.15631"
   ],
   "draft_id": "20261216_071545_3"
+ },
+ {
+  "date": "2026-12-16",
+  "title": "⚖️ 영국 CMA, Meta에 WhatsApp 경쟁 AI 에이전트 허용 명령: 12월 8일 조건이 기준이 된 이유",
+  "topic": "CMA orders Meta to allow rival AI agents access to WhatsApp (UK CMA, 2026-12-14) / TechCrunch: UK's CMA orders WhatsApp to allow other AI agents after it blocked Instinct (2026-12-15)",
+  "category": "AI 뉴스 리뷰",
+  "source_url": "https://www.gov.uk/government/news/cma-orders-meta-to-allow-rival-ai-agents-access-to-whatsapp",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/12/cma-meta-whatsapp-ai-12-8.html"
+  },
+  "sources": [
+   "https://www.gov.uk/government/news/cma-orders-meta-to-allow-rival-ai-agents-access-to-whatsapp",
+   "https://gov.uk/cma-cases/suspected-abuse-of-a-dominant-position-by-meta-in-relation-to-its-treatment-of-third-party-ai-assistants-and-agents-on-its-whatsapp-platform-in-the-uk",
+   "https://gov.uk/government/news/cma-launches-investigation-into-meta-preventing-rival-ai-agents-being-used-via-whatsapp",
+   "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+   "https://assets.publishing.service.gov.uk/media/6b202bde78006c37f8f0c960/directions_made_under_section_35_of_the_CA98.pdf",
+   "https://competitionandmarkets.blog.gov.uk/2026/11/24/cma-statement-on-uk-launch-of-meta-muse/"
+  ],
+  "draft_id": "20261216_072301_4"
  }
 ]
