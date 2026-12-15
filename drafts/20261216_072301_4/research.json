@@ -1,0 +1,105 @@
+{
+ "topic": "CMA orders Meta to allow rival AI agents access to WhatsApp (UK CMA, 2026-12-14) / TechCrunch: UK's CMA orders WhatsApp to allow other AI agents after it blocked Instinct (2026-12-15)",
+ "source_url": "https://www.gov.uk/government/news/cma-orders-meta-to-allow-rival-ai-agents-access-to-whatsapp",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "CMA orders Meta to allow rival AI agents access to WhatsApp",
+   "url": "https://www.gov.uk/government/news/cma-orders-meta-to-allow-rival-ai-agents-access-to-whatsapp",
+   "publisher": "UK Competition and Markets Authority",
+   "published": "2026-12-14",
+   "official": true
+  },
+  {
+   "id": "S2",
+   "title": "Suspected abuse of a dominant position by Meta in relation to its treatment of third party AI assistants and agents on its WhatsApp platform in the UK (case page)",
+   "url": "https://gov.uk/cma-cases/suspected-abuse-of-a-dominant-position-by-meta-in-relation-to-its-treatment-of-third-party-ai-assistants-and-agents-on-its-whatsapp-platform-in-the-uk",
+   "publisher": "UK Competition and Markets Authority",
+   "published": "2026-12-09",
+   "official": true
+  },
+  {
+   "id": "S3",
+   "title": "CMA launches investigation into Meta preventing rival AI agents being used via WhatsApp",
+   "url": "https://gov.uk/government/news/cma-launches-investigation-into-meta-preventing-rival-ai-agents-being-used-via-whatsapp",
+   "publisher": "UK Competition and Markets Authority",
+   "published": "2026-12-09",
+   "official": true
+  },
+  {
+   "id": "S4",
+   "title": "UK's CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+   "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+   "publisher": "TechCrunch",
+   "published": "2026-12-15",
+   "official": false
+  },
+  {
+   "id": "S5",
+   "title": "Interim Directions made under Section 35 of the Competition Act 1998 (Case No. 51816)",
+   "url": "https://assets.publishing.service.gov.uk/media/6b202bde78006c37f8f0c960/directions_made_under_section_35_of_the_CA98.pdf",
+   "publisher": "UK Competition and Markets Authority",
+   "published": "2026-12-14",
+   "official": true
+  },
+  {
+   "id": "S6",
+   "title": "CMA statement on UK launch of Meta Muse",
+   "url": "https://competitionandmarkets.blog.gov.uk/2026/11/24/cma-statement-on-uk-launch-of-meta-muse/",
+   "publisher": "UK Competition and Markets Authority (blog)",
+   "published": "2026-11-24",
+   "official": true
+  }
+ ],
+ "images": [],
+ "images_none_reason": "공식 출처 페이지(CMA 보도자료 2건)의 본문 그림은 iStock 스톡 사진·WhatsApp 헤더 사진뿐이고, 사건 페이지와 지시문 PDF는 글자뿐이라 내용을 설명하는 도표나 화면이 없습니다. TechCrunch 본문에도 머리 사진 외 그림이 없습니다.",
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "CMA 명령이 정확히 무엇을 요구하고 무엇은 아직 모르는가, WhatsApp으로 AI 서비스를 쓰거나 운영하는 사람은 무엇을 확인해야 하는가",
+  "limitations": "지시문 PDF는 읽었지만 임시 조치 통지서(Notice) 공개본과 Meta의 공식 대응 전문은 읽지 못했고, 직접 WhatsApp 연동을 실행하지 않았습니다. Meta의 주장·Instinct 사정은 TechCrunch 보도(창업자 X 게시글 인용 포함)에 의존합니다.",
+  "contributions": [
+   {
+    "kind": "comparison",
+    "section": "⚖️ 착수 발표와 명령 발표, 무엇이 달라졌나",
+    "excerpt": "12월 9일 보도자료는 CMA가 임시 조치를 '검토 중'이라는 단계였고, 12월 14일 발표는 그것이 **확",
+    "source_ids": [
+     "S1",
+     "S2",
+     "S3"
+    ],
+    "added_value": "착수 단계와 명령 단계의 CMA 문서를 같은 항목으로 비교해 무엇이 확정되고 무엇이 남았는지 구분"
+   },
+   {
+    "kind": "source_synthesis",
+    "section": "🧩 Meta의 입장과 현재 허용 범위를 나란히 보기",
+    "excerpt": "TechCrunch는 Meta가 CMA의 조치를 비판했다고 전합니다. Meta는 사람들이 앱 스토어, 운영체",
+    "source_ids": [
+     "S3",
+     "S4"
+    ],
+    "added_value": "CMA의 우려와 TechCrunch가 전한 Meta의 반론·현행 5개 에이전트 제한을 연결하고 비교 조건이 다름을 명시"
+   },
+   {
+    "kind": "decision_guide",
+    "section": "🛠 WhatsApp으로 AI 서비스를 운영한다면: 점검 목록",
+    "excerpt": "아래는 CMA 지시문의 문장과 TechCrunch 보도를 바탕으로 한 **해석에 가까운 점검 목록**입니다.",
+    "source_ids": [
+     "S1",
+     "S2",
+     "S4",
+     "S5"
+    ],
+    "added_value": "12월 8일 기준일과 지시문 조항(5영업일 약관 변경, 복원 안내 메시지, 우회 금지)을 활용한 운영자 점검 목록과 선택 기준(해석임을 표시)"
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 52,
+  "confirmed": 50,
+  "removed": [
+   "기간은 정해져 있지 않습니다. (지시문 10항: 대체·변경·철회되지 않으면 최대 3년 유효 — 문장 교체)",
+   "조치는 조사 기간 동안 유지, 종료일은 없음 (표·FAQ 포함, '최대 3년 유효'로 교체)"
+  ],
+  "note": "Opus 검증 (claude-opus-5-5). CMA 보도자료 2건(S1·S3)·사건 페이지(S2)·지시문 PDF(S5, 이번에 전문 읽음)·CMA 블로그(S6)는 curl 로 원문 HTML/PDF 를 직접 받아 문장 대조, TechCrunch(S4)는 WebFetch 로 해당 문장을 원문 그대로 다시 인용받아 대조(Meta 주장·5개 에이전트 제한·Instinct·Luzia/Zapia/Twin 모두 원문과 일치, 다만 '유럽·브라질·튀르키예 잔류'는 기사 본문이 아니라 창업자 12월 10일 X 게시글 내용이어서 귀속을 고침). 수정: 지시문 PDF 로 기간 상한 3년·+44 번호·일반 목적 AI·5영업일 약관 변경·4.7항·복원 안내 메시지(5항)·우회 금지(6항)·15영업일 보고 확인해 보완; EU 임시 조치 언급 출처를 사건 페이지→12월 9일 보도자료로 정정; 11월 24일 성명 출처를 CMA 블로그로 정정(블로그는 Muse 가 '오늘(11/24)' 출시라 적어 S3 의 11월 23일과 하루 차이 — 본문 표에 병기). 날짜: 12/9→12/14 = 5일 재계산 확인, 12월 8일은 통보 전날로 S2·S5 일치. published: S1 2026-12-14(govuk:first-published-at 일치), S2 페이지 'Published 9 December 2026, Last updated 14 December' 이라 2026-12-14→2026-12-09 로 정정, S3 12-09, S4 12-15(바이라인), S5 12-14, S6 11-24 일치. 이미지: S1·S3 본문 그림은 iStock/WhatsApp 스톡 사진, S2·S5 글자뿐, TechCrunch 머리 사진뿐이라 images_none_reason 유지. EGRESS_BLOCKED 출처 없음."
+ }
+}
