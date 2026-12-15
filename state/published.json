@@ -10734,5 +10734,24 @@
    "https://docs.gitlab.com/user/duo_agent_platform/security_threats/"
   ],
   "draft_id": "20261216_072911_5"
+ },
+ {
+  "date": "2026-12-16",
+  "title": "🧠 Anthropic AI R&D 위험 '낮음'→'불확실': 2.17배 가속 수치와 사전학습 6주 지연, 무엇을 믿어야 할까",
+  "topic": "Updating the alignment and AI R&D risk assessments from our August Risk Report (Anthropic, 2026-12-10)",
+  "category": "AI 인사이트",
+  "source_url": "https://anthropic.com/news/risk-report-updates",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/12/anthropic-ai-r-217-6.html"
+  },
+  "sources": [
+   "https://anthropic.com/news/risk-report-updates",
+   "https://assets.claude.com/5138206ba4bff1f425c849a6198b806a4d962ad5.pdf",
+   "https://assets.claude.com/3199356bf2d4d9dcf89f3d15d1eea9c3e40e2d40.pdf",
+   "https://aljazeera.com/economy/2026/12/11/anthropic-says-catastrophic-ai-risks-have-grown-since-last-assessment",
+   "https://smallbiztrends.com/anthropic-raises-ai-research-automation-risk-to-uncertain/",
+   "https://securityaffairs.com/205366/ai/anthropic-warns-that-ai-research-automation-risks-are-becoming-harder-to-assess.html"
+  ],
+  "draft_id": "20261216_073612_6"
  }
 ]
