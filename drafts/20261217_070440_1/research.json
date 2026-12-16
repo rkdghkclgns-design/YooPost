@@ -1,0 +1,120 @@
+{
+ "topic": "Advancing frontier cyber defense with Gemini Titanium (Google DeepMind, 2026-12-16) / CNBC·9to5Google·The Decoder 보도",
+ "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Advancing frontier cyber defense with Gemini Titanium",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+   "publisher": "Google DeepMind",
+   "published": "2026-12-16",
+   "official": true
+  },
+  {
+   "id": "S2",
+   "title": "Google launches its most powerful cyber AI model as rival labs weigh hacking risks",
+   "url": "https://www.cnbc.com/2026/12/16/google-gemini-titanium-cybersecurity-ai-wiz.html",
+   "publisher": "CNBC",
+   "published": "2026-12-16",
+   "official": false
+  },
+  {
+   "id": "S3",
+   "title": "Gemini Titanium is Google's new frontier cybersecurity model",
+   "url": "https://9to5google.com/2026/12/16/gemini-titanium/",
+   "publisher": "9to5Google",
+   "published": "2026-12-16",
+   "official": false
+  },
+  {
+   "id": "S4",
+   "title": "Google Deepmind bringt Gemini Titanium: Neues Cybersecurity-Modell findet über 100 Zero-Days in 48 Stunden",
+   "url": "https://the-decoder.com/google-deepmind-bringt-gemini-titanium-neues-cybersecurity-modell-findet-uber-100-zero-days-in-48-stunden/",
+   "publisher": "The Decoder",
+   "published": "2026-12-16",
+   "official": false
+  },
+  {
+   "id": "S5",
+   "title": "Gemini Titanium Model Evaluation — Approach, methodology & results",
+   "url": "https://storage.googleapis.com/deepmind-media/gemini/gemini_titanium_model_evaluation.pdf",
+   "publisher": "Google DeepMind",
+   "published": "",
+   "official": true
+  }
+ ],
+ "images": [
+  {
+   "id": "I1",
+   "image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_images/gemini-titanium__benchmarks-table.gif",
+   "page_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+   "caption": "Gemini Titanium·Gemini 4 Neon·GPT Astra·Claude Fable/Mythos 벤치마크 비교표 (Google 발표)",
+   "credit": "Google DeepMind"
+  },
+  {
+   "id": "I2",
+   "image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_images/gemini-titanium__evals__cwe-bench-v2.gif",
+   "page_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+   "caption": "CWE-Bench v2 패치 점수 그래프: Titanium 77.1%, Neon 70.7% (Google 발표)",
+   "credit": "Google DeepMind"
+  }
+ ],
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "심사 통과 파트너 전용인 Gemini Titanium은 우리 조직에 어떤 의미이고, Google이 내놓은 수치는 어디까지 믿을 수 있나?",
+  "limitations": "모델을 직접 실행하지 않았고 성능 수치는 Google 발표(일부는 방법론 문서상 외부 검증) 또는 보도 인용이다. 비용 예시는 임의 가정이며 Beacon 심사 기준과 파트너 사례의 세부 조건은 공개되지 않았다.",
+  "contributions": [
+   {
+    "kind": "comparison",
+    "section": "📊 Neon과의 벤치마크 격차, 어디가 크고 어디가 작은가",
+    "excerpt": "표에서 가장 두드러지는 것은 **ExploitBench PLUS의 63.5% 대 7.7%**입니다. 취약점을",
+    "source_ids": [
+     "S1",
+     "S4",
+     "S5"
+    ],
+    "added_value": "Neon과의 점수 차이를 계산해 격차가 발견이 아닌 악용 검증에 몰려 있음을 보임"
+   },
+   {
+    "kind": "calculation",
+    "section": "💡 비용 계산: 입력 $6·출력 $30을 작업량으로 바꿔 보기",
+    "excerpt": "가격은 **입력 100만 토큰당 $6, 출력 100만 토큰당 $30**입니다. 출력이 입력의 5배 단가이므로",
+    "source_ids": [
+     "S1"
+    ],
+    "added_value": "공식 단가에 가정 작업량을 대입해 비용 범위를 계산하고 가정임을 명시"
+   },
+   {
+    "kind": "decision_guide",
+    "section": "🧭 우리 조직은 해당될까: 상황별 판단 기준",
+    "excerpt": "가장 현실적인 질문은 '우리가 쓸 수 있나'입니다. 공식 설명을 기준으로 상황별 판단 기준을 정리했습니다. ",
+    "source_ids": [
+     "S1"
+    ],
+    "added_value": "조직 유형별로 가능한 접근 경로와 제외 조건을 정리"
+   },
+   {
+    "kind": "source_synthesis",
+    "section": "🛠 파트너 사례 읽기: 5배, 15분, 99.05%의 조건",
+    "excerpt": "CNBC가 전한 Wiz 사례는 공식 블로그와 시점이 다릅니다. Google DeepMind의 Raluca Ada Popa에 따르면",
+    "source_ids": [
+     "S1",
+     "S2"
+    ],
+    "added_value": "공식 블로그와 CNBC의 서로 다른 Wiz 사례를 연결하고 비율 일반화의 한계를 지적"
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 72,
+  "confirmed": 72,
+  "removed": [
+   "외부 연구자 5팀 사례의 '핵심 인터넷 시스템의' (출처에서 확인 안 됨 → 삭제)",
+   "9to5Google: 거의 모든 성능 수치가 Google 자체 보고, 독립 검증 없음 (9to5Google 본문에 없음 → 방법론 문서 기준 검증 주체로 교체)",
+   "The Decoder: 63.5% 대 7.7% 같은 큰 차이는 독립 검증 필요 (The Decoder 본문에 없고, 방법론 문서상 63.5%는 벤치마크 제작진이 독립 검증 → 교체)",
+   "지금 쓸 수 있는 곳: ... API와 CodeMender (공식: 현재는 Fairwind Beacon만, CodeMender는 몇 주 안에, API는 단계적 확대 → 수정)",
+   "공식 블로그에서 CWE-Bench 값을 확정하지 못했다 (공식 비교표·그래프 이미지에서 77.1% 확인 → 수정)"
+  ],
+  "note": "Opus 검증(claude-opus-5-5): S1 공식 블로그·S2 CNBC·S3 9to5Google·S4 The Decoder를 다시 열어 주제별 대조, 네 페이지 모두 표기 날짜 2026-12-16 = published 일치(S1 표기 제목은 'Advancing frontier cyber defense with Gemini Titanium'으로 수정). 공식 비교표 GIF·CWE-Bench v2 그래프를 내려받아 수치 대조 → CWE-Bench v2 77.1%/Neon 70.7% 확정, 9to5Google 76.9%는 오기. CNBC 'Google didn't disclose pricing' 원문 확인(공식 블로그 $6/$30과 불일치 사실로 유지). 블로그의 Methodology 링크(deepmind.google → PDF, S5, 날짜 표기 없음)에서 ExploitBench PLUS 33/52=63.5% 독립 검증, WebExploitBench AgentCyberRange 검증 확인. 16%는 공식 기준 도구 호출(Cyber Range Investigation)로 수정, 7개 능력 목록 공식 문구로 교정, Wiz 400시간 '새 결함이 나오지 않을 때까지'는 CNBC 원문 확인. 비율 계산(8.2배·7.7배·40배·차이 %p)과 비용표 재계산 일치. EGRESS_BLOCKED 출처 없음."
+ }
+}
