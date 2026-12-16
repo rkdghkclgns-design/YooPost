@@ -10790,5 +10790,23 @@
    "https://storage.googleapis.com/deepmind-media/gemini/gemini_titanium_model_evaluation.pdf"
   ],
   "draft_id": "20261217_070440_1"
+ },
+ {
+  "date": "2026-12-17",
+  "title": "🎙 Claude Code 음성 대화 베타: 말로 시켜도 승인은 화면에서, 켜기 전 확인할 조건",
+  "topic": "Claude Code voice conversation (beta) — Claude release notes 2026-12-15",
+  "category": "AI 도구",
+  "source_url": "https://claude.com/changelog",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/12/claude-code.html"
+  },
+  "sources": [
+   "https://claude.com/changelog",
+   "https://cellcog.ai/blog/claude-code-voice-calls-broadcast-mode/",
+   "https://digintoai.com/en/articles/claude-code-voice-calls-desktop-broadcast-mode-api-changes-fbd82189b74f",
+   "https://code.claude.com/docs/en/desktop",
+   "https://code.claude.com/docs/en/voice-dictation"
+  ],
+  "draft_id": "20261217_071120_2"
  }
 ]
