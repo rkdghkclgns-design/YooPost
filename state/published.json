@@ -10845,5 +10845,23 @@
    "https://www.dropbox.com/scl/fi/zy5135ob8q0bwb8p4x718/Frontier-Model-Visibility-Act.pdf?rlkey=pnqwp8zkwstd8ncfcskv99dtd&st=nrughr01&dl=0"
   ],
   "draft_id": "20261217_072408_4"
+ },
+ {
+  "date": "2026-12-17",
+  "title": "🔒 NetScaler SVM 인증 우회 CVE-2026-141110, 공개 5일 만에 'AI 에이전트 의심' 악용: 우리 장비는 무엇부터 볼까",
+  "topic": "Suspected AI agent exploits critical Citrix NetScaler flaw (Defused Cyber 보고, The Hacker News 2026-12-15) / Citrix NetScaler SVM Security Bulletin CTX697390",
+  "category": "AI 보안",
+  "source_url": "https://support.citrix.com/external/article/CTX697390",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/12/netscaler-svm-cve-2026-141110-5-ai.html"
+  },
+  "sources": [
+   "https://support.citrix.com/external/article/CTX697390",
+   "https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html",
+   "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
+   "https://cryptobriefing.com/ai-agent-exploits-citrix-netscaler-flaw/",
+   "https://aiweekly.co/alerts/defused-cyber-ai-agent-spent-6-hours-inside-citrix-netscaler"
+  ],
+  "draft_id": "20261217_073058_5"
  }
 ]
