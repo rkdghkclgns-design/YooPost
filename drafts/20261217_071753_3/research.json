@@ -1,0 +1,89 @@
+{
+ "topic": "360°-JEPA: Latent Prediction Is All You Need (arXiv 2612.22573, 2026-12-14) / Hugging Face Daily Papers 2026-12-16",
+ "source_url": "https://arxiv.org/abs/2612.22573",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "360°-JEPA: Latent Prediction Is All You Need (arXiv abstract)",
+   "url": "https://arxiv.org/abs/2612.22573",
+   "publisher": "arXiv",
+   "published": "2026-12-14",
+   "official": true
+  },
+  {
+   "id": "S2",
+   "title": "360°-JEPA: Latent Prediction Is All You Need (arXiv HTML v2)",
+   "url": "https://arxiv.org/html/2612.22573",
+   "publisher": "arXiv",
+   "published": "2026-12-15",
+   "official": true
+  },
+  {
+   "id": "S3",
+   "title": "Paper page - 360°-JEPA: Latent Prediction Is All You Need",
+   "url": "https://huggingface.co/papers/2612.22573",
+   "publisher": "Hugging Face Papers",
+   "published": "2026-12-14",
+   "official": false
+  },
+  {
+   "id": "S4",
+   "title": "Daily Papers - Dec 16 (Hugging Face)",
+   "url": "https://huggingface.co/papers/date/2026-12-16",
+   "publisher": "Hugging Face Papers",
+   "published": "2026-12-16",
+   "official": false
+  }
+ ],
+ "images": [
+  {
+   "id": "I1",
+   "image_url": "https://arxiv.org/html/2612.22573v2/fig1.png",
+   "page_url": "https://arxiv.org/html/2612.22573",
+   "caption": "핵심 아이디어: 시선 정렬 잠재 예측으로 라벨 없는 파노라마에 적응하고 여러 과제에서 결과를 보여 주는 개요 그림",
+   "credit": "360°-JEPA 저자 (arXiv 2612.22573)"
+  },
+  {
+   "id": "I2",
+   "image_url": "https://arxiv.org/html/2612.22573v2/tilt.png",
+   "page_url": "https://arxiv.org/html/2612.22573",
+   "caption": "실험 결과: 기울인 파노라마에서 인코더별 예측과 정답 비교",
+   "credit": "360°-JEPA 저자 (arXiv 2612.22573)"
+  }
+ ],
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "기존 비전 인코더를 파노라마 기울임에 강하게 만드는 데 360°-JEPA의 잠재 예측이 얼마나 효과적이며, 어떤 조건에서 믿고 읽을 수 있는가",
+  "limitations": "모델을 직접 실행하지 않았고 논문 보고 수치만 정리함. arXiv HTML 부록 일부는 자세히 읽지 못했고, arXiv·Hugging Face 페이지에서 코드·가중치 링크는 찾지 못함. 대형 매체 기사는 찾지 못했고 Hugging Face Papers 페이지만 이슈 확인 출처로 사용함.",
+  "contributions": [
+   {
+    "kind": "comparison",
+    "section": "🧪 두 가지 변형, C와 P",
+    "excerpt": "두 변형의 효과는 서로 더해지는 것으로 보고됩니다. 논문의 요인 실험에서 교차 프레임 대응은 P와 C 모두에서",
+    "source_ids": [
+     "S2"
+    ],
+    "added_value": "C와 P 두 변형의 타깃 형태·손실·논문이 밝힌 유리한 과제와 DINOv3-L 회전 분할·깊이·극지방 수치를 같은 표에 나란히 놓고, 직접 비교의 한계(시드 편차)를 명시함"
+   },
+   {
+    "kind": "decision_guide",
+    "section": "🎯 어떤 상황에서 쓸 만한가: 선택 기준",
+    "excerpt": "이 표는 논문의 보고를 조건별로 다시 정리한 판단 가이드이며, 저는 모델을 직접 돌려 보지 않았습니다.",
+    "source_ids": [
+     "S2"
+    ],
+    "added_value": "카메라 유형·활용 과제별로 회전 샘플링과 변형 선택 기준 및 제외 조건(영상)을 정리함"
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 88,
+  "confirmed": 85,
+  "removed": [
+   "Hugging Face Papers 페이지에는 이 논문이 2026년 12월 15일 게시된 것으로 표시됩니다. (페이지 표시는 Published on Dec 14 — 수정)",
+   "DINOv3-L을 한 번 훑어 적응시킨 결과(시드 3개 평균)로 — 구면 진단 수치는 시드 1개 결과라 '시드 3개 평균' 표현 삭제·정정",
+   "프로젝트 페이지에 코드 링크 버튼이 있다고 읽었지만 연결 주소는 확인하지 못했고 (확인되지 않는 주장 — 삭제 후 arXiv·HF 페이지에 코드 링크 없음으로 대체)"
+  ],
+  "note": "Opus 검증(claude-opus-5-5): arXiv 초록(v1 2026-12-14, v2 2026-12-15 제출 이력)·arXiv HTML v2 본문·표 2/3/5/10/12/22/24·토론·한계 절, Hugging Face 논문 페이지(publishedAt 2026-12-14, upvotes 219, dailyPaperRank 1)와 2026-12-16 Daily Papers 목록(35편, 2위 61)을 다시 내려받아 수치·날짜·이름·설정값을 하나씩 대조. 틀린 3건 수정, 표의 빈칸을 표 2 수치(P 깊이 76.33%, C 극지방 45.36, 회전 분할 50.04/51.54)로 채우고 FAQ의 미개선 백본(DA3-Large 1.1, -1.58)을 표 10으로 보완. S3 published 를 페이지 표시(Dec 14)에 맞춰 2026-12-15→2026-12-14 정정. 인용 이미지 fig1.png(1920×1431)·tilt.png(2028×703) 200 image/png 확인. EGRESS_BLOCKED 출처 없음."
+ }
+}
