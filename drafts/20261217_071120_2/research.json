@@ -1,0 +1,106 @@
+{
+ "topic": "Claude Code voice conversation (beta) — Claude release notes 2026-12-15",
+ "source_url": "https://claude.com/changelog",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Claude changelog — Voice conversations in Claude Code (2026-12-15)",
+   "url": "https://claude.com/changelog",
+   "publisher": "Anthropic",
+   "published": "2026-12-15",
+   "official": true
+  },
+  {
+   "id": "S2",
+   "title": "Claude Code Voice Calls & Broadcast Mode",
+   "url": "https://cellcog.ai/blog/claude-code-voice-calls-broadcast-mode/",
+   "publisher": "CellCog",
+   "published": "2026-12-15",
+   "official": false
+  },
+  {
+   "id": "S3",
+   "title": "Anthropic Launches Claude Code Voice Calls & Desktop Broadcast Mode Betas, Alongside Dec 14–15 Claude Platform API Changes",
+   "url": "https://digintoai.com/en/articles/claude-code-voice-calls-desktop-broadcast-mode-api-changes-fbd82189b74f",
+   "publisher": "DigIntoAI",
+   "published": "2026-12-16",
+   "official": false
+  },
+  {
+   "id": "S4",
+   "title": "Claude Code Desktop docs — Talk to Claude in a voice call / Network access requirements",
+   "url": "https://code.claude.com/docs/en/desktop",
+   "publisher": "Anthropic",
+   "official": true
+  },
+  {
+   "id": "S5",
+   "title": "Claude Code docs — Voice dictation",
+   "url": "https://code.claude.com/docs/en/voice-dictation",
+   "publisher": "Anthropic",
+   "official": true
+  }
+ ],
+ "images": [
+  {
+   "id": "I1",
+   "image_url": "https://assets.claude.com/1ea85fa4b321b4534a622c4eb455cd9cdc0c99d9.png",
+   "page_url": "https://claude.com/changelog",
+   "caption": "Claude Code 음성 대화 화면: Claude의 음성 답변과 사용자의 말이 채워지는 메시지 상자 (음성 대화 공식 스펙)",
+   "credit": "Anthropic (Claude changelog)"
+  }
+ ],
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "Claude Code 음성 대화 베타를 켜기 전에 무엇을 말로 맡기고 무엇을 화면에서 확인해야 하며, 어떤 조건이 아직 미공개인가",
+  "limitations": "직접 실행하지 않았다. 공식 변경 기록·Claude Code 공식 문서(데스크톱, 음성 받아쓰기)와 해설 글 2곳을 대조했다. 한도·언어·CLI 지원·관리자 제어·오디오 처리 방식은 미확인. Broadcast 모드는 공식 출처로 확인되지 않아 뺐다.",
+  "contributions": [
+   {
+    "kind": "decision_guide",
+    "section": "🛠 음성으로 맡길 일과 화면에서 직접 확인할 일",
+    "excerpt": "이 표는 공개된 규칙을 상황별로 풀어 쓴 해석입니다. 예를 들어 \"이 모듈이 왜 느린지 살펴봐\"처럼 읽기 중",
+    "source_ids": [
+     "S4"
+    ],
+    "added_value": "승인 규칙을 상황별 표로 풀어 말로 맡길 일과 화면에서 직접 할 일을 구분"
+   },
+   {
+    "kind": "source_synthesis",
+    "section": "🔒 회사 네트워크와 보안 점검 포인트",
+    "excerpt": "회사 보안 담당자라면 네트워크 항목을 먼저 볼 필요가 있습니다. Claude Code 데스크톱 공식 문서(S4)의 네트워크 요구 사항",
+    "source_ids": [
+     "S4",
+     "S5",
+     "S2",
+     "S3"
+    ],
+    "added_value": "공식 문서의 443 포트 규칙과 해설 글의 '유일한 항목' 표현 차이를 짚고 보안팀 확인 질문으로 바꿈"
+   },
+   {
+    "kind": "comparison",
+    "section": "🔎 받아쓰기(/voice)와 음성 대화는 무엇이 다른가",
+    "excerpt": "내 요청은 말로 전달되고, Claude는 그 요청을 코딩 세션에 넘겨 일을 시킨 뒤 결과를 말로 알려 줍니다",
+    "source_ids": [
+     "S4",
+     "S5"
+    ],
+    "added_value": "받아쓰기와 음성 대화를 응답·사용처·한도·언어 항목별로 비교"
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 52,
+  "confirmed": 44,
+  "removed": [
+   "Broadcast 모드(베타) 관련 문장 전체: 이메일·IP·결제·로그인·API 키 가림, 설정 위치, 'may not catch everything', 데스크톱 앱 창에만 적용 여부 미공개, 전용 도움말 없음 (공식 변경 기록·문서에 없음, S2·S3가 인용한 X 게시물은 402로 열리지 않음) — 요약·소제목·해시태그 포함",
+   "권한 요청·계획 승인과 함께 '객관식 질문'도 화면에서 처리한다 (공식 문서에 없음) — 본문 표 '선택지 질문' 행 포함",
+   "말로 '예'라고 해도 명령이 승인되지 않는다 / 말로 한 승인은 효력이 없다 (공식 문서 문구 아님, 화면에서 답하라는 안내로 고침) — 요약·FAQ·지시문 포함",
+   "오디오는 데스크톱 앱 트래픽 중 HTTPS 443 포트를 쓰지 않는 '유일한' 항목 (공식 문서는 OTLP·LLM 게이트웨이·MCP 서버 사용자 지정 포트도 예외로 둠 — '443 규칙 밖'으로 고침) — 요약·FAQ·표·지시문 포함",
+   "Claude가 되묻는 선택지는 화면에 남는다 (출처 없음)",
+   "시작 방법 출처 'S2·S3' (S3에는 End call 언급 없음 — 공식 문서 S4로 교체)",
+   "'Claude Platform용 Rust SDK' → 변경 기록 표기 'Claude API용 Rust SDK'로 수정",
+   "'두 해설 글이 서로 맞춰 전한 것'(시작·승인·포트) → 공식 문서 S4 근거로 수정"
+  ],
+  "note": "Opus 검증 (claude-opus-5-5). claude.com/changelog(12월 14~16일 20개 항목, 페이지 자체 날짜 없음·항목 날짜 2026-12-15 일치)를 다시 열어 음성 대화 문구·요금제와 같은 기간 표 8개 항목을 대조. 2차 자료 S2(페이지 표기 2026-12-15)·S3(2026-12-16 12:15 UTC+8)를 열어 발표일 일치 확인 후 공식 Claude Code 문서(desktop·voice-dictation·network-config)와 대조: 버튼명·아이콘·End call·요금제·클라우드 세션·화면 승인·443 규칙은 일치, 객관식 질문·'말로 예' 무효·'유일한' 443 예외·Broadcast 모드는 공식 확인 불가로 삭제·수정. 받아쓰기 한도·언어·서버 전사는 S5로 확인해 보완. 인용 이미지는 변경 기록 본문 그림(HTTP 200 image/png, 3840x2160)."
+ }
+}
