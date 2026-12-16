@@ -10825,5 +10825,25 @@
    "https://huggingface.co/papers/date/2026-12-16"
   ],
   "draft_id": "20261217_071753_3"
+ },
+ {
+  "date": "2026-12-17",
+  "title": "🏛 상원 Frontier Model Visibility Act, 최첨단 AI 개발사에 72시간 통지와 30일 중지 권한이 생기면",
+  "topic": "Sen. Banks, Kim Introduce Bill to Improve Visibility into Frontier Models (Frontier Model Visibility Act, 2026-12-14) / aichatdaily·cryptonews.net 보도",
+  "category": "AI 뉴스 리뷰",
+  "source_url": "https://www.banks.senate.gov/news/press-releases/sen-banks-kim-introduce-bill-to-improve-visibility-into-frontier-models/",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/12/frontier-model-visibility-act-ai-72-30.html"
+  },
+  "sources": [
+   "https://www.banks.senate.gov/news/press-releases/sen-banks-kim-introduce-bill-to-improve-visibility-into-frontier-models/",
+   "https://www.kim.senate.gov/press_release/senators-kim-and-banks-introduce-bill-to-improve-visibility-into-frontier-models/",
+   "https://www.aichatdaily.com/ai-security/senators-banks-kim-introduce-frontier-model-visibility-act",
+   "https://cryptonews.net/news/legal/33900164/",
+   "https://thenextweb.com/news/senate-ai-bill-duty-of-care-block-model-releases-state-preemption",
+   "https://www.csoonline.com/article/4189908/proposed-us-law-would-make-ai-risk-reporting-a-legal-obligation.html",
+   "https://www.dropbox.com/scl/fi/zy5135ob8q0bwb8p4x718/Frontier-Model-Visibility-Act.pdf?rlkey=pnqwp8zkwstd8ncfcskv99dtd&st=nrughr01&dl=0"
+  ],
+  "draft_id": "20261217_072408_4"
  }
 ]
