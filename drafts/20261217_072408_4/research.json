@@ -1,0 +1,115 @@
+{
+ "topic": "Sen. Banks, Kim Introduce Bill to Improve Visibility into Frontier Models (Frontier Model Visibility Act, 2026-12-14) / aichatdaily·cryptonews.net 보도",
+ "source_url": "https://www.banks.senate.gov/news/press-releases/sen-banks-kim-introduce-bill-to-improve-visibility-into-frontier-models/",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Sen. Banks, Kim Introduce Bill to Improve Visibility into Frontier Models",
+   "url": "https://www.banks.senate.gov/news/press-releases/sen-banks-kim-introduce-bill-to-improve-visibility-into-frontier-models/",
+   "publisher": "Sen. Jim Banks 의원실",
+   "published": "2026-12-14",
+   "official": true
+  },
+  {
+   "id": "S2",
+   "title": "Senators Kim and Banks Introduce Bill to Improve Visibility into Frontier Models",
+   "url": "https://www.kim.senate.gov/press_release/senators-kim-and-banks-introduce-bill-to-improve-visibility-into-frontier-models/",
+   "publisher": "Sen. Andy Kim 의원실",
+   "published": "2026-12-14",
+   "official": true
+  },
+  {
+   "id": "S3",
+   "title": "Senators Banks and Kim Introduce Frontier Model Visibility Act",
+   "url": "https://www.aichatdaily.com/ai-security/senators-banks-kim-introduce-frontier-model-visibility-act",
+   "publisher": "AI Chat Daily",
+   "published": "2026-12-14",
+   "official": false
+  },
+  {
+   "id": "S4",
+   "title": "Frontier Model Visibility Act (cryptonews.net 법률 뉴스)",
+   "url": "https://cryptonews.net/news/legal/33900164/",
+   "publisher": "cryptonews.net",
+   "published": "2026-12-14",
+   "official": false
+  },
+  {
+   "id": "S5",
+   "title": "A Senate bill would let Washington block AI models, Reuters reports",
+   "url": "https://thenextweb.com/news/senate-ai-bill-duty-of-care-block-model-releases-state-preemption",
+   "publisher": "The Next Web",
+   "published": "2026-09-14",
+   "official": false
+  },
+  {
+   "id": "S6",
+   "title": "Proposed US law would make AI risk reporting a legal obligation",
+   "url": "https://www.csoonline.com/article/4189908/proposed-us-law-would-make-ai-risk-reporting-a-legal-obligation.html",
+   "publisher": "CSO Online",
+   "published": "2026-06-26",
+   "official": false
+  },
+  {
+   "id": "S7",
+   "title": "Frontier Model Visibility Act (Senate Legislative Counsel Draft Copy, WAL26765)",
+   "url": "https://www.dropbox.com/scl/fi/zy5135ob8q0bwb8p4x718/Frontier-Model-Visibility-Act.pdf?rlkey=pnqwp8zkwstd8ncfcskv99dtd&st=nrughr01&dl=0",
+   "publisher": "Sen. Jim Banks 의원실 (보도자료가 연결한 법안 문서)",
+   "published": "2026-12-09",
+   "official": true
+  }
+ ],
+ "images": [],
+ "images_none_reason": "공식 보도자료 본문에 사진·도표가 없고 페이지의 그림은 의원 로고·상원 인장·아이콘뿐이어서 인용할 본문 그림이 없음",
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "Frontier Model Visibility Act는 최첨단 AI 개발사와 정부에 무엇을 요구하고, 앞선 논의와 무엇이 다른가?",
+  "limitations": "보도자료가 연결한 법안 문서는 상원 법률고문실 초안 사본(2026-12-09 날짜, 법안 번호·위원회 칸 비어 있음)으로, 정식 발의본과 같은지는 확인하지 못함. 직접 실행·시험 없음. 법안 번호·소관 위원회·최종 대상 기준은 미확인. 비교 자료 2건은 앞선 시점의 보도라 이번 법안과의 관계는 확인되지 않음. 업계·개발사 반응은 읽은 자료에 없음.",
+  "contributions": [
+   {
+    "kind": "decision_guide",
+    "section": "🔍 어떤 기업이 대상인가요: 문턱 두 가지",
+    "excerpt": "아래 표는 독자의 상황별로 이 법안이 직접 관련되는지를 가늠하는 판단 기준입니다. 법안 원문 조항이 아니라 ",
+    "source_ids": [
+     "S1",
+     "S2",
+     "S3",
+     "S7"
+    ],
+    "added_value": "보도자료의 문턱(매출·지출·비공개 모델)을 독자 상황별 해당 여부로 바꾸고 이용 기업 의무가 문서에 없음을 구분함"
+   },
+   {
+    "kind": "calculation",
+    "section": "⏱ 72시간·48시간·30일, 시간표로 읽기",
+    "excerpt": "두 기한을 이어 보면 이렇게 계산됩니다. 개발사가 마지막 순간인 72시간째에 통지하고 상무부도 48시간을 모",
+    "source_ids": [
+     "S1",
+     "S2",
+     "S4",
+     "S7"
+    ],
+    "added_value": "72시간과 48시간을 합한 최대 120시간을 가정 계산으로 제시하고, 30일이 명령 1건의 길이이며 초안 사본상 120일을 넘기려면 법원 소송이 필요함을 구분"
+   },
+   {
+    "kind": "comparison",
+    "section": "⚖ 다른 논의와 무엇이 다른가: 세 가지 접근 비교",
+    "excerpt": "가장 눈에 띄는 차이는 **기본 동작**입니다. 상원 협상 초안은 보도 기준으로 정부가 위험하다고 판단한 모",
+    "source_ids": [
+     "S1",
+     "S5",
+     "S6"
+    ],
+    "added_value": "출시 차단, 사고 보고, 평상시 정보 제공이라는 세 접근의 기본 동작을 같은 항목으로 비교하고 단계 차이를 명시"
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 58,
+  "confirmed": 56,
+  "removed": [
+   "또 다른 매체(AI Chat Daily)는 상무부가 개발사에 요구하는 정보 범위에 출시 전 모델뿐 아니라 내부에서만 쓰는 모델도 들어간다고 전합니다. (의원실 공식 표현 '출시 전 모델'로 교체, 표의 '출시 전·내부용 모델도 포함' → '출시 전 모델도 포함')",
+   "갱신 횟수 제한은 이번에 읽은 자료에서 확인되지 않았습니다. / 법안 원문(Dropbox 파일)은 열어 읽지 못했습니다. (법안 초안 사본을 직접 열어 확인했으므로 삭제·수정)"
+  ],
+  "note": "Opus 검증 (claude-opus-5-5): 의원실 보도자료 2건(S1·S2), 매체 4곳(S3~S6), 보도자료가 연결한 법안 초안 사본 PDF(S7)를 2026-12-17 KST 직접 다시 내려받아 원문 대조. 모든 출처 published 가 페이지 날짜(article:published_time·datePublished·본문 날짜)와 일치, EGRESS_BLOCKED 출처 없음. 수정: 뱅크스 보도자료 동사 'are introducing' → 원문 'will introduce'(도입할 예정), 해먼드 발언을 원문 문맥(새 시대 국가 역량에 대한 평가)대로 재번역, 그리스월드·코크레인 번역 다듬음, '적절히 한정된' → 원문 'narrowly tailored'(좁게 한정된), CSO 사고 보고 기산점 '사고 발생 뒤' → '알게 된 뒤', '내부 전용 모델'(AI Chat Daily 단독) → 의원실 공식 표현 '출시 전 모델'. 보완: 초안 사본으로 갱신 규정(30일 단위, 120일 초과 시 DC 연방지법 소송), 대상 기준(직전 회계연도·계열사 합산·장관 지정), 통지 '가능한 한 빨리, 늦어도 72시간', 면허·허가 권한 없음 확인. 72+48=120시간은 가정 계산임을 유지. 초안 사본이 정식 발의본과 같은지는 미확인으로 명시."
+ }
+}
