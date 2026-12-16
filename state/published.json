@@ -10772,5 +10772,23 @@
    "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000291"
   ],
   "draft_id": "20261216_074224_7"
+ },
+ {
+  "date": "2026-12-17",
+  "title": "🔒 Gemini Titanium 공개: 심사 통과한 파트너만 쓰는 사이버 모델, 우리 조직과는 무슨 관계일까",
+  "topic": "Advancing frontier cyber defense with Gemini Titanium (Google DeepMind, 2026-12-16) / CNBC·9to5Google·The Decoder 보도",
+  "category": "AI 언어 모델",
+  "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/12/gemini-titanium.html"
+  },
+  "sources": [
+   "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+   "https://www.cnbc.com/2026/12/16/google-gemini-titanium-cybersecurity-ai-wiz.html",
+   "https://9to5google.com/2026/12/16/gemini-titanium/",
+   "https://the-decoder.com/google-deepmind-bringt-gemini-titanium-neues-cybersecurity-modell-findet-uber-100-zero-days-in-48-stunden/",
+   "https://storage.googleapis.com/deepmind-media/gemini/gemini_titanium_model_evaluation.pdf"
+  ],
+  "draft_id": "20261217_070440_1"
  }
 ]
