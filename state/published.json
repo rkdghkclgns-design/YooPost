@@ -10808,5 +10808,22 @@
    "https://code.claude.com/docs/en/voice-dictation"
   ],
   "draft_id": "20261217_071120_2"
+ },
+ {
+  "date": "2026-12-17",
+  "title": "🧭 360°-JEPA: 파노라마를 기울여도 흔들리지 않는 표현, 1.5 GPU 시간 적응으로 가능할까",
+  "topic": "360°-JEPA: Latent Prediction Is All You Need (arXiv 2612.22573, 2026-12-14) / Hugging Face Daily Papers 2026-12-16",
+  "category": "AI 논문 분석",
+  "source_url": "https://arxiv.org/abs/2612.22573",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/12/360-jepa-15-gpu.html"
+  },
+  "sources": [
+   "https://arxiv.org/abs/2612.22573",
+   "https://arxiv.org/html/2612.22573",
+   "https://huggingface.co/papers/2612.22573",
+   "https://huggingface.co/papers/date/2026-12-16"
+  ],
+  "draft_id": "20261217_071753_3"
  }
 ]
