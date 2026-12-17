@@ -10971,5 +10971,21 @@
    "https://www.banking.senate.gov/newsroom/minority/ahead-of-lutnick-testimony-warren-seeks-complete-information-from-commerce-about-licenses-authorizing-the-export-of-advanced-ai-chips-to-china/"
   ],
   "draft_id": "20261218_072312_4"
+ },
+ {
+  "date": "2026-12-18",
+  "title": "🔒 스킬 롯스쿼팅: 에이전트 스킬 1만 개의 끊긴 참조, 우리 조직은 무엇부터 확인할까",
+  "topic": "Skill Rotsquatting: Your Agents Install It. Anyone Can Own It. (Bloom Security, 2026-12-15) / The Hacker News: AI Agents at Fortune 500 Firms Download Researcher-Planted Packages (2026-12-17)",
+  "category": "AI 보안",
+  "source_url": "https://bloom.security/blog/skill-rotsquatting",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/12/1_01081638634.html"
+  },
+  "sources": [
+   "https://bloom.security/blog/skill-rotsquatting",
+   "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
+   "https://project-dibs.bloom.security/"
+  ],
+  "draft_id": "20261218_073051_5"
  }
 ]
