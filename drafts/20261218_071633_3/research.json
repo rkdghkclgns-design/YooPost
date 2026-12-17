@@ -1,0 +1,119 @@
+{
+  "topic": "OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics (arXiv 2612.18501, 2026-12-11) / Hugging Face Papers 2026-12-15 등록·Blockchain.News 2026-12-15 보도",
+  "source_url": "https://arxiv.org/abs/2612.18501",
+  "sources": [
+    {
+      "id": "S1",
+      "title": "OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics (arXiv abstract)",
+      "url": "https://arxiv.org/abs/2612.18501",
+      "publisher": "arXiv (Yixiong Chen 외 72명, OpenRSI-Physics)",
+      "published": "2026-12-11",
+      "official": true
+    },
+    {
+      "id": "S2",
+      "title": "OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics (arXiv HTML 전문)",
+      "url": "https://arxiv.org/html/2612.18501",
+      "publisher": "arXiv (OpenRSI Foundation)",
+      "published": "2026-12-11",
+      "official": true
+    },
+    {
+      "id": "S3",
+      "title": "Hugging Face Papers: OpenPhysics-Bench (#2 Paper of the day, 160 upvotes, submitted Dec 15)",
+      "url": "https://huggingface.co/papers/2612.18501",
+      "publisher": "Hugging Face",
+      "published": "2026-12-15",
+      "official": false
+    },
+    {
+      "id": "S4",
+      "title": "OpenPhysics-Bench: AI Agents Tackle 50 Open Problems in Physics",
+      "url": "https://blockchain.news/news/openphysics-bench-ai-physics-problems",
+      "publisher": "Blockchain.News",
+      "published": "2026-12-15",
+      "official": false
+    }
+  ],
+  "images": [
+    {
+      "id": "I1",
+      "image_url": "https://arxiv.org/html/2612.18501v1/fig1_overview_paper.png",
+      "page_url": "https://arxiv.org/html/2612.18501",
+      "caption": "벤치마크 구성: 7개 분야 50개 과제, 프로그램 검증 평가 절차, L0~L4 마일스톤 점수 체계 개요",
+      "credit": "OpenPhysics-Bench 논문 Figure 1 (OpenRSI Foundation, arXiv, CC BY 4.0)"
+    },
+    {
+      "id": "I2",
+      "image_url": "https://arxiv.org/html/2612.18501v1/fig_task_atlas.png",
+      "page_url": "https://arxiv.org/html/2612.18501",
+      "caption": "물리 하위 분야별 50개 과제와 각 과제의 연구 목표를 보여 주는 과제 지도",
+      "credit": "OpenPhysics-Bench 논문 Figure 2 (OpenRSI Foundation, arXiv, CC BY 4.0)"
+    }
+  ],
+  "editorial": {
+    "standard_version": 1,
+    "reader_question": "AI 에이전트가 물리 미해결 문제 41개 중 30개에서 기준선을 넘었다는 OpenPhysics-Bench 결과를 어디까지 믿고 어떻게 읽어야 하는가",
+    "limitations": "벤치마크를 직접 실행하지 않았고 논문의 증명·부호표 개선을 독자 검증하지 못했다. 숫자는 저자 보고(arXiv)와 Hugging Face·Blockchain.News 요약에 근거하며 외부 재현은 확인되지 않았다. 점수÷비용은 서로 다른 하네스·가격 체계를 합친 해석용 계산이다. GPT-6.2 Astra의 비용은 수치가 없어 제외했다.",
+    "contributions": [
+      {
+        "kind": "calculation",
+        "section": "🧮 숫자로 다시 읽기: 비율과 비용 효율 계산",
+        "excerpt": "기준선을 넘은 비율(약 73%)에 비해 진전 목표에 닿은 비율(약 29%)은 훨씬 낮습니다.",
+        "source_ids": [
+          "S1",
+          "S2"
+        ],
+        "added_value": "30/41, 12/41, 38/45, 35/45 비율과 점수÷비용을 계산해 '기준선 초과'와 '진전 목표 달성'이 다른 이야기임을 보였다."
+      },
+      {
+        "kind": "comparison",
+        "section": "📊 20개 구성 점수 비교: 순위보다 신뢰구간",
+        "excerpt": "표에서 1위와 2위의 차이는 **4.1점**이지만 두 신뢰구간(43.6–58.5, 39.3–54.6)은 대부분 겹칩니다.",
+        "source_ids": [
+          "S2"
+        ],
+        "added_value": "점수표와 95% 신뢰구간을 같은 조건으로 나란히 놓고, 순위 차이를 단정할 수 있는 정도를 논문의 보정 결과(19개 중 4개, 보정 후 3개)와 연결했다."
+      },
+      {
+        "kind": "decision_guide",
+        "section": "⚠ 한계와 판단 기준: 이 결과를 어떻게 써야 할까",
+        "excerpt": "같은 예산의 사람 또는 고전 알고리즘 기준선은 아직 없고, 공개된 실행 기록이 훗날 학습·검색 데이터에 들어갈 수 있으니",
+        "source_ids": [
+          "S1",
+          "S2",
+          "S4"
+        ],
+        "added_value": "독자 상황별로 가져갈 것과 주의할 점을 표로 나눠 선택 기준을 제시했다."
+      },
+      {
+        "kind": "source_synthesis",
+        "section": "💬 외부 매체 반응과 읽을 때 주의점",
+        "excerpt": "벤치마크 코드와 과제 색인은 GitHub에, 전체 과제 패키지는 **AI 학습 데이터에 섞이지 않게 하려고 접근 제한한 Hugging Face 데이터셋**에 있다고 전했습니다.",
+        "source_ids": [
+          "S3",
+          "S4"
+        ],
+        "added_value": "Hugging Face Papers와 Blockchain.News 보도를 논문 원문 숫자와 대조해, 두 매체가 저자 보고를 요약한 수준이며 Blockchain.News는 증명·인증 계산 비율(54.0%·58.0%)을 뒤바꿔 적었음을 짚었다."
+      }
+    ]
+  },
+  "factcheck": {
+    "claims": 83,
+    "confirmed": 81,
+    "removed": [
+      "50점대는 기준선 개선(L3)과 진전 목표(L4) 사이에 걸치는 성과를 포함한다는 의미로 읽을 수 있습니다. (평균 점수로는 성립하지 않는 해석 — 13개 과제 L2<20점, 10개 과제 L4<100점 사실로 교체)",
+      "6시간을 다 쓰는 것보다 초반에 \"이미 알려진 결과를 더 엄밀하게 다듬는\" 길을 빨리 찾는 편이 성과로 이어졌다는 해석이 가능합니다. (원문 근거 없음 — 논문의 해석 '생산적인 연구 방향을 초기에 찾는 것이 중요'로 교체)"
+    ],
+    "corrected": [
+      "Blockchain.News 인용 '증명 58.0%, 인증 계산 54.0%' → 논문 원문은 인증 계산 58.0%, 증명 54.0% (BN이 뒤바꿈) — 본문은 원문 값으로 고치고 BN 오류를 명시",
+      "78%: '기준선을 처음 넘은 사례의 78%' → '실행 절반 이상 기준선을 넘은 모델·과제 쌍 150개 중 78%가 첫 1시간 안에 처음 넘음, 3~6시간 11%'",
+      "'25점을 $12 미만으로 넘긴 구성 없음' → '과제당 $12 미만 비용으로 25점 이상을 낸 구성 없음' (표의 '저비용 구성은 25점 문턱 못 넘음'도 같이)",
+      "HF 페이지: 'OpenRSI Foundation 소속, OpenRSI-Physics 데이터셋' → 조직 OpenRSI-Physics, 데이터셋 OpenPhysics-Bench/openphysics-bench (과제 데이터셋)",
+      "순위 안정성 해석을 원문 수치(상위 5개 중 최소 4개 유지, 분야 제외 시 Astra 7/7 1위, 2계단 이내)로 교체",
+      "한계 항목 이름을 부록 D.3 'Scope of the comparison'로, 표준편차는 3회 반복 실행 구성(GPT-6.1 Sol 1.3, Hy4 1.0)임을 명시",
+      "S4 제목을 페이지 실제 제목으로 수정, 이미지 배치를 그림 내용에 맞게 조정(I2 과제 지도→분야 표 뒤, I1 개요→L0~L4 문단 뒤)"
+    ],
+    "note": "Opus 검증(claude-opus-5-5). arXiv abs(제출 2026-12-11 v1, 저자 73명 계수)와 arXiv HTML 전문을 curl로 받아 전문 텍스트에서 모든 수치(표 4 점수·95% CI·순위, 과제 표 분야별 개수 14/7/7/7/5/5/5, 43명·95건·48개, 1,482/1,066, 6h·8코어·30GB·GPU 없음, 4/19·Bonferroni 3, ρ0.968·τb0.882, 58.0/54.0/36.9/37.5/7.3%, 78%/150쌍/11%, $28.72·$13.67·$1.84, ρ0.43, $12·25점, 3,500만~5억100만 토큰, 91.4–99.6%, SD 1.3/1.0, 20개 부호표·7개 최적, 18>16 평형점, 45/38/35, L4 12개 과제)를 대조. 작성자 계산 30/41=73.2%, 12/41=29.3%, 38/45=84.4%, 35/45=77.8%, 20.7/1.84=11.3, 35.2/13.67=2.6, 46.8/28.72=1.6 재계산 일치(본문에 작성자 계산 표시됨). GPT-6.2 Astra 비용은 논문에 '$28.72가 약 1/3'이라는 상대 표현만 있어 제외가 맞음. 출처 published 대조: S1·S2 arXiv 'Submitted on 11 Dec 2026'=2026-12-11, S3 HF 'Submitted by Yixiong Chen on Dec 15'(submittedOnDailyAt 2026-12-15)·'#2 Paper of the day'·upvotes 160, S4 Blockchain.News 'Dec 15, 2026 07:03 UTC'(datePublished 2026-12-15) 모두 일치. EGRESS_BLOCKED 출처 없음. 인용 이미지 2개 직접 열어 image/png 810px 확인(Figure 1, Figure 2)."
+  }
+}
