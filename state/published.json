@@ -10934,5 +10934,22 @@
    "https://blog.github.com/changelog/2026-11-13-upcoming-deprecation-of-selected-github-copilot-models-in-december"
   ],
   "draft_id": "20261218_071107_2"
+ },
+ {
+  "date": "2026-12-18",
+  "title": "🔬 OpenPhysics-Bench: AI 에이전트가 물리 미해결 문제 41개 중 30개에서 기준선을 넘었다는 말, 어디까지 믿어야 할까",
+  "topic": "OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics (arXiv 2612.18501, 2026-12-11) / Hugging Face Papers 2026-12-15 등록·Blockchain.News 2026-12-15 보도",
+  "category": "AI 논문 분석",
+  "source_url": "https://arxiv.org/abs/2612.18501",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/12/openphysics-bench-ai-41-30.html"
+  },
+  "sources": [
+   "https://arxiv.org/abs/2612.18501",
+   "https://arxiv.org/html/2612.18501",
+   "https://huggingface.co/papers/2612.18501",
+   "https://blockchain.news/news/openphysics-bench-ai-physics-problems"
+  ],
+  "draft_id": "20261218_071633_3"
  }
 ]
