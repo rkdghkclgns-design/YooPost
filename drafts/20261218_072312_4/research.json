@@ -1,0 +1,116 @@
+{
+ "topic": "Nvidia's board told to testify publicly about chip smuggling next year (TechCrunch, 2026-12-17) / CNBC·ABC News 러트닉 청문회 보도",
+ "source_url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Nvidia's board told to testify publicly about chip smuggling next year",
+   "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
+   "publisher": "TechCrunch",
+   "published": "2026-12-17",
+   "official": false
+  },
+  {
+   "id": "S2",
+   "title": "Howard Lutnick testimony live updates: Nvidia chip exports",
+   "url": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-live-updates.html",
+   "publisher": "CNBC",
+   "published": "2026-12-17",
+   "official": false
+  },
+  {
+   "id": "S3",
+   "title": "Howard Lutnick testimony updates: Lutnick deflects blame in hearing on Nvidia chip scandal",
+   "url": "https://abcnews.com/Politics/live-updates/howard-lutnick-testimony-live-updates/?id=138951567",
+   "publisher": "ABC News",
+   "published": "2026-12-17",
+   "official": false
+  },
+  {
+   "id": "S4",
+   "title": "Lutnick testifies on Megaspeed delay as senators ask, 'Who knew what and when?'",
+   "url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
+   "publisher": "TechCrunch",
+   "published": "2026-12-17",
+   "official": false
+  },
+  {
+   "id": "S5",
+   "title": "Lutnick says he will require tech to 'brick' chips and GPUs smuggled into China",
+   "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+   "publisher": "TechCrunch",
+   "published": "2026-12-17",
+   "official": false
+  },
+  {
+   "id": "S6",
+   "title": "Ahead of Public Testimony, Bipartisan Banking Committee Members Call on Lutnick to Take Action to Prevent Diversion of Advanced AI Chips",
+   "url": "https://www.banking.senate.gov/newsroom/minority/ahead-of-public-testimony-bipartisan-banking-committee-members-call-on-lutnick-to-take-action-to-prevent-diversion-of-advanced-ai-chips/",
+   "publisher": "미 상원 은행위원회(소수당)",
+   "published": "2026-12-14",
+   "official": true
+  },
+  {
+   "id": "S7",
+   "title": "Ahead of Lutnick Testimony, Warren Seeks Complete Information from Commerce About Licenses Authorizing the Export of Advanced AI Chips to China",
+   "url": "https://www.banking.senate.gov/newsroom/minority/ahead-of-lutnick-testimony-warren-seeks-complete-information-from-commerce-about-licenses-authorizing-the-export-of-advanced-ai-chips-to-china/",
+   "publisher": "미 상원 은행위원회(소수당)",
+   "published": "2026-12-14",
+   "official": true
+  }
+ ],
+ "images": [],
+ "images_none_reason": "출처가 뉴스 기사·청문회 실시간 정리·보도자료로, 본문에 원고 내용을 보여 주는 도표·화면이 없고 기사 대표 사진(Getty 인물 사진)만 있음",
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "엔비디아 이사회까지 불려 나오는 이번 상원 요청은 무엇을 요구하고, 무엇이 확정이며 무엇이 아직인가",
+  "limitations": "12월 17일 서한 원문과 위원회 공식 자료는 직접 읽지 못했고, 요청 대상·시한은 언론 보도(TechCrunch·CNBC·ABC)에 적힌 범위로 적음. 시한 표현이 매체마다 다름(CNBC: 연말 전 일정 회신·1월 29일까지 자발적 증언, ABC: 1월 29일까지, TechCrunch: 1월). 위치 추적·brick 규칙 구상은 TechCrunch 한 곳만 보도. 청문회 발언은 주장이며, 규칙 문안은 공개되지 않음. 43일은 필자 계산. 직접 실행·실측 없음.",
+  "contributions": [
+   {
+    "kind": "source_synthesis",
+    "section": "🕰 12월 14일에서 17일까지: 서한과 청문회를 한 줄로 잇기",
+    "excerpt": "같은 날 공개된 별도 보도자료에 따르면 워런 의원은 그 전주에 러트닉 장관과 케슬러 차관에게 서한을 보내 2025년 1월 1일 이후 중국행 첨단 AI 칩 수출을 승인한 허가 정보를 요구했고, 자료 제출 기한을 12월 14일로 적었습니다.",
+    "source_ids": [
+     "S1",
+     "S2",
+     "S3",
+     "S6",
+     "S7"
+    ],
+    "added_value": "12월 14일 상원 소수당 서한 두 건과 12월 17일 청문회·이사회 서한을 시간순으로 연결해, 이사회 요청이 앞선 압박의 연장임을 보여 줌"
+   },
+   {
+    "kind": "calculation",
+    "section": "🧮 시한을 날짜로 계산해 보면",
+    "excerpt": "서한이 보도된 2026년 12월 17일부터 세면 12월 남은 14일과 1월 29일을 더해 **43일**입니다",
+    "source_ids": [
+     "S2",
+     "S3"
+    ],
+    "added_value": "CNBC·ABC 의 1월 29일 시한을 서한 보도일 기준 날짜 수(43일, 필자 계산)로 환산하고, CNBC 만 전한 연말 일정 회신 요청(14일)과 구분해 계산 조건과 한계를 명시"
+   },
+   {
+    "kind": "decision_guide",
+    "section": "🧭 이 소식을 읽을 때 무엇을 확인하면 좋을까",
+    "excerpt": "이 표는 근거가 있는 항목만 고른 **선택 기준 안내**이며 투자 판단이나 주가 전망이 아닙니다.",
+    "source_ids": [
+     "S1",
+     "S2",
+     "S5"
+    ],
+    "added_value": "독자 상황별로 먼저 확인할 것과 판단을 미룰 것을 구분해 제시"
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 62,
+  "confirmed": 58,
+  "removed": [
+   "서한 날짜는 12월 10일이고 (S7 은 '지난주'라고만 적고 날짜 없음 → '그 전주에'로 수정)",
+   "12월 3일 젠슨 황 CEO 청문회와 CBS 의 상무부 수사 방해 보도는 이미 다룬 내용이라 (날짜·CBS 보도 미확인 → 삭제)",
+   "엔비디아가 밀수를 알지 못했을 가능성이 크다고 했습니다 (원문은 '젠슨 황이 알았느냐'에 '그렇게 생각하지 않는다' → 그 표현으로 교체)",
+   "엔비디아가 응답해야 하는 첫 시점은 약 2주 뒤입니다 (요청 대상은 개인·CNBC 단독 → 'CNBC 보도, 12월 31일까지 14일 안'으로 교체)"
+  ],
+  "note": "Opus 검증(claude-opus-5-5). S1·S2·S4·S5 는 curl 이 403(Cloudflare/Akamai 봇 차단)이라 WebFetch 로 다시 열어 확인, S3·S6·S7 은 직접 내려받아 확인. published: S1 9:42 AM PST·S4 6:30 AM PST·S5 11:55 AM PST 2026-12-17, S2 2026-12-17(Thursday, 업데이트 1:54 PM EST), S3 datePublished 2026-12-17T18:24Z, S6·S7 2026-12-14 — 모두 research.json 과 일치. 수정: '강웨이'→'캉웨이(Kang Wei)', '해비'→'하비 존스', 젠슨 황 국가안보 발언을 원문대로('내가 아는 한 아니다' 뒤 '의심스럽고 조사할 가치') 교정, BIS 조사 '2025년 확대'·'재무 기록 요구 후 공급 중단' 보완, 집행 인력 50% 는 BIS 아닌 상무부 표현으로, 앤디 김 '사임 또는 해임', 베센트·그리어 증언 요청 맥락(ABC), 주가 '장중 9% 가까이', 시한 표현을 매체별로 분리(CNBC 연말 회신·1월29일 자발적, ABC 1월29일, TechCrunch 1월), 워런 차기 위원장은 TechCrunch·CNBC 양쪽 확인, 트럼프 3차례 승인은 상원의원이 인용한 보도로 표시. 위치 추적·brick 규칙은 TechCrunch(S5) 한 곳만 보도(CNBC·ABC 원문에 없음, 웹 검색으로도 다른 보도 미발견) — S5 는 WebFetch 로 열려 확인되므로 'TechCrunch 에 따르면'으로 출처를 밝혀 유지. 43일은 12/17→1/29 직접 계산(14+29) 재확인, 필자 계산으로 표시. 2026-12-17 은 목요일(CNBC·ABC 'Thursday' 일치)."
+ }
+}
