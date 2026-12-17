@@ -1,0 +1,111 @@
+{
+ "topic": "Mistral 5. Nano and Flash (Mistral AI, 2026-12-17) / TechCrunch·Unite.ai·AI Affairs 보도",
+ "source_url": "https://mistral.ai/news/mistral-5/",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Mistral 5. Nano and Flash",
+   "url": "https://mistral.ai/news/mistral-5/",
+   "publisher": "Mistral AI",
+   "published": "2026-12-17",
+   "official": true
+  },
+  {
+   "id": "S2",
+   "title": "Mistral takes aim at China's open AI dominance with two new models",
+   "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+   "publisher": "TechCrunch",
+   "published": "2026-12-17",
+   "official": false
+  },
+  {
+   "id": "S3",
+   "title": "Mistral AI Releases Two NemoChonk Preview Models with 1M-Token Context",
+   "url": "https://www.unite.ai/mistral-ai-releases-two-nemochonk-preview-models-with-1m-token-context/",
+   "publisher": "Unite.ai",
+   "published": "2026-12-17",
+   "official": false
+  },
+  {
+   "id": "S4",
+   "title": "Mistral releases two downloadable AI models to challenge Chinese rivals",
+   "url": "https://www.aiaffairs.com/technology/mistral-nano-flash-5-open-weight-chinese-models/",
+   "publisher": "AI Affairs",
+   "published": "2026-12-17",
+   "official": false
+  },
+  {
+   "id": "S5",
+   "title": "Mistral 5 - a mistralai Collection",
+   "url": "https://huggingface.co/collections/mistralai/mistral-5-6b23ee2603ae49269d2d1937",
+   "publisher": "Hugging Face (mistralai)",
+   "published": "2026-12-17",
+   "official": true
+  }
+ ],
+ "images": [
+  {
+   "id": "I1",
+   "image_url": "https://mistral.ai/_astro/can-our-models-land-our-own-prs%201-1_10bY8T.webp",
+   "page_url": "https://mistral.ai/news/mistral-5/",
+   "caption": "Mistral 모노레포 병합 PR 200개 기준 모델별 과제 성공률 변화(Pass@1) 차트",
+   "credit": "Mistral AI"
+  },
+  {
+   "id": "I2",
+   "image_url": "https://mistral.ai/_astro/cyberseceval-4-refusal-rate(1)%201-1_ZlfVR9.webp",
+   "page_url": "https://mistral.ai/news/mistral-5/",
+   "caption": "CyberSecEval 4 거절률 차트: Mistral 5 Nano·Flash와 비교 모델",
+   "credit": "Mistral AI"
+  }
+ ],
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "GPU에 직접 올릴 오픈 웨이트 모델이 필요한 팀이 Mistral 5 Flash와 Nano를 후보에 넣어야 하는가?",
+  "limitations": "직접 실행·시험 없음. 벤치마크·안전성 수치는 대부분 Mistral 보고값이고 독립 평가는 출시 시점에 없었음. 월 비용은 공식 가격에 가정을 곱한 예시이며 GPU 임대 비용·한국어 성능·긴 컨텍스트 품질은 미확인. 프리뷰 단계라 정식판에서 달라질 수 있음.",
+  "contributions": [
+   {
+    "kind": "calculation",
+    "section": "💰 가격으로 계산해 보는 월 비용 시나리오",
+    "excerpt": "Nano는 입력·캐시 입력·출력 모두 Flash의 **정확히 절반 가격**입니다.",
+    "source_ids": [
+     "S1"
+    ],
+    "added_value": "공식 가격표로 월 입력·출력 토큰 가정별 Flash·Nano 비용을 계산하고 Nano가 정확히 절반 가격임을 확인"
+   },
+   {
+    "kind": "comparison",
+    "section": "📊 벤치마크: 같은 조건인가 아닌가",
+    "excerpt": "Unite.ai는 이 코딩 비교가 서로 다른 에이전트 구성의 결과이며",
+    "source_ids": [
+     "S1",
+     "S3",
+     "S4"
+    ],
+    "added_value": "같은 AA 지수와 에이전트 환경이 다른 코딩 지수를 구분해 'DeepSeek와 대등' 주장의 조건을 분해"
+   },
+   {
+    "kind": "decision_guide",
+    "section": "🛠 어떤 팀에 맞나: 상황별 선택 기준",
+    "excerpt": "'GPU 한 장에 올릴 수 있는 에이전트 보조 모델'이 필요하면 Nano",
+    "source_ids": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ],
+    "added_value": "용도·GPU·라이선스 조건별 선택·제외 기준 표 제시"
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 70,
+  "confirmed": 67,
+  "removed": [
+   "Flash 5가 '같은 주에 나온' DeepSeek의 V4.1 Flash와 비슷한 수준 — '같은 주에 나온' 부분은 TechCrunch·다른 출처에서 확인 안 돼 삭제",
+   "제공 경로 중 'Mistral Studio' — 공식 글 본문(Hugging Face·OpenRouter·Mistral platform·Vibe)에 없어 삭제",
+   "공식 글 자체에도 Claude Fable 5.2와 5.1이 섞여 표기되는 등 일관되지 않은 부분이 있었습니다 — 5.2는 GDP.pdf, 5.1은 CritPt 비교로 서로 다른 벤치마크라 '불일치' 근거가 아님. 실제 확인된 불일치(프런트엔드 벤치 문장 'DeepSeek-V4.1-Flash-1012' vs 차트 '1214')로 교체"
+  ],
+  "note": "Opus 검증 (claude-opus-5-5). S1 공식 글 HTML 원문(curl)·차트 이미지 2개(I1·I2, 830px webp 200 확인)를 직접 열어 스펙·가격·모델 ID·벤치마크 수치(AA 40.4/35.6, 내부 에이전트·프런트엔드·CritPt·Surge·모노레포 77%, Opus 5.5 점선 82.3, CyberSecEval 4 거절률)·라이선스·Claude 표기(Opus 5.5·Haiku 5.5·Fable 5.1(CritPt)·Fable 5.2(GDP.pdf))를 대조. S2 TechCrunch(WebFetch, 2026-12-17 10:29 PST)·S3 Unite.ai(article:published_time 2026-12-17)·S4 AI Affairs(datePublished 2026-12-17)로 GPU 요구량·스톡 발언·1M 컨텍스트·코딩 에이전트 지수 43.1 vs 49.0(하니스 차이)·Cyber Index 64.4 vs 49.9·라이선스 조건 확인. 공식 글 Hugging Face 링크는 실제로 'Mistral Large 4' 컬렉션(Mistral-Large-4-1T-A52B 가중치)으로 연결됨을 확인하고, 실제 가중치가 있는 'Mistral 5' 컬렉션(S5, NemoChonk-Nano-95B-A7B-Preview·NemoChonk-Flash-422B-A24B-Preview, 페이지 갱신 2026-12-17)을 추가해 경고 박스를 구체화. 수정: 요약의 'Flash·Nano 모두 DeepSeek와 비슷' → Flash만, 본문 '두 모델이 40.4 대 40.6' → Flash, 외부 레드팀 진행 중의 출처를 TechCrunch→AI Affairs·Unite.ai로, Nano 용도 근거에 AI Affairs 추가. 월 비용 표 산식 재계산 일치(가정 계산 표시 유지). 막힌(EGRESS_BLOCKED) 출처 없음. 모든 출처 published 가 페이지 표기 날짜와 일치."
+ }
+}
