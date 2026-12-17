@@ -1,0 +1,102 @@
+{
+ "topic": "Skill Rotsquatting: Your Agents Install It. Anyone Can Own It. (Bloom Security, 2026-12-15) / The Hacker News: AI Agents at Fortune 500 Firms Download Researcher-Planted Packages (2026-12-17)",
+ "source_url": "https://bloom.security/blog/skill-rotsquatting",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Skill Rotsquatting: Your Agents Install It. Anyone Can Own It.",
+   "url": "https://bloom.security/blog/skill-rotsquatting",
+   "publisher": "Bloom Security",
+   "published": "2026-12-15",
+   "official": true
+  },
+  {
+   "id": "S2",
+   "title": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
+   "url": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
+   "publisher": "The Hacker News",
+   "published": "2026-12-17",
+   "official": false
+  },
+  {
+   "id": "S3",
+   "title": "Project Dibs: AI Agent Supply Chain Research",
+   "url": "https://project-dibs.bloom.security/",
+   "publisher": "Bloom Security (Bloom Research)",
+   "published": "2026-12-17",
+   "official": true
+  }
+ ],
+ "images": [
+  {
+   "id": "I1",
+   "image_url": "https://cdn.prod.website-files.com/6ad3790667b4021a7eb04bb8/6b211bd63ce819c1eb41b4fe_missing_names_by_location.png",
+   "page_url": "https://bloom.security/blog/skill-rotsquatting",
+   "caption": "조사 규모와 핵심 수치 — 위치별 누락 이름 차트",
+   "credit": "Bloom Security"
+  },
+  {
+   "id": "I2",
+   "image_url": "https://cdn.prod.website-files.com/6ad3790667b4021a7eb04bb8/6b211d2a7e91fef7742b5327_attack_flow_hero.png",
+   "page_url": "https://bloom.security/blog/skill-rotsquatting",
+   "caption": "조직별 점검 순서 — 롯스쿼팅 공격 흐름 다이어그램",
+   "credit": "Bloom Security"
+  }
+ ],
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "에이전트 스킬 속 끊긴 참조 공격(롯스쿼팅)에서 우리 조직은 무엇부터 확인해야 하나",
+  "limitations": "모든 수치는 Bloom 이 밝힌 값이며 독립 재현이 없고, Bloom 요약 페이지(S3)도 'Research preview · Figures pending validation'이라고 적었다. 직접 실행·레지스트리 조회를 하지 않았고 비중·월 설치 건수는 공개 수치 산술이며 70·350(설치)과 6%(설치 시도)는 분모가 다르다. 20만 건은 S1 제목·요약·S3 는 downloads, S1 본문은 installations 로 적었고 봇·미러 제외 여부는 밝히지 않았다. 872개 방어 등록(npm·crates.io·Docker Hub)은 두 연구 합산이다. GitHub project-dibs 목록은 열어 보지 못했다(세션 접근 차단). 실제 악용 사례는 확인되지 않았다.",
+  "contributions": [
+   {
+    "kind": "calculation",
+    "section": "🧮 등록 가능한 2,692개 이름을 직접 나눠 보면",
+    "excerpt": "PyPI 와 npm 을 합치면 1,656개, 약 61.5%입니다. 파이썬·노드 계열 도구를 쓰는 에이전트라면",
+    "source_ids": [
+     "S1"
+    ],
+    "added_value": "레지스트리별 비중을 계산해 점검 우선순위를 만듦"
+   },
+   {
+    "kind": "calculation",
+    "section": "🔬 에이전트는 왜 이름을 그대로 설치하나",
+    "excerpt": "이 수치를 단순 곱셈으로 이어 보면 월 70개 설치 기준 약 4.2건, 월 350개 기준 약 21건이 존재하",
+    "source_ids": [
+     "S1"
+    ],
+    "added_value": "월 설치량과 6% 실패율로 규모감 계산, 정의 불명확 한계 명시"
+   },
+   {
+    "kind": "source_synthesis",
+    "section": "🧪 48시간 20만 건 실험은 어디까지 믿을 수 있나",
+    "excerpt": "'20만 건 이상 내려받았다'까지만 사실로 두고, 20만 개 조직이 침해될 뻔했다고 읽으면 안 됩니다.",
+    "source_ids": [
+     "S1",
+     "S2"
+    ],
+    "added_value": "Bloom 원문의 다운로드/설치 표기 차이를 The Hacker News 기사와 대조해 읽는 기준 제시"
+   },
+   {
+    "kind": "decision_guide",
+    "section": "🧪 48시간 20만 건 실험은 어디까지 믿을 수 있나",
+    "excerpt": "즉 이 실험 수치는 **npm·crates.io·Docker Hub 이름에서 나온 것**이며, 이름을 확보하지 못한 PyPI 쪽 수요는 포함되지 않았습니다.",
+    "source_ids": [
+     "S1",
+     "S3"
+    ],
+    "added_value": "레지스트리별 Bloom 조치(확보/미확보)와 등록 가능 이름 수를 한 표로 맞춰, Bloom 이 막지 않은 PyPI(960개)를 먼저 점검해야 하는 근거 제시"
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 64,
+  "confirmed": 64,
+  "removed": [
+   "6% 가 설치 시도 전체 대비인지 성공한 설치 대비인지가 글에 분명하지 않으므로 … (원문은 6% 를 '설치 시도' 기준으로 명시 → 분모 차이 문장으로 교체)",
+   "Bloom 은 전체 플래그 스킬 목록을 GitHub 의 bloom-security/project-dibs 에 올리겠다고 했습니다 … 본문에 실려 있지 않았습니다 (원문은 이미 공개했다며 저장소로 연결 → 교체, FAQ 동일 수정)",
+   "공개 스킬에 … 필요하면 필요한 레지스트리를 명시 (현재 S1 문구는 '가드레일 두기' → 교체, 레지스트리 명시는 S2 인용으로 출처 표시)",
+   "사내 전용 패키지 이름을 공개 쪽에 자리표시로 등록해 두면 … (S1 원문은 '공개 레지스트리에서도 보유한 네임스페이스로 범위 지정' → 교체)"
+  ],
+  "note": "Opus 검증(claude-opus-5-5): S1 Bloom 블로그(페이지 날짜 December 15, 2026 = published 일치)·S2 The Hacker News(Dec 17, 2026 일치)를 다시 열어 수치·이름·날짜·공개 절차·권고 전부 대조. 2,692 분류합(440+10+696+960+442+33+5+106), 5,183+5,415-413=10,185, 비중 35.7/25.9/16.4/16.3/5.7%, 61.5%, 50.9%, 70×6%=4.2, 350×6%=21 재계산 일치. 20만 건: S1 제목·TL;DR 'downloads', 본문 '200k+ installations', S2 'downloads', S3 'observed downloads across defensively registered resources' — 정의 불명확 한계 유지. 보강 출처 S3(Bloom Project Dibs 요약, 'Summary updated 17 December 2026')로 872개 방어 등록(npm 763·crates.io 93·Docker Hub 16)·수치 검증 대기 문구 확인. 웹 검색으로 다른 매체 보도는 찾지 못함. GitHub bloom-security/project-dibs 는 세션 정책으로 열리지 않아(EGRESS 차단) 목록 내용 주장은 넣지 않고 링크 존재(S1 HTML)만 서술. 이미지 2개 image/png 200 확인."
+ }
+}
