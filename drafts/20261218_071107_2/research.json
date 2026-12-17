@@ -1,0 +1,73 @@
+{
+ "topic": "GitHub Copilot models deprecated on December 14, 2026 / Kimi K3.1 Pro is now available in GitHub Copilot (GitHub Changelog, 2026-12-15) / eWeek 보도",
+ "source_url": "https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026/",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "GitHub Copilot models deprecated on December 14, 2026",
+   "url": "https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026/",
+   "publisher": "GitHub Changelog",
+   "published": "2026-12-15",
+   "official": true
+  },
+  {
+   "id": "S2",
+   "title": "Kimi K3.1 Pro is now available in GitHub Copilot",
+   "url": "https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot/",
+   "publisher": "GitHub Changelog",
+   "published": "2026-12-15",
+   "official": true
+  },
+  {
+   "id": "S3",
+   "title": "GitHub Copilot's Dec. 14 Model Retirements: What to Switch To",
+   "url": "https://www.eweek.com/news/github-copilot-model-retirements/",
+   "publisher": "eWeek",
+   "published": "2026-12-15",
+   "official": false
+  },
+  {
+   "id": "S4",
+   "title": "Upcoming deprecation of selected GitHub Copilot models in December",
+   "url": "https://blog.github.com/changelog/2026-11-13-upcoming-deprecation-of-selected-github-copilot-models-in-december",
+   "publisher": "GitHub Changelog",
+   "published": "2026-11-13",
+   "official": true
+  }
+ ],
+ "images": [],
+ "images_none_reason": "GitHub 변경 기록 3건의 그림은 제목 아래 헤더 그래픽(퇴역 공지 배너 SVG, Kimi K3.1 Pro 헤더 PNG)뿐이고 본문 도표·스크린샷이 없으며, eWeek 기사도 대표 이미지 외 관련 본문 그림이 없어 넣지 않음",
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "Copilot에서 모델 이름을 고정해 쓰는 개인·팀은 12월 14일 모델 퇴역과 Kimi K3.1 Pro 추가에 맞춰 무엇부터 점검해야 하는가",
+  "limitations": "직접 Copilot을 실행해 확인한 것이 없고 공지·매체 기사만 근거. 성능·가격 비교와 Kimi K3.1 Pro 관련 다른 매체 기사는 확인하지 못함(RuntimeWire 접근 불가, ai-tldr 403)",
+  "contributions": [
+   {
+    "kind": "decision_guide",
+    "section": "🧭 우리 상황별 점검 순서",
+    "excerpt": "공지만 읽으면 '대체 모델로 바꾸면 된다'로 끝나 보이지만, 실제 영향은 모델을 ",
+    "source_ids": [
+     "S1",
+     "S3"
+    ],
+    "added_value": "개인·Auto 사용자·팀·관리자별 우선 점검과 제외 조건을 표로 구분"
+   },
+   {
+    "kind": "source_synthesis",
+    "section": "🔎 공지와 카탈로그가 어긋나는 부분",
+    "excerpt": "그래서 12월 14일 이후 사용자가 실제로 무엇을 선택할 수 있는지가 두 페이지만으로는 분명하지 않다는 것입니다.",
+    "source_ids": [
+     "S1",
+     "S3"
+    ],
+    "added_value": "GitHub 공지의 퇴역 표시와 eWeek가 지적한 지원 모델 목록의 불일치, Kimi K3 퇴역일(GitHub 12-18 vs eWeek 12-14)과 두 페이지 게시 시각 차이, Fable 5.2 기본 활성 여부의 차이를 연결해 불확실성을 밝힘"
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 44,
+  "confirmed": 44,
+  "removed": [],
+  "note": "Opus 검증(claude-opus-5-5): S1~S4 를 WebFetch 로 다시 열고 메타 태그(article:published_time)로 published 4건 모두 일치 확인(S1·S2·S3 2026-12-15, S4 2026-11-13). EGRESS_BLOCKED 출처 없음. 고친 것: Kimi K3 12-18 은 S1 표가 아니라 표 아래 안내 문장(경고 박스·본문 수정), 11월 예고(S4)는 Kimi K3 12-14·대체 '추후 발표'였음을 반영(12-18 은 변경된 일정), eWeek(S3)는 여섯 모델 모두 12-14 목록·K3.1 Pro 언급 없음 확인, S3 게시 시각(UTC 14:22)이 S1(UTC 21:59)보다 앞섬을 추론으로 명시, K3.1 Pro 는 S2 가 K3 를 언급하지 않아 대체 관계 단정 안 함(요약·FAQ 문구 정정), eWeek 리뷰 권고 문구를 원문대로(수정·리뷰 시간) 정정, Fable 5.2 기본 꺼짐(eWeek)과 S1 의 대체 모델 기본 활성 안내 차이 명시, 제목 '5종 은퇴'를 퇴역일 12월 14·18일로 정정. S2 의 그림은 헤더 PNG, S1 은 헤더 SVG, S3 는 대표 이미지뿐이라 images 0개 유지(images_none_reason 갱신)."
+ }
+}
