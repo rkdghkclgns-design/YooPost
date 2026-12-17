@@ -10951,5 +10951,25 @@
    "https://blockchain.news/news/openphysics-bench-ai-physics-problems"
   ],
   "draft_id": "20261218_071633_3"
+ },
+ {
+  "date": "2026-12-18",
+  "title": "🔒 엔비디아 이사회에 공개 증언 요청: 상원 서한과 러트닉 청문회, 무엇이 확정이고 무엇이 아직일까",
+  "topic": "Nvidia's board told to testify publicly about chip smuggling next year (TechCrunch, 2026-12-17) / CNBC·ABC News 러트닉 청문회 보도",
+  "category": "AI 뉴스 리뷰",
+  "source_url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/12/blog-post_18.html"
+  },
+  "sources": [
+   "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
+   "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-live-updates.html",
+   "https://abcnews.com/Politics/live-updates/howard-lutnick-testimony-live-updates/?id=138951567",
+   "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
+   "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+   "https://www.banking.senate.gov/newsroom/minority/ahead-of-public-testimony-bipartisan-banking-committee-members-call-on-lutnick-to-take-action-to-prevent-diversion-of-advanced-ai-chips/",
+   "https://www.banking.senate.gov/newsroom/minority/ahead-of-lutnick-testimony-warren-seeks-complete-information-from-commerce-about-licenses-authorizing-the-export-of-advanced-ai-chips-to-china/"
+  ],
+  "draft_id": "20261218_072312_4"
  }
 ]
