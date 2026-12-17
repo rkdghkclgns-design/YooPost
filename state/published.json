@@ -10917,5 +10917,22 @@
    "https://huggingface.co/collections/mistralai/mistral-5-6b23ee2603ae49269d2d1937"
   ],
   "draft_id": "20261218_070443_1"
+ },
+ {
+  "date": "2026-12-18",
+  "title": "🔄 Copilot 모델 퇴역(12월 14·18일)과 Kimi K3.1 Pro 추가: 우리 팀은 무엇부터 바꿀까",
+  "topic": "GitHub Copilot models deprecated on December 14, 2026 / Kimi K3.1 Pro is now available in GitHub Copilot (GitHub Changelog, 2026-12-15) / eWeek 보도",
+  "category": "AI 도구",
+  "source_url": "https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026/",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/12/copilot-12-1418-kimi-k31-pro.html"
+  },
+  "sources": [
+   "https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026/",
+   "https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot/",
+   "https://www.eweek.com/news/github-copilot-model-retirements/",
+   "https://blog.github.com/changelog/2026-11-13-upcoming-deprecation-of-selected-github-copilot-models-in-december"
+  ],
+  "draft_id": "20261218_071107_2"
  }
 ]
