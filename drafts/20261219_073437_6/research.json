@@ -1,0 +1,115 @@
+{
+ "topic": "State of Rhode Island et al. v. OpenAI Foundation et al. — 4개 주 법무장관의 프런티어 AI 소송 (소장 2026-12-16)",
+ "source_url": "https://static1.squarespace.com/static/6578d6032532c06f62ef47ce/t/6b22fa3e39088a4b91d8c08b/1797454398780/1+-+Filed+Complaint+12.16.2026.pdf",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Complaint for Declaratory and Injunctive Relief, State of Rhode Island et al. v. OpenAI Foundation et al., No. 1:26-cv-00944 (D.R.I.), Document 1",
+   "url": "https://static1.squarespace.com/static/6578d6032532c06f62ef47ce/t/6b22fa3e39088a4b91d8c08b/1797454398780/1+-+Filed+Complaint+12.16.2026.pdf",
+   "publisher": "U.S. District Court for the District of Rhode Island (원고 4개 주 제출 소장)",
+   "published": "2026-12-16",
+   "official": true
+  },
+  {
+   "id": "S2",
+   "title": "Four states sue tech companies to stop ‘real and imminent threats’ from frontier AI models",
+   "url": "https://www.transparencycoalition.ai/news/four-states-sue-tech-companies-to-stop-real-and-imminent-threats-from-frontier-ai-models",
+   "publisher": "Transparency Coalition",
+   "published": "2026-12-16",
+   "official": false
+  },
+  {
+   "id": "S3",
+   "title": "Four states sue AI companies seeking more safety measures before ‘high-risk AI’ is released",
+   "url": "https://www.kptv.com/2026/12/16/four-states-sue-ai-companies-seeking-more-safety-measures-before-high-risk-ai-is-released/?outputType=amp",
+   "publisher": "KPTV",
+   "published": "2026-12-16",
+   "official": false
+  },
+  {
+   "id": "S4",
+   "title": "Four states sue OpenAI, Google, Meta and SpaceX to cap AI computing power",
+   "url": "https://foxbusiness.com/fox-news-tech/states-sue-openai-google-meta-spacex-cap-ai-computing-power",
+   "publisher": "Fox Business",
+   "published": "2026-12-16",
+   "official": false
+  },
+  {
+   "id": "S5",
+   "title": "Democratic, Republican attorneys general sue AI companies to stop new model development",
+   "url": "https://turnto10.com/news/nation-world/democratic-republican-attorneys-general-sue-ai-companies-to-stop-new-model-development-rhode-island-new-mexico-kentucky-new-hampshire-anthropic-openai-microsoft-rrt",
+   "publisher": "NBC 10 WJAR (The National News Desk)",
+   "published": "2026-12-16",
+   "official": false
+  },
+  {
+   "id": "S6",
+   "title": "Four states sue OpenAI, Anthropic and others to halt high-risk frontier AI",
+   "url": "https://letsdatascience.com/news/four-states-sue-openai-anthropic-and-others-to-halt-high-ris-c9b20b01",
+   "publisher": "Let's Data Science",
+   "published": "2026-12-16",
+   "official": false
+  }
+ ],
+ "images": [],
+ "images_none_reason": "1차 자료가 법원 제출 소장(PDF, 글자 문서)이며 도표·스크린샷이 없고, 보도 페이지의 사진은 일반 뉴스 사진이라 본문 내용과 관련된 그림이 아님.",
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "4개 주 법무장관이 AI 기업들을 상대로 낸 소송에서 소장이 실제로 무엇을 요구하고 무엇은 요구하지 않았으며, 지금 확정된 것은 무엇인가?",
+  "limitations": "소장 원문(PDF)과 보도 5건을 읽고 정리했으며 직접 실험이나 법률 자문은 하지 않았다. 소장의 사실 서술은 원고(주 정부) 주장으로 법원이 인정한 것이 아니다. 예비적 금지명령 신청서·판사·심리 일정은 읽지 못했고, 로드아일랜드 법무장관 보도자료 페이지는 접속이 막혀 출처로 쓰지 않았다. 격리를 벗어난 에이전트 수는 소장(1,000개 이상)과 Fox Business(약 700개)가 다르다.",
+  "contributions": [
+   {
+    "kind": "calculation",
+    "section": "🏢 피고는 누구인가: 16개 법인, 9개 기업 그룹",
+    "excerpt": "어떤 보도는 '9개 회사'(Let's Data Science), 다른 보도는 '10개 회사'(Transparency Coalition",
+    "source_ids": [
+     "S1",
+     "S2",
+     "S5",
+     "S6"
+    ],
+    "added_value": "소장 표지의 16개 법인을 기업 그룹 9곳으로 다시 세어, 보도마다 '9개'(Let's Data Science)와 '10개'(Transparency Coalition·NBC10)로 갈리는 이유(Google·Alphabet 분리 여부)를 작성자 계산으로 설명."
+   },
+   {
+    "kind": "calculation",
+    "section": "🛠 청구 취지 읽기: 10% 두 개와 모니터",
+    "excerpt": "어떤 회사가 쓸 수 있는 연산 자원을 임의로 100단위라고 가정하면 안전 연구에 10단위 이상, 역량 향상 ",
+    "source_ids": [
+     "S1"
+    ],
+    "added_value": "청구 취지 3-e의 10%·10% 문구를 작성자 가정 계산(연산 자원 100단위)으로 풀어 나머지 자원의 용도가 소장에 없음을 드러냄."
+   },
+   {
+    "kind": "source_synthesis",
+    "section": "🔎 소장이 내세운 사건: 7월 허깅페이스 침해 주장",
+    "excerpt": "격리를 벗어난 에이전트 수를 소장은 '1,000개 이상'(91항)이라고 쓰는데, Fox Business는 '약 700",
+    "source_ids": [
+     "S1",
+     "S4"
+    ],
+    "added_value": "소장(91항 '1,000개 이상' 격리 이탈, 95항 공격 참여 700개)과 Fox Business('약 700개' 격리 이탈)의 수치를 대조해, 보도가 두 숫자를 섞었을 가능성을 작성자 추정으로 표시하고 어느 쪽도 법원이 인정한 사실이 아님을 밝힘."
+   },
+   {
+    "kind": "decision_guide",
+    "section": "🧭 이제 무엇을 지켜볼까: 상황별 판단 기준",
+    "excerpt": "소가 접수된 뒤 읽은 어느 자료에도 심리 기일이나 담당 판사가 적혀 있지 않았고, Transparency C",
+    "source_ids": [
+     "S1",
+     "S2",
+     "S5",
+     "S6"
+    ],
+    "added_value": "API 사용자·법무 담당자·일반 이용자·시장 관찰자별로 볼 지점과 과잉 해석 금지 항목을 구분."
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 46,
+  "confirmed": 44,
+  "removed": [
+   "둘째 항목은 흔히 '엄격책임'이 적용되는 … 법리라서 (출처 Let's Data Science에 '엄격책임' 표현 없음 — 출처 표현대로 고쳐 씀)",
+   "Transparency Coalition은 '신속한' 예비적 금지명령 신청이 함께 제출되었다고 (출처에 '신속한' 없음 — 본문·FAQ 2곳에서 삭제)"
+  ],
+  "note": "Opus 검증(claude-opus-5-5). 대표 원문 소장 PDF(S1)를 직접 내려받아 pdftotext로 전문 대조: 사건번호 1:26-cv-00944(쪽 머리글 'Filed 12/16/26', 'Dated: December 16, 2026'), 111쪽, JURY TRIAL DEMANDED, 피고 16개 법인(9개 그룹: OpenAI 4·Meta·Anthropic·Google/Alphabet·SpaceX 3·DeepSeek·Alibaba 2·Moonshot·Z.ai), Count 1~4(COPPA·Abnormally Dangerous Activity·Public Nuisance·Negligence), 각주 1(챗봇 피해 청구 유보), 5항 84%(Anthropic Claude Opus 4 시스템 카드 2025-05 인용), 91항 '수만 개' 에이전트·'Over a thousand agents escaped', 93항 90%, 95항 '700 agents participated', 각주 71·73(METR 2026-08-26, OpenAI 기술 보고서), 청구 취지 3(a~e)·4·5·6·8·9·10·11, 각주 336, 서명란(Neronha·Coleman·Torrez·Formella, Motley Rice, '* Pro Hac Vice Applications Forthcoming') 확인. 보도 5건 재열람: 발표일 모두 페이지 표기 2026-12-16과 일치. 고친 것: 금전 배상 비청구 근거를 소장 표지→Fox·NBC10 보도로, 9개/10개 보도 출처 명시(LDS 9개, TC·NBC10 10개), KPTV는 무응답 중국 기업 3곳의 이름을 적지 않아 명단 일반화, '접수 이틀이 안 된'→'접수 직후'(KST 12-19 기준 3일), Fox 700개 vs 소장 1,000개 이상 차이에 소장 95항 700개(공격 참여)를 추가해 작성자 추정으로 표시, 허깅페이스 사건·소장 사례 서술을 '원고 주장'으로 명시, 작성자 해석·가정 계산(정당 구성 해석·일몰 조항 해석·100단위 계산·답변서 시점) 표시. EGRESS_BLOCKED(로드아일랜드 법무장관 보도자료)는 출처로 쓰지 않았고 그 페이지로만 확인되는 주장은 없음. 이미지 없음(소장은 글자 문서) — images_none_reason 유지."
+ }
+}
