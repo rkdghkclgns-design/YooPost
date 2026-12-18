@@ -1,0 +1,96 @@
+{
+ "topic": "LiteLLM Proxy security advisories GHSA-6g5v-v6mm-qqfv 외 4건 (BerriAI/LiteLLM, 2026-12-18) / The Hacker News: Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
+ "source_url": "https://github.com/BerriAI/litellm/security/advisories/GHSA-6g5v-v6mm-qqfv",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Mixed-case form Content-Type header lets any virtual key bypass request body checks and read the proxy's credentials (GHSA-6g5v-v6mm-qqfv)",
+   "url": "https://github.com/BerriAI/litellm/security/advisories/GHSA-6g5v-v6mm-qqfv",
+   "publisher": "BerriAI / LiteLLM",
+   "published": "2026-12-18",
+   "official": true
+  },
+  {
+   "id": "S2",
+   "title": "Authenticated spend-log query injection yields proxy_admin, and a custom_code guardrail escapes its sandbox to the container (GHSA-w3rf-r5cc-8jcg)",
+   "url": "https://github.com/BerriAI/litellm/security/advisories/GHSA-w3rf-r5cc-8jcg",
+   "publisher": "BerriAI / LiteLLM",
+   "published": "2026-12-18",
+   "official": true
+  },
+  {
+   "id": "S3",
+   "title": "Unauthenticated requests can add arbitrary spend to the proxy's ledger through a guardrail cost in request metadata (GHSA-9wxp-g93x-vmcv)",
+   "url": "https://github.com/BerriAI/litellm/security/advisories/GHSA-9wxp-g93x-vmcv",
+   "publisher": "BerriAI / LiteLLM",
+   "published": "2026-12-18",
+   "official": true
+  },
+  {
+   "id": "S4",
+   "title": "OAuth endpoints taken from an MCP server's discovery document let unauthenticated callers send proxy requests to internal hosts (GHSA-p8hg-wgxh-3m7x)",
+   "url": "https://github.com/BerriAI/litellm/security/advisories/GHSA-p8hg-wgxh-3m7x",
+   "publisher": "BerriAI / LiteLLM",
+   "published": "2026-12-18",
+   "official": true
+  },
+  {
+   "id": "S5",
+   "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
+   "url": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
+   "publisher": "The Hacker News",
+   "published": "2026-12-18",
+   "official": false
+  }
+ ],
+ "images": [],
+ "images_none_reason": "출처 중 GitHub 보안 권고문 4건은 글자뿐인 문서이고, The Hacker News 기사 본문 그림은 로고와 개념 증명 공격 시연 GIF 뿐이라(공격 시연은 보안 글에 싣지 않음) 원고 내용을 보여 주는 도표가 없어 인용 이미지를 넣지 않음",
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "우리가 쓰는 LiteLLM 프록시는 이번 5건 중 어느 권고에 해당하고, 업그레이드 전에 무엇을 막아 둘 수 있는가?",
+  "limitations": "공식 권고문 4건과 The Hacker News 보도의 문서 대조이며 직접 실행·재현하지 않았다. 키 없는 경로 권고(GHSA-pr9m-xfj5-j534)와 Vero PoC 는 보도로만 확인했고, 야생 악용 여부는 공개되지 않았다.",
+  "contributions": [
+   {
+    "kind": "decision_guide",
+    "section": "🧭 우리 배포는 어디에 해당할까: 조건별 판단표",
+    "excerpt": "가장 먼저 볼 것은 **버전 줄기**입니다. 1.108.x 줄기라면 1.108.33, 1.109~1.112 ",
+    "source_ids": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ],
+    "added_value": "권고문의 전제 조건(데이터베이스·max_budget·OAuth MCP)을 독자 상황별 표로 바꿔 우선 권고와 첫 조치를 제시"
+   },
+   {
+    "kind": "comparison",
+    "section": "🛠 버전 줄기별 수정판과 점검 항목",
+    "excerpt": "네 줄기의 수정 버전이 모두 다르기 때문에 \"최신으로 올리면 된다\"는 말",
+    "source_ids": [
+     "S1",
+     "S5"
+    ],
+    "added_value": "줄기별 수정판과 부분 수정판·1.114.0 의 함정을 한 표로 비교"
+   },
+   {
+    "kind": "source_synthesis",
+    "section": "❓ 아직 모르는 것과 이전 사고와의 관계",
+    "excerpt": "즉 **공격 방법은 공개됐고 악용 보고는 아직 없는** 상태이므로, 로그 점검과 키 교체 판단은 \"악용 여부를 모른다\"를 전제로 해야 합니다.",
+    "source_ids": [
+     "S1",
+     "S5"
+    ],
+    "added_value": "공식 권고문의 무(無) 악용 정보와 보도의 PoC·과거 악용 속도를 연결해 점검 판단 근거를 제시"
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 58,
+  "confirmed": 57,
+  "removed": [
+   "이 말은 공개 패키지를 쓰던 팀이 12월 18일 이전에는 수정판을 받을 수 없었다는 뜻입니다. (공개 패키지 수정판 배포일이 출처에 없어 '엠바고 기간에는 공개 패키지에 수정이 없었다'로 고침)",
+   "표의 GHSA-pr9m-xfj5-j534 등급 '치명적로 평가' (보도에 등급이 명시되지 않아 '보도에 점수 미표기'로 고침)"
+  ],
+  "note": "Opus 검증: GitHub 권고문 4건(S1~S4)을 다시 열어 CVSS 점수·벡터(9.9/8.8/8.2/7.5)·영향 버전(<1.108.33, 1.109.0~<1.112.9, 1.113.0~<1.113.7, 1.114.0~<1.114.1)·패치 버전(1.108.33/1.112.9/1.113.7/1.114.1)·임시 방어·보고자·CVE 없음·2주 엠바고·엔터프라이즈 이미지(v1.108.23-lts-enterprise.1, v1.112.1-enterprise.1)·parse_request_body_like_route 를 원문과 대조. 키 없는 경로(GHSA-pr9m-xfj5-j534)·'별개 취약점 아님'·9.8점(어느 권고인지 미명시)·Vero Security PoC·10월 7일 보고·1.108.21/1.111.1 부분 수정·1.114.0 별도 권고·악용 미보고·4월 SQL 인젝션 36시간·10월 공급망 사고는 The Hacker News(S5) 보도로 확인하고 본문에 보도 귀속. 모든 출처 published 2026-12-18 이 페이지 날짜(Dec 18, 2026)와 같음. 공격 페이로드·재현 절차는 쓰지 않았음을 확인. 확인된 사실로 수정 방식·임시 방어 문단 보강. 해석 문장은 해석으로 표시."
+ }
+}
