@@ -11039,5 +11039,22 @@
    "https://techstartups.com/2026/12/18/google-launches-gemini-helium-ai-model-that-cuts-coding-costs-by-up-to-30-challenging-openai-and-anthropic/"
   ],
   "draft_id": "20261219_070444_1"
+ },
+ {
+  "date": "2026-12-19",
+  "title": "🎙 Meta Muse Realtime Voice 개발자 공개: 분당 $0.02와 위임 구조, 우리 음성 에이전트에 맞을까",
+  "topic": "Muse Realtime Voice (Meta, 2026-12-17) / TestingCatalog·ai.info 보도",
+  "category": "AI 도구",
+  "source_url": "https://research.meta.ai/blog/muse-realtime-voice",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/12/meta-muse-realtime-voice-002.html"
+  },
+  "sources": [
+   "https://research.meta.ai/blog/muse-realtime-voice",
+   "https://dev.meta.ai/docs/muse-realtime-voice",
+   "https://www.testingcatalog.com/meta-releases-muse-realtime-voice-for-developers/",
+   "https://ai.info/news/meta-muse-realtime-voice-developer-api"
+  ],
+  "draft_id": "20261219_071048_2"
  }
 ]
