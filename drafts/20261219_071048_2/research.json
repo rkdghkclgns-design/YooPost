@@ -1,0 +1,86 @@
+{
+ "topic": "Muse Realtime Voice (Meta, 2026-12-17) / TestingCatalog·ai.info 보도",
+ "source_url": "https://research.meta.ai/blog/muse-realtime-voice",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Muse Realtime Voice",
+   "url": "https://research.meta.ai/blog/muse-realtime-voice",
+   "publisher": "Meta",
+   "published": "2026-12-17",
+   "official": true
+  },
+  {
+   "id": "S2",
+   "title": "Muse Realtime Voice — Meta Model API docs",
+   "url": "https://dev.meta.ai/docs/muse-realtime-voice",
+   "publisher": "Meta",
+   "official": true
+  },
+  {
+   "id": "S3",
+   "title": "Meta releases Muse Realtime Voice for developers",
+   "url": "https://www.testingcatalog.com/meta-releases-muse-realtime-voice-for-developers/",
+   "publisher": "TestingCatalog",
+   "published": "2026-12-17",
+   "official": false
+  },
+  {
+   "id": "S4",
+   "title": "Meta opens its Muse Realtime Voice model to developers",
+   "url": "https://ai.info/news/meta-muse-realtime-voice-developer-api",
+   "publisher": "ai.info",
+   "published": "2026-12-17",
+   "official": false
+  }
+ ],
+ "images": [],
+ "images_none_reason": "Meta 블로그의 벤치마크·비용 차트는 텍스트/SVG로 내장되어 별도 이미지 파일 주소가 없고, 나머지는 대표(헤더) 이미지와 오디오·영상 데모뿐이며 문서 페이지는 글자뿐이다.",
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "Muse Realtime Voice를 음성 에이전트에 붙여 볼 만한가 — 비용, 위임 구조, 제한, 벤치마크 위치는 어떤가",
+  "limitations": "직접 실행·품질 시험을 하지 않았고 공식 블로그·문서와 보도 2곳을 대조했다. 벤치마크 표는 Meta 차트 16개 항목 중 상위 8개만 옮겼다. 한국어 정확도, 위임 지연 시간, 동시 접속 한도는 미공개. 벤치마크는 Meta 차트 값이며 독립 검증이 아니다. 비용 표는 가정 계산.",
+  "contributions": [
+   {
+    "kind": "calculation",
+    "section": "💰 비용 계산: 분당 $0.02는 실제로 얼마인가",
+    "excerpt": "60분 × $0.02 = $1.20은 Meta 블로그의 '음성 $1.20' 항목과 숫자로 같습니다. 다만 AA 값은 질문 오디오만 센",
+    "source_ids": [
+     "S1",
+     "S2",
+     "S4"
+    ],
+    "added_value": "분당 요금과 초 단위·침묵 포함 과금을 통화 건수별 가정 비용으로 환산하고, AA의 $1.20과 숫자는 같지만 측정 기준(질문 오디오만)이 다름을 대조"
+   },
+   {
+    "kind": "comparison",
+    "section": "📊 벤치마크: 87점은 어떤 위치인가",
+    "excerpt": "표의 차이는 제가 단순 뺄셈으로 계산한 값이며, 표는 Meta 차트의 16개 항목 가운데 상위 8개만 옮긴 것입니다.",
+    "source_ids": [
+     "S1",
+     "S4"
+    ],
+    "added_value": "Meta 차트 안에서 Muse의 순위를 점수 차이로 보이고(상위 4개 항목보다 낮고 1개와 동점) Meta의 주장이 점수 1위가 아닌 낮은 비용임을 구분"
+   },
+   {
+    "kind": "decision_guide",
+    "section": "🧭 도입 판단 기준",
+    "excerpt": "정리하면 Muse Realtime Voice는 **점수 최상위를 노리는 모델이라기보다, 위임 구조와 낮은 분",
+    "source_ids": [
+     "S1",
+     "S2",
+     "S3"
+    ],
+    "added_value": "상황별로 먼저 확인할 항목과 제외 조건을 공식 제한 사항에 연결"
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 62,
+  "confirmed": 61,
+  "removed": [
+   "블로그는 Muse가 87점에 시간당 $1.41로 비용 대비 성능의 경계선(Pareto frontier)에 있다고 설명하고 (블로그 본문에 Muse가 Pareto frontier에 있다는 문장 없음 → '낮은 비용으로 최상위 수준 성능' 인용으로 대체)"
+  ],
+  "note": "Opus 검증 (claude-opus-5-5): S1 Meta 블로그·S2 개발자 문서·S3 TestingCatalog·S4 ai.info 를 다시 열어 수치·이름·가격·스펙·출시 여부 62개 대조. 막힌(EGRESS_BLOCKED) 출처 없음. published: S1 메타 태그 2026-12-17 일치, S3·S4 페이지 날짜 2026-12-17 일치, S2 문서는 날짜 표기 없음(published 비움). 수정: ① AA 차트 표에 빠진 Phonic 1 (High) 89점·Gemini 4 Live (High) 87점(동점) 추가, '상위 2개 Gemini+Phonic' 서술을 '상위 4개(89~91)'로 요약·FAQ·판단표 정정 ② Pareto frontier 주장 삭제 ③ 1,024 토큰 한도는 미리 넣는 기록이 아니라 항목 하나(위임 결과 포함) 텍스트 한도로 정정 ④ 지연 '몇백 밀리초' 출처를 블로그로 정정 ⑤ 1008 의미를 문서대로 보완, 실시간 오디오 제한 문구를 문서대로 ⑥ 위임 선택은 delegation_instructions 로 조정한다고 문서대로. 작성자 계산 대조: 분당 $0.02 표 4행 산술 확인(0.20/1.20/100/9.60), AA $1.20 은 질문 오디오만 센 입력 오디오 기준이라 측정 방식 차이 명시(ai.info), 점수 차이 뺄셈 확인, 위임 방식·도입 판단 표는 문서 내용과 일치. 이미지: 블로그 HTML 의 img 는 로고·헤더 webp 뿐, 차트는 인라인 SVG — images_none_reason 유지."
+ }
+}
