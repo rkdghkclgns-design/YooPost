@@ -1,0 +1,120 @@
+{
+ "topic": "HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interactive Worlds",
+ "source_url": "https://arxiv.org/abs/2612.22396",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interactive Worlds (arXiv abstract)",
+   "url": "https://arxiv.org/abs/2612.22396",
+   "publisher": "arXiv (HiDream.ai)",
+   "published": "2026-12-14",
+   "official": true
+  },
+  {
+   "id": "S2",
+   "title": "HiDream Video (arXiv HTML 전문)",
+   "url": "https://arxiv.org/html/2612.22396",
+   "publisher": "arXiv (HiDream.ai)",
+   "published": "2026-12-14",
+   "official": true
+  },
+  {
+   "id": "S3",
+   "title": "Hugging Face Papers: HiDream Video",
+   "url": "https://huggingface.co/papers/2612.22396",
+   "publisher": "Hugging Face",
+   "published": "2026-12-15",
+   "official": false
+  },
+  {
+   "id": "S4",
+   "title": "HiDream-O1-Video Tops VBench at 89.74; A1 Hits 82.7 on New Bench",
+   "url": "https://aiweekly.co/alerts/hidream-o1-video-tops-vbench-at-8974-a1-hits-827-on-new-bench",
+   "publisher": "AI Weekly",
+   "published": "2026-12-15",
+   "official": false
+  },
+  {
+   "id": "S5",
+   "title": "HiDream API-World: HiDream-A1, Godot agent, video world bench (1,064 episodes)",
+   "url": "https://explainx.ai/blog/hidream-api-world-hidream-a1-godot-agent-video-world-bench-1064-episodes-mit-december-2026",
+   "publisher": "explainx.ai",
+   "published": "2026-12-15",
+   "official": false
+  }
+ ],
+ "images": [
+  {
+   "id": "I1",
+   "image_url": "https://arxiv.org/html/2612.22396v1/figures/hidream_families.png",
+   "page_url": "https://arxiv.org/html/2612.22396",
+   "caption": "HiDream-O1-Video와 HiDream-A1: 소리·영상 일관성과 에이전트 세계 제어를 보여 주는 개요",
+   "credit": "HiDream.ai (arXiv 2612.22396 Fig.1)"
+  },
+  {
+   "id": "I2",
+   "image_url": "https://arxiv.org/html/2612.22396v1/video_pipeline_fig.png",
+   "page_url": "https://arxiv.org/html/2612.22396",
+   "caption": "HiDream-O1-Video의 세 수준 결합: 계획, 영상·소리 생성, 보상 기반 강화학습",
+   "credit": "HiDream.ai (arXiv 2612.22396 Fig.4)"
+  },
+  {
+   "id": "I3",
+   "image_url": "https://arxiv.org/html/2612.22396v1/source_method.png",
+   "page_url": "https://arxiv.org/html/2612.22396",
+   "caption": "HiDream-A1 구조: 코딩 에이전트, 엔진, 의미 지도 기반 확산, 세계 기억",
+   "credit": "HiDream.ai (arXiv 2612.22396 Fig.6)"
+  }
+ ],
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "HiDream 보고서에서 A1이 O1-Video보다 20점 가까이 높은 격차는 어느 능력에서 나며, 그 비교를 얼마나 믿을 수 있는가?",
+  "limitations": "모델을 직접 실행하지 않았고 모든 점수는 보고서·보도의 저자 보고 값이다. 범주별 격차·평균·BoN-8끼리의 차이는 표 숫자로 재계산했다. 강화학습 알고리즘·보상 모델 세부는 보고서에 없고, O1-Video는 표 4에서 독점 모델로 분류되며 가중치 공개 언급이 없다. 독립 재현은 확인되지 않았다.",
+  "contributions": [
+   {
+    "kind": "calculation",
+    "section": "📊 API World Bench와 점수표 다시 읽기",
+    "excerpt": "시간 제어(33.6점)와 물리 사실성(29.7점)에서 차이가 가장 크고",
+    "source_ids": [
+     "S2"
+    ],
+    "added_value": "표 4의 범주별 점수를 빼서 종합 격차 20.3점이 시간 제어·물리 사실성에 몰려 있음을 보임"
+   },
+   {
+    "kind": "decision_guide",
+    "section": "🧭 누구에게 의미가 있나: 선택 기준",
+    "excerpt": "두 시스템은 설계 목적이 다르므로 한 줄 순위로 고르기보다 만들려는 결과물에 맞춰 선택하는 편이 안전합니다",
+    "source_ids": [
+     "S2",
+     "S5"
+    ],
+    "added_value": "목적별로 O1-Video·A1·벤치마크 중 무엇을 볼지와 실행 조건을 정리"
+   },
+   {
+    "kind": "source_synthesis",
+    "section": "⚠ 한계와 주의사항",
+    "excerpt": "A1은 게임 엔진을 쓰는 시스템이라 순수 영상 모델과 같은 조건의 비교가 아니라는 점을 explainx.ai도 지적했습니다",
+    "source_ids": [
+     "S2",
+     "S5"
+    ],
+    "added_value": "논문 본문의 한계 언급과 매체의 비판을 연결해 점수 해석 조건을 제시"
+   },
+   {
+    "kind": "calculation",
+    "section": "🏁 VBench·Physics-IQ·Artificial Analysis 결과",
+    "excerpt": "BoN-8끼리 보면 A1(57.29)과 Cosmos 3 Super (Astra)(55.10)의 차이는 2.19점",
+    "source_ids": [
+     "S2"
+    ],
+    "added_value": "Physics-IQ 표에서 같은 생성 방식끼리 차이를 다시 계산해 조건이 섞인 비교의 함정을 보임"
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 78,
+  "confirmed": 78,
+  "removed": [],
+  "note": "Opus 검증(claude-opus-5-5): arXiv 초록(S1, 2026-12-14 v1)·HTML 전문(S2, 표 4·표 5·3~5장)·HF Papers(S3, 2026-12-15 GMT)·AI Weekly(S4, 2026-12-15)·explainx.ai(S5, 2026-12-15)를 다시 열어 수치·이름·날짜·라이선스·요구사항을 대조. 범주별 격차 8개·평균·6.8/8.4/4.98점은 표 숫자로 재계산해 일치. 수정: O1-Video 가중치 '불명확'→표 4 독점(Proprietary) 분류·공개 대상은 A1·벤치마크뿐, RL 세부 '비공개'→'미기재', AI Weekly 비판 문장을 기사 내용대로 수정, explainx 독립 결과 표현 정정, 표 4의 A1 표기(HiDream-API-World) 명시, 아레나 발표일(12-08) 추가, 이미지 4개→3개(I4 제외, 최대 3). 보강: 식 (1) 분해·소리 동기화 설명, 표 4 오픈소스 행 2개, 평균 재계산, Physics-IQ BoN-8 행·같은 조건 차이. 모든 출처 published 가 페이지 날짜와 일치, EGRESS_BLOCKED 출처 없음. arXiv 초록 전문은 도구의 인용 길이 제한으로 한 글자씩 대조하지 못했고 요지(5~20초·1080p·VBench 89.74·38과제군·1,064에피소드)만 대조."
+ }
+}
