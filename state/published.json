@@ -11092,5 +11092,23 @@
    "https://techcrunch.com/2026/07/28/cyera-agrees-to-acquire-Oasis-Security-for-1B-to-safeguard-proliferating-ai-agents/"
   ],
   "draft_id": "20261219_072239_4"
+ },
+ {
+  "date": "2026-12-19",
+  "title": "🔒 LiteLLM 프록시 권고 5건, 내 버전이 어느 줄기인지부터: 대문자 Content-Type 9.9점 결함과 임시 방어",
+  "topic": "LiteLLM Proxy security advisories GHSA-6g5v-v6mm-qqfv 외 4건 (BerriAI/LiteLLM, 2026-12-18) / The Hacker News: Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
+  "category": "AI 보안",
+  "source_url": "https://github.com/BerriAI/litellm/security/advisories/GHSA-6g5v-v6mm-qqfv",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/12/litellm-5-content-type-99.html"
+  },
+  "sources": [
+   "https://github.com/BerriAI/litellm/security/advisories/GHSA-6g5v-v6mm-qqfv",
+   "https://github.com/BerriAI/litellm/security/advisories/GHSA-w3rf-r5cc-8jcg",
+   "https://github.com/BerriAI/litellm/security/advisories/GHSA-9wxp-g93x-vmcv",
+   "https://github.com/BerriAI/litellm/security/advisories/GHSA-p8hg-wgxh-3m7x",
+   "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html"
+  ],
+  "draft_id": "20261219_072939_5"
  }
 ]
