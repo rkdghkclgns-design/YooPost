@@ -11020,5 +11020,24 @@
    "https://news2day.co.kr/article/20261213500040"
   ],
   "draft_id": "20261218_074258_7"
+ },
+ {
+  "date": "2026-12-19",
+  "title": "⚡ Gemini Helium, 가격은 그대로인데 비용이 줄었다는 말: Hydrogen에서 옮길 때 따질 것",
+  "topic": "Introducing Gemini Helium (Google, 2026-12-18) / CNBC·StockAnalysis·TechStartups 보도",
+  "category": "AI 언어 모델",
+  "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/12/gemini-helium-hydrogen.html"
+  },
+  "sources": [
+   "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+   "https://aistudio.google.com/docs/changelog",
+   "https://aistudio.google.com/docs/models/gemini-helium",
+   "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html",
+   "https://stockanalysis.com/news/google-gemini-helium-model-coding-costs/",
+   "https://techstartups.com/2026/12/18/google-launches-gemini-helium-ai-model-that-cuts-coding-costs-by-up-to-30-challenging-openai-and-anthropic/"
+  ],
+  "draft_id": "20261219_070444_1"
  }
 ]
