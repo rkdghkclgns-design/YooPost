@@ -11056,5 +11056,23 @@
    "https://ai.info/news/meta-muse-realtime-voice-developer-api"
   ],
   "draft_id": "20261219_071048_2"
+ },
+ {
+  "date": "2026-12-19",
+  "title": "🎬 HiDream-A1은 왜 영상 모델보다 20점 높았나: 물리·인과 벤치마크 읽기",
+  "topic": "HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interactive Worlds",
+  "category": "AI 논문 분석",
+  "source_url": "https://arxiv.org/abs/2612.22396",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/12/hidream-a1-20.html"
+  },
+  "sources": [
+   "https://arxiv.org/abs/2612.22396",
+   "https://arxiv.org/html/2612.22396",
+   "https://huggingface.co/papers/2612.22396",
+   "https://aiweekly.co/alerts/hidream-o1-video-tops-vbench-at-8974-a1-hits-827-on-new-bench",
+   "https://explainx.ai/blog/hidream-api-world-hidream-a1-godot-agent-video-world-bench-1064-episodes-mit-december-2026"
+  ],
+  "draft_id": "20261219_071629_3"
  }
 ]
