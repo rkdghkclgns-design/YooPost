@@ -1,0 +1,128 @@
+{
+ "topic": "Introducing Gemini Helium (Google, 2026-12-18) / CNBC·StockAnalysis·TechStartups 보도",
+ "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Introducing Gemini Helium",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+   "publisher": "Google",
+   "published": "2026-12-18",
+   "official": true
+  },
+  {
+   "id": "S2",
+   "title": "Release notes — Gemini Helium generally available",
+   "url": "https://aistudio.google.com/docs/changelog",
+   "publisher": "Google AI Studio",
+   "published": "2026-12-18",
+   "official": true
+  },
+  {
+   "id": "S3",
+   "title": "Gemini Helium 모델 문서",
+   "url": "https://aistudio.google.com/docs/models/gemini-helium",
+   "publisher": "Google AI Studio",
+   "published": "2026-12-18",
+   "official": true
+  },
+  {
+   "id": "S4",
+   "title": "Google launches Gemini Helium AI model that can cut coding costs",
+   "url": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html",
+   "publisher": "CNBC",
+   "published": "2026-12-18",
+   "official": false
+  },
+  {
+   "id": "S5",
+   "title": "Google replaces Gemini Hydrogen with Helium, says new model cuts some coding costs 20%–30%",
+   "url": "https://stockanalysis.com/news/google-gemini-helium-model-coding-costs/",
+   "publisher": "StockAnalysis",
+   "published": "2026-12-18",
+   "official": false
+  },
+  {
+   "id": "S6",
+   "title": "Google launches Gemini Helium, an AI model that cuts coding costs by up to 30%, challenging OpenAI and Anthropic",
+   "url": "https://techstartups.com/2026/12/18/google-launches-gemini-helium-ai-model-that-cuts-coding-costs-by-up-to-30-challenging-openai-and-anthropic/",
+   "publisher": "TechStartups",
+   "published": "2026-12-18",
+   "official": false
+  }
+ ],
+ "images": [
+  {
+   "id": "I1",
+   "image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_images/gemini-helium__evals__table.gif",
+   "page_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+   "caption": "Gemini Helium과 Hydrogen의 벤치마크 비교 표 (Google 제공 평가 차트)",
+   "credit": "Google"
+  }
+ ],
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "가격표가 Hydrogen과 같은 Gemini Helium으로 바꾸면 비용이 정말 줄고, 우리 팀은 언제 갈아타야 하는가?",
+  "limitations": "직접 실행·측정하지 않았고 모든 성능·비용 수치는 Google 또는 보도가 전한 값이다. 가정 계산의 입력·출력 토큰 비율과 '출력 40% 감소' 적용은 임의 예시이며, Neon 비교(71%·작업당 비용)·경쟁사 요금($2.00/$10.00)·Agent Arena 8위는 TechStartups 단독 보도라 출처를 밝혀 적었다. 독립 평가는 확인되지 않았다.",
+  "contributions": [
+   {
+    "kind": "calculation",
+    "section": "💰 가격표가 같은데 청구서가 줄어드는 이유: 가정 계산",
+    "excerpt": "아래는 공식 수치를 이용한 **가정 계산**입니다. 같은 작업을 Hydrogen이 입력 200만 토큰, 출력",
+    "source_ids": [
+     "S3",
+     "S1",
+     "S5"
+    ],
+    "added_value": "모델 문서 요금과 Google의 출력 40% 감소 주장을 임의로 정한 입력 200만·출력 100만 토큰 예시에 적용해 $10.50 대 $7.50(약 28.6%)로 환산하고 가정의 한계를 밝힘"
+   },
+   {
+    "kind": "decision_guide",
+    "section": "🧭 우리 팀은 Hydrogen에서 갈아탈까: 상황별 선택 기준",
+    "excerpt": "제외 조건도 분명합니다. **음성 실시간 대화처럼 Live API가 필요한 서비스**는 Helium을 쓸 수",
+    "source_ids": [
+     "S1",
+     "S3",
+     "S4"
+    ],
+    "added_value": "벤치마크·지원 기능·PDF 기본값을 상황별 전환 판단과 제외 조건(Live API 필요 등)으로 재구성"
+   },
+   {
+    "kind": "source_synthesis",
+    "section": "💬 매체 보도가 짚은 점: 공식 발표와 맞춰 읽기",
+    "excerpt": "세 보도를 공식 글과 연결하면 다음과 같이 읽을 수 있습니다. 첫째, 비용 20~30% 절감과 최대 2배 속",
+    "source_ids": [
+     "S1",
+     "S4",
+     "S5",
+     "S6"
+    ],
+    "added_value": "공식 글과 세 매체의 서로 다른 지적(내부 비교, 단가 불변, 측정 설정 차이)을 하나의 읽기 틀로 연결"
+   },
+   {
+    "kind": "comparison",
+    "section": "🛠 Antigravity 서브에이전트와 '절제된 코딩'",
+    "excerpt": "활용 구도는 **계획은 큰 모델, 실행은 Helium 여러 개**입니다. 구글 블로그에 따르면 Gemini Neon 같은",
+    "source_ids": [
+     "S1",
+     "S4",
+     "S6"
+    ],
+    "added_value": "Helium 52.0%(구글 블로그)와 TechStartups 단독 보도의 Neon 성공률·작업당 비용을 같은 표로 놓고, 단독 근거임과 단순 환산 값의 한계를 표시"
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 60,
+  "confirmed": 56,
+  "removed": [
+   "동영상 처리: '짧은 영상은 정적 처리, 긴 영상은 에이전트식 처리' (모델 문서에 없음 → '에이전트식 동영상 이해 지원, 기본값 auto'로 수정)",
+   "'여러 Helium이 파일 조회·버그 수정·코드 작성을 나란히 처리' (확인 안 됨 → CNBC 기준 '버그 수정·코드 리뷰 같은 작은 작업'으로 수정)",
+   "'표의 두 열은 모두 Google이 같은 설정(xhigh 등)으로 돌린 값으로 표시' (일부 항목만 xhigh 표시 → 문장 수정)",
+   "FAQ '기업용·Gemini 앱에도 순차 적용됩니다' 의 '순차' (확인 안 됨 → '제공됩니다')",
+   "'독립 평가로 보도된 것은 Arena 리더보드와 Zapier 테스트 정도' (Zapier 52.0%는 구글 블로그 인용, Agent Arena 8위는 TechStartups 단독 → 단독 보도로 귀속)",
+   "'저비용 워크호스' 의 '저비용' 수식 (CNBC 표현 아님 → 삭제)"
+  ],
+  "note": "Opus 검증(claude-opus-5-5): S1 구글 블로그(Dec 18, 2026)·S2 AI Studio 릴리스 노트(December 18, 2026)·S3 모델 문서(요금 Standard/Batch/Flex/Priority·무료 구간·스펙, 페이지 표기 'Latest update: December 2026')·S4 CNBC(Dec 18 2026)·S5 StockAnalysis(December 18, 2026)·S6 TechStartups(December 18, 2026)를 다시 열어 대조. 모든 출처 published 가 페이지 날짜와 일치(S3는 월만 표기, 릴리스 노트 날짜와 같음). 막힌(EGRESS_BLOCKED) 출처 없음. 벤치마크 10개 항목은 블로그 본문 수치와 일치, Hydrogen 11월 12일 출시는 S5. 25% 저렴은 S4·S5로 교차 확인. 경쟁사 요금 $2.00/$10.00·Neon 71%·작업당 비용 $0.83/$2.15·Agent Arena 8위는 S6 단독이라 본문에 TechStartups 보도로 귀속 명시. 가정 계산($10.50→$7.50, 28.6%)은 임의 예시로 표시하고 산술 재확인. 인용 이미지 I1 은 200 image/gif 1920x1063 확인. 가격 표에 모델 문서 기준·Gray Swan 간접 프롬프트 인젝션·PDF page_text 과금·명시적 캐싱 미지원 보완, editorial(v1) limitations·contributions 를 본문에 맞춤."
+ }
+}
