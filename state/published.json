@@ -11110,5 +11110,24 @@
    "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html"
   ],
   "draft_id": "20261219_072939_5"
+ },
+ {
+  "date": "2026-12-19",
+  "title": "⚖️ 4개 주가 AI 기업 9곳을 상대로 낸 소송, 소장은 무엇을 요구하고 무엇은 요구하지 않았을까",
+  "topic": "State of Rhode Island et al. v. OpenAI Foundation et al. — 4개 주 법무장관의 프런티어 AI 소송 (소장 2026-12-16)",
+  "category": "AI 인사이트",
+  "source_url": "https://static1.squarespace.com/static/6578d6032532c06f62ef47ce/t/6b22fa3e39088a4b91d8c08b/1797454398780/1+-+Filed+Complaint+12.16.2026.pdf",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/12/4-ai-9.html"
+  },
+  "sources": [
+   "https://static1.squarespace.com/static/6578d6032532c06f62ef47ce/t/6b22fa3e39088a4b91d8c08b/1797454398780/1+-+Filed+Complaint+12.16.2026.pdf",
+   "https://www.transparencycoalition.ai/news/four-states-sue-tech-companies-to-stop-real-and-imminent-threats-from-frontier-ai-models",
+   "https://www.kptv.com/2026/12/16/four-states-sue-ai-companies-seeking-more-safety-measures-before-high-risk-ai-is-released/?outputType=amp",
+   "https://foxbusiness.com/fox-news-tech/states-sue-openai-google-meta-spacex-cap-ai-computing-power",
+   "https://turnto10.com/news/nation-world/democratic-republican-attorneys-general-sue-ai-companies-to-stop-new-model-development-rhode-island-new-mexico-kentucky-new-hampshire-anthropic-openai-microsoft-rrt",
+   "https://letsdatascience.com/news/four-states-sue-openai-anthropic-and-others-to-halt-high-ris-c9b20b01"
+  ],
+  "draft_id": "20261219_073437_6"
  }
 ]
