@@ -1,0 +1,106 @@
+{
+ "topic": "Cyera Raises $1 Billion to Deliver the Intelligent Platform Needed to Secure the Agentic Enterprise (Cyera, 2026-12-16) / TechCrunch·Calcalist 보도",
+ "source_url": "https://www.cyera.com/press-releases/cyera-raises-1-billion-to-deliver-the-intelligent-platform-needed-to-secure-the-agentic-enterprise",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Cyera Raises $1 Billion to Deliver the Intelligent Platform Needed to Secure the Agentic Enterprise",
+   "url": "https://www.cyera.com/press-releases/cyera-raises-1-billion-to-deliver-the-intelligent-platform-needed-to-secure-the-agentic-enterprise",
+   "publisher": "Cyera",
+   "published": "2026-12-16",
+   "official": true
+  },
+  {
+   "id": "S2",
+   "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+   "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+   "publisher": "TechCrunch",
+   "published": "2026-12-16",
+   "official": false
+  },
+  {
+   "id": "S3",
+   "title": "Cyera raises $1B at $20B valuation (CTech by Calcalist)",
+   "url": "http://www.calcalistech.com/ctechnews/article/r1uhtklzme",
+   "publisher": "Calcalist CTech",
+   "published": "2026-12-16",
+   "official": false
+  },
+  {
+   "id": "S4",
+   "title": "Cyera raises $1 billion to keep AI agents in line",
+   "url": "https://cryptobriefing.com/cyera-raises-1-billion-ai-agent-security/",
+   "publisher": "Crypto Briefing",
+   "published": "2026-12-16",
+   "official": false
+  },
+  {
+   "id": "S5",
+   "title": "Cyera agrees to acquire Oasis Security for $1B to safeguard proliferating AI agents",
+   "url": "https://techcrunch.com/2026/07/28/cyera-agrees-to-acquire-Oasis-Security-for-1B-to-safeguard-proliferating-ai-agents/",
+   "publisher": "TechCrunch",
+   "published": "2026-07-28",
+   "official": false
+  }
+ ],
+ "images": [
+  {
+   "id": "I1",
+   "image_url": "https://cdn.prod.website-files.com/69443372754a5005a10559a5/6a63a8ffe2224e38d5329bf8_agent-guardian-capability-card-img-1.avif",
+   "page_url": "https://www.cyera.com/platform/agent-guardian",
+   "caption": "Agent Guardian 화면: 에이전트(PeopleOps Assistant)가 닿는 데이터 저장소·도구 연결과 위험 표시",
+   "credit": "Cyera"
+  },
+  {
+   "id": "I2",
+   "image_url": "https://cdn.prod.website-files.com/69443372754a5005a10559a5/6a63aa4a0636085b8659dd17_agent-guardian-capability-card-img-3.avif",
+   "page_url": "https://www.cyera.com/platform/agent-guardian",
+   "caption": "Agent Guardian 실행 중 제어 예시: 임원 급여 데이터 요청이 정책에 따라 차단(Action Blocked)되는 화면",
+   "credit": "Cyera"
+  }
+ ],
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "AI 에이전트 보안 스타트업 Cyera의 10억 달러 유치는 무엇을 뜻하고, 기업 보안 담당자는 무엇을 확인해야 하나?",
+  "limitations": "Cyera 제품을 직접 실행하지 않았고 독립 성능 검증을 확인하지 못했다. ARR·2차 매각 규모는 매체 추정이며 회사 공시가 아니다. 판단 기준 표는 발표된 설명에 근거한 해석이다.",
+  "contributions": [
+   {
+    "kind": "calculation",
+    "section": "📊 숫자로 읽는 성장: 기업가치와 누적 유치액",
+    "excerpt": "기업가치는 6월 120억 달러에서 200억 달러로 올랐고 증가분은 80억 달러, 증가율은 약 66.7%입니다. 올해 1월 90억 달러와 비교하면 약 2.2배입니다.",
+    "source_ids": [
+     "S1",
+     "S3"
+    ],
+    "added_value": "기업가치 증가분(80억 달러)·증가율(약 66.7%)·1월 대비 배수를 직접 계산하고, 연장분 등 한계를 명시"
+   },
+   {
+    "kind": "calculation",
+    "section": "📊 숫자로 읽는 성장: 기업가치와 누적 유치액",
+    "excerpt": "이 12월 라운드 이후 2026년 전체 유치액은 보도 기준 24억 달러입니다. 계산 근거는 1월 4억 달러, 6월 6억 달러, 9월 골드만삭스 얼터너티브스의 6월 라운드 연장 4억 달러, 12월 10억 달러를 더한 값이며 합계는 24억 달러입니다.",
+    "source_ids": [
+     "S3"
+    ],
+    "added_value": "분산 보도된 4개 유치액을 합산해 연간 24억 달러를 검산"
+   },
+   {
+    "kind": "decision_guide",
+    "section": "🧭 우리 회사에는 무엇을 뜻하나: 판단 기준",
+    "excerpt": "보안 담당자가 이 발표에서 가져갈 질문은 세 가지입니다. 첫째, 에이전트가 읽거나 바꾸는 데이터를 사전에 분류하고 있는가. 둘째, 에이전트 신원이 사람 계정과 따로 관리되는가. 셋째, 에이전트의 도구 호출과 데이터베이스 질의를 실행 중에 막을 수 있는가.",
+    "source_ids": [
+     "S1",
+     "S2"
+    ],
+    "added_value": "제품 설명에서 도출한 상황별 점검 순서와 보류 조건 제시(해석임을 표시)"
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 48,
+  "confirmed": 47,
+  "removed": [
+   "처음에는 기업이 가진 민감 데이터를 찾아 분류하고 접근 권한을 감시하는 데이터 보안(DSPM) 제품으로 알려졌고, 지금은 신원 보안과 AI 에이전트 통제로 영역을 넓혔습니다. (DSPM·초기 제품 서술은 출처에서 확인 안 됨 → Calcalist 설명으로 교체)"
+  ],
+  "note": "Opus 검증(claude-opus-5-5): S1~S5 를 WebFetch 로 다시 열어 주장 48개를 대조. 각 출처 페이지 날짜 확인 — S1 'December 16, 2026', S2 'December 16, 2026', S3 '16.12.26', S4 'Wed 16 Dec 2026', S5 'July 28, 2026' 로 published 와 일치. EGRESS_BLOCKED 출처 없음. Calcalist 보도 수치(Cyberstarts 3.65억 달러, 2차 매각 1억~1.5억 달러, ARR 약 4억·11월 약 3억, 매출 약 100% 성장, 기업가치 이력, 2026년 유치 24억)는 본문에서 모두 Calcalist 보도로 표시됨을 확인(보도자료에는 투자자별 금액·2차 매각 언급 없음). 재계산: 0.4+0.6+0.4+1.0=24억 달러, (200-120)/120=66.7%, 200/90=2.22배, 200/4=50배 — 모두 맞음. 고친 것: Tom Schmit '같은 날 합류' → 보도자료대로 '투자 발표와 함께 사장 선임, CEO 보고', 10억 달러 매출 목표 발언 주체를 Cyberstarts Lior Simon 으로 명시, 9월 연장분 '기업가치 미보도' → '새 기업가치 미설정(회사는 120억 달러 이상이라고만 밝힘)', 2차 매각분에 Calcalist 보도 기준 표시, DSPM 해시태그 삭제. 인용 이미지: 보도자료·TechCrunch 본문엔 관련 그림이 없으나 Cyera 공식 Agent Guardian 제품 페이지 본문 화면 2개를 찾아 추가(curl 로 HTTP 200 image/avif, 3946~4890px 확인, og:image 아님), images_none_reason 삭제."
+ }
+}
