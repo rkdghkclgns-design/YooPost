@@ -1,0 +1,141 @@
+{
+ "topic": "SI Workforce Hub — Trump admin launches AI workforce hub to track impacts on the labor market (미 노동부·백악관 SI Force, 2026-12-16)",
+ "source_url": "https://www.nextgov.com/artificial-intelligence/2026/12/trump-admin-launches-ai-workforce-hub-track-impacts-labor-market/417845/",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Trump admin launches AI workforce hub to track impacts on the labor market",
+   "url": "https://www.nextgov.com/artificial-intelligence/2026/12/trump-admin-launches-ai-workforce-hub-track-impacts-labor-market/417845/",
+   "publisher": "Nextgov/FCW",
+   "published": "2026-12-16",
+   "official": false
+  },
+  {
+   "id": "S2",
+   "title": "The Trump administration says AI so far is changing jobs, not eliminating them, in a new tracker (AP)",
+   "url": "https://www.clickorlando.com/business/2026/12/16/the-trump-administration-has-started-tracking-how-ai-is-changing-us-jobs-to-try-to-address-fears/",
+   "publisher": "AP / ClickOrlando",
+   "published": "2026-12-16",
+   "official": false
+  },
+  {
+   "id": "S3",
+   "title": "Labor launches SI Workforce Hub to track AI's effect on jobs",
+   "url": "https://fedscoop.com/labor-white-house-ai-workforce-hub/",
+   "publisher": "FedScoop",
+   "published": "2026-12-17",
+   "official": false
+  },
+  {
+   "id": "S4",
+   "title": "US launches SI Workforce Hub with OpenAI, Google, Microsoft: what it says about AI jobs",
+   "url": "https://businesstoday.in/technology/story/us-launches-si-workforce-hub-with-openai-google-microsoft-what-it-says-about-ai-jobs-573859-2026-12-17",
+   "publisher": "Business Today",
+   "published": "2026-12-17",
+   "official": false
+  },
+  {
+   "id": "S5",
+   "title": "SHRM named founding partner of DOL-led SI Workforce Hub",
+   "url": "https://www.shrm.org/about/press-room/shrm-named-founding-partner-of-dol-led-si-workforce-hub",
+   "publisher": "SHRM",
+   "published": "2026-12-16",
+   "official": true
+  },
+  {
+   "id": "S6",
+   "title": "Anthropic Economic Index report: Undercurrents",
+   "url": "https://www.anthropic.com/research/economic-index-december-2026-report",
+   "publisher": "Anthropic",
+   "published": "2026-12-15",
+   "official": true
+  },
+  {
+   "id": "S7",
+   "title": "Lost entry-level jobs from AI could cost U.S. economy $11 billion per year, report says",
+   "url": "https://www.cnbc.com/2026/12/10/ai-entry-level-jobs-us-economy.html",
+   "publisher": "CNBC",
+   "published": "2026-12-10",
+   "official": false
+  }
+ ],
+ "images": [
+  {
+   "id": "I1",
+   "image_url": "https://assets.claude.com/0359a7eb3bdfa853d0167ba71872b50956a57f5a.png",
+   "page_url": "https://www.anthropic.com/research/economic-index-december-2026-report",
+   "caption": "AI 노출 산업과 그 밖 산업의 노동생산성 성장 비교 (생산성 추정치 차트)",
+   "credit": "Anthropic"
+  },
+  {
+   "id": "I2",
+   "image_url": "https://assets.claude.com/d908482cec3ae59dce57391e3f721310e7f120dd.png",
+   "page_url": "https://www.anthropic.com/research/economic-index-december-2026-report",
+   "caption": "AI 노출 노동자와 그 밖 노동자의 실업률 비교 (실업률 격차 차트)",
+   "credit": "Anthropic"
+  }
+ ],
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "정부 AI 고용 허브의 '일자리를 바꾼다'는 첫 결론을 같은 주 다른 자료와 견주면 어디까지 믿고 어디부터 보류해야 하는가",
+  "limitations": "허브의 원문 보고서·방법론은 노동부 페이지 403 으로 읽지 못해 보도(AP·Nextgov·FedScoop·Business Today·SHRM)를 통해서만 확인했다. 직접 실행·실측은 없으며 합산 계산은 단순 산술이다. 민간·학계 자료는 대상 집단과 방법이 달라 우열을 단정하지 않았다.",
+  "contributions": [
+   {
+    "kind": "comparison",
+    "section": "📋 초기 분석의 세 가지 주장, 보도마다 달랐던 부분",
+    "excerpt": "이 표에서 볼 수 있듯 같은 발표를 전했는데도 수치가 있는 보도와 없는 보도가 갈렸습니다.",
+    "source_ids": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ],
+    "added_value": "네 보도의 구체성 차이를 표로 비교해 어떤 수치를 어떤 단서로 인용할 수 있는지 정리했다."
+   },
+   {
+    "kind": "source_synthesis",
+    "section": "📊 같은 주에 나온 Anthropic 경제지수와 나란히 읽기",
+    "excerpt": "이는 '광범위한 일자리 상실의 증거가 없다'는 허브의 방향과 맞습니다",
+    "source_ids": [
+     "S1",
+     "S4",
+     "S6"
+    ],
+    "added_value": "허브 보도와 Anthropic 경제지수를 연결해 일치하는 부분과 신입·첫 구직자라는 공통 사각지대를 짚었다."
+   },
+   {
+    "kind": "calculation",
+    "section": "🧮 숫자로 따져 보기: 생산성 추정치 세 개와 신입 일자리 합산",
+    "excerpt": "단순 합산하면 159,000 + 79,500 = 238,500개입니다(이 합산은 제가 한 산술이며 Implan 이 총합으로 제시한 수치는 아닙니다).",
+    "source_ids": [
+     "S6",
+     "S7"
+    ],
+    "added_value": "생산성 추정치 세 개의 폭(0.3~4.4%p)과 Implan 신입 일자리 수치의 단순 합산(238,500)을 제시하고 합산이 제 산술임을 밝혔다."
+   },
+   {
+    "kind": "decision_guide",
+    "section": "🧑‍💼 상황별 판단 가이드: 이 발표를 어떻게 써야 할까",
+    "excerpt": "독자의 상황에 따라 이 소식의 쓸모가 다릅니다. 아래는 근거가 확인된 범위에서의 선택 기준이며, 투자나 채용 판단을 대신하지 않습니다.",
+    "source_ids": [
+     "S1",
+     "S4",
+     "S5"
+    ],
+    "added_value": "HR·취준생·정책 담당 등 상황별로 쓸 수 있는 것과 쓰지 말아야 할 것을 나눴다."
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 58,
+  "confirmed": 53,
+  "removed": [
+   "dol.gov/si 페이지에서도 허브나 평가 문서는 확인되지 않았습니다 (막힌 출처로만 확인 가능 — 삭제)",
+   "Nextgov 는 방법론·표본 크기·구체 통계가 제시되지 않았다고 적었고 (Nextgov 에 그런 문장 없음 — '제가 읽은 기사에 소개되지 않았다'로 수정)",
+   "AP 는 이 발견이 AI 가 고용에 영향을 주지 않았다는 증명은 아니라고 단서를 달았습니다 (AP 는 'suggesting' 이라고만 씀 — 수정)",
+   "Claude 개인 플랜 사용자 설문 등, 대표 표본 아님 ('대표 표본 아님'은 보고서에 없음 — 삭제)",
+   "Gallup(2026년 8월) (조사 월 확인 안 됨 — 월 삭제)"
+  ],
+  "note": "Opus 검증(claude-opus-5-5): Nextgov(datePublished 2026-12-16T17:39 메타 = published 일치)·AP/ClickOrlando(12-16)·FedScoop(article:published_time 2026-12-17)·Business Today(12-17)·SHRM(12-16)·Anthropic 경제지수(12-15)·CNBC(12-10)를 다시 열어 수치·이름·날짜 대조. 노동부 허브 원문은 403 이라 출처에서 제외, 허브 내용은 읽은 보도로만 확인. 370만 구인·기록적 창업 신청·Microsoft 데이터는 AP 단독 보도로 'AP 에 따르면' 단서 유지. 159,000+79,500=238,500 산술 확인(CNBC 는 합계 미제시, 본문에 저자 산술임 명시). 생산성: 노출 10%p↑→연 2.4%p(회귀), 외삽 4.4%p('hard to square'), 노동자 시간 절감 약 0.4%p, 최종 신중 추정 2025년 이후 연 0.3~1%p 확인. 노출 상위 4분위 산업 생산성 증가율이 6%p 더 가속(수준 아닌 가속)으로 표현 수정. 실업률 격차는 AI 노출 직업이 약 1%p 낮은 상태 유지(−1pp)로 방향 명시. 인용 이미지 2개 HTTP 200 image/png 1920px, 내용(생산성·실업률 차트) 캡션과 일치 확인. 독자 가치 기준 v1: comparison·source_synthesis·calculation·decision_guide 4종, 발췌·출처·계산식·한계를 본문과 대조."
+ }
+}
