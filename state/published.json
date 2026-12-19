@@ -11182,5 +11182,22 @@
    "https://www.raycast.com/agents"
   ],
   "draft_id": "20261220_071157_2"
+ },
+ {
+  "date": "2026-12-20",
+  "title": "🧠 ARC-AGI-3D: 추상 지시를 받은 AI 에이전트는 3D 집·도서관에서 사람의 절반도 못 풀었다",
+  "topic": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
+  "category": "AI 논문 분석",
+  "source_url": "https://arxiv.org/abs/2612.28817",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/12/arc-agi-3d-ai-3d.html"
+  },
+  "sources": [
+   "https://arxiv.org/abs/2612.28817",
+   "https://arxiv.org/html/2612.28817",
+   "https://huggingface.co/papers/2612.28817",
+   "https://arxiv.org/abs/2603.24621"
+  ],
+  "draft_id": "20261220_071916_3"
  }
 ]
