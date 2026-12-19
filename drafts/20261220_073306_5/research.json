@@ -1,0 +1,124 @@
+{
+ "topic": "A Second Vite Backdoor Using /_sw_rpc to Steal AI Coding Tool Credentials (Lupovis, 2026-12-13) / The Hacker News·CSO Online 보도",
+ "source_url": "https://www.lupovis.io/blog/vite-sw-rpc-backdoor-claude-codex-antigravity",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "A Second Vite Backdoor Using /_sw_rpc to Steal AI Coding Tool Credentials",
+   "url": "https://www.lupovis.io/blog/vite-sw-rpc-backdoor-claude-codex-antigravity",
+   "publisher": "Lupovis",
+   "published": "2026-12-13",
+   "official": true
+  },
+  {
+   "id": "S2",
+   "title": "Vite security advisory GHSA-p4f5-76q4-ffq7 (CVE-2026-140097)",
+   "url": "https://github.com/vitejs/vite/security/advisories/GHSA-p4f5-76q4-ffq7",
+   "publisher": "Vite (GitHub Security Advisories)",
+   "published": "2026-11-10",
+   "official": true
+  },
+  {
+   "id": "S3",
+   "title": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
+   "url": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
+   "publisher": "The Hacker News",
+   "published": "2026-12-14",
+   "official": false
+  },
+  {
+   "id": "S4",
+   "title": "Hackers exploit Vite flaw to steal Claude Code, Codex and Antigravity credentials",
+   "url": "https://csoonline.com/article/4260355/hackers-exploit-vite-flaw-to-steal-claude-code-codex-and-antigravity-credentials.html",
+   "publisher": "CSO Online",
+   "published": "2026-12-14",
+   "official": false
+  },
+  {
+   "id": "S5",
+   "title": "Hackers Exploit Critical Vite Flaw to Steal AI Credentials (CVE-2026-140097)",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
+   "publisher": "The Hacker News",
+   "published": "2026-12-11",
+   "official": false
+  }
+ ],
+ "images": [
+  {
+   "id": "I1",
+   "image_url": "https://cdn.prod.website-files.com/6a61ed4e13603cf2baa63e9f/6b1e8c5d1f29302286cfd92c_7f4ceb46ffe16127523c.png",
+   "page_url": "https://www.lupovis.io/blog/vite-sw-rpc-backdoor-claude-codex-antigravity",
+   "caption": "침입 도구가 Vite 개발 서버를 장악하는 흐름: 지문 확인, 코드 주입, 정보 수집, 지속 접근, 같은 HTTP 교환으로 결과 반환",
+   "credit": "Lupovis"
+  },
+  {
+   "id": "I2",
+   "image_url": "https://cdn.prod.website-files.com/6a61ed4e13603cf2baa63e9f/6b1e8c5d1f29302286cfd92f_bdfade62304557d87c27.png",
+   "page_url": "https://www.lupovis.io/blog/vite-sw-rpc-backdoor-claude-codex-antigravity",
+   "caption": "페이로드가 수집하는 대상 분류: AI 코딩 도구 로그인이 가장 먼저",
+   "credit": "Lupovis"
+  },
+  {
+   "id": "I3",
+   "image_url": "https://cdn.prod.website-files.com/6a61ed4e13603cf2baa63e9f/6b1e8c5d1f29302286cfd914_1859d2bf512987051dce.png",
+   "page_url": "https://www.lupovis.io/blog/vite-sw-rpc-backdoor-claude-codex-antigravity",
+   "caption": "12월 12일 요청량 타임라인(10분 단위)과 페이로드 버전 표시",
+   "credit": "Lupovis"
+  }
+ ],
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "내 Vite 개발 서버가 이번 CVE-2026-140097 공격의 대상이 되는지, 해당되면 AI 코딩 도구 로그인과 비밀 값을 어떤 순서로 점검·폐기해야 하는가",
+  "limitations": "출처를 읽고 정리한 글이며 침입 도구를 직접 실행·재현하지 않았다. 피해자 수·유출된 로그인의 악용 여부·공격자 정체는 공개 자료에서 확인되지 않는다. 계산(32일·5일·33/48)은 출처 수치로 직접 계산한 값이다.",
+  "contributions": [
+   {
+    "kind": "source_synthesis",
+    "section": "🧩 여러 출처를 이어 읽기: 한 취약점, 두 가지 공격 흐름",
+    "excerpt": "두 보고는 같은 결함을 쓰지만 목적과 방식이 다릅니다. 앞쪽은 범용 침투와 원격 제어 도구 설치 쪽이고",
+    "source_ids": [
+     "S1",
+     "S3",
+     "S5"
+    ],
+    "added_value": "The Hacker News(VulnCheck 인용)의 범용 침투 흐름과 Lupovis의 AI 로그인 수집 흐름을 대비해 같은 CVE라도 점검 항목이 다르다는 판단을 제시"
+   },
+   {
+    "kind": "calculation",
+    "section": "🧮 타임라인으로 계산한 노출 기간",
+    "excerpt": "권고에서 두 번째 도구까지는 **32일**, Lupovis가 본 첫 악용까지는 **5일**입니다. 11월 10일에서 11월 말까지 20일, 12월 12일까지 12일을 더한 값입니다.",
+    "source_ids": [
+     "S1",
+     "S2"
+    ],
+    "added_value": "권고 공개일과 관측일 사이 일수를 직접 계산해 패치 여유 기간을 보여줌"
+   },
+   {
+    "kind": "decision_guide",
+    "section": "🛠 내 개발 서버 점검과 대응 순서",
+    "excerpt": "핵심은 **노출 확인 → 버전 올리기 → 침투 흔적 확인 → 비밀 값 교체**입니다.",
+    "source_ids": [
+     "S1",
+     "S2"
+    ],
+    "added_value": "독자 상황별(로컬 전용·원격 노출·침투 의심) 첫 행동 표"
+   },
+   {
+    "kind": "comparison",
+    "section": "📊 두 번째 침입 도구와 앞선 LILITH 계열 비교",
+    "excerpt": "두 도구는 **탐지 방법이 서로 다릅니다**. 앞 도구의 헤더 기준 규칙으로는 이번 도구를 못 잡을 수 있고, 반대도 마찬가지입니다.",
+    "source_ids": [
+     "S1"
+    ],
+    "added_value": "같은 CVE를 쓰는 두 계열의 신호·권한상승·지속성 차이로 탐지 규칙 재사용 한계를 설명"
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 62,
+  "confirmed": 61,
+  "removed": [
+   "예를 들어 검색에 나온 어떤 글은 KEV 등재를 12월 13일로 적었지만 (출처 없는 언급 — 직접 읽은 출처로 확인되지 않아 삭제, THN 12-11·CSO·Lupovis SSVC 기준 12-11로 정리)"
+  ],
+  "note": "Opus 검증(claude-opus-5-5): S1~S5 전부 다시 열어 대조. CVE-2026-140097·CVSS v4 9.1·CWE-116·영향/고친 버전(6.4.6·7.3.8·8.1.7·8.2.5·8.3.7·vite-plus 1.5.1)은 Vite 권고(S2, 2026-11-10)·Lupovis(S1)·THN 12-11(S5)에서 일치(8.2.6 아님). KEV 12-11·기한 12-14는 S5·S4, Lupovis SSVC 12-11과 일치. 계산: 11-10→12-12=32일, 11-10→11-15=5일, 33/48=68.75%≈69%, v1 15:41:53→v3 22:34:36=6시간 53분. 수정: Rust 로더·Havoc·30초 신호를 VulnCheck가 아닌 Unit 42 인용으로 바로잡음, CSO의 LILITH 비교를 '앞선 캠페인과 다름'으로 완화, 갱신 토큰 서술을 Google 갱신 토큰 vs API 키 비교로 한정, 11-15는 LILITH 첫 관측으로 명시. 출처 published 는 각 페이지 날짜와 일치(S1 12-13, S2 11-10, S3·S4 12-14, S5 12-11). 이미지 3개 HTTP 200 image/png, 2560x1440(480px 이상), Lupovis 본문 그림 3·4·1. 공격 재현 명령은 넣지 않음."
+ }
+}
