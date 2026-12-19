@@ -1,0 +1,108 @@
+{
+  "topic": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
+  "source_url": "https://arxiv.org/abs/2612.28817",
+  "sources": [
+    {
+      "id": "S1",
+      "title": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments (arXiv abstract)",
+      "url": "https://arxiv.org/abs/2612.28817",
+      "publisher": "arXiv",
+      "published": "2026-12-17",
+      "official": true
+    },
+    {
+      "id": "S2",
+      "title": "ARC-AGI-3D (arXiv HTML full text)",
+      "url": "https://arxiv.org/html/2612.28817",
+      "publisher": "arXiv",
+      "published": "2026-12-17",
+      "official": true
+    },
+    {
+      "id": "S3",
+      "title": "Hugging Face Papers: ARC-AGI-3D",
+      "url": "https://huggingface.co/papers/2612.28817",
+      "publisher": "Hugging Face",
+      "published": "2026-12-18",
+      "official": false
+    },
+    {
+      "id": "S4",
+      "title": "ARC-AGI-3: A New Challenge for Frontier Agentic Intelligence",
+      "url": "https://arxiv.org/abs/2603.24621",
+      "publisher": "arXiv (ARC Prize Foundation)",
+      "published": "2026-03-24",
+      "official": true
+    }
+  ],
+  "images": [
+    {
+      "id": "I1",
+      "image_url": "https://arxiv.org/html/2612.28817v1/pic_1.png",
+      "page_url": "https://arxiv.org/html/2612.28817",
+      "caption": "벤치마크 구조: 12개 3D 장면·5개 영역·4단계 난이도와 두 트랙 개요 (Figure 1)",
+      "credit": "ARC-AGI-3D 저자들 (arXiv 2612.28817)"
+    },
+    {
+      "id": "I2",
+      "image_url": "https://arxiv.org/html/2612.28817v1/pic_2.png",
+      "page_url": "https://arxiv.org/html/2612.28817",
+      "caption": "두 트랙 구조: High-Level과 Native 트랙의 도서관 서가 정리 실행 파이프라인 비교 (Figure 2)",
+      "credit": "ARC-AGI-3D 저자들 (arXiv 2612.28817)"
+    },
+    {
+      "id": "I3",
+      "image_url": "https://arxiv.org/html/2612.28817v1/description_abstraction_combined.png",
+      "page_url": "https://arxiv.org/html/2612.28817",
+      "caption": "추상 지시와 탐색: 지시 추상화가 작업 흐름 진행도와 목표 달성에 미치는 영향 (Figure 3)",
+      "credit": "ARC-AGI-3D 저자들 (arXiv 2612.28817)"
+    }
+  ],
+  "editorial": {
+    "standard_version": 1,
+    "reader_question": "목표만 주어진 추상 지시에서 AI 에이전트는 3D 일상 과제를 사람 대비 얼마나 수행하며, 어디에서 가장 크게 무너지는가?",
+    "limitations": "직접 실행·재현은 하지 않았고 논문 v1(arXiv 초록·HTML 전문)과 Hugging Face Papers 페이지에 적힌 수치만 사용했다. 프로젝트 페이지·GitHub 코드와 논문 외 매체 분석은 확인하지 못했다. High-Level 결과는 공개 시드 1개, 비상 대응 지표는 AI 보조 검토 기반이라 소표본 한계가 있다. 배수·비율은 보고된 분자·분모로 계산한 값이다.",
+    "contributions": [
+      {
+        "kind": "calculation",
+        "section": "🚨 비상 상황(L4)에서 무너지는 지점",
+        "excerpt": "성공률로 비교하면 사람이 약 48배(80.0÷1.67) 높습니다.",
+        "source_ids": [
+          "S2"
+        ],
+        "added_value": "논문의 4/240과 192/240 수치로 배수와 단계별 비율(231건 발생 중 19건 해결 약 8.2%)을 계산하고 소표본 한계를 함께 표시"
+      },
+      {
+        "kind": "source_synthesis",
+        "section": "🔗 ARC-AGI-3와 비교: 같은 이름, 다른 질문",
+        "excerpt": "두 벤치마크는 점수 산식과 과제 구성, 에이전트 구성 시점이 다릅니다.",
+        "source_ids": [
+          "S2",
+          "S4"
+        ],
+        "added_value": "서로 다른 두 논문의 환경·지시·사람 기준선을 같은 표로 비교하고 수치 직접 비교를 경고"
+      },
+      {
+        "kind": "decision_guide",
+        "section": "🎯 이 결과를 어떻게 읽을까: 상황별 판단 기준",
+        "excerpt": "아래 표는 독자의 상황에 따라 이 논문에서 무엇을 가져가면 좋은지 정리한 판단 기준입니다.",
+        "source_ids": [
+          "S2",
+          "S3"
+        ],
+        "added_value": "하네스 설계·로봇 기획·벤치마크 제작·논문 독자별로 가져갈 것과 가져가지 말 것을 구분"
+      }
+    ]
+  },
+  "factcheck": {
+    "claims": 62,
+    "confirmed": 62,
+    "removed": [
+      "'12월 18일자 Hugging Face Papers 일간 목록 상위 10편 중 1위' 중 '상위 10편' 표현 (페이지에 없음 → '#1 Paper of the day'로 교체)",
+      "'보고된 지연 시간은 게임 시간으로 15.1초에서 166.6초였습니다'를 H0 기본 모델의 값처럼 쓴 부분 (15.1초는 VISTA 값 → 구성별 평균으로 정정)",
+      "'논문 발췌에서 그 이유까지는 확인하지 못했으므로…' (부록 A.3에서 이유 확인 → 대체)",
+      "'다섯 개 영역 이름과 연구진 소속은 확인하지 못했고' (부록 D.3·저자 소속에서 확인 → 대체)"
+    ],
+    "note": "Opus 검증(claude-opus-5-5): arXiv 초록(S1)·HTML 전문 전체(S2, 본문·부록 A~G의 Table 2·5·4, A.3 장면 분석, A.5 비상 대응, D.3 장면 목록)·HF Papers(S3)·ARC-AGI-3 초록(S4)을 curl 로 다시 받아 수치·이름·날짜를 대조. 표 2의 10개 구성 성공 수·사람 846/960·L4 4/240·192/240·231/19/3·VISTA 25→19·Codex 21→18·RF-07 0/100·82.5% 일치. 오류 1건(지연 시간 귀속) 정정, 확인 안 됐던 문장 3곳을 부록 근거로 대체, Continual Harness 행·VISTA 불일치 6쌍·사람 표준/추상 분해 추가. published: S1·S2 2026-12-17(citation_date), S3 2026-12-18(submittedOnDailyAt, 'Published on Dec 17'), S4 v1 2026-03-24(v2 2026-04-17). 이미지 3개 HTTP 200 image/png, 가로 827·824·826px. EGRESS_BLOCKED 출처 없음."
+  }
+}
