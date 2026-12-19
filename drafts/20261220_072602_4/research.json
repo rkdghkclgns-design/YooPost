@@ -1,0 +1,115 @@
+{
+ "topic": "Introducing Claude Conjectures (Anthropic, 2026-12-17) — Claude 에이전트의 생물학 후보 발견 오픈 카탈로그와 최대 1억 달러 지원금",
+ "source_url": "https://www.anthropic.com/conjectures",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Introducing Claude Conjectures",
+   "url": "https://www.anthropic.com/conjectures",
+   "publisher": "Anthropic",
+   "published": "2026-12-17",
+   "official": true
+  },
+  {
+   "id": "S2",
+   "title": "Anthropic launches Claude Conjectures, a biology catalog with up to $100M in grants",
+   "url": "https://siliconangle.com/2026/12/17/anthropic-launches-claude-conjectures-biology-catalog-with-up-to-100m-in-grants/",
+   "publisher": "SiliconANGLE",
+   "published": "2026-12-17",
+   "official": false
+  },
+  {
+   "id": "S3",
+   "title": "Anthropic's AI agents generate tens of thousands of possible biology discoveries",
+   "url": "https://fortune.com/2026/12/17/anthropic-claude-ai-agents-biology-discoveries-conjectures-100-million-grants/",
+   "publisher": "Fortune",
+   "published": "2026-12-17",
+   "official": false
+  },
+  {
+   "id": "S4",
+   "title": "Claude discovers a novel enzyme system",
+   "url": "https://www.anthropic.com/research/claude-discovers-novel-enzyme-system",
+   "publisher": "Anthropic",
+   "published": "2026-09-23",
+   "official": true
+  }
+ ],
+ "images": [
+  {
+   "id": "I1",
+   "image_url": "https://assets.claude.com/4af54503b5b3ab3a3c7e98aadebae430abc4804d.png?w=1080&q=70&fm=webp&fit=max",
+   "page_url": "https://www.anthropic.com/conjectures",
+   "caption": "상어 후각 수용체 추측 도식 — 고전적 수용체와 GPR139 유사 계열의 유전자 수·발현 비교",
+   "credit": "Anthropic"
+  },
+  {
+   "id": "I2",
+   "image_url": "https://assets.claude.com/8c4905d7e0993abceecd915be4049fa0d67a5293.png?w=1080&q=70&fm=webp&fit=max",
+   "page_url": "https://www.anthropic.com/conjectures",
+   "caption": "오벨리스크 줄기-고리 프로모터 추측 도식 — DNA 프로모터와 RNA 줄기-고리 시작점 비교",
+   "credit": "Anthropic"
+  },
+  {
+   "id": "I3",
+   "image_url": "https://assets.claude.com/1e970e9b11b61773ce2b1f6fadcffebda63dfd14.png?w=1080&q=70&fm=webp&fit=max",
+   "page_url": "https://www.anthropic.com/conjectures",
+   "caption": "세균 튜불린이 CCT 없이 접힐 수 있다는 추측 도식 — 진핵생물 경로와 비교",
+   "credit": "Anthropic"
+  }
+ ],
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "AI가 만든 생물학 추측 카탈로그에서 확인된 사실과 아직 가설인 것은 무엇이며, 연구 기관은 지원금을 받으려면 무엇을 갖춰야 하는가",
+  "limitations": "카탈로그 개별 항목과 사전 공개 논문의 실험 데이터는 직접 검증하지 않았다. 270건은 SiliconANGLE 보도이며 공식 페이지는 '수백 건'이라고만 밝혔다. 지원금 계산은 공개 단가를 곱한 가정이며 1억 달러에 크레딧이 포함되는지는 공식·두 매체 모두 밝히지 않았다. Fortune의 간접비 '최대 20%'와 공식 '최대 2만 달러'의 관계는 해석이다. 직접 사용·실측 경험은 없다.",
+  "contributions": [
+   {
+    "kind": "calculation",
+    "section": "📊 확인된 것은 얼마나 되나요? 숫자로 계산해 보기",
+    "excerpt": "또 이 4건은 무작위로 뽑은 표본이 아니라 연구진이 먼저 검증해 볼 만하다고 고른 것이므로, 1.5%라는 숫자를 카탈로그 전체의 적중률로 읽으면 안 됩니다.",
+    "source_ids": [
+     "S1",
+     "S2"
+    ],
+    "added_value": "270건 기준 예비 증거 비율(4÷270≈1.5%)과 게재 비율을 직접 계산하고, 무작위 표본이 아니라 해석에 한계가 있음을 명시"
+   },
+   {
+    "kind": "calculation",
+    "section": "💰 최대 1억 달러는 몇 건 분량일까요?",
+    "excerpt": "또 공식 페이지와 SiliconANGLE는 추측 하나당 지원금은 한 건이라고 밝혔으므로, 지급 건수는 카탈로그 항목 수를 넘을 수 없습니다.",
+    "source_ids": [
+     "S1",
+     "S2",
+     "S3"
+    ],
+    "added_value": "현금 12만+크레딧 10만 달러로 1억 달러 상한이 몇 건에 해당하는지 크레딧 포함·제외 두 가정으로 계산하고, '추측당 1건' 규칙으로 270건 전부 지급 시 총액이 상한에 못 미침을 보이며, Fortune '20%'와 공식 '2만 달러' 간접비 표기를 대조"
+   },
+   {
+    "kind": "decision_guide",
+    "section": "🧭 우리 연구실은 지원할 수 있을까요? 판단 기준",
+    "excerpt": "반면 음성 결과까지 6개월 안에 공개해야 한다는 조건은 진행이 느린 실험(예: 장기 배양이나 구조 결정)에는 일정 압박이 될 수 있어 미리 계산해야 합니다.",
+    "source_ids": [
+     "S1",
+     "S2"
+    ],
+    "added_value": "소속·플랜·공개 일정·신청 방식을 표로 묶어 독자 상황별 지원 가능 여부와 제외 조건을 정리"
+   },
+   {
+    "kind": "source_synthesis",
+    "section": "⚠ 한계와 출처 간 차이",
+    "excerpt": "유전 암호의 읽기 단위를 두고 공식 페이지는 '4글자, 8글자, 16글자'를 언급하고, Fortune은 '3글자가 아니라 5글자나 8글자'라고 썼습니다.",
+    "source_ids": [
+     "S1",
+     "S3"
+    ],
+    "added_value": "공식 페이지와 Fortune의 유전 암호 읽기 단위 표기 차이(4·8·16 대 5·8)를 대조하고 원자료 기준을 밝힘"
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 72,
+  "confirmed": 72,
+  "removed": [],
+  "note": "Opus 검증(claude-opus-5-5): S1~S4 를 WebFetch 로 다시 열어 수치·날짜·이름·조건을 하나씩 대조. published 4건 모두 페이지 날짜와 일치(S1·S2·S3 2026-12-17, S4 2026-09-23). EGRESS_BLOCKED 출처 없음. 카탈로그 개수: 공식 'several hundred'(정확한 수 없음), SiliconANGLE '270 listed at launch' — 본문은 공식 기준·270은 SiliconANGLE 가정으로 표시 유지. 읽는 단위: 공식 '4·8·16글자'(및 '8 letters rather than three'), Fortune 'five or eight' — 차이 표기 유지. 간접비: 공식 '12만 달러에 간접비 최대 2만 달러 포함', Fortune 'up to 20%' — 12만×20%=2.4만이라 불일치함을 명시하고 해석임을 강조하도록 수정. 1억 달러 크레딧 포함 여부: S1·S2·S3 모두 명시 없음 — 문장 보강. 12월 18일 공식 수정(12만 달러는 10만 달러 크레딧과 별도) 확인. '추측당 지원금 1건'(S1·S2) 추가. 표의 '실험 확인 아직 없음'을 '4건 예비 증거'와 모순 없게 수정. 인용 이미지 3개 image_url HTTP 200 image/webp 확인. 계산(4/270, 270/20000, 1e8/220000, 1e8/120000, 270×22만, 270×12만, 2만/12만) 재계산 일치."
+ }
+}
