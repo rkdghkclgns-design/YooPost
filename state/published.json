@@ -11199,5 +11199,22 @@
    "https://arxiv.org/abs/2603.24621"
   ],
   "draft_id": "20261220_071916_3"
+ },
+ {
+  "date": "2026-12-20",
+  "title": "🧬 Claude Conjectures 공개: AI가 낸 생물학 추측 수백 건, 어디까지가 확인된 사실일까",
+  "topic": "Introducing Claude Conjectures (Anthropic, 2026-12-17) — Claude 에이전트의 생물학 후보 발견 오픈 카탈로그와 최대 1억 달러 지원금",
+  "category": "AI 뉴스 리뷰",
+  "source_url": "https://www.anthropic.com/conjectures",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/12/claude-conjectures-ai.html"
+  },
+  "sources": [
+   "https://www.anthropic.com/conjectures",
+   "https://siliconangle.com/2026/12/17/anthropic-launches-claude-conjectures-biology-catalog-with-up-to-100m-in-grants/",
+   "https://fortune.com/2026/12/17/anthropic-claude-ai-agents-biology-discoveries-conjectures-100-million-grants/",
+   "https://www.anthropic.com/research/claude-discovers-novel-enzyme-system"
+  ],
+  "draft_id": "20261220_072602_4"
  }
 ]
