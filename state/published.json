@@ -11146,5 +11146,23 @@
    "https://supple.kr/news/cmxft63ig00imffe8pbxvulqf"
   ],
   "draft_id": "20261219_074223_7"
+ },
+ {
+  "date": "2026-12-20",
+  "title": "🤖 Muse Glimmer 1.5, 30B 로컬 모델이 DeepSWE 74.1: 내 GPU와 에이전트 작업에 맞을까",
+  "topic": "Muse Glimmer 1.5: Pushing the Frontier of Local Agentic Models (Meta, 2026-12-18) / TestingCatalog·Let's Data Science·AI Frontier Post 보도",
+  "category": "AI 언어 모델",
+  "source_url": "https://research.meta.ai/blog/muse-glimmer-1-5",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/12/muse-glimmer-15-30b-deepswe-741-gpu.html"
+  },
+  "sources": [
+   "https://research.meta.ai/blog/muse-glimmer-1-5",
+   "https://www.testingcatalog.com/meta-releases-muse-glimmer-1-5-for-local-coding-and-ai-agents/",
+   "https://letsdatascience.com/news/meta-releases-muse-glimmer-15-a-30b-local-agentic-model-cf18c54f",
+   "https://aifrontierpost.com/articles/meta-muse-glimmer-1-5-local-agentic-model-dec18/",
+   "https://www.mindstudio.ai/blog/meta-muse-glimmer-1-5-local-coding-agent"
+  ],
+  "draft_id": "20261220_070437_1"
  }
 ]
