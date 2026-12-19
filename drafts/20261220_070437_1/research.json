@@ -1,0 +1,114 @@
+{
+  "topic": "Muse Glimmer 1.5: Pushing the Frontier of Local Agentic Models (Meta, 2026-12-18) / TestingCatalog·Let's Data Science·AI Frontier Post 보도",
+  "source_url": "https://research.meta.ai/blog/muse-glimmer-1-5",
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Muse Glimmer 1.5: Pushing the Frontier of Local Agentic Models",
+      "url": "https://research.meta.ai/blog/muse-glimmer-1-5",
+      "publisher": "Meta AI Research",
+      "published": "2026-12-18",
+      "official": true
+    },
+    {
+      "id": "S2",
+      "title": "Meta releases Muse Glimmer 1.5 for local coding and AI agents",
+      "url": "https://www.testingcatalog.com/meta-releases-muse-glimmer-1-5-for-local-coding-and-ai-agents/",
+      "publisher": "TestingCatalog",
+      "published": "2026-12-18",
+      "official": false
+    },
+    {
+      "id": "S3",
+      "title": "Meta releases Muse Glimmer 1.5, a 30B local agentic model",
+      "url": "https://letsdatascience.com/news/meta-releases-muse-glimmer-15-a-30b-local-agentic-model-cf18c54f",
+      "publisher": "Let's Data Science",
+      "published": "2026-12-18",
+      "official": false
+    },
+    {
+      "id": "S4",
+      "title": "Meta's Muse Glimmer 1.5 is a 30B open model built to run agents on one consumer GPU",
+      "url": "https://aifrontierpost.com/articles/meta-muse-glimmer-1-5-local-agentic-model-dec18/",
+      "publisher": "AI Frontier Post",
+      "published": "2026-12-18",
+      "official": false
+    },
+    {
+      "id": "S5",
+      "title": "Meta Muse Glimmer 1.5: Run This 30B Coding Model On One GPU",
+      "url": "https://www.mindstudio.ai/blog/meta-muse-glimmer-1-5-local-coding-agent",
+      "publisher": "MindStudio",
+      "published": "2026-12-19",
+      "official": false
+    }
+  ],
+  "images": [],
+  "images_none_reason": "Meta 연구 블로그의 이미지 파일은 상단 홍보(hero) 이미지와 공유 카드뿐이고, 점수표·속도 차트·지능 지수 산점도는 HTML/SVG 요소로 그려져 있으며 나머지는 시연 영상(mp4)이라 내려받을 본문 그림이 없음. 다른 출처 기사도 배너 이미지만 있어 쓰지 않음.",
+  "editorial": {
+    "standard_version": 1,
+    "reader_question": "30B 로컬 모델 Muse Glimmer 1.5는 내 GPU·메모리에서 돌릴 만하고 에이전트·코딩 작업에 받아 볼 가치가 있는가?",
+    "limitations": "모델을 직접 내려받아 실행하지 않았고 모든 성능·속도 수치는 출처 보고값이다. 벤치마크는 Meta 자체 하네스(xhigh) 기준이며 독립 재현이 확인되지 않았다. Artificial Analysis 수치는 AI Frontier Post 인용만 확인했고 지수 버전(v5.0.2 34점, v5.1 31점)이 달라 이유는 확인하지 못했다. Meta API 제공 여부와 이미지 입력 제한은 출처 간 서술이 달라 단정하지 않았다. 메모리 여유 계산은 Meta가 밝힌 버퍼(약 2.5~3.5 GiB) 범위를 더한 단순 덧셈이고, 95시간 계산은 배치 1·일정 속도 가정의 어림 계산이다.",
+    "contributions": [
+      {
+        "kind": "comparison",
+        "section": "📊 Glimmer 1.5 벤치마크: 1.0·경쟁 모델과 점수 차이 계산",
+        "excerpt": "배수(16.8배)보다 경쟁 모델과의 점수 차(11.1점·13.7점)가 실제 선택에는 더 도움이 됩니다",
+        "source_ids": [
+          "S2",
+          "S3"
+        ],
+        "added_value": "출처별 점수를 같은 시험끼리 묶어 점수 차를 계산하고, 1.0 대비 배수보다 경쟁 모델과의 점수 차가 선택에 유용함을 짚음"
+      },
+      {
+        "kind": "calculation",
+        "section": "🧮 내 PC에서 돌아갈까: 메모리·속도 계산",
+        "excerpt": "24 GiB 카드에 INT4(22.1 GiB)를 넣으면 단순 뺄셈으로",
+        "source_ids": [
+          "S1",
+          "S2"
+        ],
+        "added_value": "22.1 GiB와 24 GiB 카드의 단순 여유(약 1.9 GiB)에 Meta가 밝힌 실행 버퍼(약 2.5~3.5 GiB)를 더해 24 GiB에서 512K로 제한되는 이유를 대조하고, 258.6÷55.6 속도비, 8,865만 토큰÷258.6 토큰/초 어림 시간을 가정과 함께 계산"
+      },
+      {
+        "kind": "source_synthesis",
+        "section": "🔍 독립 측정과 외부 테스트가 말하는 것",
+        "excerpt": "정확도가 낮은데 환각이 줄었다는 것은 틀린 답을 지어내기보다 답을 아끼는 쪽으로 바뀌었다는 뜻으로 해석할 수 있습니다",
+        "source_ids": [
+          "S1",
+          "S4",
+          "S5"
+        ],
+        "added_value": "Meta 점수 표와 Artificial Analysis 측정(AI Frontier Post), 외부 단일 시험(MindStudio)을 이어 에이전트에는 맞고 지식 질의에는 맞지 않는다는 해석을 도출"
+      },
+      {
+        "kind": "decision_guide",
+        "section": "🛠 어떤 팀에 맞나: 선택·제외 기준",
+        "excerpt": "조건에 맞는 칸에서 시작하고, 마지막 칸의 확인 항목을 직접 해 보시기 바랍니다",
+        "source_ids": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ],
+        "added_value": "하드웨어·작업 유형별로 시도·제외 조건과 먼저 확인할 항목을 표로 정리"
+      }
+    ]
+  },
+  "factcheck": {
+    "claims": 64,
+    "confirmed": 61,
+    "removed": [
+      "열린 가중치는 파인튜닝으로 거절 동작이 제거될 수 있어 공개 체크포인트의 점수가 수정본에도 유지된다고 가정하면 안 된다는 주의가 함께 전해집니다. (어느 출처에도 없음 → Meta 안전 평가 서술로 교체)",
+      "MindStudio는 ... 한 번씩 시험했고 (시험 횟수는 원문에 없음)",
+      "이 글은 이를 단일 실행·자사 제품을 홍보하는 매체의 글로 보고 (원문 본문에 근거 없음 → '한 팀의 사용 기록'으로 수정)"
+    ],
+    "corrected": [
+      "24 GiB 카드 여유 1.9 GiB 계산: Meta 표의 22.1 GiB 에는 실행 버퍼(약 2.5~3.5 GiB)가 빠져 있다는 각주를 반영해 24.6~25.6 GiB 로 다시 계산, 512K 제한과 대조",
+      "FAQ: Artificial Analysis 수치(31점·6점·환각률)를 Meta 설명이 아닌 AI Frontier Post 인용으로 출처 표기",
+      "MindStudio 창작 과제 표현 '평범' → 원문 'stiff and generic' 대조",
+      "images_none_reason: 차트는 HTML/SVG 요소·나머지는 영상임을 원문 HTML 로 확인해 수정"
+    ],
+    "note": "Opus 검증(claude-opus-5-5): S1 Meta 연구 블로그를 WebFetch 와 원문 HTML(curl)로 다시 열어 점수표·양자화 표·속도 표·AA 지수(v5.0.2 34점, 88.65M 토큰)·발표일 메타(article:published_time 2026-12-18)를 대조. S2~S5 를 다시 열어 각 주장과 페이지 게시일(S2·S3·S4 2026-12-18, S5 2026-12-19)이 published 와 같음을 확인. EGRESS_BLOCKED 출처 없음. 계산(16.8배, 점수 차 11.1·25.9·13.7·9.7·1,067, 258.6÷55.6≈4.65, 88.65M÷258.6≈34.3만 초≈95시간, ÷55.6≈443시간, 24−22.1=1.9 GiB 및 버퍼 포함 24.6~25.6 GiB)을 원문 수치로 재계산. Meta API 제공 여부·이미지 1장 제한은 출처 간 차이로 단정하지 않음을 유지."
+  }
+}
