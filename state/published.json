@@ -11164,5 +11164,23 @@
    "https://www.mindstudio.ai/blog/meta-muse-glimmer-1-5-local-coding-agent"
   ],
   "draft_id": "20261220_070437_1"
+ },
+ {
+  "date": "2026-12-20",
+  "title": "🤖 Raycast Agents 공개: Mac에서 Claude·ChatGPT 구독으로 코딩 에이전트를 돌릴 때 알아둘 조건",
+  "topic": "Introducing Raycast Agents (Raycast, 2026-12-17) / 9to5Mac 보도",
+  "category": "AI 도구",
+  "source_url": "https://www.raycast.com/blog/introducing-raycast-agents.md",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/12/raycast-agents-mac-claudechatgpt.html"
+  },
+  "sources": [
+   "https://www.raycast.com/blog/introducing-raycast-agents.md",
+   "https://www.raycast.com/changelog/macos/2-18.md",
+   "https://9to5mac.com/2026/12/18/raycast-agents-mac-claude-code-codex",
+   "https://9to5mac.com/2026/12/07/raycast-can-now-automate-tasks-across-websites-and-your-mac/",
+   "https://www.raycast.com/agents"
+  ],
+  "draft_id": "20261220_071157_2"
  }
 ]
