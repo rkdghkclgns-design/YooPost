@@ -11234,5 +11234,25 @@
    "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html"
   ],
   "draft_id": "20261220_073306_5"
+ },
+ {
+  "date": "2026-12-20",
+  "title": "🧭 미 노동부 SI Workforce Hub 출범: \"AI는 일자리를 바꾼다\"는 첫 결론, 어디까지 믿을까",
+  "topic": "SI Workforce Hub — Trump admin launches AI workforce hub to track impacts on the labor market (미 노동부·백악관 SI Force, 2026-12-16)",
+  "category": "AI 인사이트",
+  "source_url": "https://www.nextgov.com/artificial-intelligence/2026/12/trump-admin-launches-ai-workforce-hub-track-impacts-labor-market/417845/",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/12/si-workforce-hub-ai.html"
+  },
+  "sources": [
+   "https://www.nextgov.com/artificial-intelligence/2026/12/trump-admin-launches-ai-workforce-hub-track-impacts-labor-market/417845/",
+   "https://www.clickorlando.com/business/2026/12/16/the-trump-administration-has-started-tracking-how-ai-is-changing-us-jobs-to-try-to-address-fears/",
+   "https://fedscoop.com/labor-white-house-ai-workforce-hub/",
+   "https://businesstoday.in/technology/story/us-launches-si-workforce-hub-with-openai-google-microsoft-what-it-says-about-ai-jobs-573859-2026-12-17",
+   "https://www.shrm.org/about/press-room/shrm-named-founding-partner-of-dol-led-si-workforce-hub",
+   "https://www.anthropic.com/research/economic-index-december-2026-report",
+   "https://www.cnbc.com/2026/12/10/ai-entry-level-jobs-us-economy.html"
+  ],
+  "draft_id": "20261220_073944_6"
  }
 ]
