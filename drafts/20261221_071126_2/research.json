@@ -1,0 +1,101 @@
+{
+ "topic": "Skydive Windows 지원과 Plus·Business Standard 무료 체험 (OpenAI Skydive holiday promo, 2026-12-18)",
+ "source_url": "https://help.openai.com/en/articles/20001753",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Skydive holiday promo",
+   "url": "https://help.openai.com/en/articles/20001753",
+   "publisher": "OpenAI Help Center",
+   "published": "2026-12-18",
+   "official": true,
+   "published_note": "페이지에는 달력 날짜 없이 'Updated: 11 hours ago'(페이지 내부 updatedAt=2026-12-20 10:51 UTC, 마지막 수정 시각)만 표시. 2026-12-18 은 페이지 표기가 아니라, 같은 프로모션을 보도한 Unite.AI 기사(article:published_time 2026-12-18T19:11:10-05:00)와 OpenAI 'Meet Skydive' 의 'Update on December 18, 2026'(Windows 추가) 문구로 뒷받침한 날짜. 첫 게시일은 미확인."
+  },
+  {
+   "id": "S2",
+   "title": "Using Skydive on Mac and Windows",
+   "url": "https://help.openai.com/en/articles/20001745-using-skydive-on-mac-and-windows",
+   "publisher": "OpenAI Help Center",
+   "published": "2026-12-18",
+   "official": true,
+   "published_note": "페이지에는 'Updated: 14 hours ago'(updatedAt=2026-12-20 08:05 UTC)만 표시. 2026-12-18 은 Windows 지원일(S3 업데이트 문구)에 맞춘 값이며 페이지 표기 날짜가 아님."
+  },
+  {
+   "id": "S3",
+   "title": "Meet Skydive (2026-12-18 Windows update)",
+   "url": "https://openai.com/index/meet-skydive/",
+   "publisher": "OpenAI",
+   "published": "2026-12-18",
+   "official": true,
+   "published_note": "페이지 표기 December 14, 2026 게시, 'Update on December 18, 2026' 문구 있음 — published 는 업데이트일 기준."
+  },
+  {
+   "id": "S4",
+   "title": "OpenAI Brings Skydive to Windows with Temporary Free Access",
+   "url": "https://www.unite.ai/openai-brings-skydive-to-windows-with-temporary-free-access/",
+   "publisher": "Unite.AI",
+   "published": "2026-12-18",
+   "official": false,
+   "published_note": "페이지 표기 December 18, 2026 (article:published_time 2026-12-18) 일치."
+  }
+ ],
+ "images": [
+  {
+   "id": "I1",
+   "image_url": "https://images.ctfassets.net/kftzwdyauwt9/2LaaQFnFdEFT1Zd8U65sKK/8fed9d66c4e8fb2bf42c392b73e89992/skydive-chatgpt-entry-point.png?w=1200&q=90&fm=png",
+   "page_url": "https://openai.com/index/meet-skydive/",
+   "caption": "Windows 에서 시작하는 순서: ChatGPT 데스크톱 앱 사이드바 맨 아래의 Skydive 아이콘과 Open Skydive 안내",
+   "credit": "OpenAI"
+  }
+ ],
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "Skydive 가 Windows 에 열린 지금, 내 요금제·지역·시작 날짜로 무료 체험에서 얼마나 쓸 수 있는가?",
+  "limitations": "문서와 보도만 읽었고 직접 실행하지 않음. Windows 최소 버전·초기화의 시·분 단위 규칙·점진 적용 시점은 미확인. 날짜별 시간 표는 7일 초기화 규칙에 대입한 필자 계산 예시이며, 시각 단위 규칙이 없어 경계일(12월 26일)은 표에서 제외. 유료 플랜 주당 시간은 허용량 전체를 Skydive 에만 쓸 때의 최대치. 도움말 페이지에는 달력 날짜 없이 상대 시각(마지막 수정 2026-12-20)만 표시되어 12월 18일은 OpenAI 소개 페이지 업데이트 문구와 매체 보도에 근거함.",
+  "contributions": [
+   {
+    "kind": "decision_guide",
+    "section": "🆓 무료 체험 조건 읽기: 내가 대상인지 판단하는 순서",
+    "excerpt": "세 가지 질문으로 가려집니다. 첫째, 요금제가 **ChatGPT Plus** 인가 **Business Sta",
+    "source_ids": [
+     "S1"
+    ],
+    "added_value": "대상 여부를 요금제·지역·계정 선택 세 질문으로 환산하고 표로 상황별 행동을 정리"
+   },
+   {
+    "kind": "calculation",
+    "section": "🧮 무료 1시간을 날짜별로 계산해 보기",
+    "excerpt": "60분은 3,000 크레딧에 해당하지만, 무료 체험은 Codex 사용량과 별도로 집계되는 **전용 한도**이",
+    "source_ids": [
+     "S2",
+     "S1"
+    ],
+    "added_value": "7일 초기화 규칙에 날짜를 대입해 첫 사용일별 최대 무료 시간을 계산하고 크레딧 환산을 덧붙임"
+   },
+   {
+    "kind": "comparison",
+    "section": "📊 무료 체험과 유료 플랜, 한도를 같은 눈금으로 비교",
+    "excerpt": "표의 시간을 1시간으로 나눈 단순 계산입니다. 유료 플랜의 사용량은 **ChatGPT Work·Codex 와",
+    "source_ids": [
+     "S3",
+     "S1"
+    ],
+    "added_value": "프로모션·유료 플랜 한도를 같은 속도 기준 주당 시간으로 맞추고 배수와 공유 한도 차이를 제시"
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 52,
+  "confirmed": 52,
+  "removed": [
+   "매체 보도는 자체 데스크톱 소프트웨어 평가에서 작업당 평균 약 2분 대 11분이라고 전했습니다. (→ 공식 S3 의 OSWorld 2.1 '약 11분→약 2분' 문장으로 통합, 매체 단독 수치 표현 삭제)",
+   "소개 페이지의 수치는 모두 약(about) 값이라는 점을 감안해 읽어야 합니다. (S3 에 'about' 표기 없음 — '허용량 전체를 Skydive 에만 쓸 때' 기준으로 수정, 표의 '약' 삭제)",
+   "날짜별 표의 '12월 26일 이후' 행 (시·분 단위 초기화 규칙이 문서에 없어 경계 결과 불확정 — 행 삭제, 한계 명시) 및 중복 '12월 28일' 행 (12월 27일~1월 2일 행으로 통합)",
+   "Mac 설정 열기 '앱 내 설정' (확인 안 됨 — '시스템 설정 > 개인정보 보호 및 보안'만 유지)",
+   "화면을 보고 ... 듣기를 켠 동안뿐입니다 중 '화면을 보고' (S2 는 듣기 모드일 때 소리를 듣는다고만 함)",
+   "같은 날 OpenAI 도움말 센터에는 ... 문서가 올라왔습니다 / 무료 체험 문서를 공개했습니다 (도움말 페이지에 게시일 표기 없음 — '같은 날짜 매체 보도와 도움말 문서에 소개'로 수정)",
+   "Mac 처럼 화면 녹화·손쉬운 사용 권한을 따로 켜는 단계는 Windows 쪽 문서에는 적혀 있지 않았습니다. (다음 문단과 중복이라 삭제)"
+  ],
+  "note": "Opus 검증 (claude-opus-5-5): S1~S4 를 WebFetch·curl 로 다시 열어 수치·날짜·요금제·지역·스펙 주장을 하나씩 대조. 확인: 주 1시간 Default 속도, 첫 사용부터 7일 초기화, 종료 2027-01-02 10:00 PT, 7일 미만 시작 시 두 번째 시간 없음, Plus(EEA·영국·스위스 제외)·Business Standard 대상, 자동 적용·점진 적용, Codex 한도와 별도(S1); 분당 50크레딧·초 단위 과금(S2, 50×60=3,000 계산 일치), Action speed 3단계·기본 Balanced, Fastest 는 Pro 500 전용, 5시간/주간 허용량 50% 정지·Continue, ChatGPT Work·Codex 공유, 백그라운드 듣기 차감, Stop Skydive, Esc 두 번, Mac X=최소화, ChatGPT Classic, Microsoft Store, 작업 표시줄 Settings, macOS 26(S2·S1); 12-14 게시·12-18 Windows 업데이트, Pro 100/200/500=5/10/25시간, Fastest 2.7시간, Business Premium 5시간·전 세계, 17×/26×(GPT-6.1 Terra Fast 대비), OSWorld 2.1 약 11분→약 2분, 영상·음성 미보관, 안전 점검 시 기록 보관, 메시지 전송·영구 삭제 전 정지, 한계(S3); 12-18 보도·점진 적용(S4). 수정: '약' 표기 제거, 17×/26× 비교 기준 명시, 2분 대 11분을 공식 출처로 귀속, 날짜 표 경계 행 삭제·KST 종료 시각(1월 3일 03:00, PST=UTC-8 필자 환산) 추가, 50% 정지 조건 문구 정확화. published: S1·S2 도움말 페이지는 상대 시각(마지막 수정 2026-12-20 UTC)만 있어 2026-12-18 은 S3 업데이트 문구·S4 게시일로 뒷받침(sources.published_note 기록, 날짜 새로 짓지 않음). EGRESS_BLOCKED 출처 없음. 이미지: 작성 단계의 '관련 그림 없음' 판단을 고침 — S3 본문의 사이드바 Skydive 진입 화면(1200×675 PNG, HTTP 200 image/png 확인)을 I1 로 추가하고 'Windows 에서 시작하는 순서' 첫 문단 뒤에 배치(그림은 OpenAI 소개 페이지 화면으로, Mac/Windows 구분은 그림에 표시되지 않음)."
+ }
+}
