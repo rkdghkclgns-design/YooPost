@@ -1,0 +1,140 @@
+{
+ "topic": "Cotton Bill to Tighten Chip Export Controls Passes Senate (Sen. Tom Cotton, 2026-12-20) / Yahoo Finance·TNW·Fox Business 보도 — 상원 AI 칩 수출통제 패키지 통과",
+ "source_url": "https://www.cotton.senate.gov/news/press-releases/cotton-bill-to-tighten-chip-export-controls-passes-senate/",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Cotton Bill to Tighten Chip Export Controls Passes Senate",
+   "url": "https://www.cotton.senate.gov/news/press-releases/cotton-bill-to-tighten-chip-export-controls-passes-senate/",
+   "publisher": "Sen. Tom Cotton 의원실",
+   "published": "2026-12-20",
+   "official": true
+  },
+  {
+   "id": "S2",
+   "title": "Warren Statement on Passage of Export Control Bills",
+   "url": "https://www.banking.senate.gov/newsroom/minority/warren-statement-on-passage-of-export-control-bills/",
+   "publisher": "미 상원 은행위 소수당(Warren)",
+   "published": "2026-12-20",
+   "official": true
+  },
+  {
+   "id": "S3",
+   "title": "Senate passes chip export control legislation, sends package to House",
+   "url": "https://finance.yahoo.com/markets/article/senate-passes-chip-export-control-legislation-sends-package-to-house-162220496.html",
+   "publisher": "Yahoo Finance",
+   "published": "2026-12-20",
+   "official": false
+  },
+  {
+   "id": "S4",
+   "title": "US Senate passes AI chip export curbs, and the House may vote Monday",
+   "url": "https://thenextweb.com/news/senate-passes-chip-export-controls-overwatch-match-chip-security-act",
+   "publisher": "The Next Web",
+   "published": "2026-12-20",
+   "official": false
+  },
+  {
+   "id": "S5",
+   "title": "Senate passes bipartisan AI chip export controls targeting China, sends package to House",
+   "url": "https://www.foxbusiness.com/politics/senate-passes-bipartisan-ai-chip-export-controls-targeting-china-sends-package-house",
+   "publisher": "Fox Business",
+   "published": "2026-12-20",
+   "official": false
+  },
+  {
+   "id": "S6",
+   "title": "Senate passes AI OVERWATCH, Chip Security and MATCH Acts before Monday House vote",
+   "url": "https://startupfortune.com/senate-passes-ai-overwatch-chip-security-and-match-acts-before-monday-house-vote/",
+   "publisher": "Startup Fortune",
+   "published": "2026-12-21",
+   "official": false
+  },
+  {
+   "id": "S7",
+   "title": "Chip export control bills in peril after House vote on NDAA",
+   "url": "https://www.cnbc.com/2026/12/10/congress-tries-to-squeeze-chip-export-controls-through-year-end-logjam.html",
+   "publisher": "CNBC",
+   "published": "2026-12-10",
+   "official": false
+  },
+  {
+   "id": "S8",
+   "title": "The week of Dec. 14-18: What happened, what matters, what's next",
+   "url": "https://www.informationweek.com/machine-learning-ai/the-week-of-dec-14-18-what-happened-what-matters-what-s-next",
+   "publisher": "InformationWeek",
+   "published": "2026-12-18",
+   "official": false
+  },
+  {
+   "id": "S9",
+   "title": "Banks Secures AI OVERWATCH Act in Senate NDAA",
+   "url": "https://www.banks.senate.gov/?p=11620",
+   "publisher": "Sen. Jim Banks 의원실",
+   "published": "2026-07-14",
+   "official": true
+  }
+ ],
+ "images": [],
+ "images_none_reason": "출처가 의원실 보도자료·성명과 텍스트 기사뿐이며 법안 내용을 보여 주는 본문 도표·스크린샷이 없습니다(TNW 본문 사진은 Unsplash의 국회의사당·성조기 풍경 사진, 의원실 페이지는 본문 그림 없음).",
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "상원이 통과시킨 AI 칩 수출통제 패키지의 세 법안은 각각 무엇을 겨냥하고, 하원 표결 전 확정된 것과 아닌 것은 무엇인가",
+  "limitations": "법안 원문(congress.gov 접속 불가)과 최종 조문을 직접 읽지 못해 조문 내용은 의원실 발표·매체 보도 기준입니다. 하원 표결(12월 21일 예정)은 작성 시점에 열리지 않았고 발행 뒤 결과가 바뀔 수 있습니다. 직접 실행·실측은 없습니다.",
+  "contributions": [
+   {
+    "kind": "source_synthesis",
+    "section": "🕰 NDAA에서 떨어져 나온 경위",
+    "excerpt": "12월 17일 러트닉 장관의 발언은 **행정부 규칙**이고, 이번 패키지는 **법률**이라는 차이가 있습니다. InformationWeek에 따르면 장관은 칩 제",
+    "source_ids": [
+     "S5",
+     "S7",
+     "S8"
+    ],
+    "added_value": "국방수권법 부결, 장관 규칙 발언, 상원 통과를 한 시간표로 연결하고 규칙과 법률의 차이를 구분"
+   },
+   {
+    "kind": "comparison",
+    "section": "🧩 세 법안은 각각 무엇을 겨냥하나",
+    "excerpt": "**AI OVERWATCH Act**의 범위는 보도마다 표현이 다릅니다. TNW는 중국·이란·쿠바·북한 같은 적대국으로의 최상위 칩 수출을 막는다고 썼습니다.",
+    "source_ids": [
+     "S1",
+     "S2",
+     "S4",
+     "S6",
+     "S9"
+    ],
+    "added_value": "세 법안을 규율 단계(허가·사후 감시·장비)별로 비교하고, 18개월 조항처럼 이전 판본에만 확인되는 내용을 최종본과 구분"
+   },
+   {
+    "kind": "decision_guide",
+    "section": "🏭 업계와 동맹국에는 어떤 질문이 남나",
+    "excerpt": "아래는 보도된 사실에서 끌어낸 **해석**이며, 법이 어떻게 시행될지는 아직 모릅니다.",
+    "source_ids": [
+     "S4",
+     "S8"
+    ],
+    "added_value": "독자 상황별로 먼저 확인할 항목과 근거를 표로 제시(해석임을 명시)"
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 44,
+  "confirmed": 38,
+  "removed": [
+   "Startup Fortune은 엔비디아 법무총괄 팀 테터(Tim Teter)가 12월 2일 약 9시간 반 동안 선서 증언을 했다고 썼습니다. (기사 본문이 아닌 관련 기사 소개문에만 있음)",
+   "두 매체의 날짜는 서로 다른 인물을 가리키므로 충돌하지는 않지만, 청문회 내용 자체는 이번에 원문으로 확인하지 못했습니다.",
+   "CNBC는 세 법안이 힘을 얻은 배경으로 엔비디아 임원과 관련된 의혹 보도를 언급했지만 (CNBC가 법안 배경으로 엮었다는 근거 부족·의혹 비사실 원칙 — 일반 주의 문장으로 대체)",
+   "TNW는 민사 처벌 금액이 공개되지 않았다고 밝혔습니다. (TNW 본문에 없음 — Fox Business의 '표수·최종 조문 미공개'로 대체)",
+   "엔비디아·중국 정부의 반응: TNW 기사에는 두 쪽의 입장이 없습니다. (중국 쪽 언급 근거 없음 — Startup Fortune의 '엔비디아 공개 답변 없음'으로 대체)"
+  ],
+  "corrected": [
+   "'재적 3분의 2' → '표결 참여 의원 3분의 2'(Startup Fortune: two-thirds of the members voting; Fox·Yahoo: two-thirds)",
+   "코튼 의원실이 '반대 없이 통과라고만 적음' → 원문 'unanimously passed'(만장일치)",
+   "공동 발의자 22명(단독 Chip Security Act, 코튼 의원실 명단 확인) vs 7명(S.6088, TNW) — 서로 다른 법안 수치로 확정, '불일치' 표현 정리",
+   "AI OVERWATCH 18개월: Startup Fortune 재인용만이던 것을 뱅크스 의원실 7월 14일 발표(S9)로 확인 — 단 국방수권법 상원안 판본 기준, 최종 패키지 반영 여부는 미확인으로 명시",
+   "NDAA에서 분리 처리: '보도를 연결한 해석' → TNW·Startup Fortune이 직접 보도한 사실로"
+  ],
+  "note": "Opus 검증(claude-opus-5-5). S1·S2·S3·S4·S5·S6·S7·S8 을 WebFetch·curl 로 다시 열어 본문 대조, 추가 검색으로 S9(뱅크스 의원실) 확인·추가. published: S1·S2 2026-12-20, S3 Sun Dec 20 1:21 PM CST, S4 Dec 20 6:15 pm GMT, S5 Dec 20 11:49 a.m. EST, S7 Dec 10 11:53 AM EST, S8 페이지 표기 December 18, 2026(datePublished 2026-12-18T19:48Z — 주간 'Dec. 14-18' 은 제목일 뿐 발행일과 일치) — 모두 일치. S6 Startup Fortune: 기사 표기 'Dec 21, 2026 · 1:28 AM', meta article:published_time 2026-12-21T01:28:36+05:30 으로 published 2026-12-21 은 페이지 표기와 일치; 헤더의 'Dec 20 · 10:18/10:28 PM'은 사이트 실시간 시계(접속자 표시 옆)로 기사 날짜가 아님. S6 은 1차 근거가 아니므로 출처 표시한 보조 설명(보고 의무·음성 표결 언급·오후 4시·1월 재시작·엔비디아 무응답)에만 사용. congress.gov(EGRESS_BLOCKED) 미사용 — S.6088 번호는 TNW 본문과 Yahoo Finance 의 congress.gov 링크로 확인, 조문 내용은 의원실 발표·매체 기준으로 표시. 하원 표결은 작성 시점(미국 12월 20일) 미실시 — 검색으로 결과 보도 없음 확인, '예정'·발행 뒤 변동 가능 표시. CNBC 의 엔비디아 CEO 관련 의혹은 사실로 쓰지 않음(본문에서 CNBC 의혹 언급 삭제)."
+ }
+}
