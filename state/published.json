@@ -11289,5 +11289,40 @@
    "https://www.androidheadlines.com/2026/12/openai-gpt-live-1-2-chatgpt-live-video-voice.html"
   ],
   "draft_id": "20261221_070428_1"
+ },
+ {
+  "date": "2026-12-21",
+  "title": "🎙 AASIST4 음성 딥페이크 탐지기, 15개 벤치마크 오류율 4.05%는 어디까지 믿을 수 있나",
+  "topic": "AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks",
+  "category": "AI 논문 분석",
+  "source_url": "https://arxiv.org/abs/2612.23279",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/12/aasist4-15-405.html"
+  },
+  "sources": [
+   "https://arxiv.org/abs/2612.23279",
+   "https://arxiv.org/html/2612.23279",
+   "https://huggingface.co/papers/2612.23279",
+   "https://letsdatascience.com/news/aasist4-speech-deepfake-detector-cuts-pooled-error-fourfold-afee6189",
+   "https://huggingface.co/lab260/AASIST4"
+  ],
+  "draft_id": "20261221_071906_3"
+ },
+ {
+  "date": "2026-12-21",
+  "title": "🪟 Skydive Windows 합류와 무료 1시간, 내가 대상인지 날짜로 계산해 보기",
+  "topic": "Skydive Windows 지원과 Plus·Business Standard 무료 체험 (OpenAI Skydive holiday promo, 2026-12-18)",
+  "category": "AI 도구",
+  "source_url": "https://help.openai.com/en/articles/20001753",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/12/skydive-windows-1.html"
+  },
+  "sources": [
+   "https://help.openai.com/en/articles/20001753",
+   "https://help.openai.com/en/articles/20001745-using-skydive-on-mac-and-windows",
+   "https://openai.com/index/meet-skydive/",
+   "https://www.unite.ai/openai-brings-skydive-to-windows-with-temporary-free-access/"
+  ],
+  "draft_id": "20261221_071126_2"
  }
 ]
