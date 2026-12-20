@@ -1,0 +1,104 @@
+{
+ "topic": "AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks",
+ "source_url": "https://arxiv.org/abs/2612.23279",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks (arXiv abstract)",
+   "url": "https://arxiv.org/abs/2612.23279",
+   "publisher": "arXiv (lab260·BitmanagerAI)",
+   "published": "2026-12-14",
+   "official": true
+  },
+  {
+   "id": "S2",
+   "title": "AASIST4 (arXiv HTML full text)",
+   "url": "https://arxiv.org/html/2612.23279",
+   "publisher": "arXiv (lab260·BitmanagerAI)",
+   "published": "2026-12-14",
+   "official": true
+  },
+  {
+   "id": "S3",
+   "title": "AASIST4 — Hugging Face Papers",
+   "url": "https://huggingface.co/papers/2612.23279",
+   "publisher": "Hugging Face",
+   "published": "2026-12-18",
+   "official": false
+  },
+  {
+   "id": "S4",
+   "title": "AASIST4 Speech Deepfake Detector Cuts Pooled Error Fourfold Across 15 Benchmarks",
+   "url": "https://letsdatascience.com/news/aasist4-speech-deepfake-detector-cuts-pooled-error-fourfold-afee6189",
+   "publisher": "Let's Data Science",
+   "published": "2026-12-18",
+   "official": false
+  },
+  {
+   "id": "S5",
+   "title": "lab260/AASIST4 model card",
+   "url": "https://huggingface.co/lab260/AASIST4",
+   "publisher": "lab260·BitmanagerAI (Hugging Face)",
+   "published": "",
+   "official": true
+  }
+ ],
+ "images": [
+  {
+   "id": "I1",
+   "image_url": "https://arxiv.org/html/2612.23279v1/aug_spectrograms.png",
+   "page_url": "https://arxiv.org/html/2612.23279",
+   "caption": "증강 파이프라인: 코덱 프리셋과 파형 변환을 적용한 진짜 발화의 스펙트로그램",
+   "credit": "Borodin et al., AASIST4 (arXiv 2612.23279) Figure 3"
+  },
+  {
+   "id": "I2",
+   "image_url": "https://arxiv.org/html/2612.23279v1/transfer_ovr.png",
+   "page_url": "https://arxiv.org/html/2612.23279",
+   "caption": "미학습 생성기 한계: 생성기 계열 간 일대다 전이 행렬",
+   "credit": "Borodin et al., AASIST4 (arXiv 2612.23279) Figure 8"
+  }
+ ],
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "AASIST4의 오류율 4.05%는 어떤 조건의 수치이며, 우리 서비스에 도입해도 되는가?",
+  "limitations": "직접 모델을 실행하지 않았고 논문·모델 카드·기사에 적힌 저자 보고값만 사용했다. 작성자는 95쪽 보고서의 앞부분만 읽었고, 검증자가 arXiv HTML 전문에서 본문의 수치를 다시 찾아 대조했으나 한계·윤리·결론 절을 정독하지는 않았다. 표 14·12를 이은 단계 비교(셋째 단계에 층 집계 변화가 섞임), 데이터 비율(79.5%·71.4%)과 GPU 환산(1,236÷6≈206시간≈8.6일, 병렬 가정)은 글쓴이의 계산·해석이다.",
+  "contributions": [
+   {
+    "kind": "comparison",
+    "section": "🔬 80개 모델이 알려 준 것: 무엇이 성능을 만들었나",
+    "excerpt": "표를 이어서 읽어 보면 **가장 큰 낙폭은 데이터 교체 단계**입니다. 18.93%에서 7.31%로 11.62%p 줄었고, 백엔드는 1.22%p, 프런트엔드는 2.04%p를 더 줄였습니다.",
+    "source_ids": [
+     "S2"
+    ],
+    "added_value": "서로 다른 표(14·12)의 통합 EER을 한 줄로 이어 데이터·백엔드(+가중 층 집계)·프런트엔드 단계별 개선폭(11.62·1.22·2.04%p)을 비교하고, 엄밀한 분해가 아님을 명시"
+   },
+   {
+    "kind": "calculation",
+    "section": "🧠 구조와 학습 데이터: 무엇을 얼마나 먹였나",
+    "excerpt": "이 표를 계산해 보면 학습 데이터의 균형이 한쪽으로 치우쳐 있음을 알 수 있습니다. 가짜 20,848시간과 진짜 5,374시간",
+    "source_ids": [
+     "S2",
+     "S5"
+    ],
+    "added_value": "표 1의 시간 수치로 가짜 비율 79.5%(20,848/26,222)·대형 합성 코퍼스 비중 71.4%(14,882/20,848, 논문 본문의 71%와 일치)와 GPU 시간당 환산(1,236÷6≈206시간, 병렬 가정)을 계산해 데이터 불균형과 학습 규모를 드러냄"
+   },
+   {
+    "kind": "decision_guide",
+    "section": "🛠 실전 판단: 우리 서비스에 쓸 수 있나",
+    "excerpt": "아래 기준은 논문과 모델 카드의 수치로 만든 판단 틀이며, 직접 모델을 돌려 얻은 결과가 아닙니다. 핵심은 ",
+    "source_ids": [
+     "S2",
+     "S5"
+    ],
+    "added_value": "라이선스·음성 조건·오류 비용별 도입 판단 표와 임계값 재보정 절차 제안"
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 74,
+  "confirmed": 74,
+  "removed": [],
+  "note": "Opus 검증 (claude-opus-5-5). arXiv abs·HTML 전문(curl로 전체 텍스트 추출해 표 1·12·14, 4.5~4.7절, 4.6.2~4.6.3절, 5.1·5.5절, 6.2~6.3절, 서론 수치를 원문과 대조), HF Papers 페이지, HF 모델 카드 README(라이선스 cc-by-nc-4.0, 581M, 임계값, 6×A100 1,236 GPU-hours, 전처리, 한계·범위 밖), Let's Data Science 기사(WebFetch, 2026-12-18)를 다시 열어 확인. 74개 중 69개는 그대로 확인, 5개 수정 후 확인: ①HF Papers 날짜 12월16일→발표 12월14일·일간 등록 12월18일(S3 published 2026-12-18로 정정) ②업보트 98→99(확인 시점 명시) ③'본문 95쪽'→'부록 포함 95쪽' ④단계 비교표 셋째 행에 가중 층 집계 변화가 섞임을 표시하고 행 설명 정정 ⑤'데이터셋 9개 10~44%'를 Arena가 아닌 저자 자체 평가로 정정. 작성자 계산 재대조: 20,848/26,222=79.5%, 14,882/20,848=71.4%(논문 본문 71%와 일치), 18.93−7.31=11.62·7.31−6.09=1.22·6.09−4.05=2.04%p, 16.3/4.05≈4.0, 11.29/7.07≈1.60, 1,236÷6≈206h≈8.6일 — 모두 맞고 본문에 계산·해석·가정임을 표시. 표 12의 AASIST4 행(세트별 0.05·0.00·0.98·4.51·8.09·10.34, micro 4.05·macro 2.15) 열 대응 확인. 인용 이미지 2개 image/png 확인. EGRESS_BLOCKED 출처 없음(LDS는 curl 403이었으나 WebFetch로 읽음)."
+ }
+}
