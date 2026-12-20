@@ -11346,5 +11346,24 @@
    "https://www.banks.senate.gov/?p=11620"
   ],
   "draft_id": "20261221_072648_4"
+ },
+ {
+  "date": "2026-12-21",
+  "title": "🔒 ServiceNow AI Platform 샌드박스 탈출 CVE-2026-138442: 제한적 악용 보고, 내 인스턴스는 무엇부터 볼까",
+  "topic": "CVE-2026-138442: ServiceNow AI Platform unauthenticated sandbox escape (CVE record 2026-12-17) / The Hacker News·SOCRadar 보도",
+  "category": "AI 보안",
+  "source_url": "https://cveawg.mitre.org/api/cve/CVE-2026-138442",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/12/servicenow-ai-platform-cve-2026-138442.html"
+  },
+  "sources": [
+   "https://cveawg.mitre.org/api/cve/CVE-2026-138442",
+   "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+   "https://socradar.io/blog/servicenow-ai-platform-sandbox-escape-cve-2026-138442/",
+   "https://letsdatascience.com/news/servicenow-patches-critical-ai-platform-sandbox-escape-explo-3e7abe73",
+   "https://dailysecurityreview.com/resources/servicenow-sandbox-escape-cve-2026-138442-exploited-before-patch/",
+   "https://www.csoonline.com/article/4198993/servicenows-sandbox-escape-rce-hole-now-exploited-in-the-wild.html"
+  ],
+  "draft_id": "20261221_073511_5"
  }
 ]
