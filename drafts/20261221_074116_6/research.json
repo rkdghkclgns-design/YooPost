@@ -1,0 +1,127 @@
+{
+  "topic": "Anthropic's $17B chip deal takes shape (Semafor, 2026-12-17) — Anthropic의 약 170억 달러 Nvidia 칩 구매 대출 협의와 Nvidia 25% 잔존가치 지원",
+  "source_url": "https://www.semafor.com/article/12/17/2026/anthropics-17b-chip-deal-takes-shape",
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Anthropic's $17B chip deal takes shape",
+      "url": "https://www.semafor.com/article/12/17/2026/anthropics-17b-chip-deal-takes-shape",
+      "publisher": "Semafor",
+      "published": "2026-12-17",
+      "official": false
+    },
+    {
+      "id": "S2",
+      "title": "AI cash crunch intensifies as Anthropic, OpenAI seek new funds",
+      "url": "https://www.semafor.com/article/12/16/2026/ai-cash-crunch-intensifies-as-anthropic-openai-seek-new-funds",
+      "publisher": "Semafor",
+      "published": "2026-12-16",
+      "official": false
+    },
+    {
+      "id": "S3",
+      "title": "Anthropic Seeks $17 Billion Debt Deal to Buy Nvidia Chips",
+      "url": "https://news.bgov.com/delaware-brief/anthropic-seeks-17-billion-debt-deal-to-buy-nvidia-chips-1",
+      "publisher": "Bloomberg Government (Bloomberg News)",
+      "published": "2026-12-16",
+      "official": false
+    },
+    {
+      "id": "S4",
+      "title": "Anthropic in Talks to Raise ~$17B From Goldman, Apollo and Blackstone for Nvidia Chips",
+      "url": "https://aiweekly.co/alerts/anthropic-in-talks-to-raise-17b-from-goldman-apollo-and-blackstone-for-nvidia",
+      "publisher": "AI Weekly",
+      "published": "2026-12-16",
+      "official": false
+    },
+    {
+      "id": "S5",
+      "title": "Goldman Sachs, Apollo and Blackstone weigh $17 billion chip debt deal for Anthropic",
+      "url": "https://oodaloop.com/briefs/cyber/goldman-sachs-apollo-and-blackstone-weigh-17-billion-chip-debt-deal-for-anthropic/",
+      "publisher": "OODAloop",
+      "published": "2026-12-17",
+      "official": false
+    },
+    {
+      "id": "S6",
+      "title": "NVIDIA AI Factory Compute Is Becoming an Investable Asset Class",
+      "url": "https://blogs.nvidia.com/blog/nvidia-ai-factory-compute/",
+      "publisher": "NVIDIA Blog",
+      "published": "2026-08-11",
+      "official": true
+    },
+    {
+      "id": "S7",
+      "title": "Six finance giants back Nvidia's $500bn plan to fund the AI buildout",
+      "url": "https://thenextweb.com/news/nvidia-500bn-compute-financing-platforms",
+      "publisher": "TNW",
+      "published": "2026-08-11",
+      "official": false
+    },
+    {
+      "id": "S8",
+      "title": "Nvidia $500 billion AI financing (Bloomberg, republished)",
+      "url": "https://fortune.com/2026/08/11/nvidia-500-billion-ai-financing/",
+      "publisher": "Fortune",
+      "published": "2026-08-11",
+      "official": false
+    }
+  ],
+  "images": [],
+  "images_none_reason": "공식 출처(Nvidia 블로그)의 본문에는 대표 로고 이미지만 있고 내용을 보여 주는 도표·스크린샷이 없으며, 보도 기사들은 글자 중심이라 인용할 본문 그림이 없습니다.",
+  "editorial": {
+    "standard_version": 1,
+    "reader_question": "Anthropic의 170억 달러 칩 대출에서 Nvidia의 25% 지원은 칩 가치 하락 시 손실을 실제로 얼마나 막아 주는가?",
+    "limitations": "직접 실행·실측은 없다. 계산은 대출금=담보 취득가, 선수금·이자·상환 무시, 지원이 최초 손실을 흡수한다는 가정에 기반한 설명용이며 실제 계약 조건은 공개되지 않았다. 협의는 초기 단계이고 보도마다 담보 구조 설명이 다르다. Bloomberg 원문은 유료·일부만 읽었다.",
+    "contributions": [
+      {
+        "kind": "calculation",
+        "section": "🧮 25% 지원을 숫자로 검산해 보기",
+        "excerpt": "지원은 가치가 25% 내려가는 지점까지만 손실을 가려 줍니다. 그 아래로 내려가면 손실 증가분은 전부 대출자 몫이 됩니다.",
+        "source_ids": [
+          "S1",
+          "S6"
+        ],
+        "added_value": "170억 달러×25%=42억 5,000만 달러와 하락률별 잔여 손실 표로, 25%라는 숫자가 어느 하락 구간까지 유효한지 독자가 직접 가늠하게 한다."
+      },
+      {
+        "kind": "source_synthesis",
+        "section": "🔁 순환 금융 우려: 같은 사실을 세 곳은 어떻게 읽었나",
+        "excerpt": "세 층위를 겹쳐 보면 ‘25%’는 안전장치이면서 동시에 공급자의 이해관계가 거래 안에 들어와 있다는 표시",
+        "source_ids": [
+          "S1",
+          "S6",
+          "S7",
+          "S8"
+        ],
+        "added_value": "Nvidia 원문, TNW·Fortune의 비판, Semafor의 시장 관찰을 서로 다른 층위로 구분해 하나의 해석으로 연결한다."
+      },
+      {
+        "kind": "decision_guide",
+        "section": "✅ 독자 상황별로 무엇을 지켜볼까",
+        "excerpt": "최종 담보 구조(칩 자체인지 차입자 신용인지), 지원이 최초 손실 방식인지, 금리와 만기가 공개되는지 확인하세요.",
+        "source_ids": [
+          "S3",
+          "S4",
+          "S6"
+        ],
+        "added_value": "독자 유형별로 지금 판단을 바꿀 근거와 앞으로 확인할 조건, 제외 조건을 분리해 제시한다."
+      }
+    ]
+  },
+  "factcheck": {
+    "claims": 42,
+    "confirmed": 42,
+    "removed": [],
+    "corrected": [
+      "도입·요약: 주선사·첫 사례 주장을 '보도에 따르면'·'Semafor는 ~라고 전했습니다'로 귀속",
+      "요약·FAQ: 논평 거절·무응답을 OODAloop 요약으로 귀속(블룸버그 공개분엔 논평 없음)",
+      "표·검산 문단: Nvidia 25%를 '사실상 받쳐 줄 것(익명 관계자)'으로 Semafor 원문 표현에 맞춤",
+      "Fortune: '채권이나 사모 증권' → 원문대로 '부채를 일으켜 연산 자원을 고객에게 임대'",
+      "TNW: '비구속' 삭제(원문은 MOU만 체결)",
+      "H100 문단: 칩 세대 위험 요약을 AI Weekly로 명시",
+      "Broadcom 비교: 원문에 없는 '칩 공급자인' 수식어 삭제, 420억(Semafor)·630억(OODAloop 10월) 합산하지 않음 유지"
+    ],
+    "note": "Opus 검증(claude-opus-5-5): S1~S8 전부 다시 열어 확인, EGRESS_BLOCKED 없음. 각 출처 published 가 페이지 날짜와 일치(S1 12-17, S2 12-16, S3 12-16, S4 12-16, S5 12-17, S6~S8 08-11). 블룸버그 원문은 BGov 공개분만 읽음. 담보 구조는 AI Weekly만 '칩 자체 담보'라 하고 OODAloop·Semafor엔 없어 불확실 표기 유지. 25% 하락률 표·42.5억·비율·임대료 상승률은 직접 계산(가정 표기 확인). editorial v1: 계산식·가정·한계를 원문과 대조, contributions 3종 본문 발췌 존재 확인."
+  }
+}
