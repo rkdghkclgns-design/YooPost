@@ -1,0 +1,103 @@
+{
+ "topic": "CVE-2026-138442: ServiceNow AI Platform unauthenticated sandbox escape (CVE record 2026-12-17) / The Hacker News·SOCRadar 보도",
+ "source_url": "https://cveawg.mitre.org/api/cve/CVE-2026-138442",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "CVE-2026-138442: ServiceNow AI Platform unauthenticated sandbox escape (CVE record)",
+   "url": "https://cveawg.mitre.org/api/cve/CVE-2026-138442",
+   "publisher": "CVE Program (ServiceNow CNA)",
+   "published": "2026-12-17",
+   "official": true
+  },
+  {
+   "id": "S2",
+   "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
+   "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+   "publisher": "The Hacker News",
+   "published": "2026-12-18",
+   "official": false
+  },
+  {
+   "id": "S3",
+   "title": "ServiceNow AI Platform Sandbox Escape Exploited for Code Execution",
+   "url": "https://socradar.io/blog/servicenow-ai-platform-sandbox-escape-cve-2026-138442/",
+   "publisher": "SOCRadar",
+   "published": "2026-12-18",
+   "official": false
+  },
+  {
+   "id": "S4",
+   "title": "ServiceNow Patches Critical AI Platform Sandbox Escape Exploited in Attacks",
+   "url": "https://letsdatascience.com/news/servicenow-patches-critical-ai-platform-sandbox-escape-explo-3e7abe73",
+   "publisher": "Let's Data Science",
+   "published": "2026-12-18",
+   "official": false
+  },
+  {
+   "id": "S5",
+   "title": "ServiceNow Sandbox Escape CVE-2026-138442 Exploited Before Patch",
+   "url": "https://dailysecurityreview.com/resources/servicenow-sandbox-escape-cve-2026-138442-exploited-before-patch/",
+   "publisher": "Daily Security Review",
+   "published": "2026-12-18",
+   "official": false
+  },
+  {
+   "id": "S6",
+   "title": "ServiceNow's sandbox escape RCE hole now exploited in the wild",
+   "url": "https://www.csoonline.com/article/4198993/servicenows-sandbox-escape-rce-hole-now-exploited-in-the-wild.html",
+   "publisher": "CSO Online",
+   "published": "2026-07-20",
+   "official": false
+  }
+ ],
+ "images": [],
+ "images_none_reason": "출처가 글자 위주의 CVE 레코드·보안 기사라 내용을 보여 주는 본문 그림(도표·화면)이 없음",
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "ServiceNow AI Platform의 CVE-2026-138442는 내 인스턴스에 해당되며, 악용 정황과 점검 순서는 어떻게 되는가",
+  "limitations": "직접 인스턴스를 점검·재현하지 않았고 KB3241765 본문은 로그인 벽으로 열지 못했다(KB 내용은 SOCRadar·Let's Data Science 전언으로만 다루며 두 전언이 엇갈림). 악용 시기·규모·침해 지표는 공개되지 않았다. 점검 순서는 공개 자료에 근거한 작성자 제안이다. Yokohama 수정 빌드는 자료에 없어 쓰지 않았다.",
+  "contributions": [
+   {
+    "kind": "comparison",
+    "section": "📰 7월 CVE-2026-6875와 무엇이 같고 다른가",
+    "excerpt": "다만 두 결함이 같은 원인에서 나왔다는 근거는 읽은 자료에 없으므로, 이 문장은 제 추론이며 사실 주장이 아닙니다.",
+    "source_ids": [
+     "S2",
+     "S6"
+    ],
+    "added_value": "7월 건과 12월 건을 결함 유형·악용 보고·벤더 입장·공개 시점 표로 대조해 빌드를 따로 확인해야 하는 이유를 제시"
+   },
+   {
+    "kind": "decision_guide",
+    "section": "🧭 점검 순서 (작성자 제안): 상황별 판단 기준",
+    "excerpt": "벤더가 CVE 레코드에서 공식으로 말한 것은 '해당 업데이트를 신속히 적용하거나 패치된 릴리스로 올리라'는 것뿐입니다.",
+    "source_ids": [
+     "S1",
+     "S3"
+    ],
+    "added_value": "호스팅 방식·릴리스·노출 여부별로 첫 행동을 나눈 선택 기준"
+   },
+   {
+    "kind": "source_synthesis",
+    "section": "🔍 '제한적 악용'은 무슨 뜻이고 무엇이 비어 있나",
+    "excerpt": "저는 KB 원문을 로그인 벽 때문에 열지 못해 어느 전언이 맞는지 직접 확인하지 못했습니다.",
+    "source_ids": [
+     "S1",
+     "S3",
+     "S4"
+    ],
+    "added_value": "CVE 레코드·CISA ADP·매체 전언의 악용 표현을 연결해 불일치를 드러냄"
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 42,
+  "confirmed": 40,
+  "removed": [
+   "CVE 레코드의 영향 버전은 Yokohama Patch 13 Hot Fix 5a, Zurich Patch 10 Hot Fix 4b, Patch 12·12a·13, Australia Patch 5·5a·6·7·8, Brazil Patch 1·2 입니다. (레코드는 이 빌드 '미만(lessThan)'을 영향으로 기재 — 경계값으로 고쳐 씀, 표·요약 포함)",
+   "검색에서 확인한 자료들은 이번 CVE-2026-138442와 7월 건을 서로 다른 결함으로 취급합니다. (근거 불명확 — 'CVE 번호가 다르며 같은 결함으로 보는 자료는 없음'으로 대체, FAQ 포함)"
+  ],
+  "note": "Opus 검증 (claude-opus-5-5). 2026-12-21 KST 모든 출처 재열람: S1 cveawg API JSON(공개 2026-12-17T19:46Z, 갱신 12-18, CVSS 4.0 9.3 AV:N/AC:L/AT:N/PR:N/UI:N, CWE-470, affected lessThan 12개, CISA ADP SSVC Exploitation none/Automatable yes/Technical Impact total), S2 THN(Dec 18, 2026; 수정 빌드 목록·미공개 정보), S3 SOCRadar(2026-12-18; KB 전언 제한적 악용, PoC 없음, 우회 없음, Yokohama 수정 목록 없음, 스테이징·탐지 가설), S4 Let's Data Science(curl 403 Cloudflare, WebFetch로 읽음, Dec 18 2026; 12월 권고가 악용 증거 없다고 전함, 레코드 표기 모호), S5 DSR(2026-12-18; IoC·공격자 미공개, '제한적'은 벤더 표현, 동반 CVE ID·점수), S6 CSO Online(2026-07-20; CVE-2026-6875, Defused 1건 관측, ServiceNow 호스팅 관련 증거 없음, MID Server·AI 에이전트 우려). 모든 published 가 페이지 날짜와 일치. KB3241765 는 로그인 벽으로 미열람 — KB 단독 근거 주장 없음(매체 전언으로만 표기). 고친 것: 영향 버전 해석(lessThan 경계), 동반 CVE '같은 권고'→'같은 업데이트'(THN·DSR), THN 미공개 정보 주어, 우회 수단 표현(ServiceNow가 제시 안 함), 악용 불일치 표에 SOCRadar KB 전언 추가, CSO 7월 건 서술 정밀화, 점검 순서 제목·표에 '작성자 제안' 표시."
+ }
+}
