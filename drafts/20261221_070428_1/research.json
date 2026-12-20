@@ -1,0 +1,88 @@
+{
+ "topic": "Introducing GPT-Live-1.2 with full-duplex video (OpenAI, 2026-12-18) / TestingCatalog·Android Headlines 보도",
+ "source_url": "https://openai.com/index/introducing-gpt-live-1-2/",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "GPT-Live-1.2 with Full-Duplex Video",
+   "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+   "publisher": "OpenAI",
+   "published": "2026-12-18",
+   "official": true
+  },
+  {
+   "id": "S2",
+   "title": "OpenAI launches GPT-Live-1.2 with full-duplex video",
+   "url": "https://www.testingcatalog.com/openai-launches-gpt-live-1-2-with-full-duplex-video.md",
+   "publisher": "TestingCatalog",
+   "published": "2026-12-18",
+   "official": false
+  },
+  {
+   "id": "S3",
+   "title": "OpenAI Launches GPT-Live-1.2 to Bring Live Video and Screen Sharing to ChatGPT Voice",
+   "url": "https://www.androidheadlines.com/2026/12/openai-gpt-live-1-2-chatgpt-live-video-voice.html",
+   "publisher": "Android Headlines",
+   "published": "2026-12-18",
+   "official": false
+  }
+ ],
+ "images": [
+  {
+   "id": "I1",
+   "image_url": "https://images.ctfassets.net/kftzwdyauwt9/61CA0V3ADvoQf4I4AAfsbs/ec73e2daac47d1b7a392acea548fca82/chatgpt-voice-screen-sharing.png?w=3840&q=90&fm=webp",
+   "page_url": "https://openai.com/index/introducing-gpt-live-1-2/",
+   "caption": "ChatGPT 음성 화면 공유 방법: 플러스 버튼, 화면 공유 선택, ChatGPT와 공유 시작 순서",
+   "credit": "OpenAI"
+  }
+ ],
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "GPT-Live-1.2를 내 요금제·용도에서 어디까지 쓸 수 있고, 발표 수치는 어디까지 믿을 수 있는가",
+  "limitations": "직접 실행하지 않음. 수치는 OpenAI·파트너 발표 기준(파트너 수치는 OpenAI가 공식 글에 실은 주장)이며 매체 2곳도 독립 검증 없음. 벤치마크 항목별 점수는 읽은 본문 텍스트에서 확인 불가. 음성 수 역산은 기존 목록 유지 가정. 선택 기준 표는 필자 제안이며 공식 권고 아님.",
+  "contributions": [
+   {
+    "kind": "comparison",
+    "section": "🆚 GPT-Live-1.1과 무엇이 달라졌나: 버전별 비교",
+    "excerpt": "한 가지 주의할 점이 있습니다. 오디오 안전 평가는 1.1과 비교했지만, 영상 안전 평가의 개선은 1.1이 아니라 **Advanced Voice Mode와 비교한 결과**입니다.",
+    "source_ids": [
+     "S1",
+     "S2"
+    ],
+    "added_value": "1.1·1.2·Quip을 같은 항목으로 비교하고 영상 안전 평가의 비교 대상이 다름을 구분"
+   },
+   {
+    "kind": "calculation",
+    "section": "🧮 숫자로 읽기: 음성 수·위임 성공률·신뢰도",
+    "excerpt": "공식 글 숫자 가운데 간단히 환산할 수 있는 것만 계산해 보겠습니다. ChatGPT는 새 음성 15종을 더해 총 **41종·11개 언어**가 됐고 API는 10종",
+    "source_ids": [
+     "S1",
+     "S2"
+    ],
+    "added_value": "음성 수 역산·79/80=98.75% 등을 계산하고 표본·가정 한계를 명시"
+   },
+   {
+    "kind": "decision_guide",
+    "section": "🧭 어떤 사람이 써볼 만한가: 상황별 선택 기준",
+    "excerpt": "공개 자료만으로 판단하면 선택 기준은 아래와 같습니다. 먼저 **Plus 이상이고 모바일 앱을 쓰는 사용자**는 영상과 화면 공유를 시험해 볼 수 있는 조건입니다",
+    "source_ids": [
+     "S1",
+     "S3"
+    ],
+    "added_value": "용도별로 시험 적합·비권장을 가르고 공개된 한계와 연결"
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 40,
+  "confirmed": 35,
+  "removed": [
+   "TestingCatalog 정리에 따르면 1.1은 오디오 전용이었고 (S1·S2 어디에도 1.1이 오디오 전용이라는 서술 없음 → 삭제, 표 칸도 '—'로)",
+   "영상 기능이 없던 1.1과는 영상 항목을 비교할 수 없기 때문입니다 (확인 불가 → 삭제)",
+   "일부 매체가 분당 요금을 보도했지만 … 가격이 없습니다 (⚠️ 가격 박스 — 작성자 메모에 따라 가격 문구 전부 삭제: 요약 '(가격 미확인)', 표·FAQ·선택 기준 표·맺음말·caveat의 가격 언급 포함)",
+   "표가 이미지로 제공되어 텍스트로 옮겨지지 않았기 때문입니다 (확인 불가 → 삭제)",
+   "운동 자세·요리 같은 실시간 피드백 중 '요리' (공식 활용 예에 없음 → '요가 등'으로)"
+  ],
+  "note": "Opus 검증(claude-opus-5-5): S1 OpenAI 공식 글·S2 TestingCatalog·S3 Android Headlines 를 WebFetch 로 다시 열어 주장별 대조. 세 출처 모두 페이지 날짜 2026-12-18 = published 일치, EGRESS_BLOCKED 출처 없음. 수정: 'Gemini Live Duplex 1만 OpenAI가 직접 평가'→'Gemini Live Duplex 1은 OpenAI가 직접 평가'(‘만’ 미확인), 경쟁 영상 점수 출처를 '공개 자료(별도 표시 제외)'로, 음성 점수 '공개 점수+빈칸 추가 평가'로 정정. 확인: 41종·11개 언어/API 40종(+15/+10), Plus·Pro·Business·Enterprise 기본·ChatGPT·Codex·Dots, Free·Go Quip(영상 없음), Advanced Voice 이달 초 종료, speech_eagerness(높으면 빠름·낮으면 멈출 시간), 5개 중 4개(영상·음성), ProactiveVideoQA WEB+EGO 50.6%, Gemini 4 Live 하위집합만 공개, Fin ~20%·환각 order of magnitude, HubSpot 79/80, Sable 94%, Be My Eyes, 촬영·합성 영상 안전평가, 오디오 안전 1.1 대비·영상 안전 AVM 대비, Quip 안전 1.1 Quip과 대등, 한계 3가지, 비디오 아이콘·+메뉴 화면 공유, 카메라는 켤 때만. 작성자 메모 반영: 음성 수 역산 가정 표기 강화, 파트너 수치에 'OpenAI 공개 파트너 주장' 표시, 마지막 선택 기준 표 아래 공식 권고 아님 명시. 인용 이미지 I1 image_url 200 image/webp 확인. 독자 가치 기준 v1: reader_question·contributions(비교·계산·선택 기준) 본문 구절과 대조, 비교 excerpt 갱신."
+ }
+}
