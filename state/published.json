@@ -11273,5 +11273,21 @@
    "https://www.newspim.com/news/view/20261216000223"
   ],
   "draft_id": "20261220_074622_7"
+ },
+ {
+  "date": "2026-12-21",
+  "title": "🎙 GPT-Live-1.2, 영상까지 보는 음성 모델: 내 요금제에서 어디까지 쓸 수 있나",
+  "topic": "Introducing GPT-Live-1.2 with full-duplex video (OpenAI, 2026-12-18) / TestingCatalog·Android Headlines 보도",
+  "category": "AI 언어 모델",
+  "source_url": "https://openai.com/index/introducing-gpt-live-1-2/",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/12/gpt-live-12.html"
+  },
+  "sources": [
+   "https://openai.com/index/introducing-gpt-live-1-2/",
+   "https://www.testingcatalog.com/openai-launches-gpt-live-1-2-with-full-duplex-video.md",
+   "https://www.androidheadlines.com/2026/12/openai-gpt-live-1-2-chatgpt-live-video-voice.html"
+  ],
+  "draft_id": "20261221_070428_1"
  }
 ]
