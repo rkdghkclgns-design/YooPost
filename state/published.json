@@ -11365,5 +11365,26 @@
    "https://www.csoonline.com/article/4198993/servicenows-sandbox-escape-rce-hole-now-exploited-in-the-wild.html"
   ],
   "draft_id": "20261221_073511_5"
+ },
+ {
+  "date": "2026-12-21",
+  "title": "💰 Anthropic 170억 달러 칩 대출 협의: Nvidia 25% 백스톱이 막아 주는 손실은 어디까지일까",
+  "topic": "Anthropic's $17B chip deal takes shape (Semafor, 2026-12-17) — Anthropic의 약 170억 달러 Nvidia 칩 구매 대출 협의와 Nvidia 25% 잔존가치 지원",
+  "category": "AI 인사이트",
+  "source_url": "https://www.semafor.com/article/12/17/2026/anthropics-17b-chip-deal-takes-shape",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/12/anthropic-170-nvidia-25.html"
+  },
+  "sources": [
+   "https://www.semafor.com/article/12/17/2026/anthropics-17b-chip-deal-takes-shape",
+   "https://www.semafor.com/article/12/16/2026/ai-cash-crunch-intensifies-as-anthropic-openai-seek-new-funds",
+   "https://news.bgov.com/delaware-brief/anthropic-seeks-17-billion-debt-deal-to-buy-nvidia-chips-1",
+   "https://aiweekly.co/alerts/anthropic-in-talks-to-raise-17b-from-goldman-apollo-and-blackstone-for-nvidia",
+   "https://oodaloop.com/briefs/cyber/goldman-sachs-apollo-and-blackstone-weigh-17-billion-chip-debt-deal-for-anthropic/",
+   "https://blogs.nvidia.com/blog/nvidia-ai-factory-compute/",
+   "https://thenextweb.com/news/nvidia-500bn-compute-financing-platforms",
+   "https://fortune.com/2026/08/11/nvidia-500-billion-ai-financing/"
+  ],
+  "draft_id": "20261221_074116_6"
  }
 ]
