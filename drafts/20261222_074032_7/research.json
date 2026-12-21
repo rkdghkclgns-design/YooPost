@@ -1,0 +1,104 @@
+{
+ "topic": "바이다 코스닥 상장 증권신고서(지분증권) 2026-12-21 — 보통주 2,200,000주·희망가 7,000~9,000원, 수요예측 2027-01-25~29·청약 02-02~03",
+ "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000270",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "증권신고서(지분증권) 바이다",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000270",
+   "publisher": "금융감독원 전자공시시스템(DART)",
+   "published": "2026-12-21",
+   "official": true
+  },
+  {
+   "id": "S2",
+   "title": "거래소, 바이다·비앤비코리아 코스닥 상장예심 승인",
+   "url": "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=04385366645679504",
+   "publisher": "이데일리",
+   "published": "2026-12-17",
+   "official": false
+  },
+  {
+   "id": "S3",
+   "title": "[IPO 포커스] 바이다·비앤비코리아, 코스닥 상장예비심사 통과",
+   "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=515442",
+   "publisher": "핀포인트뉴스",
+   "published": "2026-12-17",
+   "official": false
+  },
+  {
+   "id": "S4",
+   "title": "코스닥 첫 관문 뚫은 ‘바이다·비앤비코리아’ 상장일은?",
+   "url": "http://www.newswell.co.kr/news/articleView.html?idxno=24666",
+   "publisher": "뉴스웰",
+   "published": "2026-12-18",
+   "official": false
+  }
+ ],
+ "images": [
+  {
+   "id": "I1",
+   "image_url": "https://dart.fss.or.kr/report/download.do?dcmNo=11715262&flNm=%EC%97%B0%EA%B5%AC%EA%B0%9C%EB%B0%9C+%EC%A1%B0%EC%A7%81%EB%8F%84.jpg",
+   "page_url": "https://dart.fss.or.kr/report/viewer.do?rcpNo=20261221000270&dcmNo=11715262&eleId=34&offset=2258437&length=25241&dtd=dart4.xsd",
+   "caption": "바이다 연구개발 조직도: 기술연구소 아래 레이더 개발1팀, 딥러닝 영상인식 개발2팀, 연구지원팀",
+   "credit": "바이다 증권신고서 / 금융감독원 DART"
+  }
+ ],
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "레이더 센서 기업 바이다의 코스닥 공모를 AI 공모주로 볼 수 있는가, 공모 조건은 구간별로 어떤 규모인가",
+  "limitations": "구간별 금액·비중·추정이익 대비 배수와 2024년 매출총이익률은 신고서 수치로 직접 계산한 값이며 기업가치 평가가 아님. AI 영상분석 매출은 '기타'에 섞여 있어 금액을 분리할 수 없음. 언론 기사 3건은 예비심사 승인 보도로 공모 조건은 담지 않음. 2028년 이익과 RTS 매출은 회사의 추정치. 직접 사용·실측 없음.",
+  "contributions": [
+   {
+    "kind": "calculation",
+    "section": "🧮 희망가 구간별 공모금액·주식 가치 계산",
+    "excerpt": "공모 주식 2,200,000주는 상장예정주식 16,148,992주의 **약 13.6%**입니다.",
+    "source_ids": [
+     "S1"
+    ],
+    "added_value": "희망가 하단·상단별 공모금액·공모 후 주식×공모가와 2028년 추정 순이익 대비 단순 비율을 계산하고, 신고서의 실제 산정식(현재가치·PER·할인율)과 다른 점을 구분"
+   },
+   {
+    "kind": "comparison",
+    "section": "📊 매출은 늘었는데 이익률은 왜 내려갔나",
+    "excerpt": "신고서는 매출총이익률이 2023년 60.89%에서 2025년 34.30%로 낮아진 이유로",
+    "source_ids": [
+     "S1"
+    ],
+    "added_value": "연도별 매출·BSR 비중·손익·총이익률을 같은 표로 놓고 매출 성장과 수익성이 다른 방향임을 보임"
+   },
+   {
+    "kind": "decision_guide",
+    "section": "🔬 레이더 회사의 AI 접점은 어디까지인가",
+    "excerpt": "센서 하드웨어에 AI 영상인식·피지컬AI 과제가 붙은 하이브리드 기업을 보고 싶다면, 개발2팀과 정부과제 표를 확인할 가치가 있습니다.",
+    "source_ids": [
+     "S1"
+    ],
+    "added_value": "독자 관점별로 이 공모가 AI 공모주로 맞는지 기준과 제외 조건을 제시"
+   },
+   {
+    "kind": "source_synthesis",
+    "section": "💬 언론 보도와 공시를 같이 읽으면",
+    "excerpt": "기사의 2025년 숫자는 증권신고서의 2025년 매출 14,432백만원·영업손실 5,260백만원과 **일치**합니다.",
+    "source_ids": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ],
+    "added_value": "공시와 세 매체 기사의 수치를 대조해 일치 여부, 상장 방식 표현 차이, 기사에 없는 정보(공모 조건·AI 접점)를 구분"
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 131,
+  "confirmed": 131,
+  "removed": [
+   "증권신고서가 구간별 금액표를 주지 않는다는 문장(본문에 9,000원 기준 일부 금액이 있어 단정 불가)",
+   "표의 '–'는 확인하지 못한 칸이라는 문장(재무제표로 확인해 값으로 대체)",
+   "정부과제의 '상용 매출은 아직 확정되지 않음'(신고서 문구인 '구매 규모를 보장하지 않음'으로 대체)",
+   "RTS 504백만원을 AI 기능 매출의 예로 든 문장(RTS는 ACC 가상타겟 장치로 AI 매출로 볼 근거 없음)"
+  ],
+  "note": "DART 증권신고서 제1부(공모개요·공모방법·가격결정·인수·투자위험·인수인 의견·자금사용)와 제2부(사업의 내용·요약재무·손익계산서·주주) 해당 부분, 기사 3건을 다시 열어 대조하고 계산값은 직접 재계산함. claims·confirmed는 수정 후 원고 기준. BSR 2026년 3분기 비중은 수출을 포함해 73.8%에서 73.9%로 수정, 2023년 영업이익과 2024년 매출총이익률을 채움 (Opus 검증)"
+ }
+}
