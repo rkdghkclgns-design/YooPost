@@ -1,0 +1,106 @@
+{
+ "topic": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 (Anthropic, 2026-12-21) / The Decoder·TestingCatalog·TechCrunch 보도",
+ "source_url": "https://www.anthropic.com/news/claude-opus-5-6",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+   "url": "https://www.anthropic.com/news/claude-opus-5-6",
+   "publisher": "Anthropic",
+   "published": "2026-12-21",
+   "official": true
+  },
+  {
+   "id": "S2",
+   "title": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 with improved computer use and spatial reasoning",
+   "url": "https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning/",
+   "publisher": "The Decoder",
+   "published": "2026-12-21",
+   "official": false
+  },
+  {
+   "id": "S3",
+   "title": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6",
+   "url": "https://www.testingcatalog.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6/",
+   "publisher": "TestingCatalog",
+   "published": "2026-12-21",
+   "official": false
+  },
+  {
+   "id": "S4",
+   "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+   "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+   "publisher": "TechCrunch",
+   "published": "2026-12-21",
+   "official": false
+  }
+ ],
+ "images": [
+  {
+   "id": "I1",
+   "image_url": "https://assets.claude.com/d85fd08fd580021ba479d142046de99122b8f816.png?w=2560&q=70&fm=webp&fit=max",
+   "page_url": "https://www.anthropic.com/news/claude-opus-5-6",
+   "caption": "Opus 5.6·Sonnet 5.6 안전장치 안내 다이어그램: 사이버보안·생물학·암호 해독·LLM 사전학습 연구·유해 이미지",
+   "credit": "Anthropic"
+  }
+ ],
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "Opus 5.5·Sonnet 5.5를 쓰던 팀이 5.6으로 옮기면 비용·성능·안전장치 우회는 어떻게 달라지는가",
+  "limitations": "직접 실행한 테스트 없음. 수치는 Anthropic 공식 발표와 매체 보도 인용이며 배율·차이는 글쓴이의 계산. 서로 다른 노력 수준 비교는 일반화 불가하며, FrontierCode 대표값은 5.6만 xhigh로 표시돼 노력 수준이 같다고 볼 수 없음. 컨텍스트 창은 발표문에 없어 미기재.",
+  "contributions": [
+   {
+    "kind": "comparison",
+    "section": "📊 Opus 5.5 대비 벤치마크: 같은 조건끼리 읽기",
+    "excerpt": "Medium 노력에서의 격차가 Max에서보다 큽니다.** 지수는 Max에서 +10, Med",
+    "source_ids": [
+     "S1",
+     "S2",
+     "S3"
+    ],
+    "added_value": "5.5와 5.6이 나란히 적힌 값을 노력 수준 표시와 함께 표로 만들고, 조건이 같다고 볼 수 없는 값은 구분했으며, Medium에서 격차가 더 크다는 점을 차이 계산으로 드러냄"
+   },
+   {
+    "kind": "calculation",
+    "section": "🧮 같은 단가, 다른 청구서: 작업당 비용 직접 계산",
+    "excerpt": "표의 배율은 **서로 다른 노력 수준을 짝지은 값**이라는 점이 핵심입니다. Opus 5.",
+    "source_ids": [
+     "S2"
+    ],
+    "added_value": "Artificial Analysis 작업당 비용을 12.22÷1.42 등으로 나눠 배율·절감률을 계산하고, 서로 다른 노력 수준을 짝지은 값이라는 한계를 명시"
+   },
+   {
+    "kind": "decision_guide",
+    "section": "🎯 누가 옮기고 누가 기다릴까: 선택 기준",
+    "excerpt": "모든 지표가 오른 것은 아닙니다.** The Decoder는 AA-Briefcase에서 O",
+    "source_ids": [
+     "S1",
+     "S2",
+     "S3"
+    ],
+    "added_value": "독자 상황별로 옮길지 기다릴지와 제외 조건을 표로 정리하고, 하락한 지표를 함께 제시"
+   },
+   {
+    "kind": "source_synthesis",
+    "section": "🛡 안전장치: 어떤 요청이 이전 모델로 넘어가나",
+    "excerpt": "Anthropic은 안전장치가 **보수적이며 정당한 작업까지 막을 수 있다**고 인정하고,",
+    "source_ids": [
+     "S1",
+     "S2"
+    ],
+    "added_value": "공식 발표문 본문의 우회 대상·알림 방식과 안내 그림의 영역별 작동 비율, The Decoder 보도를 연결해 업무 분야별 영향 범위를 정리"
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 122,
+  "confirmed": 118,
+  "removed": [
+   "공식 발표문의 \"모든 열거된 벤치마크에서 5.5를 앞선다\"는 표현 (원문에 없음, Sonnet 5.6은 Terminal-Bench 4.1 하락)",
+   "TestingCatalog도 이를 독립 검증하지 않았다고 밝힙니다 (기사에 없음)",
+   "TestingCatalog는 일부 비교 대상이 기사 안에서 충분히 설명되지 않았다고 밝힙니다 (기사에 없음)",
+   "TechCrunch가 3D Build의 출시 일정·지역·API 지원 여부를 확인하지 못했다고 적었습니다 (기사는 다루지 않았을 뿐임)"
+  ],
+  "note": "출처 4곳을 다시 열어 대조하고 배율·절감률·차이를 재계산함. Anthropic·The Decoder·TestingCatalog는 원문 전체, TechCrunch는 WebFetch로 확인. GDP.pdf를 GDPval로 잘못 적은 것, FrontierCode 노력 조건, 우회 알림 방식 등을 수정. 주장 수는 검증자가 묶어 센 값 (Opus 검증)"
+ }
+}
