@@ -1,0 +1,133 @@
+{
+ "topic": "LeaderboardCoup - Massive skills.sh campaign uses 8,000+ \"top rated\" malicious skills to deliver a Windows infostealer (JFrog, 2026-12-21) / The Hacker News 보도",
+ "source_url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "LeaderboardCoup - Massive skills.sh campaign uses 8,000+ \"top rated\" malicious skills to deliver a Windows infostealer",
+   "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+   "publisher": "JFrog Security Research",
+   "published": "2026-12-21",
+   "official": true
+  },
+  {
+   "id": "S2",
+   "title": "Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
+   "url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
+   "publisher": "The Hacker News",
+   "published": "2026-12-21",
+   "official": false
+  },
+  {
+   "id": "S3",
+   "title": "Attackers Target Agents via the Skill Supply Chain",
+   "url": "https://labs.zenity.io/post/attackers-target-agents-via-the-skill-supply-chain",
+   "publisher": "Zenity Labs",
+   "published": "2026-08-06",
+   "official": true
+  },
+  {
+   "id": "S4",
+   "title": "Trojanized AI skills gain 1.7M installs in agent-targeted attack",
+   "url": "https://www.csoonline.com/article/4206851/trojanized-ai-skills-gain-1.7m-installs-in-agent-targeted-attack.html",
+   "publisher": "CSO Online",
+   "published": "2026-08-07",
+   "official": false
+  }
+ ],
+ "images": [
+  {
+   "id": "I1",
+   "image_url": "https://research.jfrog.com/img/RealTimePostImage/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/diagram-1-attack-chain.png",
+   "page_url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+   "caption": "LeaderboardCoup 공격 체인: 디렉터리 오염에서 데이터 탈취까지 4단계",
+   "credit": "JFrog Security Research"
+  },
+  {
+   "id": "I2",
+   "image_url": "https://research.jfrog.com/img/RealTimePostImage/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/screenshot-trending-leaderboard-rank-1.png",
+   "page_url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+   "caption": "skills.sh Trending(24시간) 순위표 1위에 오른 surge.sh 스킬",
+   "credit": "JFrog Security Research"
+  },
+  {
+   "id": "I3",
+   "image_url": "https://research.jfrog.com/img/RealTimePostImage/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/screenshot-security-audits-all-pass-azure-upgrade.png",
+   "page_url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+   "caption": "악성으로 확인된 azure-upgrade 스킬이 세 스캐너 감사를 모두 통과(PASS)한 skills.sh 화면",
+   "credit": "JFrog Security Research"
+  }
+ ],
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "skills.sh의 설치 횟수·순위·감사 배지를 믿고 스킬을 설치해도 되는가, 내가 영향권이면 무엇부터 점검하나",
+  "limitations": "악성 스킬을 직접 내려받거나 실행하지 않았고 JFrog 보고서와 The Hacker News 기사, 8월 Zenity·CSO 글만 읽고 정리했다. 점검 지시문은 직접 정리한 것으로 효과를 시험하지 않았다. 피해 규모와 12월 21일 이후 조치는 확인하지 못했다.",
+  "contributions": [
+   {
+    "kind": "source_synthesis",
+    "section": "🏆 순위표 조작: 수치가 보여 준 것과 보여 주지 못한 것",
+    "excerpt": "그래서 순위가 높다는 이유만으로 스킬을 고르지 말고, 만든 사람과 저장소 이력을 먼저 보는 편이 낫습니다.",
+    "source_ids": [
+     "S1",
+     "S2"
+    ],
+    "added_value": "JFrog 보고서의 순위표 화면 캡처와 The Hacker News 의 집계 수치를 이어 순위를 신뢰 신호로 쓰지 말라는 판단 기준을 만듦"
+   },
+   {
+    "kind": "source_synthesis",
+    "section": "📰 등장 배경: 같은 디렉터리에서 반복된 사건",
+    "excerpt": "두 글을 함께 읽으면 설치 시점의 검사만으로는 부족하고, 설치 이후 변경과 인기 순위의 신뢰성도 따로 확인해",
+    "source_ids": [
+     "S2",
+     "S3",
+     "S4"
+    ],
+    "added_value": "8월 Zenity 사건과 12월 사건의 수법·은닉 방식·대상 차이를 한 표로 비교하고 설치 이후 변경까지 점검해야 한다는 해석을 덧붙임"
+   },
+   {
+    "kind": "decision_guide",
+    "section": "🛠 상황별 점검 순서",
+    "excerpt": "해당 스킬이 윈도우에서 실행됐다면 JFrog는 인포스틸러가 돌았다고 가정하고, 스킬을 지운 뒤 윈도우를 다시 설치하라고 권합니다.",
+    "source_ids": [
+     "S1",
+     "S2"
+    ],
+    "added_value": "권고를 독자의 상황(설치 여부·운영체제·설치 예정)별로 나눠 먼저 할 일을 정리함"
+   },
+   {
+    "kind": "comparison",
+    "section": "🔍 LeaderboardCoup: 순위표를 점령한 가짜 스킬",
+    "excerpt": "기사의 GitHub 수치는 JFrog 보고서에 실린 12월 21일 12시 46분(UTC) 집계(저장소 100곳, 1,200개)와 같습니다.",
+    "source_ids": [
+     "S1",
+     "S2"
+    ],
+    "added_value": "두 자료의 합계를 항목별로 비교해 차이가 GitHub 저장소 집계 범위(100곳과 448곳)에서 나온다는 점을 밝힘"
+   },
+   {
+    "kind": "calculation",
+    "section": "🛡 감사(스캐너)를 통과한 악성 스킬",
+    "excerpt": "안전 판정의 비율은 표의 개수를 5,327개로 나눠 제가 계산한 값입니다.",
+    "source_ids": [
+     "S1"
+    ],
+    "added_value": "스캐너별 안전 판정 비율을 계산(5,194·3,752·3,041 ÷ 5,327)하고, 로더 확인분이 4,164개뿐이라 놓친 비율로 읽으면 안 된다는 한계를 덧붙임"
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 92,
+  "confirmed": 92,
+  "removed": [
+   "두 숫자는 모순이 아니라 측정 시점이 다른 것으로 보이며 … 본문 판단에는 더 큰 수치를 쓰지 않습니다 (추정 → 원문 집계 시각으로 대체)",
+   "GitHub 쪽 증가가 시점 차이 때문인지는 두 글 모두 명시하지 않았습니다 (JFrog 보고서에 당일 증가 경과가 있음)",
+   "캠페인 스킬 대부분은 감사 결과가 아예 없었고 / Snyk 표본 10개 중 7개 실패 (JFrog 전체 집계로 대체)",
+   "모든 설치자가 감염된 것은 아닙니다",
+   "분석은 스킬 여섯 개와 저장소 두 곳만 대상 (JFrog는 저장소 347곳의 보조 파일을 확인)",
+   "보고서 공개 시점에 두 사이트 모두 목록에 남아 있었고 응답이 없었다",
+   "Zenity 사건 스킬이 7월 11일부터 올라왔고 검사를 통과했다 (7월 5일 정상본, 7월 11일 악성화로 정정)",
+   "SKILL.md 확인이 가장 현실적인 방어"
+  ],
+  "note": "출처 4곳 원문 HTML과 발표일 메타·표시 날짜, 인용 이미지 3개를 다시 열어 수정 후 본문의 주장을 대조. 기사와 보고서가 다르면 원 보고서(JFrog)를 우선. claims 는 수정 후 본문 기준 묶음 집계 (Opus 검증)"
+ }
+}
