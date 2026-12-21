@@ -11419,5 +11419,24 @@
    "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/"
   ],
   "draft_id": "20261222_070433_1"
+ },
+ {
+  "date": "2026-12-22",
+  "title": "🛠 Shopify Shell 공개: AI 에이전트가 짜 주는 스토어 소프트웨어, 지금 켜 볼 조건과 기다릴 조건",
+  "topic": "Meet Shell: custom software for every business (Shopify, 2026-12-21) / The Next Web·Sulat 보도",
+  "category": "AI 도구",
+  "source_url": "https://www.shopify.com/news/introducing-shell",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/12/shopify-shell-ai.html"
+  },
+  "sources": [
+   "https://www.shopify.com/news/introducing-shell",
+   "https://shell.app/",
+   "https://thenextweb.com/news/shopify-shell-ai-agents-custom-software-labs",
+   "https://news.sulat.com/2026/12/22/shopify-shell/",
+   "https://help.shopify.com/en/manual/ai-powered-tools/sidekick/generate-apps",
+   "https://thenextweb.com/news/shopify-earnings-q3-2026-revenue-miss-ai-sidekick-costs"
+  ],
+  "draft_id": "20261222_071048_2"
  }
 ]
