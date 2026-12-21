@@ -1,0 +1,158 @@
+{
+ "topic": "BofA December Global Fund Manager Survey (2026-12-15) / 4 hyperscalers' Q3 2026 results / Carlyle year-end report — AI 설비투자 신호가 엇갈릴 때",
+ "source_url": "https://www.kitco.com/news/off-the-wire/2026-12-15/global-investors-stay-bullish-december-despite-ai-fears-bofa-survey",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Global investors stay bullish in December despite AI fears, BofA survey shows (Reuters via Kitco)",
+   "url": "https://www.kitco.com/news/off-the-wire/2026-12-15/global-investors-stay-bullish-december-despite-ai-fears-bofa-survey",
+   "publisher": "Reuters / Kitco News",
+   "published": "2026-12-15",
+   "official": false
+  },
+  {
+   "id": "S2",
+   "title": "Fund managers fear an AI bubble but buy more stocks anyway, BofA survey shows",
+   "url": "https://investinglive.com/stocks/fund-managers-fear-an-ai-bubble-but-buy-more-stocks-anyway-bofa-survey-shows/",
+   "publisher": "investingLive",
+   "published": "2026-12-16",
+   "official": false
+  },
+  {
+   "id": "S3",
+   "title": "8 Companies Spent More on AI than the Entire US Economy's Net Investment in 2025, Carlyle Says (Benzinga via Longbridge)",
+   "url": "https://longbridge.com/news/308836070",
+   "publisher": "Benzinga / Longbridge",
+   "published": "2026-12-15",
+   "official": false
+  },
+  {
+   "id": "S4",
+   "title": "Alphabet Announces Third Quarter 2026 Results",
+   "url": "https://s206.q4cdn.com/479360582/files/doc_financials/2026/q3/2026q3-alphabet-earnings-release.pdf",
+   "publisher": "Alphabet Investor Relations",
+   "published": "2026-10-28",
+   "official": true
+  },
+  {
+   "id": "S5",
+   "title": "NVIDIA Announces Financial Results for Third Quarter Fiscal 2027",
+   "url": "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027",
+   "publisher": "NVIDIA",
+   "published": "2026-11-17",
+   "official": true
+  },
+  {
+   "id": "S6",
+   "title": "Amazon.com Announces Third Quarter Results",
+   "url": "https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Third-Quarter-Results/default.aspx",
+   "publisher": "Amazon Investor Relations",
+   "published": "2026-10-29",
+   "official": true
+  },
+  {
+   "id": "S7",
+   "title": "Meta Reports Third Quarter 2026 Results",
+   "url": "https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Third-Quarter-2026-Results/default.aspx",
+   "publisher": "Meta Investor Relations",
+   "published": "2026-10-21",
+   "official": true
+  },
+  {
+   "id": "S8",
+   "title": "FY27 Q1 - Press Releases - Investor Relations - Microsoft",
+   "url": "https://www.microsoft.com/en-us/investor/earnings/fy-2027-q1/press-release-webcast",
+   "publisher": "Microsoft Investor Relations",
+   "published": "2026-10-28",
+   "official": true
+  },
+  {
+   "id": "S9",
+   "title": "Microsoft announces debt offerings",
+   "url": "https://news.microsoft.com/source/2026/10/29/microsoft-announces-debt-offerings-7",
+   "publisher": "Microsoft",
+   "published": "2026-10-29",
+   "official": true
+  },
+  {
+   "id": "S10",
+   "title": "Amazon.com, Inc. Announces Pricing of $13 Billion 0.75% Convertible Senior Notes",
+   "url": "https://press.aboutamazon.com/2026/12/amazon-com-inc-announces-pricing-of-13-billion-0-75-convertible-senior-notes",
+   "publisher": "Amazon",
+   "published": "2026-12-01",
+   "official": true
+  }
+ ],
+ "images": [],
+ "images_none_reason": "출처 페이지(뉴스 기사, 각 사 실적·채권 발표문)는 글과 숫자 표로만 되어 있고 원고 내용을 보여 주는 본문 도표·그림이 없어 넣지 않음 (대표 이미지·로고·홍보 사진은 제외)",
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "설문(예상)과 실적(이미 쓴 돈)이 엇갈릴 때, AI 투자 신호를 어떻게 구분해 읽고 내 상황에 어떤 질문을 던져야 하나",
+  "limitations": "BofA 설문 원본·Carlyle 원문은 읽지 못해 보도에 의존. 설비투자는 AI 외 투자를 포함한 유형자산 취득액이고 FCF 정의는 회사마다 다름. 합계·비중·일부 FCF·감가상각·주당 매출은 가정이 붙은 직접 계산. 직접 실행한 실험 없음.",
+  "contributions": [
+   {
+    "kind": "calculation",
+    "section": "💸 번 돈으로 감당되나: 잉여현금흐름과 자금 조달",
+    "excerpt": "네 곳을 더하면 1년 전 약 620억 달러 플러스에서 약 260억 달러 마이너스로 바뀝니다.",
+    "source_ids": [
+     "S4",
+     "S6",
+     "S7",
+     "S8"
+    ],
+    "added_value": "각 사 현금흐름표에서 같은 분기 영업현금흐름과 설비투자를 뽑아 기간을 맞춘 FCF를 계산·합산했다 (아마존은 자산 매각·인센티브 수입 반영, 메타는 금융리스 원금 상환 차감)."
+   },
+   {
+    "kind": "comparison",
+    "section": "🧮 Carlyle의 1.07조 달러, 감가상각으로 뒤집어 보면",
+    "excerpt": "다만 비교 연도가 다르고(2026년 예상 대 2025년), 한쪽은 감가상각을 빼기 전 지출, 다른 쪽은 뺀 뒤의 '순투자'라 엄밀한 동일 조건 비교는 아닙니다.",
+    "source_ids": [
+     "S3"
+    ],
+    "added_value": "보도된 1.07조 대 9,700억 달러 비교를 비율로 계산하고 조건이 어긋나는 지점을 짚었다."
+   },
+   {
+    "kind": "source_synthesis",
+    "section": "🔗 서로 다른 자료를 하나로 잇기: 투자의 반대편에는 누구의 매출이 있나",
+    "excerpt": "'이미 쓴 돈과 공급자 매출은 크게 늘었고, 설문 응답은 그 지속 가능성을 의심하는' 구도",
+    "source_ids": [
+     "S1",
+     "S2",
+     "S3",
+     "S4",
+     "S5",
+     "S6",
+     "S7",
+     "S8"
+    ],
+    "added_value": "설문·실적·공급자 매출·예상을 측정 대상과 시점별로 구분해 하나의 구도로 연결했다."
+   },
+   {
+    "kind": "decision_guide",
+    "section": "🧭 독자 상황별 점검표",
+    "excerpt": "다음 분기 실적 발표에서 설비투자 전망이 바뀌는지, 같은 분기끼리 비교한 FCF가 어떻게 달라지는지를 함께 보면 설문의 예상이 실제로 이어졌는지 확인할 수 있습니다.",
+    "source_ids": [
+     "S1",
+     "S2",
+     "S6",
+     "S7"
+    ],
+    "added_value": "독자 상황별 점검 질문과 설문의 예상을 사후에 확인하는 방법을 제시했다."
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 92,
+  "confirmed": 85,
+  "removed": [
+   "Nvidia의 공급 약정이 $279B에서 $390B로 증가 (SEC CFO 코멘터리에서 사실로 확인했으나 본문 논지에 불필요하고 자동 접속이 막혀 삭제)",
+   "메타 달러채 $15.0B(11월 5일)·유로채 €9.0B(11월 12일) (공식 원문 미확인)",
+   "알파벳 €6B(11월 5일)·C$6B(11월 24일) 채권 (공식 원문 미확인)",
+   "오라클 설비투자·FCF 행 (Oracle 실적 발표로 확인되나 결산 분기가 달라 비교표에서 제외)",
+   "설문의 56%는 '꺾일 수 있다는 가능성을 가격에 반영해 두려는 심리'라는 풀이 (근거 없음)",
+   "한 주 안에 사상 최대 지출 기록이 함께 나왔다는 표현 (근거 없음)",
+   "Thomas가 투자 급감이 아니라 속도 조절 가능성을 말했다는 풀이 (보도 원문은 급락 가능성도 경고 — 정정)"
+  ],
+  "note": "출처를 모두 다시 열어 대조. 2차 정리(Security Boulevard)를 각 사 공식 실적 발표로 교체해 설비투자·영업현금흐름·FCF를 확인하고 합계·비율을 재계산. 최종 본문의 주장 85개(계산 포함, 반복 제외)는 모두 확인, 나머지 7개 항목은 삭제·정정 (Opus 검증)"
+ }
+}
