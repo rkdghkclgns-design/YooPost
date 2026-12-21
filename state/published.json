@@ -11496,5 +11496,25 @@
    "https://press.aboutamazon.com/2026/12/amazon-com-inc-announces-pricing-of-13-billion-0-75-convertible-senior-notes"
   ],
   "draft_id": "20261222_073227_6"
+ },
+ {
+  "date": "2026-12-22",
+  "title": "🚀 OpenAI Voyager·GPT-Ada, 비공개 최상위 모델을 먼저 받으려면 무엇을 따져 봐야 할까",
+  "topic": "Introducing OpenAI Voyager — GPT-Ada 제한 미리보기 (OpenAI, 2026-12-21)",
+  "category": "AI 뉴스 리뷰",
+  "source_url": "https://openai.com/index/voyager/",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/12/openai-voyagergpt-ada.html"
+  },
+  "sources": [
+   "https://openai.com/index/voyager/",
+   "https://deploymentsafety.openai.com/gpt-ada",
+   "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+   "https://azure.microsoft.com/en-us/blog/gpt-ada-joins-6-3-astra-in-microsoft-foundry-frontier-intelligence-for-the-worlds-hardest-problems-from-the-cloud-customers-trust/",
+   "https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot/",
+   "https://qz.com/openai-voyager-gpt-ada-select-partners-access-122126",
+   "https://thenextweb.com/news/openai-voyager-gpt-ada-unreleased-model-partners-axios"
+  ],
+  "draft_id": "20261222_072432_4"
  }
 ]
