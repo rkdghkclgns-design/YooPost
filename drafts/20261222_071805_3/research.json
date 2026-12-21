@@ -1,0 +1,107 @@
+{
+ "topic": "Delta3R: Delta Memory for Streaming 3D Reconstruction (arXiv 2612.31363, 2026-12-18) / Hugging Face Papers 2026-12-21 등록",
+ "source_url": "https://arxiv.org/abs/2612.31363",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Delta3R: Delta Memory for Streaming 3D Reconstruction (arXiv abstract)",
+   "url": "https://arxiv.org/abs/2612.31363",
+   "publisher": "arXiv",
+   "published": "2026-12-18",
+   "official": true
+  },
+  {
+   "id": "S2",
+   "title": "Delta3R: Delta Memory for Streaming 3D Reconstruction (arXiv HTML 전문)",
+   "url": "https://arxiv.org/html/2612.31363",
+   "publisher": "arXiv",
+   "published": "2026-12-18",
+   "official": true
+  },
+  {
+   "id": "S3",
+   "title": "Delta3R: Delta Memory for Streaming 3D Reconstruction (Hugging Face Papers)",
+   "url": "https://huggingface.co/papers/2612.31363",
+   "publisher": "Hugging Face",
+   "published": "2026-12-21",
+   "official": false
+  },
+  {
+   "id": "S4",
+   "title": "Daily Papers, Dec 21 (Hugging Face Papers)",
+   "url": "https://huggingface.co/papers/date/2026-12-21",
+   "publisher": "Hugging Face",
+   "published": "2026-12-21",
+   "official": false
+  },
+  {
+   "id": "S5",
+   "title": "WorldMirror 3.0 / Delta3R 저장소 README",
+   "url": "https://github.com/Wang-pengfei/WorldMirror-3",
+   "publisher": "Delta3R·WorldMirror 3 저자 (GitHub)",
+   "published": "2026-12-21",
+   "official": true
+  }
+ ],
+ "images": [
+  {
+   "id": "I1",
+   "image_url": "https://arxiv.org/html/2612.31363v1/teaser-official3.png",
+   "page_url": "https://arxiv.org/html/2612.31363",
+   "caption": "SpatialBench Dense에서 Direct 모드와 경쟁 방법의 지표 비교, VO 모드 점군 복원 예시 (논문 그림 1)",
+   "credit": "Delta3R 저자 (arXiv 2612.31363)"
+  },
+  {
+   "id": "I2",
+   "image_url": "https://arxiv.org/html/2612.31363v1/pipeline_draft.png",
+   "page_url": "https://arxiv.org/html/2612.31363",
+   "caption": "Delta3R 모델 구조: FDA와 앵커 슬라이딩 윈도우 어텐션 (논문 그림 2)",
+   "credit": "Delta3R 저자 (arXiv 2612.31363)"
+  }
+ ],
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "메모리를 프레임 단위로 갱신하는 Delta3R은 어떤 지표에서 실제로 앞서고, 내 용도에는 Direct·VO 중 어느 모드가 맞는가?",
+  "limitations": "논문·Hugging Face 페이지·GitHub README만 읽고 정리했으며 코드를 직접 실행하지 않았다. 모든 수치는 저자 보고이고 독립 재현은 확인되지 않았다. 코드·모델은 확인 시점(2026-12-22)에 공개 전이다. 어블레이션은 12층 축소 설정이라 표 1과 비교할 수 없다.",
+  "contributions": [
+   {
+    "kind": "comparison",
+    "section": "📊 SpatialBench Dense 결과, 같은 표로 다시 읽기",
+    "excerpt": "Direct 모드를 가장 강한 경쟁자와 비교하면 AUC@30은 0.6626 대 0.6368로",
+    "source_ids": [
+     "S2"
+    ],
+    "added_value": "논문 표 1에서 같은 벤치마크·지표로 두 모드와 지표별 최고 경쟁 방법을 나란히 놓고 열세 지표(ATE_norm·CD)와 부록의 비정규화 ATE 결과까지 함께 제시"
+   },
+   {
+    "kind": "calculation",
+    "section": "🔬 어블레이션: 어떤 부품이 성능을 떠받치나",
+    "excerpt": "변화율은 표 수치로 직접 계산한 값입니다(예: (0.4150−0.3565)/0.4150 ≈ 14.1%).",
+    "source_ids": [
+     "S2"
+    ],
+    "added_value": "어블레이션 표 수치로 변화율을 계산해 KDA 대비 이득이 작다는 점, 상대 포즈 제거 시 AUC·F-Score는 오히려 오른다는 점, 12층 축소 설정의 한계를 표시"
+   },
+   {
+    "kind": "decision_guide",
+    "section": "🛠 Direct와 VO, 내 용도에는 어느 모드일까",
+    "excerpt": "두 모드를 같은 표에서 비교하면 VO 모드는 AUC가 약 9.1% 높고(0.7227 대 0.6626)",
+    "source_ids": [
+     "S2"
+    ],
+    "added_value": "두 모드의 지표 트레이드오프와 메모리 측정을 용도별(깊이·점군, 궤적, 긴 영상) 선택 기준으로 정리"
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 79,
+  "confirmed": 79,
+  "removed": [
+   "Hugging Face 페이지에 GitHub 항목은 확인되지 않았다 (실제로 WorldMirror-3 저장소 링크가 있어 정정)",
+   "커뮤니티 평가나 후기는 확인된 것이 없다 (외부 이용자 댓글 1개가 있어 정정)",
+   "로봇·AR 환경 (논문은 로봇·자율주행·체화 지능을 언급해 정정)",
+   "아주 긴 영상 = 수천 프레임 이상 (논문에 기준 없음)"
+  ],
+  "note": "arXiv 초록·HTML 전문(표 1·2·3, 부록 A.4·A.5·A.9), Hugging Face 논문·일간 목록, GitHub 저장소를 다시 열어 대조하고 변화율을 재계산함. 집계 기준: 정정 후 최종 원고의 숫자가 든 문장 52개 + 표 행 27개 (반복 포함). 숫자 없는 서술은 따로 대조했으며 집계에 넣지 않음 (Opus 검증)"
+ }
+}
