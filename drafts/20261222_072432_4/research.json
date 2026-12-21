@@ -1,0 +1,133 @@
+{
+ "topic": "Introducing OpenAI Voyager — GPT-Ada 제한 미리보기 (OpenAI, 2026-12-21)",
+ "source_url": "https://openai.com/index/voyager/",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Introducing OpenAI Voyager",
+   "url": "https://openai.com/index/voyager/",
+   "publisher": "OpenAI",
+   "published": "2026-12-21",
+   "official": true
+  },
+  {
+   "id": "S2",
+   "title": "Addendum to GPT-6.3 Astra System Card: GPT-Ada",
+   "url": "https://deploymentsafety.openai.com/gpt-ada",
+   "publisher": "OpenAI Deployment Safety Hub",
+   "published": "2026-12-21",
+   "official": true
+  },
+  {
+   "id": "S3",
+   "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+   "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+   "publisher": "TechCrunch",
+   "published": "2026-12-21",
+   "official": false
+  },
+  {
+   "id": "S4",
+   "title": "GPT-Ada joins 6.3 Astra in Microsoft Foundry: Frontier intelligence for the world's hardest problems, from the cloud customers trust",
+   "url": "https://azure.microsoft.com/en-us/blog/gpt-ada-joins-6-3-astra-in-microsoft-foundry-frontier-intelligence-for-the-worlds-hardest-problems-from-the-cloud-customers-trust/",
+   "publisher": "Microsoft Azure Blog",
+   "published": "2026-12-21",
+   "official": true
+  },
+  {
+   "id": "S5",
+   "title": "GPT-Ada is now in private preview for GitHub Copilot",
+   "url": "https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot/",
+   "publisher": "GitHub Changelog",
+   "published": "2026-12-21",
+   "official": true
+  },
+  {
+   "id": "S6",
+   "title": "OpenAI launches Voyager to give select partners access to unreleased AI",
+   "url": "https://qz.com/openai-voyager-gpt-ada-select-partners-access-122126",
+   "publisher": "Quartz",
+   "published": "2026-12-21",
+   "official": false
+  },
+  {
+   "id": "S7",
+   "title": "OpenAI opens its unreleased GPT-Ada model to select partners via Voyager",
+   "url": "https://thenextweb.com/news/openai-voyager-gpt-ada-unreleased-model-partners-axios",
+   "publisher": "The Next Web",
+   "published": "2026-12-21",
+   "official": false
+  }
+ ],
+ "images": [
+  {
+   "id": "I1",
+   "image_url": "https://cdn.openai.com/mdx-assets/9d62293a-2c41-4545-882c-e572feccec50/abf6ce0b-dc85-4ceb-9e01-c9ea5d9bebfa.6833ea62.webp",
+   "page_url": "https://openai.com/index/voyager/",
+   "caption": "분야별 결과 — GPT-Ada가 설계한 RISC-V 코어의 RTL 시뮬레이션 화면(펌웨어 → Linux 커널 → 메모리 테스트 단계)",
+   "credit": "OpenAI"
+  }
+ ],
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "일반에 공개되지 않은 GPT-Ada를 Voyager로 먼저 받으려는 팀은 공식 수치와 조건에서 무엇을 확인해야 하는가",
+  "limitations": "직접 실행·실측 없음. 성능 수치는 대부분 OpenAI 공개 자료 기준이고 외부 평가는 일부다. 공식 페이지 화면에는 게시일이 없어 OpenAI 공식 RSS(2026-12-21 14:00 GMT)와 시스템 카드·언론 보도로 발표일을 확인했다. 구체적 가격·지식재산권 조건은 공개되지 않았다. Bloomberg·Axios 내용은 Quartz·The Next Web의 인용으로만 확인했다.",
+  "contributions": [
+   {
+    "kind": "comparison",
+    "section": "🔬 분야별 결과, 비교 조건까지 나란히 보기",
+    "excerpt": "37.1은 15.6의 약 2.4배지만 실행 방식이 서로 달라서, 모델 자체의 격차로만 읽지 않고 **설정이 다른 비교**로 두는 편이 안전합니다.",
+    "source_ids": [
+     "S1"
+    ],
+    "added_value": "비교 대상이 함께 적힌 수치를 표로 모으고 후보 모델 결과와 추론 설정이 다른 비교를 구분함"
+   },
+   {
+    "kind": "calculation",
+    "section": "🧮 숫자로 환산해 보면: 비용 절감과 작업량",
+    "excerpt": "계산식: 1 − 28 ÷ 100 = 0.72 → 이 추정의 **최대 절감률은 72%**입니다.",
+    "source_ids": [
+     "S1"
+    ],
+    "added_value": "1억→2,800만 달러 벤치마크 결과를 최대 절감률 72%로, 입력량을 24.2단어/건으로 환산하고 조건·한계를 표시함"
+   },
+   {
+    "kind": "source_synthesis",
+    "section": "🛡️ 안전 등급과 접근 방식: 왜 제한 미리보기일까",
+    "excerpt": "SecureBio·UK AISI·Irregular 같은 외부 평가는 역량과 안전장치 항목에 실려 있고, 정렬 장에서는 **외부 기관이 수행했다고 밝힌 평가를 찾지 못했습니다**.",
+    "source_ids": [
+     "S1",
+     "S2",
+     "S3"
+    ],
+    "added_value": "공식 페이지의 제3자 시험 서술과 TechCrunch의 지적을 시스템 카드 항목별로 대조해 외부 검증이 있는 범위와 없는 범위를 가름"
+   },
+   {
+    "kind": "decision_guide",
+    "section": "🧭 우리 팀이라면: 신청 전 점검 기준",
+    "excerpt": "신청 전에는 세 가지를 순서대로 따져 보면 됩니다. 첫째, 풀려는 문제가 공식 사례처럼 **검증 가능한 정답 기준**",
+    "source_ids": [
+     "S1",
+     "S2",
+     "S3",
+     "S4",
+     "S5"
+    ],
+    "added_value": "신청 통로·자격 조건과 상황별 검토 여부, 사전 질문을 제시함"
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 87,
+  "confirmed": 81,
+  "removed": [
+   "GDPx 상대 모델의 평가 설정이 공개되지 않았다는 문장 (공식 페이지에 설정이 적혀 있음 — 수정)",
+   "1억→2,800만 달러가 SemiAnalysis의 추정이라는 문장 (OpenAI 벤치마크를 SemiAnalysis가 검증 — 수정)",
+   "느린 목표 속도에서 절감폭이 더 작다는 추론",
+   "로보틱스 사례에 비교 기준이 없다는 문장",
+   "계약·자격 조건이 전혀 공개되지 않았다는 문장 (시스템 카드 각주에 자격·지역·약관 요건 있음 — 수정)",
+   "시스템 카드가 Critical 등급 때문에 사용 사례별 접근을 택했다고 설명한다는 문장"
+  ],
+  "note": "공식 페이지·시스템 카드의 관련 장(역량·안전장치·정렬 평가)과 언론·파트너 공식 글을 원문으로 다시 열어 대조. Voyager 발표일은 OpenAI 공식 RSS pubDate 2026-12-21 14:00 GMT로 확인. 72%·24.2단어·2.4배는 재계산. 시스템 카드 표와 본문 값이 다른 생물 평가 2건은 어림값으로 표기 (Opus 검증)"
+ }
+}
