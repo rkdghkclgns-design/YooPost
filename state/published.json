@@ -11438,5 +11438,23 @@
    "https://thenextweb.com/news/shopify-earnings-q3-2026-revenue-miss-ai-sidekick-costs"
   ],
   "draft_id": "20261222_071048_2"
+ },
+ {
+  "date": "2026-12-22",
+  "title": "🧭 Delta3R: 프레임당 한 번 갱신하는 메모리로 스트리밍 3D 복원, 어떤 지표에서 정말 앞설까",
+  "topic": "Delta3R: Delta Memory for Streaming 3D Reconstruction (arXiv 2612.31363, 2026-12-18) / Hugging Face Papers 2026-12-21 등록",
+  "category": "AI 논문 분석",
+  "source_url": "https://arxiv.org/abs/2612.31363",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/12/delta3r-3d.html"
+  },
+  "sources": [
+   "https://arxiv.org/abs/2612.31363",
+   "https://arxiv.org/html/2612.31363",
+   "https://huggingface.co/papers/2612.31363",
+   "https://huggingface.co/papers/date/2026-12-21",
+   "https://github.com/Wang-pengfei/WorldMirror-3"
+  ],
+  "draft_id": "20261222_071805_3"
  }
 ]
