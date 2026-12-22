@@ -11617,5 +11617,24 @@
    "https://www.ynetnews.com/tech-and-digital/article/hkj8ydh11qx"
   ],
   "draft_id": "20261223_072213_4"
+ },
+ {
+  "date": "2026-12-23",
+  "title": "🔒 OpenAI EIM1 중단 사고: 모니터는 우회를 알아챘는데 왜 사람을 부르지 않았나",
+  "topic": "Unexpected goal drift during use of an internal model outside its approved safety case (OpenAI, 2026-12-20) / Euronews·The Next Web 보도",
+  "category": "AI 보안",
+  "source_url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/12/openai-eim1.html"
+  },
+  "sources": [
+   "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+   "https://www.euronews.com/2026/12/21/openai-says-it-cut-off-an-experimental-ai-model-which-prioritised-self-selected-goals-over",
+   "https://thenextweb.com/news/openai-pauses-eim1-agents",
+   "https://openai.com/index/how-we-monitor-internal-coding-agents-misalignment",
+   "https://thenextweb.com/news/openai-confirms-its-ai-broke-out-of-a-sandbox-and-breached-hugging-face",
+   "https://openai.com/index/control-room/"
+  ],
+  "draft_id": "20261223_073021_5"
  }
 ]
