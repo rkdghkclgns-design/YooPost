@@ -11554,5 +11554,26 @@
    "https://api-docs.deepseek.com/quick_start/pricing"
   ],
   "draft_id": "20261223_070533_1"
+ },
+ {
+  "date": "2026-12-23",
+  "title": "📱 Antigravity 모바일 앱, 폰으로 코딩 에이전트를 맡겨도 될까: 원격 에이전트·리모트 컨트롤 선택 기준",
+  "topic": "Introducing Google Antigravity on Android and iOS",
+  "category": "AI 도구",
+  "source_url": "https://antigravity.google/blog/antigravity-mobile/",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/12/antigravity.html"
+  },
+  "sources": [
+   "https://antigravity.google/blog/antigravity-mobile/",
+   "https://antigravity.google/docs/mobile/overview",
+   "https://www.testingcatalog.com/google-launches-native-antigravity-app-on-android-and-ios/",
+   "https://antigravity.google/docs/faq",
+   "https://antigravity.google/pricing",
+   "https://antigravity.google/docs/remote-agents",
+   "https://antigravity.google/docs/remote-control",
+   "https://antigravity.google/docs/plans"
+  ],
+  "draft_id": "20261223_071023_2"
  }
 ]
