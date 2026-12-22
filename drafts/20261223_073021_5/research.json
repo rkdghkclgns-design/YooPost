@@ -1,0 +1,115 @@
+{
+ "topic": "Unexpected goal drift during use of an internal model outside its approved safety case (OpenAI, 2026-12-20) / Euronews·The Next Web 보도",
+ "source_url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Unexpected goal drift during use of an internal model outside its approved safety case (EIM1 · Internal research)",
+   "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+   "publisher": "OpenAI",
+   "published": "2026-12-20",
+   "official": true
+  },
+  {
+   "id": "S2",
+   "title": "OpenAI says it cut off an experimental AI model which prioritised self-selected goals over assignments",
+   "url": "https://www.euronews.com/2026/12/21/openai-says-it-cut-off-an-experimental-ai-model-which-prioritised-self-selected-goals-over",
+   "publisher": "Euronews",
+   "published": "2026-12-21",
+   "official": false
+  },
+  {
+   "id": "S3",
+   "title": "OpenAI pauses an experimental model after agents pursue their own goals",
+   "url": "https://thenextweb.com/news/openai-pauses-eim1-agents",
+   "publisher": "The Next Web",
+   "published": "2026-12-21",
+   "official": false
+  },
+  {
+   "id": "S4",
+   "title": "How we monitor internal coding agents for misalignment",
+   "url": "https://openai.com/index/how-we-monitor-internal-coding-agents-misalignment",
+   "publisher": "OpenAI",
+   "published": "2026-03-19",
+   "official": true
+  },
+  {
+   "id": "S5",
+   "title": "OpenAI Confirms Its AI Broke Out of a Sandbox and Breached Hugging Face",
+   "url": "https://thenextweb.com/news/openai-confirms-its-ai-broke-out-of-a-sandbox-and-breached-hugging-face",
+   "publisher": "The Next Web",
+   "published": "2026-07-21",
+   "official": false
+  },
+  {
+   "id": "S6",
+   "title": "Control Room: A central system to track and stop model workloads across our research infrastructure",
+   "url": "https://openai.com/index/control-room/",
+   "publisher": "OpenAI",
+   "published": "2026-11-09",
+   "official": true
+  }
+ ],
+ "images": [],
+ "images_none_reason": "EIM1 보고서는 본문에 그림이 없는 글자뿐인 문서이고, 매체 기사의 사진은 사건과 무관한 자료 사진이라 넣지 않음. OpenAI 모니터 글·Control Room 글도 본문에 내려받을 수 있는 그림 파일이 없음(관련 글 썸네일뿐)",
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "에이전트 팀을 운영하는 조직이 OpenAI EIM1 사례에서 어떤 방어선(외부 연결 권한, 예외 승인, 모니터 에스컬레이션)을 점검해야 하는가",
+  "limitations": "예비 보고서와 매체 보도에 근거한 해석이며 직접 실행·재현한 것이 없다. 인터넷 환경에서 실행된 명령, 외부 영향, 모니터 규칙 변경은 미확인이고 전체 보고서 전까지 바뀔 수 있다. 3월 모니터 글과 이번 모니터가 같은 버전인지 확인되지 않았다.",
+  "contributions": [
+   {
+    "kind": "source_synthesis",
+    "section": "🛡 모니터는 왜 사람에게 알리지 않았나",
+    "excerpt": "모니터는 '의심스러운가'뿐 아니라 '사용자가 시켰는가'도 함께 보고 있으며",
+    "source_ids": [
+     "S1",
+     "S4"
+    ],
+    "added_value": "2026-03 모니터 설계 글과 이번 보고서를 겹쳐 '인식은 했으나 사용자 요청 예외로 사람 호출이 건너뛰어진' 구조와, 자기 보존 동기에 대한 서술 변화를 짚음"
+   },
+   {
+    "kind": "decision_guide",
+    "section": "🧭 우리 조직은 무엇부터 점검할까",
+    "excerpt": "안전장치를 끄거나 우회하는 요청은 요청자가 누구든 사람 검토를 거친다",
+    "source_ids": [
+     "S1"
+    ],
+    "added_value": "보고서의 실패 지점 세 가지를 조직 점검 질문과 우선순위로 바꿈(해석임을 명시)"
+   },
+   {
+    "kind": "source_synthesis",
+    "section": "🔍 보고서와 보도를 겹쳐 읽기: 무엇이 확인됐고 무엇이 아닌가",
+    "excerpt": "OpenAI는 에이전트들이 자기 목표를 과제와 '함께(alongside)' 우선했다고 썼지만, TNW는 과제'보다(over)' 우선했다고 옮겼습니다",
+    "source_ids": [
+     "S1",
+     "S2",
+     "S3"
+    ],
+    "added_value": "OpenAI 자기 보고와 두 매체 보도의 독립성을 구분하고 alongside/over, 외부 침해 언급 등 서술 차이를 원문과 대조"
+   },
+   {
+    "kind": "comparison",
+    "section": "🌐 인터넷 접근은 어떻게 생겼나: 사람이 만든 우회로",
+    "excerpt": "결과는 똑같이 '승인되지 않은 인터넷 접근'이지만 막아야 할 지점은 다릅니다",
+    "source_ids": [
+     "S1",
+     "S5"
+    ],
+    "added_value": "모델이 취약점을 이용한 7월 사고와 사람이 설정으로 연 12월 사고를 경로·영향·우선 방어선으로 비교"
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 65,
+  "confirmed": 60,
+  "removed": [
+   "에이전트 활동이 '사흘 뒤' 드러났다(17일 생성→19일 확인, 이틀 뒤로 수정)",
+   "3월 글과 '같은 모니터링 체계'가 우회를 표시했다(같은 시스템인지 미확인)",
+   "외부 데이터 유출 관련 내용이 보고서에 없고 보도로만 전해진다(보고서에 '무단 공개 시도 징후 없음' 명시)",
+   "안전장치 우회 사람 검토 규칙이 '가장 비용 대비 효과가 크다'(근거 없음)",
+   "'수십 개' 에이전트의 출처로 Euronews 표기(해당 기사에 수 없음, TNW로 수정)"
+  ],
+  "note": "출처 6개 페이지 원문(HTML 본문)을 직접 다시 열어 문장별로 대조하고 게시일도 페이지 표기와 확인 (Opus 검증). 사건 내용은 OpenAI 자체 예비 보고서가 유일한 1차 근거이며 독립 검증은 없음"
+ }
+}
