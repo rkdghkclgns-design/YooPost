@@ -1,0 +1,131 @@
+{
+ "topic": "Self-Managing Agent Teams Achieve Collective Intelligence",
+ "source_url": "https://arxiv.org/abs/2612.34628",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Self-Managing Agent Teams Achieve Collective Intelligence (arXiv 2612.34628, abstract)",
+   "url": "https://arxiv.org/abs/2612.34628",
+   "publisher": "arXiv",
+   "published": "2026-12-21",
+   "official": true
+  },
+  {
+   "id": "S2",
+   "title": "Self-Managing Agent Teams Achieve Collective Intelligence (arXiv 2612.34628v1, HTML 전문)",
+   "url": "https://arxiv.org/html/2612.34628v1",
+   "publisher": "arXiv",
+   "published": "2026-12-21",
+   "official": true
+  },
+  {
+   "id": "S3",
+   "title": "Paper page - Self-Managing Agent Teams Achieve Collective Intelligence",
+   "url": "https://huggingface.co/papers/2612.34628",
+   "publisher": "Hugging Face",
+   "published": "2026-12-22",
+   "official": false
+  },
+  {
+   "id": "S4",
+   "title": "Hugging Face Daily Papers 2026-12-22",
+   "url": "https://huggingface.co/api/daily_papers?date=2026-12-22",
+   "publisher": "Hugging Face",
+   "published": "2026-12-22",
+   "official": false
+  },
+  {
+   "id": "S5",
+   "title": "Microsoft Paper Reports Agent Team Built SMT Solver in 3 Hours",
+   "url": "https://emergent.sh/news/microsoft-paper-agent-team-builds-smt-solver",
+   "publisher": "Emergent",
+   "published": "2026-12-22",
+   "official": false
+  },
+  {
+   "id": "S6",
+   "title": "Self-Managing Agent Teams Achieve Breakthrough in Collective Intelligence",
+   "url": "https://blockchain.news/news/self-managing-agent-teams-collective-intelligence",
+   "publisher": "Blockchain.News",
+   "published": "2026-12-22",
+   "official": false
+  },
+  {
+   "id": "S7",
+   "title": "SMAT 프로젝트 페이지",
+   "url": "https://delicatenorman.github.io/SMAT/",
+   "publisher": "SMAT 저자 (Microsoft Research Asia 등)",
+   "published": "",
+   "official": true
+  }
+ ],
+ "images": [
+  {
+   "id": "I1",
+   "image_url": "https://delicatenorman.github.io/SMAT/assets/smat.jpg",
+   "page_url": "https://delicatenorman.github.io/SMAT/",
+   "caption": "SMT 솔버 실험: 시작 18분 13초에 활성 구성원 147명에 이른 팀의 영입 관계도",
+   "credit": "SMAT 프로젝트 페이지 (Zhang et al.)"
+  }
+ ],
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "에이전트 팀의 구조를 에이전트 스스로 정하게 하는 SMAT의 보고 결과는 어떤 조건에서 믿고 활용할 수 있는가?",
+  "limitations": "논문 v1의 저자 보고를 정리했으며 직접 실행·재현하지 않았다. 코드 저장소(github.com/microsoft/SMAT)는 확인 시점에 404였다. 동료 심사 여부 미확인. 달러당 점수와 상황별 판단표는 논문 수치에서 끌어낸 필자의 계산·해석이다.",
+  "contributions": [
+   {
+    "kind": "calculation",
+    "section": "📊 결과: 점수와 비용을 함께 보기",
+    "excerpt": "표의 ProgramBench 수치로 직접 나눠 보면, 1달러당 통과율 점수는 SMAT 3시간이 약 0.042점(73.05÷1,",
+    "source_ids": [
+     "S2"
+    ],
+    "added_value": "논문 표의 점수와 비용을 나눠 달러당 점수를 비교"
+   },
+   {
+    "kind": "decision_guide",
+    "section": "🧭 읽는 사람을 위한 판단 기준",
+    "excerpt": "이 논문에서 실무자에게 의미가 있는 부분은 점수보다 **언제 이런 구조가 맞을지**입니다. 논문이 고른 벤치마크의 결합도(Pr",
+    "source_ids": [
+     "S2"
+    ],
+    "added_value": "벤치마크 결합도와 인원 상한 차이로 적용 상황별 기준 제시"
+   },
+   {
+    "kind": "source_synthesis",
+    "section": "⚠️ 한계와 아직 확인되지 않은 것",
+    "excerpt": "출처를 함께 놓고 보면 남은 빈칸도 보입니다. 논문은 **코드를 github.com/microsoft/SMAT 에 공개할 예정**이라고 적었지만, 제가 해당 주소",
+    "source_ids": [
+     "S2",
+     "S3"
+    ],
+    "added_value": "논문의 코드 공개 계획·지표와 허깅페이스 토론의 반론을 연결해 코드 공개 뒤 확인할 점을 제시"
+   },
+   {
+    "kind": "source_synthesis",
+    "section": "📰 등장 배경: 허깅페이스 1위와 매체 보도",
+    "excerpt": "같은 날 Emergent와 Blockchain.News도 이 논문을 다뤘습니다. Emergent는 SMT 솔버 비교가 **대회 출품이 아닌 로컬 재실행**이고 수치가 독립적으로 재현되지 않았다고 짚었습니다. Blockchain.News는 비교 대상인 32명 팀을 오케스트레이터형이라고 소개했지만, 논문에서 그 팀(Agensh N=32)은 **고정 크기 분산형",
+    "source_ids": [
+     "S2",
+     "S5",
+     "S6"
+    ],
+    "added_value": "매체 보도와 논문을 대조해 32명 비교 팀의 유형 오기를 바로잡음"
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 69,
+  "confirmed": 69,
+  "removed": [
+   "SWE-sweep 전체 수정률 10.04%·5.44%·7.11%·8.79% (표 2의 V 저장소 열을 전체 값으로 잘못 옮김 → 11.60%·5.38%·9.49%·9.07%로 정정)",
+   "허깅페이스 AI 요약이 자체 평가·벤치마크 필요성을 지적한다는 문장 2곳 (실제 요약에 없음)",
+   "구성원이 동료를 일시정지·은퇴시킨다는 서술 (대기·은퇴는 본인만 결정)",
+   "Parallel 우승 솔버 Bitwuzla (→ Bitwuzllob)",
+   "저자가 짚은 한계 세 가지 (논문 7절은 두 가지)",
+   "허깅페이스 페이지가 코드 공개 예정을 안내한다는 문장 (안내는 논문·프로젝트 페이지)",
+   "사람이 쓴 설계와 비교한 사용성 평가가 없다는 문장"
+  ],
+  "note": "arXiv HTML 전문(표 1~4·9~11, 부록 A~D), 허깅페이스 논문 페이지·일간 목록, 프로젝트 페이지, Emergent·Blockchain.News 기사를 다시 열어 대조하고 비율·차이를 재계산함. 집계 기준: 정정 후 최종 원고의 숫자가 든 문장 56개 + 표 행 13개 (반복 포함). 숫자 없는 서술은 따로 대조했으며 집계에 넣지 않음 (Opus 검증)"
+ }
+}
