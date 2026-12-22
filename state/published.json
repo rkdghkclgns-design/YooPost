@@ -11533,5 +11533,26 @@
    "http://www.newswell.co.kr/news/articleView.html?idxno=24666"
   ],
   "draft_id": "20261222_074032_7"
+ },
+ {
+  "date": "2026-12-23",
+  "title": "🤖 Kimi K3.2 Flash, 출력 단가는 K3.1 Pro의 8분의 1인데 작업비는 왜 3분의 1일까",
+  "topic": "Kimi K3.2 Flash: Moonshot's first Flash model (Moonshot AI, 2026-12-22) / TestingCatalog·LetsDataScience·explainx·CellCog 보도",
+  "category": "AI 언어 모델",
+  "source_url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/12/kimi-k32-flash-k31-pro-8-1-3-1.html"
+  },
+  "sources": [
+   "https://www.kimi.ai/blog/kimi-k3-2-flash",
+   "https://www.testingcatalog.com/moonshot-ai-launches-kimi-k3-2-flash-with-1m-context/",
+   "https://explainx.ai/blog/kimi-k3-2-flash-first-flash-model-1m-context-price-benchmarks-claimed-vs-verified-december-2026",
+   "https://letsdatascience.com/news/moonshot-ai-releases-kimi-k32-flash-its-first-flash-model-640e4700",
+   "https://cellcog.ai/blog/kimi-k3-2-flash/",
+   "https://artificialanalysis.ai/models/kimi-k3-2-flash",
+   "https://artificialanalysis.ai/models/kimi-k3-1-pro",
+   "https://api-docs.deepseek.com/quick_start/pricing"
+  ],
+  "draft_id": "20261223_070533_1"
  }
 ]
