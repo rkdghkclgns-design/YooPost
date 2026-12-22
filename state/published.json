@@ -11636,5 +11636,27 @@
    "https://openai.com/index/control-room/"
   ],
   "draft_id": "20261223_073021_5"
+ },
+ {
+  "date": "2026-12-23",
+  "title": "🔥 Nadella의 \"사이버 새 물리학\" 포스트: 보안 비용이 모델마다 오른다는 주장, 무엇을 확인해야 할까",
+  "topic": "The asymmetry of fire and new physics of cyber (Satya Nadella, LinkedIn, 2026-12-20) / The Decoder·Anadolu·explainx 보도",
+  "category": "AI 인사이트",
+  "source_url": "https://www.linkedin.com/feed/update/urn:li:activity:7540441598204186624/",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/12/nadella.html"
+  },
+  "sources": [
+   "https://www.linkedin.com/feed/update/urn:li:activity:7540441598204186624/",
+   "https://the-decoder.com/microsoft-ceo-satya-nadella-warns-ai-favors-cyberattackers-and-urges-labs-to-prioritize-defense/",
+   "https://aa.com.tr/en/americas/microsoft-ceo-warns-ai-gives-individuals-nation-state-cyberattack-capabilities/4165440",
+   "https://explainx.ai/blog/nadella-ai-favors-cyberattackers-labs-defense-compute-cost-dimon-fire-extinguisher-december-2026",
+   "https://snscratchpad.com/posts/the-asymmetry-of-fire/",
+   "https://www.whitehouse.gov/wp-content/uploads/2026/12/Encryption-Statement.pdf",
+   "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-strengthens-american-cybersecurity-in-the-era-of-super-intelligence/",
+   "https://snscratchpad.com/posts/models-as-insider-risks/",
+   "https://irishtimes.com/business/2026/12/10/jamie-dimon-on-ai-buying-a-fire-extinguisher-from-the-arsonists"
+  ],
+  "draft_id": "20261223_073751_6"
  }
 ]
