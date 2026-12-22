@@ -11575,5 +11575,25 @@
    "https://antigravity.google/docs/plans"
   ],
   "draft_id": "20261223_071023_2"
+ },
+ {
+  "date": "2026-12-23",
+  "title": "🤖 Microsoft Research SMAT: AI 에이전트가 스스로 팀을 꾸리면 더 잘 일할까",
+  "topic": "Self-Managing Agent Teams Achieve Collective Intelligence",
+  "category": "AI 논문 분석",
+  "source_url": "https://arxiv.org/abs/2612.34628",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/12/microsoft-research-smat-ai.html"
+  },
+  "sources": [
+   "https://arxiv.org/abs/2612.34628",
+   "https://arxiv.org/html/2612.34628v1",
+   "https://huggingface.co/papers/2612.34628",
+   "https://huggingface.co/api/daily_papers?date=2026-12-22",
+   "https://emergent.sh/news/microsoft-paper-agent-team-builds-smt-solver",
+   "https://blockchain.news/news/self-managing-agent-teams-collective-intelligence",
+   "https://delicatenorman.github.io/SMAT/"
+  ],
+  "draft_id": "20261223_071528_3"
  }
 ]
