@@ -1,0 +1,146 @@
+{
+ "topic": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+ "source_url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+   "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+   "publisher": "TechCrunch",
+   "published": "2026-12-22",
+   "official": false
+  },
+  {
+   "id": "S2",
+   "title": "Indian non-profit asks CCI to block Meta's Muse on WhatsApp unless rivals return",
+   "url": "https://businessupturn.com/technology/indian-non-profit-asks-cci-to-block-metas-muse-on-whatsapp-unless-rivals-return/",
+   "publisher": "Business Upturn",
+   "published": "2026-12-22",
+   "official": false
+  },
+  {
+   "id": "S3",
+   "title": "CCI Complaint Asks to Block Muse on WhatsApp in India",
+   "url": "https://explainx.ai/blog/together-we-fight-society-cci-complaint-block-meta-muse-whatsapp-india-rival-ai-assistants-december-2026",
+   "publisher": "explainx.ai",
+   "published": "2026-12-22",
+   "official": false
+  },
+  {
+   "id": "S4",
+   "title": "Meta's Muse is in your WhatsApp. Its rivals are not. And neither is the law.",
+   "url": "https://internetfreedom.in/metas-muse-is-in-your-whatsapp-its-rivals-are-not-and-neither-is-the-law/",
+   "publisher": "Internet Freedom Foundation",
+   "published": "2026-12-22",
+   "official": false
+  },
+  {
+   "id": "S5",
+   "title": "CMA orders Meta to allow rival AI agents access to WhatsApp",
+   "url": "https://www.gov.uk/government/news/cma-orders-meta-to-allow-rival-ai-agents-access-to-whatsapp",
+   "publisher": "UK Competition and Markets Authority",
+   "published": "2026-12-14",
+   "official": true
+  },
+  {
+   "id": "S6",
+   "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+   "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+   "publisher": "TechCrunch",
+   "published": "2026-12-15",
+   "official": false
+  },
+  {
+   "id": "S7",
+   "title": "Govt to question Meta over WhatsApp block on rival AI assistants after Muse launch in India",
+   "url": "https://www.theprint.in/tech/meta-whatsapp-ai-ban-rival-assistants/3131143/",
+   "publisher": "ThePrint",
+   "published": "2026-12-19",
+   "official": false
+  },
+  {
+   "id": "S8",
+   "title": "CADE launches administrative inquiry against Meta",
+   "url": "https://www.gov.br/cade/en/matters/news/cade-launches-administrative-inquiry-against-meta",
+   "publisher": "CADE (Brazil)",
+   "published": "2026-01-20",
+   "official": true
+  },
+  {
+   "id": "S9",
+   "title": "Cade apura conduta da Meta que limita concorrência em IA",
+   "url": "https://www.mobiletime.com.br/noticias/14/12/2026/cade-whatsapp-assist-ia/",
+   "publisher": "Mobile Time",
+   "published": "2026-12-14",
+   "official": false
+  },
+  {
+   "id": "S10",
+   "title": "Meta backs down, allows rival AI agent back on WhatsApp in Israel",
+   "url": "https://www.ynetnews.com/tech-and-digital/article/hkj8ydh11qx",
+   "publisher": "Ynet News",
+   "published": "2026-12-20",
+   "official": false
+  }
+ ],
+ "images": [],
+ "images_none_reason": "공식 출처(영국 CMA·브라질 CADE 발표문)는 글자 중심 문서이고, 보도 기사의 본문 그림은 Muse 마스코트 홍보 이미지뿐이라 원고 내용(규제 절차)을 보여 주지 않아 넣지 않음.",
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "인도 시민단체의 CCI 진정은 실제로 무엇을 바꿀 수 있고, 지금 이용자·개발자는 무엇을 확인해야 하나",
+  "limitations": "진정서 원문(비공개)과 Reuters 기사는 직접 읽지 못했고 TechCrunch·Business Upturn 등 보도를 통해서만 확인했다. 접수일은 Business Upturn 보도 기준이다. Muse·WhatsApp를 직접 실행해 검증하지 않았으며 비교표·판단 기준은 보도를 정리한 해석이다.",
+  "contributions": [
+   {
+    "kind": "comparison",
+    "section": "📊 나라별 대응 비교: 인도는 어디쯤 와 있나요?",
+    "excerpt": "표에서 드러나는 차이는 **강제력이 있는 임시 조치가 나왔는지**입니다. 영국 CMA는 임시 조치를 어기면",
+    "source_ids": [
+     "S1",
+     "S5",
+     "S7",
+     "S8",
+     "S9",
+     "S10"
+    ],
+    "added_value": "영국·EU·브라질·이스라엘·인도를 절차 단계와 임시 조치 유무라는 같은 기준으로 비교해, 인도가 아직 강제력 없는 접수 단계임을 구분"
+   },
+   {
+    "kind": "source_synthesis",
+    "section": "🔐 경쟁 문제와 함께 봐야 할 개인정보 공백",
+    "excerpt": "경쟁 AI의 접근이 복원돼도 데이터 쟁점은 남고, 반대로 개인정보 쟁점이 먼저 정리돼도 접근 문제는 그대로입니다.",
+    "source_ids": [
+     "S1",
+     "S4"
+    ],
+    "added_value": "경쟁 접근 문제(TechCrunch)와 이용자 데이터 문제(IFF)를 서로 다른 쟁점으로 연결해 CCI 판단 범위의 한계를 설명"
+   },
+   {
+    "kind": "decision_guide",
+    "section": "🛠 상황별 판단 기준: 누가 무엇을 지켜봐야 하나요?",
+    "excerpt": "CCI가 Meta에 응답을 요구하거나 조사를 여는지, 인도 IT 부처와 Meta의 회의가 열리는지, Meta가 인도에서",
+    "source_ids": [
+     "S1",
+     "S3",
+     "S4",
+     "S7"
+    ],
+    "added_value": "이용자·개발자·법무 담당 등 독자 상황별로 확인 항목과 단정하면 안 되는 것을 구분"
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 85,
+  "confirmed": 77,
+  "removed": [
+   "Muse 인도 출시일이 15~17일로 갈린다 (IFF·ThePrint·Business Upturn 모두 12/16, TechCrunch 는 시차 — 삭제)",
+   "영국·EU·브라질은 당국이 직접 움직였고 인도만 진정이 먼저였다 (브라질은 Luzia·Zapia 측 신고로 시작 — 삭제)",
+   "인도가 여섯 번째 규제기관이라는 소제목 (이스라엘 누락 — 소제목에서 빼고 Business Upturn 집계로만 표기)",
+   "Economic Times 다섯 차례 집계 (원 기사 미확인 — 삭제)",
+   "IFF 가 지금 다룰 법이 충분하지 않다고 주장 (IFF 는 2011년 규칙의 적용 범위가 불확실하다고 씀 — 교체)",
+   "IFF 가 확인 못 한 것으로 든 '인도 계정에서의 계정 연결' (원문은 인도 계정 미시험 — 교체)",
+   "공유 페이지 노출 사례 언급 (본문에 불필요 — 삭제)",
+   "타임라인의 Reuters 12/22 보도 행 (Reuters 원문 미열람 — 행에서 삭제, 최초 보도 사실만 TechCrunch 인용)"
+  ],
+  "note": "Opus 검증 (claude-opus-5-6). S2·S4·S7·S8·S9·S10 은 curl 로 받은 본문 문장과 대조, S1·S5·S6 은 WebFetch 요약·인용으로 대조(S1 은 curl 403), S3 은 둘 다. 접수일은 Business Upturn 단독 보도라 출처를 밝힘. 브라질·이스라엘 날짜는 S8·S9·S10 을 추가해 교차 확인, EU 집행위 원문 페이지는 본문이 비어 ThePrint·IFF 로 확인. published 는 S2·S3·S4·S7·S8·S9·S10 메타 태그, S1·S5·S6 페이지 표기와 일치 (S6 은 태평양시간 기준). Reuters 원문·진정서 원문은 읽지 못함."
+ }
+}
