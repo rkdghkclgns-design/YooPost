@@ -1,0 +1,138 @@
+{
+ "topic": "Kimi K3.2 Flash: Moonshot's first Flash model (Moonshot AI, 2026-12-22) / TestingCatalog·LetsDataScience·explainx·CellCog 보도",
+ "source_url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Kimi K3.2 Flash",
+   "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+   "publisher": "Moonshot AI",
+   "published": "2026-12-22",
+   "official": true
+  },
+  {
+   "id": "S2",
+   "title": "Moonshot AI launches Kimi K3.2 Flash with 1M context",
+   "url": "https://www.testingcatalog.com/moonshot-ai-launches-kimi-k3-2-flash-with-1m-context/",
+   "publisher": "TestingCatalog",
+   "published": "2026-12-22",
+   "official": false
+  },
+  {
+   "id": "S3",
+   "title": "Kimi K3.2 Flash: Claimed vs. Verified",
+   "url": "https://explainx.ai/blog/kimi-k3-2-flash-first-flash-model-1m-context-price-benchmarks-claimed-vs-verified-december-2026",
+   "publisher": "explainx",
+   "published": "2026-12-22",
+   "official": false
+  },
+  {
+   "id": "S4",
+   "title": "Moonshot AI Releases Kimi K3.2 Flash, Its First Flash Model",
+   "url": "https://letsdatascience.com/news/moonshot-ai-releases-kimi-k32-flash-its-first-flash-model-640e4700",
+   "publisher": "LetsDataScience",
+   "published": "2026-12-22",
+   "official": false
+  },
+  {
+   "id": "S5",
+   "title": "Kimi K3.2 Flash: Price, Benchmarks and Limits",
+   "url": "https://cellcog.ai/blog/kimi-k3-2-flash/",
+   "publisher": "CellCog",
+   "published": "2026-12-22",
+   "official": false
+  },
+  {
+   "id": "S6",
+   "title": "Kimi K3.2 Flash: Intelligence, Performance & Price Analysis",
+   "url": "https://artificialanalysis.ai/models/kimi-k3-2-flash",
+   "publisher": "Artificial Analysis",
+   "published": "",
+   "official": false
+  },
+  {
+   "id": "S7",
+   "title": "Kimi K3.1 Pro: Intelligence, Performance & Price Analysis",
+   "url": "https://artificialanalysis.ai/models/kimi-k3-1-pro",
+   "publisher": "Artificial Analysis",
+   "published": "",
+   "official": false
+  },
+  {
+   "id": "S8",
+   "title": "Models & Pricing",
+   "url": "https://api-docs.deepseek.com/quick_start/pricing",
+   "publisher": "DeepSeek",
+   "published": "",
+   "official": true
+  }
+ ],
+ "images": [
+  {
+   "id": "I1",
+   "image_url": "https://kimi-img.kimi.ai/pub/slides/kimi-fs/managed-assets/83d3cb46-f214-4f02-9a2a-1e798fa53f31.webp",
+   "page_url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+   "caption": "Kimi K3.2 Flash 벤치마크 비교표: DeepSeek-V4.1-Flash-1214, MiniMax M4, GPT 6.2 Sol, Claude Opus 5.5와의 점수 (Max 추론 강도)",
+   "credit": "Moonshot AI"
+  },
+  {
+   "id": "I2",
+   "image_url": "https://kimi-img.kimi.ai/pub/slides/kimi-fs/managed-assets/8732454a-2fb2-4495-ad95-64cd40ce03cc.webp",
+   "page_url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+   "caption": "Kimi K3.2 Flash API 가격표: 100만 토큰당 입력·출력·캐시 입력·캐시 쓰기 가격",
+   "credit": "Moonshot AI"
+  }
+ ],
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "출력 단가가 K3.1 Pro의 약 8분의 1인 K3.2 Flash로 바꾸면 실제 작업비는 얼마나 줄어드나",
+  "limitations": "API 미개시로 실제 청구액·속도를 확인하지 못했고 직접 실행하지 않았음. 작업당 비용은 Artificial Analysis의 Max 강도 평가 평균으로, 다른 추론 강도·작업에는 그대로 적용할 수 없음. K3.1 Pro 캐시 단가 $0.20은 CellCog 표 기준(Artificial Analysis의 캐시 할인 90%와 일치). 매체가 전한 Arena 순위는 Arena 페이지에서 직접 확인하지 못함.",
+  "contributions": [
+   {
+    "kind": "calculation",
+    "section": "💰 가격과 작업당 비용 계산",
+    "excerpt": "작업당 평균 비용은 Flash **$1.54**, K3.1 Pro **$4.59**로, 1.54÷4.59 = 약 34%입니다.",
+    "source_ids": [
+     "S1",
+     "S5",
+     "S6",
+     "S7"
+    ],
+    "added_value": "단가 비율(12~15%)과 외부 평가의 작업당 비용 비율(34%)이 다르다는 점과 그 원인(토큰 3배 이상)을 계산으로 보임"
+   },
+   {
+    "kind": "comparison",
+    "section": "📊 벤치마크: Moonshot 주장과 외부 확인",
+    "excerpt": "33개 중 7개는 Moonshot 자체(Internal) 시험이고, 표에 K3.1 Pro가 없습니다.",
+    "source_ids": [
+     "S1",
+     "S3"
+    ],
+    "added_value": "공식 점수표의 각주를 대조해 같은 조건으로 비교할 수 없는 항목을 가려냄"
+   },
+   {
+    "kind": "decision_guide",
+    "section": "🧭 우리 팀은 바꿔야 할까: 판단 기준",
+    "excerpt": "반대로 **기다릴 조건**은 API 가격으로 예산을 짜야 하는 팀, 라이선스 확인이 필요한 자체 호스팅 팀",
+    "source_ids": [
+     "S1",
+     "S3",
+     "S6"
+    ],
+    "added_value": "상황별 도입·보류 기준 제시"
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 71,
+  "confirmed": 66,
+  "removed": [
+   "공식 글에는 날짜가 적혀 있지 않다 (페이지 구조화 데이터에 datePublished 2026-12-22)",
+   "벤치마크 숫자는 매체가 옮겨 적은 것이라 직접 확인할 수 없다 (공식 표 그림에서 직접 확인)",
+   "출력 토큰 중앙값 약 79,700의 3배 이상 (explainx 인용값, 현재 Artificial Analysis 페이지의 중앙값과 다름)",
+   "AlphaSignal 추산 K3.1 Pro의 약 3.4배 (Artificial Analysis 두 모델 페이지의 값으로 대체)",
+   "독립 기관의 추가 벤치마크는 공개되지 않았다 (Artificial Analysis·Arena 결과가 있음)"
+  ],
+  "note": "공식 글 본문과 벤치마크·가격표 그림, TestingCatalog·explainx·LetsDataScience·CellCog 기사, Artificial Analysis 모델 페이지 2곳, DeepSeek 가격 문서를 다시 열어 대조하고 비용 계산을 재계산함. Artificial Analysis·DeepSeek 페이지는 게시일 표기가 없어 published 를 비움 (Opus 검증)"
+ }
+}
