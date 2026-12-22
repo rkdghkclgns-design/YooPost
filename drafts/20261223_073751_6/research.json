@@ -1,0 +1,135 @@
+{
+ "topic": "The asymmetry of fire and new physics of cyber (Satya Nadella, LinkedIn, 2026-12-20) / The Decoder·Anadolu·explainx 보도",
+ "source_url": "https://www.linkedin.com/feed/update/urn:li:activity:7540441598204186624/",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "The asymmetry of fire and new physics of cyber (Satya Nadella LinkedIn post)",
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7540441598204186624/",
+   "publisher": "Satya Nadella (Microsoft) / LinkedIn",
+   "published": "2026-12-20",
+   "official": true
+  },
+  {
+   "id": "S2",
+   "title": "Microsoft CEO Satya Nadella warns AI favors cyberattackers and urges labs to prioritize defense",
+   "url": "https://the-decoder.com/microsoft-ceo-satya-nadella-warns-ai-favors-cyberattackers-and-urges-labs-to-prioritize-defense/",
+   "publisher": "The Decoder",
+   "published": "2026-12-20",
+   "official": false
+  },
+  {
+   "id": "S3",
+   "title": "Microsoft CEO warns AI gives individuals nation-state cyberattack capabilities",
+   "url": "https://aa.com.tr/en/americas/microsoft-ceo-warns-ai-gives-individuals-nation-state-cyberattack-capabilities/4165440",
+   "publisher": "Anadolu Agency",
+   "published": "2026-12-21",
+   "official": false
+  },
+  {
+   "id": "S4",
+   "title": "Nadella: AI favors cyberattackers, labs should build defense at compute cost",
+   "url": "https://explainx.ai/blog/nadella-ai-favors-cyberattackers-labs-defense-compute-cost-dimon-fire-extinguisher-december-2026",
+   "publisher": "explainx.ai",
+   "published": "2026-12-20",
+   "official": false
+  },
+  {
+   "id": "S5",
+   "title": "The asymmetry of fire and new physics of cyber",
+   "url": "https://snscratchpad.com/posts/the-asymmetry-of-fire/",
+   "publisher": "sn scratchpad (Satya Nadella)",
+   "published": "2026-12-20",
+   "official": true
+  },
+  {
+   "id": "S6",
+   "title": "Joint Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities",
+   "url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/Encryption-Statement.pdf",
+   "publisher": "ONCD·NSA·CISA",
+   "published": "2026-12-02",
+   "official": true
+  },
+  {
+   "id": "S7",
+   "title": "Fact Sheet: President Donald J. Trump Strengthens American Cybersecurity in the Era of Super Intelligence",
+   "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-strengthens-american-cybersecurity-in-the-era-of-super-intelligence/",
+   "publisher": "The White House",
+   "published": "2026-12-11",
+   "official": true
+  },
+  {
+   "id": "S8",
+   "title": "Models as Insider Risks in the Super Intelligence Era",
+   "url": "https://snscratchpad.com/posts/models-as-insider-risks/",
+   "publisher": "sn scratchpad (Satya Nadella)",
+   "published": "2026-10-10",
+   "official": true
+  },
+  {
+   "id": "S9",
+   "title": "Jamie Dimon on AI: 'Buying a fire extinguisher from the arsonists'",
+   "url": "https://irishtimes.com/business/2026/12/10/jamie-dimon-on-ai-buying-a-fire-extinguisher-from-the-arsonists",
+   "publisher": "The Irish Times",
+   "published": "2026-12-10",
+   "official": false
+  }
+ ],
+ "images": [],
+ "images_none_reason": "대표 원문(LinkedIn·sn scratchpad)과 미국 정부 문서가 모두 글자뿐이며, 본문에 원고 내용을 보여 주는 도표·스크린샷이 없습니다.",
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "새 AI 모델마다 보안 비용이 오른다는 Nadella의 주장은 어디까지 근거가 있고, 우리 조직은 무엇을 확인해야 하나?",
+  "limitations": "공개된 글과 문서만 읽었고 직접 실험·측정은 없다. 60분·10분은 가정이며, 일주일(시험 기간)과 3일(발견 후 패치 기한)은 재는 구간이 다르다. X 게시물과 Dimon 발언 전문은 확인하지 않았고, explainx 평가는 The Decoder 보도에 의존한 것이다.",
+  "contributions": [
+   {
+    "kind": "calculation",
+    "section": "🧮 일주일·3일·몇 분: 패치 시간을 같은 단위로 바꿔 보기",
+    "excerpt": "일주일을 3일로 줄이는 일은 **약 2.3배의 속도 개선**이라 인력과 우선순위 조정으로 접근해 볼 수 있습니다.",
+    "source_ids": [
+     "S1",
+     "S7"
+    ],
+    "added_value": "원문의 일주일·몇 분과 백악관 자료의 3일을 분 단위로 환산해 어느 정도 단축인지 가늠하게 했다."
+   },
+   {
+    "kind": "source_synthesis",
+    "section": "🗓 같은 12월, 미국 정부 문서는 무엇을 말했나",
+    "excerpt": "정부는 무엇을 언제까지 하라고 정했고, Nadella는 그 비용이 모델 출시마다 오르는 구조를 문제 삼았습니다.",
+    "source_ids": [
+     "S1",
+     "S6",
+     "S7"
+    ],
+    "added_value": "포스트와 정부 공식 문서 2건을 쟁점별로 맞대어 겹치는 방향과 갈리는 지점(비용)을 구분했다."
+   },
+   {
+    "kind": "decision_guide",
+    "section": "🧭 우리 조직은 무엇부터 점검할까: 상황별 선택 기준",
+    "excerpt": "원문에 방어 비용이 얼마나 오르는지에 대한 수치가 없으므로, 이 글만으로 보안 예산을 늘리거나 특정 제품을 사야 한다고 결론 내릴 수는 없습니다.",
+    "source_ids": [
+     "S1",
+     "S7",
+     "S8"
+    ],
+    "added_value": "조직 상황별로 먼저 확인할 항목과 순서, 제외 조건을 제시했다."
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 80,
+  "confirmed": 80,
+  "removed": [
+   "explainx 서술: 12월 8일 Brad Smith의 AI 안전 법안 요청 (원문 대조 안 함)",
+   "explainx 서술: 12월 17일 OpenAI 사용 정책 갱신 (원문 대조 안 함)",
+   "9월 14일 Nadella 글(초지능 원칙) 언급 (원문 대조 안 함)",
+   "The Decoder가 포스트에 통계가 없다고 전했다는 문장 (해당 기사에 그런 서술 없음)",
+   "Nadella가 AI로 취약점을 찾는 '비용'이 크게 낮아진다고 썼다는 문장 (원문은 공격의 문턱이 낮아졌다고 씀)",
+   "핵심 인용은 LinkedIn 요약과 The Decoder가 일치하는 부분만 썼다는 문장",
+   "포스트 날짜를 확인하지 못해 보도일을 발표일로 썼다는 문장",
+   "같은 열흘 동안이라는 표현 (12월 2일~20일은 18일)",
+   "Microsoft의 Anthropic 투자 이익 32억 달러 (논지와 무관)"
+  ],
+  "note": "LinkedIn 게시물·sn scratchpad 원문 전문, 백악관 PDF·설명 자료, The Decoder·Anadolu·Irish Times 페이지를 다시 열어 대조하고 계산을 검산함. 최종 원고의 주장 기준 집계. explainx는 페이지 추출 도구로 확인. LinkedIn 게시일은 페이지 메타데이터 datePublished(2026-12-20T15:42:51Z)로 확인 (Opus 검증)"
+ }
+}
