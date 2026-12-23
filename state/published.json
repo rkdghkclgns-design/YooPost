@@ -11701,5 +11701,26 @@
    "https://developers.openai.com/api/docs/changelog"
   ],
   "draft_id": "20261224_070435_1"
+ },
+ {
+  "date": "2026-12-24",
+  "title": "🤝 Meta Muse Network, 내 AI 비서를 지인의 비서와 연결해도 될까: 공유 범위 판단 기준",
+  "topic": "Muse Network: Connect Your Muses and Get More Done Together (Meta, 2026-12-21)",
+  "category": "AI 도구",
+  "source_url": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/12/meta-muse-network-ai.html"
+  },
+  "sources": [
+   "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/",
+   "https://thenextweb.com/news/meta-muse-network-agents-coordinate-plans",
+   "https://9to5mac.com/2026/12/21/meta-muse-network-dinner-plans/",
+   "https://muse.ai/blog/how-we-built-muse-network",
+   "https://thenextweb.com/news/meta-muse-signal-messages-internal-posts-reuters",
+   "https://thenextweb.com/news/meta-muse-10-million-users-stripe-limits-profit",
+   "https://www.gov.uk/government/news/cma-orders-meta-to-allow-rival-ai-agents-access-to-whatsapp",
+   "https://about.fb.com/ko/news/2026/12/meta-muse-launch-in-korea/"
+  ],
+  "draft_id": "20261224_071128_2"
  }
 ]
