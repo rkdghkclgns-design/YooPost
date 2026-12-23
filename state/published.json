@@ -11784,5 +11784,23 @@
    "https://safedep.io/blog/open-interpreter-ci-secret-theft"
   ],
   "draft_id": "20261224_073055_5"
+ },
+ {
+  "date": "2026-12-24",
+  "title": "🧭 Claude 헌법 v2, 에이전트끼리 일할 때 무엇이 달라졌나: 위임 승인·보고 규칙 읽는 법",
+  "topic": "Updating Claude's constitution (Anthropic, 2026-12-21) / Reuters·코리아타임스 보도",
+  "category": "AI 인사이트",
+  "source_url": "https://www.anthropic.com/news/updating-claudes-constitution",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/12/claude-v2.html"
+  },
+  "sources": [
+   "https://www.anthropic.com/news/updating-claudes-constitution",
+   "https://www.koreatimes.co.kr/world/20261222/anthropic-revises-claude-constitution-to-curb-ai-agent-misuse",
+   "https://www.anthropic.com/constitution",
+   "https://raw.githubusercontent.com/anthropics/claude-constitution/main/CHANGELOG.md",
+   "https://raw.githubusercontent.com/anthropics/claude-constitution/main/20260120-constitution.md"
+  ],
+  "draft_id": "20261224_073724_6"
  }
 ]
