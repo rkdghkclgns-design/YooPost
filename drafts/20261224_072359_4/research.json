@@ -1,0 +1,153 @@
+{
+ "topic": "Warren, Schumer, Cantwell, Schiff Call on DOJ to Scrutinize NVIDIA's Acquisition of Hugging Face and Block Transaction if it Finds Violations of Antitrust Law (2026-12-21) / The Neuron·Gizmodo·PYMNTS CPI 보도",
+ "source_url": "https://www.warren.senate.gov/newsroom/press-releases/warren-schumer-cantwell-schiff-call-on-doj-to-scrutinize-nvidias-acquisition-of-hugging-face-and-block-transaction-if-it-finds-violations-of-antitrust-law/",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Warren, Schumer, Cantwell, Schiff Call on DOJ to Scrutinize NVIDIA's Acquisition of Hugging Face and Block Transaction if it Finds Violations of Antitrust Law",
+   "url": "https://www.warren.senate.gov/newsroom/press-releases/warren-schumer-cantwell-schiff-call-on-doj-to-scrutinize-nvidias-acquisition-of-hugging-face-and-block-transaction-if-it-finds-violations-of-antitrust-law/",
+   "publisher": "Sen. Elizabeth Warren 의원실",
+   "published": "2026-12-21",
+   "official": true
+  },
+  {
+   "id": "S2",
+   "title": "Letter to DOJ re NVIDIA's Acquisition of Hugging Face (2026-12-20)",
+   "url": "https://www.warren.senate.gov/wp-content/uploads/2026/12/2026.12.20-Letter-to-DOJ-re-NVIDIAs-Acquisition-of-Hugging-Face.pdf",
+   "publisher": "Sen. Elizabeth Warren 의원실",
+   "published": "2026-12-20",
+   "official": true
+  },
+  {
+   "id": "S3",
+   "title": "NVIDIA to Acquire Hugging Face",
+   "url": "https://blogs.nvidia.com/blog/nvidia-to-acquire-hugging-face/",
+   "publisher": "NVIDIA",
+   "published": "2026-09-03",
+   "official": true
+  },
+  {
+   "id": "S4",
+   "title": "Hugging Face CEO Pushes Back as Senators Take Aim at Nvidia Acquisition",
+   "url": "https://www.theneuron.ai/news/hugging-face-ceo-pushes-back-as-democrats-take-aim-at-nvidia-acquisition/",
+   "publisher": "The Neuron",
+   "published": "2026-12-21",
+   "official": false
+  },
+  {
+   "id": "S5",
+   "title": "Leading Dems Urge DOJ to Consider Blocking Nvidia's Acquisition of Hugging Face",
+   "url": "https://gizmodo.com/leading-dems-urge-doj-to-consider-blocking-nvidias-acquisition-of-hugging-face-2000854846",
+   "publisher": "Gizmodo",
+   "published": "2026-12-21",
+   "official": false
+  },
+  {
+   "id": "S6",
+   "title": "Democrats Press DOJ on Nvidia's $13B Hugging Face Buy",
+   "url": "https://www.pymnts.com/cpi-posts/democrats-press-doj-on-nvidias-13b-hugging-face-buy/",
+   "publisher": "CPI (PYMNTS)",
+   "published": "2026-12-21",
+   "official": false
+  },
+  {
+   "id": "S7",
+   "title": "NVIDIA Form 8-K (Date of Report: September 2, 2026)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000078/nvda-20260902.htm",
+   "publisher": "NVIDIA / SEC EDGAR",
+   "published": "2026-09-03",
+   "official": true
+  },
+  {
+   "id": "S8",
+   "title": "NVIDIA Announces CEO Transition",
+   "url": "https://nvidianews.nvidia.com/news/nvidia-announces-ceo-transition",
+   "publisher": "NVIDIA",
+   "published": "2026-11-12",
+   "official": true
+  },
+  {
+   "id": "S9",
+   "title": "EU will review Nvidia’s $12.93bn Hugging Face deal after Nvidia asked it to",
+   "url": "https://thenextweb.com/news/nvidia-hugging-face-eu-review-article-4-5-referral",
+   "publisher": "The Next Web",
+   "published": "2026-12-21",
+   "official": false
+  },
+  {
+   "id": "S10",
+   "title": "Inference Providers (Hugging Face 문서)",
+   "url": "https://huggingface.co/docs/inference-providers/index",
+   "publisher": "Hugging Face",
+   "official": true
+  },
+  {
+   "id": "S11",
+   "title": "Inference Providers: Hub Integration (Hugging Face 문서)",
+   "url": "https://huggingface.co/docs/inference-providers/hub-integration",
+   "publisher": "Hugging Face",
+   "official": true
+  }
+ ],
+ "images": [
+  {
+   "id": "I1",
+   "image_url": "https://huggingface.co/datasets/huggingface/documentation-images/resolve/main/inference-providers/models-filter-by-provider-light.png",
+   "page_url": "https://huggingface.co/docs/inference-providers/hub-integration",
+   "caption": "허깅페이스 모델 목록에서 추론 공급자(Inference Providers)별로 모델을 거르는 화면 예시: 독자 상황별 점검 때 내가 쓰는 공급자를 확인하는 곳",
+   "credit": "Hugging Face 문서"
+  }
+ ],
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "엔비디아의 허깅페이스 인수에 상원의원 4명이 보낸 서한은 무엇을 주장하고, 허깅페이스를 쓰는 내 팀은 무엇을 점검해야 하나",
+  "limitations": "직접 서비스를 실행·측정하지 않았고 서한 원문·발표문·증권 신고서·매체 보도를 대조한 해석입니다. 유럽집행위원회 발표 원문은 읽지 못해 매체 보도로 확인했고, 엔비디아가 서한에 답변했는지는 확인하지 못했습니다. 서한이 인용한 언론 기사는 서한 각주로만 확인했습니다.",
+  "contributions": [
+   {
+    "kind": "source_synthesis",
+    "section": "🔍 판단 기준: 이 서한을 어떻게 읽을까",
+    "excerpt": "서로 다른 원문 두 곳, 곧 의원 서한과 엔비디아 발표문을 겹쳐 읽으면 **약속과 우려의 접점**이 보입니다.",
+    "source_ids": [
+     "S2",
+     "S3"
+    ],
+    "added_value": "엔비디아 약속과 서한의 우려를 같은 항목으로 놓고 비교해, 개방 약속이 덮지 못하는 영역(순위·기본값·라우팅·문서화)을 드러냄"
+   },
+   {
+    "kind": "decision_guide",
+    "section": "🔍 판단 기준: 이 서한을 어떻게 읽을까",
+    "excerpt": "이 소식이 **내 팀에 영향을 주는지**는 허깅페이스 의존도에 달렸습니다. 아래 기준은 서한이 지적한 통로를 실무 점검으로 옮긴 **제 해석**이며",
+    "source_ids": [
+     "S2",
+     "S3",
+     "S10",
+     "S11"
+    ],
+    "added_value": "자체 서버 사용·자동 라우팅·타사 칩·모델 공개 네 상황별 점검 순서와 제외 조건 제시"
+   },
+   {
+    "kind": "calculation",
+    "section": "🤝 거래 개요: 엔비디아가 약속한 것과 숫자",
+    "excerpt": "두 숫자를 더하면 약 129억 달러로, 블로그의 금액과 거의 맞습니다.",
+    "source_ids": [
+     "S3",
+     "S7"
+    ],
+    "added_value": "블로그의 총액(129.3억 달러)과 증권 신고서 내역(약 119억+최대 약 10억 달러)을 합산 검산해, 총액 전부가 주주 몫은 아니라는 점과 반올림 한계를 밝힘"
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 84,
+  "confirmed": 78,
+  "removed": [
+   "수신인 우드워드를 '법무차관보'로 적은 직책(서한 직함은 Associate Attorney General)",
+   "엔비디아가 'OpenAI의 최대 투자처 중 하나'라는 서술(관계가 뒤바뀜 — OpenAI가 엔비디아의 최대 투자 대상)",
+   "젠슨 황을 현직 CEO로 적은 표현(2026-11-12 사임)",
+   "인수 금액 내역을 엔비디아가 직접 공개했는지 확인하지 못했다는 문장(8-K에 공개돼 있음)",
+   "유럽집행위원회가 현재 검토 중이라는 문장(정식 신고 전)",
+   "그록 거래를 근거로 엔비디아가 반독점 논란 거래에 '자주 등장했다'는 서술"
+  ],
+  "note": "서한 PDF·의원실 보도자료·엔비디아 블로그·매체 3곳 원문을 다시 열어 문장별로 대조하고, 8-K·엔비디아 CEO 교체 발표·The Next Web·허깅페이스 문서를 추가로 읽어 확인. published 는 페이지 날짜와 대조(허깅페이스 문서는 날짜 표기 없음). claims 는 최종 원고에서 확인한 주장 78개에 고치거나 뺀 주장 6개를 더한 수. 서한의 주장과 서한이 인용한 보도는 '서한이 그렇게 적었다'는 점만 확인 (Opus 검증)"
+ }
+}
