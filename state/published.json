@@ -11722,5 +11722,24 @@
    "https://about.fb.com/ko/news/2026/12/meta-muse-launch-in-korea/"
   ],
   "draft_id": "20261224_071128_2"
+ },
+ {
+  "date": "2026-12-24",
+  "title": "🎙 MiniSkydive: 말하는 도중 움직이는 오픈소스 데스크톱 에이전트, 47.5%·16.8스텝 숫자는 어디까지 믿을까",
+  "topic": "MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction (arXiv 2612.35593, 2026-12-21)",
+  "category": "AI 논문 분석",
+  "source_url": "https://arxiv.org/abs/2612.35593",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/12/miniskydive-475168.html"
+  },
+  "sources": [
+   "https://arxiv.org/abs/2612.35593",
+   "https://arxiv.org/html/2612.35593v1",
+   "https://huggingface.co/papers/2612.35593",
+   "https://pandaily.com/nanjing-university-mig-miniskydive-open-source-real-time-desktop-agent",
+   "https://raw.githubusercontent.com/MiG-NJU/MiniSkydive/main/README.md",
+   "https://miniskydive.github.io"
+  ],
+  "draft_id": "20261224_071733_3"
  }
 ]
