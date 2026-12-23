@@ -11765,5 +11765,24 @@
    "https://huggingface.co/docs/inference-providers/hub-integration"
   ],
   "draft_id": "20261224_072359_4"
+ },
+ {
+  "date": "2026-12-24",
+  "title": "🔒 pymilvus 3.0.6 PyPI 탈취, 약 32분 노출에 우리 환경은 해당됐나: 임포트 여부로 가르는 점검표",
+  "topic": "That's Awkward - Official Milvus SDK on PyPI Hijacked, delivers a Credential Stealer that doesn't actually work (JFrog, 2026-12-22) / SafeDep·The Hacker News 보도",
+  "category": "AI 보안",
+  "source_url": "https://research.jfrog.com/post/pymilvus-pypi-compromise/",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/12/pymilvus-306-pypi-32.html"
+  },
+  "sources": [
+   "https://research.jfrog.com/post/pymilvus-pypi-compromise/",
+   "https://safedep.io/blog/pymilvus-pypi-compromise",
+   "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
+   "https://github.com/milvus-io/pymilvus/releases/tag/v3.0.7",
+   "https://github.com/milvus-io/pymilvus/issues/4037",
+   "https://safedep.io/blog/open-interpreter-ci-secret-theft"
+  ],
+  "draft_id": "20261224_073055_5"
  }
 ]
