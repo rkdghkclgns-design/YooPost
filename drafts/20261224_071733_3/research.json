@@ -1,0 +1,129 @@
+{
+ "topic": "MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction (arXiv 2612.35593, 2026-12-21)",
+ "source_url": "https://arxiv.org/abs/2612.35593",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction (arXiv abstract)",
+   "url": "https://arxiv.org/abs/2612.35593",
+   "publisher": "arXiv (Nanjing University MiG)",
+   "published": "2026-12-21",
+   "official": true
+  },
+  {
+   "id": "S2",
+   "title": "MiniSkydive (arXiv HTML full text)",
+   "url": "https://arxiv.org/html/2612.35593v1",
+   "publisher": "arXiv (Nanjing University MiG)",
+   "published": "2026-12-21",
+   "official": true
+  },
+  {
+   "id": "S3",
+   "title": "MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction (Hugging Face Papers)",
+   "url": "https://huggingface.co/papers/2612.35593",
+   "publisher": "Hugging Face",
+   "published": "2026-12-21",
+   "official": false
+  },
+  {
+   "id": "S4",
+   "title": "Nanjing University MiG Group Open-Sources MiniSkydive Real-Time Voice-Controlled Desktop Agent",
+   "url": "https://pandaily.com/nanjing-university-mig-miniskydive-open-source-real-time-desktop-agent",
+   "publisher": "Pandaily",
+   "published": "2026-12-21",
+   "official": false
+  },
+  {
+   "id": "S5",
+   "title": "MiniSkydive README (GitHub 공식 저장소)",
+   "url": "https://raw.githubusercontent.com/MiG-NJU/MiniSkydive/main/README.md",
+   "publisher": "MiG-NJU (GitHub)",
+   "published": "2026-12-23",
+   "official": true
+  },
+  {
+   "id": "S6",
+   "title": "MiniSkydive 프로젝트 페이지",
+   "url": "https://miniskydive.github.io",
+   "publisher": "MiG-NJU",
+   "official": true
+  }
+ ],
+ "images": [
+  {
+   "id": "I1",
+   "image_url": "https://arxiv.org/html/2612.35593v1/fig2_architecture.png",
+   "page_url": "https://arxiv.org/html/2612.35593v1",
+   "caption": "MiniSkydive 구조 설명: 지각·실행 분리, System 1·2 협업, 롤링 컨텍스트와 회상 구조도",
+   "credit": "Nie et al., arXiv 2612.35593 Figure 2"
+  },
+  {
+   "id": "I2",
+   "image_url": "https://arxiv.org/html/2612.35593v1/fig1_paradigm.png",
+   "page_url": "https://arxiv.org/html/2612.35593v1",
+   "caption": "MiniSkydive는 무엇을 하려는 논문일까: 턴제·모듈형 전이중·MiniSkydive 세 구조 비교",
+   "credit": "Nie et al., arXiv 2612.35593 Figure 1"
+  }
+ ],
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "MiniSkydive 논문의 47.5%·16.8스텝은 정확도 향상인가 효율 향상인가, 어떤 작업에 쓸 만한가?",
+  "limitations": "제품을 직접 설치·실행하지 않았고 모든 점수는 저자 보고치이며 제3자 재현은 확인하지 못함. 일부 계산(스텝 감소율, 지연 단축률, 비율)은 논문 표 숫자로 이 글에서 계산한 해석임.",
+  "contributions": [
+   {
+    "kind": "calculation",
+    "section": "📊 벤치마크를 다시 계산해 읽기",
+    "excerpt": "여기서 직접 계산해 보면 정확도 차이는 **0.3%포인트**(47.5−47.2)에 불과하고",
+    "source_ids": [
+     "S1",
+     "S2"
+    ],
+    "added_value": "스텝 18.4% 감소·정확도 0.3포인트 차이·28.1이 포인트 차임을 계산으로 분리"
+   },
+   {
+    "kind": "comparison",
+    "section": "🔬 제거 실험으로 본 부품별 역할",
+    "excerpt": "구성요소마다 맡은 일이 다릅니다**. 데스크톱 작업의 정확도(OSWorld)는 **System 2 사후 추론**이 좌우해서",
+    "source_ids": [
+     "S2"
+    ],
+    "added_value": "Table 6을 가로 비교해 정확도 부품과 반응성 부품을 구분"
+   },
+   {
+    "kind": "decision_guide",
+    "section": "⚠ 한계와 쓰지 말아야 할 상황",
+    "excerpt": "첫째, **수식이 많은 오프라인 스프레드시트**에서 약합니다. OSWorld의 LibreOffice Calc에서 MiniSkydive는 29.8%로",
+    "source_ids": [
+     "S2"
+    ],
+    "added_value": "상황별 적합·부적합 판단표"
+   },
+   {
+    "kind": "source_synthesis",
+    "section": "📰 공개 형태와 시작 조건: README와 보도 대조",
+    "excerpt": "논문은 구조와 점수를, README와 기사는 라이선스·플랫폼·권한 같은 사용 조건을 알려 줍니다",
+    "source_ids": [
+     "S2",
+     "S4",
+     "S5",
+     "S6"
+    ],
+    "added_value": "논문 지연 865ms와 프로젝트 사양 320ms의 구분, 논문 실험과 배포판의 음성 인식 모델 차이, 기사와 README의 Mac 지원 범위 차이를 대조"
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 108,
+  "confirmed": 108,
+  "removed": [
+   "'10스텝 안 완료율 31.1% 대 20.3%' (논문은 누적 과제 점수 — 정정)",
+   "'모든 변형과 비교 기준에 같은 DeepSeek-V4.1-Flash' (GUI-Owl·OpenCUA 등은 다른 모델 — 정정)",
+   "'사용 후기는 확인된 것이 없습니다' (Hugging Face 토론에 저자가 올린 사용자 테스트 영상이 있어 삭제)",
+   "'향상 폭이 백본 크기와 단순 비례하지 않는다(0.026포인트)' (Qwen3-Omni 하락을 포함한 서술로 교체)",
+   "macOS 설치 파일 'Apple Silicon' 한정 (README에 Intel용도 있어 정정)",
+   "OSWorld를 '음성 지시와 화면 조작을 섞는 작업'의 근거로 쓴 표현 (OSWorld는 고정 지시 — 정정)"
+  ],
+  "note": "arXiv 초록·HTML 전문(Table 3~11, Figure 4~5 설명, 부록 A~D), Hugging Face Papers, Pandaily, 공식 README, 프로젝트 페이지를 다시 열어 대조. claims·confirmed 는 수정 후 최종 원고의 문장·표 행 138개 중 의견·안내·전환 문장 30개를 뺀 108개(도입·요약·표·FAQ 반복 포함). 계산값 0.3%p·18.4%·28.1%p·58.8%·55.6%·51.6%·14.9%p 재계산 일치. HF Papers published 는 페이지의 'Published on Dec 21'에 맞춰 2026-12-21로 정정(일일 목록 등록은 12-23). README published 는 저장소의 마지막 README 커밋일. 프로젝트 페이지에는 날짜가 없어 published 를 비움. (Opus 검증)"
+ }
+}
