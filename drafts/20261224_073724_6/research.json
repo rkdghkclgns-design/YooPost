@@ -1,0 +1,98 @@
+{
+ "topic": "Updating Claude's constitution (Anthropic, 2026-12-21) / Reuters·코리아타임스 보도",
+ "source_url": "https://www.anthropic.com/news/updating-claudes-constitution",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Updating Claude's constitution",
+   "url": "https://www.anthropic.com/news/updating-claudes-constitution",
+   "publisher": "Anthropic",
+   "published": "2026-12-21",
+   "official": true
+  },
+  {
+   "id": "S2",
+   "title": "Anthropic revises Claude Constitution to curb AI agent misuse",
+   "url": "https://www.koreatimes.co.kr/world/20261222/anthropic-revises-claude-constitution-to-curb-ai-agent-misuse",
+   "publisher": "The Korea Times (Reuters)",
+   "published": "2026-12-22",
+   "official": false
+  },
+  {
+   "id": "S3",
+   "title": "Claude's constitution (December 2026)",
+   "url": "https://www.anthropic.com/constitution",
+   "publisher": "Anthropic",
+   "published": "2026-12-21",
+   "official": true
+  },
+  {
+   "id": "S4",
+   "title": "claude-constitution CHANGELOG: Version 2 (December 21, 2026)",
+   "url": "https://raw.githubusercontent.com/anthropics/claude-constitution/main/CHANGELOG.md",
+   "publisher": "Anthropic (GitHub)",
+   "published": "2026-12-21",
+   "official": true
+  },
+  {
+   "id": "S5",
+   "title": "Claude's Constitution v1 (20260120-constitution.md)",
+   "url": "https://raw.githubusercontent.com/anthropics/claude-constitution/main/20260120-constitution.md",
+   "publisher": "Anthropic (GitHub)",
+   "published": "2026-01-20",
+   "official": true
+  }
+ ],
+ "images": [],
+ "images_none_reason": "공식 발표 글의 본문에는 대표 이미지(헤더) 외에 도표·스크린샷이 없고, 헌법 페이지에도 본문 그림이 없다(글자 위주 문서).",
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "Claude 헌법 v2는 에이전트끼리 일하는 상황에서 무엇을 바꿨고, 에이전트를 만들거나 도입하는 사람은 시스템에서 무엇을 점검해야 하는가",
+  "limitations": "발표 글·헌법 v2 원문·GitHub의 v1 원문과 변경 이력·로이터 기사를 대조했다. 모든 문장 차이를 담지는 않았고, 단어 수는 GitHub 파일 기준 어림값이다. 모델이 규범을 지키는 정도의 수치는 없다. 점검 표는 규범을 설계 질문으로 옮긴 해석이며 직접 실행하지 않았다.",
+  "contributions": [
+   {
+    "kind": "comparison",
+    "section": "🔁 v1과 v2를 같은 항목으로 나란히 보기",
+    "excerpt": "v1의 안전 행동 목록은 다른 AI의 위험한 행동을 **'요청받으면'** 적절한 사람에게 보고하라고 했습니다.",
+    "source_ids": [
+     "S1",
+     "S3",
+     "S5"
+    ],
+    "added_value": "v1·v2 원문을 같은 항목으로 짝지어, 발표 글의 변경 목록에 따로 나오지 않는 보고 조건 변화와 분량 차이까지 보여 줌"
+   },
+   {
+    "kind": "decision_guide",
+    "section": "🧭 에이전트를 만드는 입장이라면: 점검 기준",
+    "excerpt": "아래 표는 원문의 주장이 아니라, 발표된 규범을 에이전트 설계의 점검 항목으로 옮겨 본 **제 해석**입니다.",
+    "source_ids": [
+     "S1",
+     "S3"
+    ],
+    "added_value": "설계 상황별 점검 질문과 근거 규범을 연결하고 해석임을 표시"
+   },
+   {
+    "kind": "source_synthesis",
+    "section": "🤖 에이전트끼리 일할 때: 새로 생긴 규칙들",
+    "excerpt": "로이터도 의심스러운 지시 표시, 부정행위 보고, 파괴적일 수 있는 행동 전의 사람 승인을 이번 개정의 핵심으로 전했습니다.",
+    "source_ids": [
+     "S1",
+     "S2",
+     "S3"
+    ],
+    "added_value": "발표 글의 요약, 헌법 원문의 승인·메시지 규칙, 로이터 보도를 연결해 언제 멈추고 언제 계속하는지 정리"
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 75,
+  "confirmed": 75,
+  "removed": [
+   "준수 여부는 외부 평가가 검증할 문제라는 문장(출처 근거 없음)",
+   "'상황을 현실로 단정하는 데 신중' (원문과 반대 뜻 — 실제 상황으로 다루는 쪽으로 조심하라는 내용으로 고침)",
+   "헌법 전문·변경 이력을 대조하지 않았다는 문장들(직접 대조해 불필요)",
+   "Unite.AI 인용 문장과 출처(AI 작성 기사 — 같은 내용을 헌법 원문으로 확인해 교체)"
+  ],
+  "note": "발표 글·헌법 v2 원문·GitHub 변경 이력·v1 원문·로이터(코리아타임스) 기사를 다시 열어 문장별로 대조. claims/confirmed 는 수정 후 최종 원고 기준. 헌법 페이지는 'December 2026'만 표기해 발표일은 변경 이력의 'December 21, 2026'으로 적음. v1 날짜는 저장소 파일 이름·커밋 날짜(2026-01-20). (Opus 검증)"
+ }
+}
