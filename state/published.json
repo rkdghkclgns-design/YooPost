@@ -11741,5 +11741,29 @@
    "https://miniskydive.github.io"
   ],
   "draft_id": "20261224_071733_3"
+ },
+ {
+  "date": "2026-12-24",
+  "title": "🤝 엔비디아의 허깅페이스 인수, 상원의원 4명은 왜 \"위반이면 막으라\" 했나: 서한의 주장과 아직 모르는 것",
+  "topic": "Warren, Schumer, Cantwell, Schiff Call on DOJ to Scrutinize NVIDIA's Acquisition of Hugging Face and Block Transaction if it Finds Violations of Antitrust Law (2026-12-21) / The Neuron·Gizmodo·PYMNTS CPI 보도",
+  "category": "AI 뉴스 리뷰",
+  "source_url": "https://www.warren.senate.gov/newsroom/press-releases/warren-schumer-cantwell-schiff-call-on-doj-to-scrutinize-nvidias-acquisition-of-hugging-face-and-block-transaction-if-it-finds-violations-of-antitrust-law/",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/12/4.html"
+  },
+  "sources": [
+   "https://www.warren.senate.gov/newsroom/press-releases/warren-schumer-cantwell-schiff-call-on-doj-to-scrutinize-nvidias-acquisition-of-hugging-face-and-block-transaction-if-it-finds-violations-of-antitrust-law/",
+   "https://www.warren.senate.gov/wp-content/uploads/2026/12/2026.12.20-Letter-to-DOJ-re-NVIDIAs-Acquisition-of-Hugging-Face.pdf",
+   "https://blogs.nvidia.com/blog/nvidia-to-acquire-hugging-face/",
+   "https://www.theneuron.ai/news/hugging-face-ceo-pushes-back-as-democrats-take-aim-at-nvidia-acquisition/",
+   "https://gizmodo.com/leading-dems-urge-doj-to-consider-blocking-nvidias-acquisition-of-hugging-face-2000854846",
+   "https://www.pymnts.com/cpi-posts/democrats-press-doj-on-nvidias-13b-hugging-face-buy/",
+   "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000078/nvda-20260902.htm",
+   "https://nvidianews.nvidia.com/news/nvidia-announces-ceo-transition",
+   "https://thenextweb.com/news/nvidia-hugging-face-eu-review-article-4-5-referral",
+   "https://huggingface.co/docs/inference-providers/index",
+   "https://huggingface.co/docs/inference-providers/hub-integration"
+  ],
+  "draft_id": "20261224_072359_4"
  }
 ]
