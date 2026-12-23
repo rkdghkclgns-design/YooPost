@@ -1,0 +1,166 @@
+{
+ "topic": "GPT-6.2 Cyber and Cyber-Critical Models in Daybreak (OpenAI, 2026-12-21)",
+ "source_url": "https://openai.com/index/introducing-gpt-6-2-cyber/",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Introducing GPT-6.2 Cyber and cyber-critical models in Daybreak",
+   "url": "https://openai.com/index/introducing-gpt-6-2-cyber/",
+   "publisher": "OpenAI",
+   "published": "2026-12-21",
+   "official": true
+  },
+  {
+   "id": "S2",
+   "title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
+   "url": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
+   "publisher": "The Hacker News",
+   "published": "2026-12-22",
+   "official": false
+  },
+  {
+   "id": "S3",
+   "title": "OpenAI Releases GPT-6.2 Cyber for Vetted Security Teams",
+   "url": "https://unite.ai/openai-releases-gpt-6-2-cyber-for-vetted-security-teams",
+   "publisher": "Unite.AI",
+   "published": "2026-12-21",
+   "official": false
+  },
+  {
+   "id": "S4",
+   "title": "OpenAI launches GPT-6.2 Cyber for Daybreak defenders",
+   "url": "https://www.testingcatalog.com/openai-launches-gpt-6-2-cyber-for-daybreak-defenders.md",
+   "publisher": "TestingCatalog",
+   "published": "2026-12-21",
+   "official": false
+  },
+  {
+   "id": "S5",
+   "title": "GPT-6.2 Cyber System Card",
+   "url": "https://deploymentsafety.openai.com/gpt-6-2-cyber",
+   "publisher": "OpenAI",
+   "published": "2026-12-21",
+   "official": true
+  },
+  {
+   "id": "S6",
+   "title": "ExploitBench PLUS (Preview)",
+   "url": "https://exploitbench.ai/plus/",
+   "publisher": "ExploitBench",
+   "published": "2026-12-21",
+   "official": false
+  },
+  {
+   "id": "S7",
+   "title": "GPT-6.2 Cyber Model | OpenAI API",
+   "url": "https://developers.openai.com/api/docs/models/gpt-6.2-cyber",
+   "publisher": "OpenAI",
+   "published": "",
+   "official": true
+  },
+  {
+   "id": "S8",
+   "title": "OpenAI Daybreak Trusted Access requirements",
+   "url": "https://help.openai.com/en/articles/20001734-openai-daybreak-trusted-access-requirements",
+   "publisher": "OpenAI",
+   "published": "",
+   "official": true
+  },
+  {
+   "id": "S9",
+   "title": "GPT-6 Astra and GPT-6.2 Astra solve Zero Energy, our hardest cyber range to date",
+   "url": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date",
+   "publisher": "UK AI Security Institute",
+   "published": "2026-12-01",
+   "official": true
+  },
+  {
+   "id": "S10",
+   "title": "Pricing | OpenAI API",
+   "url": "https://developers.openai.com/api/docs/pricing",
+   "publisher": "OpenAI",
+   "published": "",
+   "official": true
+  },
+  {
+   "id": "S11",
+   "title": "Daybreak Trusted Access",
+   "url": "https://openai.com/daybreak/access/",
+   "publisher": "OpenAI",
+   "published": "",
+   "official": true
+  },
+  {
+   "id": "S12",
+   "title": "Changelog | OpenAI API",
+   "url": "https://developers.openai.com/api/docs/changelog",
+   "publisher": "OpenAI",
+   "published": "",
+   "official": true
+  }
+ ],
+ "images": [
+  {
+   "id": "I1",
+   "image_url": "https://deploymentsafety.openai.com/data/eval-sets/gpt-6-2-cyber/assets/images/image4.png",
+   "page_url": "https://deploymentsafety.openai.com/gpt-6-2-cyber",
+   "caption": "ExploitGym Hardened 벤치마크 성공률 — GPT-6 Cyber 38.8%, GPT-6.2 Astra 56.7%, GPT-6.2 Cyber 75.4%",
+   "credit": "OpenAI"
+  },
+  {
+   "id": "I2",
+   "image_url": "https://images.ctfassets.net/kftzwdyauwt9/2l8kytn7TT6XHnGk6Zghgd/a21f1f6b424a28cf490507469dcfeb98/uk-aisi-zero-energy.png",
+   "page_url": "https://openai.com/index/introducing-gpt-6-2-cyber/",
+   "caption": "영국 AISI Zero Energy 사이버 레인지 결과 — 토큰 사용량에 따른 GPT-6.2 Astra·GPT-6 Astra·GPT-5.6 Sol 의 누적 성공률",
+   "credit": "UK AI Security Institute (OpenAI 발표문 수록)"
+  }
+ ],
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "GPT-6.2 Cyber 는 누가 얼마에 쓸 수 있고, 82.7% 는 어떤 조건의 점수이며, 우리 조직은 무엇을 확인해야 하나",
+  "limitations": "직접 실행하지 않았다. ExploitBench Plus 는 예비 결과이고 나머지 점수는 대부분 OpenAI 자체 보고다. GPT-6 Cyber 의 Hardened 하락 폭은 발표문(13.7)과 시스템 카드(11.4)가 다르며 이유는 확인되지 않았다. 비용 예시는 캐시 미사용 가정이다.",
+  "contributions": [
+   {
+    "kind": "calculation",
+    "section": "💰 GPT-6.2 Cyber 가격, 긴 입력에서 얼마나 뛰나",
+    "excerpt": "입력을 20만에서 30만 토큰으로 1.5배 늘리면 예시 비용은 12달러에서 30달러로 2.5배가 됩니다.",
+    "source_ids": [
+     "S7",
+     "S10"
+    ],
+    "added_value": "공식 단가와 27만 2,000토큰 기준으로 요청 예시 비용을 계산해 긴 입력 요금의 영향을 보여 줌"
+   },
+   {
+    "kind": "source_synthesis",
+    "section": "📊 GPT-6.2 Cyber 벤치마크, 어떤 조건의 점수일까",
+    "excerpt": "발표문은 13.7포인트, 시스템 카드는 11.4포인트(50.2−38.8)로 적었습니다.",
+    "source_ids": [
+     "S1",
+     "S5"
+    ],
+    "added_value": "발표문과 시스템 카드를 대조해 서로 다른 비교 수치를 드러내고, 순위표의 실행 조건을 함께 설명함"
+   },
+   {
+    "kind": "decision_guide",
+    "section": "🧭 우리 조직은 무엇을 판단해야 하나",
+    "excerpt": "먼저 GPT-6.2 Cyber 가 꼭 필요한지부터 따져 보는 편이 좋습니다.",
+    "source_ids": [
+     "S8",
+     "S11"
+    ],
+    "added_value": "조직 상황별 접근 선택지와 제외 조건, 신청 전 점검 순서를 정리함"
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 117,
+  "confirmed": 113,
+  "removed": [
+   "가격이 확인되지 않았다·공개되지 않았다는 문장 (사실과 달라 공식 가격으로 교체)",
+   "82.7% 등 표의 수치가 모두 OpenAI 가 직접 보고한 값이라는 문장 (ExploitBench Plus 는 외부 순위표)",
+   "벤치마크 전체가 이미 알려진 취약점(n-day) 시험이라는 서술 (DeepBinary 는 미공개 취약점 탐색)",
+   "사이버 등급·Astra 변형 관계·14일 키 폐기가 OpenAI 원문에 없다는 서술 (시스템 카드에서 확인해 교체)"
+  ],
+  "note": "발표문·시스템 카드·API 문서·도움말·ExploitBench Plus·AISI·보도 원문을 다시 열어 수치·날짜·계산을 대조. 사실과 다른 4건은 삭제 후 확인된 내용으로 교체. CVE-2026-145459 는 The Hacker News 가 전한 X 게시글로 귀속. 날짜가 없는 공식 문서는 published 를 비움 (Opus 검증)"
+ }
+}
