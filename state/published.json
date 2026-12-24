@@ -11880,5 +11880,26 @@
    "https://aiweekly.co/alerts/websitebench-rebuild-challenge-claude-opus-55-tops-new-70-site-benchmark-at-261"
   ],
   "draft_id": "20261225_071716_3"
+ },
+ {
+  "date": "2026-12-25",
+  "title": "🛡 팔로알토의 Terra Security 인수, 5.5억 달러 보도는 어디까지 믿을까: 확정된 것과 아직 모르는 것",
+  "topic": "Palo Alto Networks to acquire Terra Security (Palo Alto Networks, 2026-12-23) — 에이전틱 공격 보안 인수 발표",
+  "category": "AI 뉴스 리뷰",
+  "source_url": "https://www.paloaltonetworks.com/company/press/2026/palo-alto-networks-to-acquire-terra-security--bringing-agentic-offensive-security-to-defenders",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/12/terra-security-55.html"
+  },
+  "sources": [
+   "https://www.paloaltonetworks.com/company/press/2026/palo-alto-networks-to-acquire-terra-security--bringing-agentic-offensive-security-to-defenders",
+   "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+   "https://www.calcalistech.com/ctechnews/article/cn64e4wv6",
+   "https://www.calcalistech.com/ctechnews/article/4nq9tjogn",
+   "https://www.terra.security/blog/terra-security-launches-prevention",
+   "https://www.paloaltonetworks.com/blog/2026/09/introducing-unit-42-continuous-frontier-ai-defense/",
+   "https://www.paloaltonetworks.com/company/press/2026/palo-alto-networks-reports-fiscal-first-quarter-2027-financial-results",
+   "https://www.terra.security/blog/continuous-penetration-testing-examples-methodologies-and-objectives"
+  ],
+  "draft_id": "20261225_072250_4"
  }
 ]
