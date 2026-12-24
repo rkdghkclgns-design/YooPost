@@ -1,0 +1,96 @@
+{
+ "topic": "Projects can now message each other (Anthropic Claude changelog, 2026-12-22) / TNW·Unite.ai 보도",
+ "source_url": "https://claude.com/changelog/projects-can-message-each-other",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Projects can now message each other",
+   "url": "https://claude.com/changelog/projects-can-message-each-other",
+   "publisher": "Anthropic (Claude changelog)",
+   "published": "2026-12-22",
+   "official": true
+  },
+  {
+   "id": "S2",
+   "title": "Let Claude coordinate ongoing work with Projects — Message another project",
+   "url": "https://code.claude.com/docs/en/claude-projects",
+   "publisher": "Anthropic (Claude Code Docs)",
+   "published": "",
+   "official": true
+  },
+  {
+   "id": "S3",
+   "title": "Claude projects can now message each other in a new beta",
+   "url": "https://thenextweb.com/news/anthropic-claude-projects-message-each-other-beta",
+   "publisher": "The Next Web",
+   "published": "2026-12-22",
+   "official": false
+  },
+  {
+   "id": "S4",
+   "title": "Anthropic adds cross-project messaging to Claude apps in beta",
+   "url": "https://www.unite.ai/anthropic-adds-cross-project-messaging-to-claude-apps-in-beta/",
+   "publisher": "Unite.AI",
+   "published": "2026-12-22",
+   "official": false
+  },
+  {
+   "id": "S5",
+   "title": "Claude Code launches cross-project messaging, Beta now available to Pro/Max/Ultra",
+   "url": "https://news.aibase.com/news/33093",
+   "publisher": "AIbase",
+   "published": "2026-12-24",
+   "official": false
+  }
+ ],
+ "images": [
+  {
+   "id": "I1",
+   "image_url": "https://assets.claude.com/86fb673695c23945967b834400b74648269f5996.png",
+   "page_url": "https://claude.com/changelog/projects-can-message-each-other",
+   "caption": "'Website launch' 프로젝트가 'Newsletter' 프로젝트에 질문을 보내 답을 받는 프로젝트 간 메시지 화면",
+   "credit": "Anthropic"
+  }
+ ],
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "기본으로 켜져 있는 Claude 프로젝트 간 메시지 베타를 그대로 둬도 되는지, 어떤 조건에서 끄는 게 나은지",
+  "limitations": "기능을 직접 실행하지 않았고 공식 변경 기록·문서와 매체 보도를 읽어 정리했습니다. 메시지 한 건의 사용량과 Team·Enterprise 제공 시점은 공식 자료로 확인되지 않았고, 판단표는 해석입니다.",
+  "contributions": [
+   {
+    "kind": "decision_guide",
+    "section": "🧭 내 상황에 맞는 켜 두기·끄기 판단 기준",
+    "excerpt": "정리하면 판단 기준은 두 가지입니다. 하나는 **프로젝트 사이에 실제로 오갈 정보가 있는가**이고, 다른 하나는 **그 정보를 다른 프",
+    "source_ids": [
+     "S1",
+     "S2"
+    ],
+    "added_value": "공식 승인·기본 설정·끄기 동작과 사용량 안내를 상황별(프로젝트 수·자료 민감도·요금제) 켜 두기·끄기 기준으로 재구성"
+   },
+   {
+    "kind": "source_synthesis",
+    "section": "🔎 변경 기록·공식 문서·매체 보도를 대조한 결과",
+    "excerpt": "짧은 변경 기록만 읽으면 빠지는 정보가 있습니다. 변경 기록에는 **기본 설정값과 사용량 이야기가 없지만, 공식 문서에는 둘 다 적혀 있습니다.** 문서의 설정 표는 프로젝트 간 메시지를 '기본으로",
+    "source_ids": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ],
+    "added_value": "변경 기록에 없는 기본 설정·사용량·프로젝트 경계를 공식 문서와 TNW·Unite.ai 보도로 항목별 대조해, 어느 정보가 어디에 있는지 구분"
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 49,
+  "confirmed": 44,
+  "removed": [
+   "사용량 주의는 공식 자료에 없는 매체 해설이라는 설명(본문·표·FAQ) — 공식 문서 'Usage and cost'에 있어 정정",
+   "문서에는 끄는 방법만 적혀 있다는 표 내용 — 문서에 'On by default' 명시, 정정",
+   "프로젝트 경계는 '메시지 전달만 설명'한다는 표 내용 — 문서 Limitations에 명시, 정정",
+   "스레드 승인에 대해 '별도 설명 없음'이라는 표 내용 — 문서에 설명이 있어 정정",
+   "'첫 메시지마다' 승인, Allow once면 매번 내용을 확인한다는 표현 — 문서는 처음 보낼 때의 승인만 설명해 수정"
+  ],
+  "note": "변경 기록·공식 문서 원문·TNW·Unite.ai 본문과 AIbase 기사를 다시 열어 주장별 대조(최종 원고 44개 확인, 처음 원고의 5개는 틀려서 정정), published 메타·표기 날짜와 이미지 파일(HTTP 200, 3840x2160) 확인 (Opus 검증)"
+ }
+}
