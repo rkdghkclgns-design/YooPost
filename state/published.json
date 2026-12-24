@@ -11920,5 +11920,24 @@
    "https://cheatsheetseries.owasp.org/cheatsheets/Server_Side_Request_Forgery_Prevention_Cheat_Sheet.html"
   ],
   "draft_id": "20261225_072903_5"
+ },
+ {
+  "date": "2026-12-25",
+  "title": "⏳ Anthropic 14일 대기 시험, 역량 연구 사용 12%→0.3%는 어디까지 믿을까: 측정 범위와 법제화 쟁점",
+  "topic": "Piloting a speed limit on AI self-improvement (Anthropic, 2026-12-21)",
+  "category": "AI 인사이트",
+  "source_url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/12/anthropic-14-1203.html"
+  },
+  "sources": [
+   "https://anthropic.com/news/piloting-a-speed-limit",
+   "https://analyticsindiamag.com/ai-news/anthropic-puts-a-14-day-speed-bump-on-ai-self-improvement",
+   "https://stockanalysis.com/news/anthropic-ai-speed-limit-pilot/",
+   "https://www.dawn.com/news/2052997/anthropic-unveils-new-safeguards-to-curb-ai-autonomy-self-improvement",
+   "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+   "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+  ],
+  "draft_id": "20261225_073415_6"
  }
 ]
