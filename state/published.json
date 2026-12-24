@@ -11820,5 +11820,30 @@
    "https://news.bizwatch.co.kr/article/market/2026/12/18/0009"
   ],
   "draft_id": "20261224_074554_7"
+ },
+ {
+  "date": "2026-12-25",
+  "title": "🤖 GLM-5.4 가중치 공개, 754B 루프 모델을 내려받아 써도 될까: 780GB 크기와 10억 달러 라이선스 문턱",
+  "topic": "GLM-5.4 open weights released on Hugging Face (Z.ai, 2026-12-23) — GLM-5.4 License",
+  "category": "AI 언어 모델",
+  "source_url": "https://huggingface.co/zai-org/GLM-5.4",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/12/glm-54-754b-780gb-10.html"
+  },
+  "sources": [
+   "https://huggingface.co/zai-org/GLM-5.4",
+   "https://huggingface.co/zai-org/GLM-5.4/raw/main/LICENSE",
+   "https://officechai.com/ai/z-ai-open-sources-glm-5-4-its-first-looped-transformer-model-that-it-says-matches-2-3-trillion-parameter-models/",
+   "https://flaviocopes.com/glm-5-4/",
+   "https://dev.to/balrajola/zai-opens-glm-54-weights-a-754b-loop-transformer-under-a-licence-that-tightened-the-same-day-2h8a",
+   "https://www.orcarouter.ai/blog/glm-5-4-weights-huggingface-loop-transformer",
+   "https://letsdatascience.com/news/zai-launches-glm-54-its-first-loop-transformer-flagship-7b50e4c7",
+   "https://www.vktr.com/ai-platforms/zais-glm54-runs-its-layers-twice-to-rival-2t-3t-parameter-models/",
+   "https://huggingface.co/zai-org/GLM-5.4/raw/main/config.json",
+   "https://docs.z.ai/guides/llm/glm-5.4",
+   "https://docs.z.ai/guides/overview/pricing",
+   "https://huggingface.co/zai-org/GLM-5.3/raw/main/LICENSE"
+  ],
+  "draft_id": "20261225_070433_1"
  }
 ]
