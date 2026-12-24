@@ -11901,5 +11901,24 @@
    "https://www.terra.security/blog/continuous-penetration-testing-examples-methodologies-and-objectives"
   ],
   "draft_id": "20261225_072250_4"
+ },
+ {
+  "date": "2026-12-25",
+  "title": "🔒 허깅페이스 저장소 40여 개가 'AI 모델 수신 서버'를 시험했다: LoRA를 자동으로 받는 팀의 점검표",
+  "topic": "Hugging Face's Commit History Exposed an Attacker's AI Infrastructure Testing Lab (JFrog, 2026-12-23) / The Hacker News 보도",
+  "category": "AI 보안",
+  "source_url": "https://research.jfrog.com/post/hf-commit-history-exposed-an-attackers-ai-infrastructure-testing-lab/",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/12/40-ai-lora.html"
+  },
+  "sources": [
+   "https://research.jfrog.com/post/hf-commit-history-exposed-an-attackers-ai-infrastructure-testing-lab/",
+   "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
+   "https://forethreat.com/news/jfrog-hugging-face-ai-model-ingestion-campaign-dec-2026/",
+   "https://huggingface.co/docs/hub/security-pickle",
+   "https://huggingface.co/docs/huggingface_hub/guides/download",
+   "https://cheatsheetseries.owasp.org/cheatsheets/Server_Side_Request_Forgery_Prevention_Cheat_Sheet.html"
+  ],
+  "draft_id": "20261225_072903_5"
  }
 ]
