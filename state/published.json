@@ -11863,5 +11863,22 @@
    "https://news.aibase.com/news/33093"
   ],
   "draft_id": "20261225_071135_2"
+ },
+ {
+  "date": "2026-12-25",
+  "title": "🧪 WebsiteBench 논문 분석: AI 에이전트는 사이트를 보고 얼마나 똑같이 다시 만들까",
+  "topic": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
+  "category": "AI 논문 분석",
+  "source_url": "https://arxiv.org/abs/2612.39766",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/12/websitebench-ai.html"
+  },
+  "sources": [
+   "https://arxiv.org/abs/2612.39766",
+   "https://arxiv.org/html/2612.39766",
+   "https://huggingface.co/papers/2612.39766",
+   "https://aiweekly.co/alerts/websitebench-rebuild-challenge-claude-opus-55-tops-new-70-site-benchmark-at-261"
+  ],
+  "draft_id": "20261225_071716_3"
  }
 ]
