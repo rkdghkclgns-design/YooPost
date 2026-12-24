@@ -1,0 +1,99 @@
+{
+ "topic": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
+ "source_url": "https://arxiv.org/abs/2612.39766",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
+   "url": "https://arxiv.org/abs/2612.39766",
+   "publisher": "arXiv (TIGER-AI-Lab 등)",
+   "published": "2026-12-23",
+   "official": true
+  },
+  {
+   "id": "S2",
+   "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration? (HTML 전문)",
+   "url": "https://arxiv.org/html/2612.39766",
+   "publisher": "arXiv",
+   "published": "2026-12-23",
+   "official": true
+  },
+  {
+   "id": "S3",
+   "title": "Paper page - WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
+   "url": "https://huggingface.co/papers/2612.39766",
+   "publisher": "Hugging Face Papers",
+   "published": "2026-12-23",
+   "official": false
+  },
+  {
+   "id": "S4",
+   "title": "WebsiteBench Rebuild Challenge: Claude Opus 5.5 Tops New 70-Site Benchmark at 26.1% Overall",
+   "url": "https://aiweekly.co/alerts/websitebench-rebuild-challenge-claude-opus-55-tops-new-70-site-benchmark-at-261",
+   "publisher": "AI Weekly",
+   "published": "2026-12-24",
+   "official": false
+  }
+ ],
+ "images": [
+  {
+   "id": "I1",
+   "image_url": "https://arxiv.org/html/2612.39766v1/fig01overview.png",
+   "page_url": "https://arxiv.org/html/2612.39766",
+   "caption": "WebsiteBench 개요: 밀폐된 기준 사이트, 16시간 탐색·구현 루프, 숨겨진 채점, 세 가지 실패 유형",
+   "credit": "WebsiteBench 저자 (arXiv 2612.39766, Figure 1)"
+  },
+  {
+   "id": "I2",
+   "image_url": "https://arxiv.org/html/2612.39766v1/fig02pipeline.png",
+   "page_url": "https://arxiv.org/html/2612.39766",
+   "caption": "과제 구조: 번들, 에이전트 컨테이너, 격리된 평가 컨테이너 (탐색·구현 과정 구성)",
+   "credit": "WebsiteBench 저자 (arXiv 2612.39766, Figure 2)"
+  }
+ ],
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "웹 에이전트가 사이트를 보고 통째로 재현하는 일을 지금 어디까지 믿을 수 있고, 점수와 비용을 어떻게 읽어야 하는가",
+  "limitations": "벤치마크를 직접 실행하지 않았고 논문·보도의 수치만 정리했다. 모델·사이트당 1회 실행이고 실행 도구(Claude Code/Codex CLI)가 다르며, 비용 계산은 과제당 평균 기준의 단순 가정이다. 외부 재현은 확인되지 않았다.",
+  "contributions": [
+   {
+    "kind": "calculation",
+    "section": "💰 점수 대비 비용 계산: 어떤 모델이 효율적일까",
+    "excerpt": "GPT-6.1 Sol에서 Claude Opus 5.5로 올라가면 전체 점수는 5.9포인트 오르지만 토큰은 약 8배, 과제당 비용은 약 8.5배",
+    "source_ids": [
+     "S2"
+    ],
+    "added_value": "표의 점수·비용을 1달러당 점수와 배수로 환산해 저가 모델과 고가 모델의 효율 차이를 보여 줌(가정과 한계 명시)"
+   },
+   {
+    "kind": "decision_guide",
+    "section": "🧭 상황별 판단 기준: 이 결과를 어디에 쓸까",
+    "excerpt": "모델을 고를 때는 전체 점수보다 '내 작업이 읽기 위주인지, 상태를 바꾸는 흐름인지'를 먼저 나누는 편이 안전합니다",
+    "source_ids": [
+     "S1",
+     "S2"
+    ],
+    "added_value": "독자 상황별로 어떤 단계 수치를 봐야 하는지와 제외 조건을 표로 정리"
+   },
+   {
+    "kind": "source_synthesis",
+    "section": "🧭 상황별 판단 기준: 이 결과를 어디에 쓸까",
+    "excerpt": "'무엇을 봐야 하는지 아는 것'과 '봐 놓은 것을 코드로 옮기는 것'이 별개의 병목",
+    "source_ids": [
+     "S1",
+     "S2"
+    ],
+    "added_value": "궤적 분석과 사람 로그 실험 수치를 연결해 탐색과 구현이 별개의 병목일 가능성을 해석(추론임을 표시)"
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 95,
+  "confirmed": 93,
+  "removed": [
+   "정적 페이지·읽기 위주 화면 재현이면 Request 71.2% (Request 단계는 읽기 전용 지표가 아니므로 '개별 페이지 응답과 폼 제출'로 교체)",
+   "읽기 위주 재현이라면 쓸 만한 구석이 있다 (근거 부족)"
+  ],
+  "note": "arXiv 초록·HTML 전문(본문 1~8절 원문 텍스트 직접 대조), Hugging Face 논문 페이지, AI Weekly 를 다시 열어 수치·날짜 대조. 표 2·프로젝트 사이트 리더보드 일치, 1달러당 점수·배수 재계산. HF published 는 페이지 표기(Published on Dec 23)로 정정. '같은 조건' 서술은 실행 도구 차이를 밝혀 정정. 표는 행 단위로 1건, 반복 주장은 1번만 셈 (Opus 검증)"
+ }
+}
