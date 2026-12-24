@@ -11845,5 +11845,23 @@
    "https://huggingface.co/zai-org/GLM-5.3/raw/main/LICENSE"
   ],
   "draft_id": "20261225_070433_1"
+ },
+ {
+  "date": "2026-12-25",
+  "title": "🤝 Claude 프로젝트끼리 메시지 베타, 켜 둬도 될까: 승인 방식과 요금제·사용량 판단 기준",
+  "topic": "Projects can now message each other (Anthropic Claude changelog, 2026-12-22) / TNW·Unite.ai 보도",
+  "category": "AI 도구",
+  "source_url": "https://claude.com/changelog/projects-can-message-each-other",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/12/claude.html"
+  },
+  "sources": [
+   "https://claude.com/changelog/projects-can-message-each-other",
+   "https://code.claude.com/docs/en/claude-projects",
+   "https://thenextweb.com/news/anthropic-claude-projects-message-each-other-beta",
+   "https://www.unite.ai/anthropic-adds-cross-project-messaging-to-claude-apps-in-beta/",
+   "https://news.aibase.com/news/33093"
+  ],
+  "draft_id": "20261225_071135_2"
  }
 ]
