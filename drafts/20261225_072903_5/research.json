@@ -1,0 +1,112 @@
+{
+ "topic": "Hugging Face's Commit History Exposed an Attacker's AI Infrastructure Testing Lab (JFrog, 2026-12-23) / The Hacker News 보도",
+ "source_url": "https://research.jfrog.com/post/hf-commit-history-exposed-an-attackers-ai-infrastructure-testing-lab/",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Hugging Face's Commit History Exposed an Attacker's AI Infrastructure Testing Lab",
+   "url": "https://research.jfrog.com/post/hf-commit-history-exposed-an-attackers-ai-infrastructure-testing-lab/",
+   "publisher": "JFrog Security Research",
+   "published": "2026-12-23",
+   "official": true
+  },
+  {
+   "id": "S2",
+   "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
+   "url": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
+   "publisher": "The Hacker News",
+   "published": "2026-12-24",
+   "official": false
+  },
+  {
+   "id": "S3",
+   "title": "JFrog finds more than 40 Hugging Face repositories used to test attacks on AI model ingestion, with indicators pointing to fal.ai",
+   "url": "https://forethreat.com/news/jfrog-hugging-face-ai-model-ingestion-campaign-dec-2026/",
+   "publisher": "ForeThreat",
+   "published": "2026-12-24",
+   "official": false
+  },
+  {
+   "id": "S4",
+   "title": "Pickle Scanning (Hugging Face Hub 문서)",
+   "url": "https://huggingface.co/docs/hub/security-pickle",
+   "publisher": "Hugging Face",
+   "published": "",
+   "official": true
+  },
+  {
+   "id": "S5",
+   "title": "Download files from the Hub (huggingface_hub 문서)",
+   "url": "https://huggingface.co/docs/huggingface_hub/guides/download",
+   "publisher": "Hugging Face",
+   "published": "",
+   "official": true
+  },
+  {
+   "id": "S6",
+   "title": "Server-Side Request Forgery Prevention Cheat Sheet",
+   "url": "https://cheatsheetseries.owasp.org/cheatsheets/Server_Side_Request_Forgery_Prevention_Cheat_Sheet.html",
+   "publisher": "OWASP",
+   "published": "",
+   "official": true
+  }
+ ],
+ "images": [
+  {
+   "id": "I1",
+   "image_url": "https://research.jfrog.com/img/RealTimePostImage/post/hf-commit-history-exposed-an-attackers-ai-infrastructure-testing-lab/3.png",
+   "page_url": "https://research.jfrog.com/post/hf-commit-history-exposed-an-attackers-ai-infrastructure-testing-lab/",
+   "caption": "fal-lora-46089 저장소의 커밋 기록 화면 (swap-pkl, pre-valid)",
+   "credit": "JFrog Security Research"
+  },
+  {
+   "id": "I2",
+   "image_url": "https://research.jfrog.com/img/RealTimePostImage/post/hf-commit-history-exposed-an-attackers-ai-infrastructure-testing-lab/5.png",
+   "page_url": "https://research.jfrog.com/post/hf-commit-history-exposed-an-attackers-ai-infrastructure-testing-lab/",
+   "caption": "피클 페이로드의 내부망·클라우드 메타데이터 탐색과 webhook 전송 흐름도",
+   "credit": "JFrog Security Research"
+  }
+ ],
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "허깅페이스 저장소 40여 개가 모델 수신 서버를 시험했다는 보고에서, 확인된 사실은 무엇이고 모델을 자동 처리하는 팀은 무엇을 점검해야 하나?",
+  "limitations": "저장소·페이로드를 직접 실행하지 않고 JFrog 보고서, 보도 2건, 허깅페이스·OWASP 문서를 읽고 정리했다. 보도는 모두 JFrog 조사에 기반해 독립 검증이 아니다. 점검표와 우선순위는 해석이며 JFrog의 권고가 아니다. 대상 침해·운영자 신원·목적은 미확인, fal.ai 공식 입장은 찾지 못했다.",
+  "contributions": [
+   {
+    "kind": "decision_guide",
+    "section": "🛡 모델 파일을 자동 처리하는 팀의 점검표",
+    "excerpt": "외부 입력 주소·모델 카드 필드·파일 형식을 받는 서비스가 있는지부터 가려내면 해당 없는 행을 건너뛸 수 있습니다.",
+    "source_ids": [
+     "S1",
+     "S4",
+     "S5",
+     "S6"
+    ],
+    "added_value": "시험 범주를 허깅페이스·OWASP 문서의 방어 방법과 연결해 서비스 구조별 점검 순서와 제외 조건으로 바꿨다."
+   },
+   {
+    "kind": "source_synthesis",
+    "section": "🔎 원문과 보도를 연결해 읽기: 확인된 것과 아직 모르는 것",
+    "excerpt": "두 문서를 겹쳐 보면 '공격 시도의 흔적'과 '실제 피해'가 서로 다른 층위라는 점이 선명해집니다",
+    "source_ids": [
+     "S1",
+     "S2",
+     "S3"
+    ],
+    "added_value": "보고서와 보도의 서술 차이를 대조해 확인·미확인을 구분하고, 보도들이 같은 조사에 기반함을 밝혔다."
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 87,
+  "confirmed": 82,
+  "removed": [
+   "포트 6개가 Redis·Consul·Prometheus·Nomad·ComfyUI에 '각각' 대응한다는 서술 (포트 6개·서비스 5개, 보고서는 1:1 대응을 밝히지 않음)",
+   "공통 수집기 UUID가 brandkit-site 페이지에 '모두' 나온다는 서술 (4개 중 3개로 수정)",
+   "ECS 메타데이터·sslip.io를 SSRF 저장소의 대상으로 쓴 서술 (브라우저 Space의 대상으로 수정)",
+   "모델을 내려받지 않는 팀은 1·2번만 확인하면 된다는 안내",
+   "JFrog가 어떤 조직을 비난하는 것은 아니라는 문장"
+  ],
+  "note": "JFrog 원문·The Hacker News·ForeThreat·Hugging Face 문서 2건·OWASP 문서를 다시 열어 수정 후 남은 주장을 대조 (수정 후 최종 원고의 사실 주장을 나열해 원문 문구와 하나씩 대조, 같은 주장의 반복은 1건). 발표일은 페이지 표기와 일치, 문서 3건은 날짜 표기 없음. 인용 이미지 2개는 열어서 내용 확인 (Opus 검증)"
+ }
+}
