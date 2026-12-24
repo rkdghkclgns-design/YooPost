@@ -1,0 +1,122 @@
+{
+ "topic": "Piloting a speed limit on AI self-improvement (Anthropic, 2026-12-21)",
+ "source_url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Piloting a speed limit on AI self-improvement",
+   "url": "https://anthropic.com/news/piloting-a-speed-limit",
+   "publisher": "Anthropic",
+   "published": "2026-12-21",
+   "official": true
+  },
+  {
+   "id": "S2",
+   "title": "Anthropic Puts a 14-Day Speed Bump on AI Self-Improvement",
+   "url": "https://analyticsindiamag.com/ai-news/anthropic-puts-a-14-day-speed-bump-on-ai-self-improvement",
+   "publisher": "Analytics India Magazine",
+   "published": "2026-12-22",
+   "official": false
+  },
+  {
+   "id": "S3",
+   "title": "Anthropic makes staff wait 14 days before using new AI model to build more powerful ones",
+   "url": "https://stockanalysis.com/news/anthropic-ai-speed-limit-pilot/",
+   "publisher": "StockAnalysis",
+   "published": "2026-12-22",
+   "official": false
+  },
+  {
+   "id": "S4",
+   "title": "Anthropic unveils new safeguards to curb AI autonomy, self-improvement (Reuters)",
+   "url": "https://www.dawn.com/news/2052997/anthropic-unveils-new-safeguards-to-curb-ai-autonomy-self-improvement",
+   "publisher": "Dawn (Reuters)",
+   "published": "2026-12-22",
+   "official": false
+  },
+  {
+   "id": "S5",
+   "title": "We Must Pace the Frontier, Part 2",
+   "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+   "publisher": "Dario Amodei",
+   "published": "2026-11-30",
+   "official": true
+  },
+  {
+   "id": "S6",
+   "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+   "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+   "publisher": "Anthropic",
+   "published": "2026-12-21",
+   "official": true
+  }
+ ],
+ "images": [
+  {
+   "id": "I1",
+   "image_url": "https://assets.claude.com/a40e627a4f2ed72da55f9c990ea19f56b4e62e6f.png",
+   "page_url": "https://anthropic.com/news/piloting-a-speed-limit",
+   "caption": "무엇이 막히고 무엇이 허용됐나: 대기 기간 동안 역량 연구는 새 모델을 14일간 쓸 수 없고 안전 등 다른 작업은 쓸 수 있다",
+   "credit": "Anthropic"
+  }
+ ],
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "Anthropic의 14일 대기 시험에서 역량 연구 사용이 12%에서 0.3%로 줄었다는 숫자를, 측정 범위와 한계를 감안해 어디까지 믿고 법제화 논의와 어떻게 연결해 볼 수 있나?",
+  "limitations": "시험을 직접 재현하거나 내부 데이터를 본 것이 아니며 Anthropic 보고서와 매체 보도를 대조했다. 배율·감소율·기간 비교는 이 글의 계산이고, 독립적인 외부 검증은 확인하지 못했다.",
+  "contributions": [
+   {
+    "kind": "calculation",
+    "section": "📊 12%에서 0.3%로: 숫자를 계산해서 읽기",
+    "excerpt": "구간을 고려하면 **적어도 약 90% 감소(1−1.1÷11)**는 보였다고 말하는 것이 더 보수적입니다.",
+    "source_ids": [
+     "S1"
+    ],
+    "added_value": "점추정 배율과 신뢰구간 경계를 맞댄 최소 감소율을 직접 계산해 '98%'의 불확실성 범위를 보였다"
+   },
+   {
+    "kind": "source_synthesis",
+    "section": "🔍 집행의 구멍: 새어 나간 것과 포기한 규칙",
+    "excerpt": "Analytics India Magazine와 StockAnalysis가 전한 0.3%와 12%는 Anthropic 보고서와 일치하고, Reuters 기사는 이 수치 없이 14일 시험과 집행의 어려움을 전합니다.",
+    "source_ids": [
+     "S1",
+     "S2",
+     "S3",
+     "S4",
+     "S6"
+    ],
+    "added_value": "1차 보고서와 세 2차 보도를 대조해 어느 매체가 수치를 전했는지, 외부 검증이 없는 점, Opus 제한 표현 차이를 공식 출시 글로 가려냈다"
+   },
+   {
+    "kind": "comparison",
+    "section": "⚖️ 14일에서 60~90일로: 법제화 논의에서 달라지는 점",
+    "excerpt": "60~90일은 이번 시험 14일의 **약 4.3~6.4배**(60÷14, 90÷14, 이 글의 계산)입니다.",
+    "source_ids": [
+     "S1",
+     "S5"
+    ],
+    "added_value": "자발적 14일 시험과 입법 제안의 기간·주체·예외·측정을 같은 항목으로 비교했다"
+   },
+   {
+    "kind": "decision_guide",
+    "section": "🧭 독자는 무엇을 확인해야 하나: 판단 기준",
+    "excerpt": "이번에는 Anthropic이 정책을 쓰고 직접 해석했으며 보고서도 이를 한계로 적었습니다.",
+    "source_ids": [
+     "S1"
+    ],
+    "added_value": "독자 유형별로 볼 항목과 결론 가능 범위를 나눴다"
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 83,
+  "confirmed": 83,
+  "removed": [
+   "'이 질문에 대한 첫 실측 보고서' (과장 → 회사 자체의 첫 소규모 시험)",
+   "'세 매체의 보도는 보고서의 수치와 결론이 일치' (Reuters 기사에는 0.3%·12% 없음)",
+   "'실제 연구에 가까운 평가 개발, 일부 삭제본 공유를 다음 단계로 들었다' (평가 개발은 계획으로 적혀 있지 않고 삭제본은 이미 공개)",
+   "'어느 모델부터 적용되는지 단정하지 않습니다' (공식 출시 글로 Opus 5.6 확인)"
+  ],
+  "note": "S1·S2·S5·S6 원문 전문을 다시 열어 대조, S3·S4 는 WebFetch 요약·부분 인용으로 확인(직접 접속은 403). claims/confirmed 는 수정 후 원고의 서로 다른 주장 기준(반복 제외). S5 는 화면에 'November 2026'만 있으나 페이지 time 태그 datetime=2026-11-30 이고 S1 도 'On November 30, we announced'로 적어 11-30 유지. 배율(0.3÷12=1/40, 1.1÷11→90% 감소, 60~90÷14=4.3~6.4) 검산. FT 보도는 Reuters 전언으로만 표기. (Opus 검증)"
+ }
+}
