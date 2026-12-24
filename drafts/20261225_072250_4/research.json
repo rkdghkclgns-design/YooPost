@@ -1,0 +1,130 @@
+{
+ "topic": "Palo Alto Networks to acquire Terra Security (Palo Alto Networks, 2026-12-23) — 에이전틱 공격 보안 인수 발표",
+ "source_url": "https://www.paloaltonetworks.com/company/press/2026/palo-alto-networks-to-acquire-terra-security--bringing-agentic-offensive-security-to-defenders",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Palo Alto Networks to Acquire Terra Security, Bringing Agentic Offensive Security to Defenders",
+   "url": "https://www.paloaltonetworks.com/company/press/2026/palo-alto-networks-to-acquire-terra-security--bringing-agentic-offensive-security-to-defenders",
+   "publisher": "Palo Alto Networks",
+   "published": "2026-12-23",
+   "official": true
+  },
+  {
+   "id": "S2",
+   "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+   "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+   "publisher": "TechCrunch",
+   "published": "2026-12-23",
+   "official": false
+  },
+  {
+   "id": "S3",
+   "title": "Palo Alto to acquire two-year-old Israeli AI cyber startup Terra for $550 million",
+   "url": "https://www.calcalistech.com/ctechnews/article/cn64e4wv6",
+   "publisher": "Calcalist (CTech)",
+   "published": "2026-12-23",
+   "official": false
+  },
+  {
+   "id": "S4",
+   "title": "Palo Alto in talks to acquire Israeli AI cyber startup Terra in deal that could exceed $500 million",
+   "url": "https://www.calcalistech.com/ctechnews/article/4nq9tjogn",
+   "publisher": "Calcalist (CTech)",
+   "published": "2026-11-22",
+   "official": false
+  },
+  {
+   "id": "S5",
+   "title": "Terra Security Launches Prevention, Turning Pentest \"Mitigation Advice\" into a Rule that Actually Blocks the Attack",
+   "url": "https://www.terra.security/blog/terra-security-launches-prevention",
+   "publisher": "Terra Security",
+   "published": "2026-08-03",
+   "official": true
+  },
+  {
+   "id": "S6",
+   "title": "Introducing Unit 42 Continuous Frontier AI Defense",
+   "url": "https://www.paloaltonetworks.com/blog/2026/09/introducing-unit-42-continuous-frontier-ai-defense/",
+   "publisher": "Palo Alto Networks",
+   "published": "2026-09-22",
+   "official": true
+  },
+  {
+   "id": "S7",
+   "title": "Palo Alto Networks Reports Fiscal First Quarter 2027 Financial Results",
+   "url": "https://www.paloaltonetworks.com/company/press/2026/palo-alto-networks-reports-fiscal-first-quarter-2027-financial-results",
+   "publisher": "Palo Alto Networks",
+   "published": "2026-11-18",
+   "official": true
+  },
+  {
+   "id": "S8",
+   "title": "Continuous Penetration Testing: Examples, Methodologies, and Objectives",
+   "url": "https://www.terra.security/blog/continuous-penetration-testing-examples-methodologies-and-objectives",
+   "publisher": "Terra Security",
+   "published": "2025-04-17",
+   "official": true
+  }
+ ],
+ "images": [
+  {
+   "id": "I1",
+   "image_url": "https://cdn.prod.website-files.com/69ae0fbab3042e626006d4c5/69bc763541243b959fcdd7ba_698eaf45a18732fd46fab3f2_67e63aaad75fb92a39abf7a3_Terra%252520Continuous%252520Penetration%252520Testing.png",
+   "page_url": "https://www.terra.security/blog/continuous-penetration-testing-examples-methodologies-and-objectives",
+   "caption": "Terra가 정리한 정기 침투 테스트(Traditional)와 연속 침투 테스트(Continuous) 비교표: 주기·범위·탐지·비용 (판매사 관점, 2025년 4월 글)",
+   "credit": "Terra Security"
+  }
+ ],
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "팔로알토의 Terra Security 인수에서 무엇이 확정이고 무엇이 보도 수치이며, 보안 담당자는 무엇을 확인해야 하나?",
+  "limitations": "팔로알토·Terra 공식 자료와 TechCrunch 1건·Calcalist 2건만 읽음. 제품을 직접 써 보거나 성능을 측정하지 않았고 5.5억 달러는 Calcalist 보도로 공식 확인되지 않음. 점검표는 해석이며 법률·투자 자문이 아님.",
+  "contributions": [
+   {
+    "kind": "source_synthesis",
+    "section": "🔍 공식 발표와 보도가 다르게 말하는 부분",
+    "excerpt": "그래서 **5.5억 달러는 확정 금액이 아니라 Calcalist의 보도 수치**로 읽어야 합니다. 한 달 전",
+    "source_ids": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ],
+    "added_value": "공식 보도자료·TechCrunch·Calcalist 두 건을 대조해 5.5억 달러가 공식 금액이 아니라 보도 수치임을 가르고 인용 방법을 제시"
+   },
+   {
+    "kind": "calculation",
+    "section": "🧮 5억 5천만 달러는 조달액의 몇 배인가",
+    "excerpt": "보도된 인수가 5.5억 달러가 맞다고 가정하면 조달액 대비 배율은 **550 ÷ 38 ≈ 14.5배**입니다",
+    "source_ids": [
+     "S3",
+     "S4"
+    ],
+    "added_value": "시드 8M+시리즈 A 30M=38M 조달액 대비 550/38≈14.5배, 500/38≈13.2배, 보도 간격 31일을 계산하고 투자 수익률로 읽지 말라는 한계를 명시"
+   },
+   {
+    "kind": "decision_guide",
+    "section": "🧭 보안 담당자라면 지금 무엇을 확인할까",
+    "excerpt": "보안 담당자가 이 소식을 받았을 때의 판단 기준을 상황별로 정리했습니다. 이 표는 보도자료와 보도에 나온 사",
+    "source_ids": [
+     "S1",
+     "S6"
+    ],
+    "added_value": "Cortex·Unit 42·Terra 단독·타사 도구 사용자별로 종결 전후 확인할 항목과 근거 유무를 구분해 제시"
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 53,
+  "confirmed": 48,
+  "removed": [
+   "종결 전에는 Terra가 지금처럼 독립 회사로 서비스를 팔 수 있다고 했다 (보도자료에 없음)",
+   "전통 방식의 결과 처리는 '취약점 목록 전달'이라는 보도자료 설명 (보도자료에 없음)",
+   "Clutch·Beacon·Tamnoon·Botanica·CyberArk 인수 목록 (건별 미확인)",
+   "종결 전까지 현재 계약이 유지된다고 보는 것이 자연스럽다 (근거 없음)",
+   "인수 금액은 보도마다 출처가 다르다 (모두 Calcalist 보도에서 나옴)"
+  ],
+  "note": "출처 8곳을 다시 열어 주장·발표일을 대조하고 계산(8+30=38, 550/38=14.47, 500/38=13.16, 31일)을 검산. 5.5억 달러는 Calcalist 보도로만 확인되어 보도 수치로 표기. 2027년 2~4월은 1분기 종료일(2026-10-31)에서 계산 (Opus 검증)"
+ }
+}
