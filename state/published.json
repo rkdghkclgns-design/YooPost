@@ -12002,5 +12002,22 @@
    "https://github.com/openai/codex/blob/rust-v0.180.0/codex-rs/exec/src/approval_warning.rs"
   ],
   "draft_id": "20261226_071121_2"
+ },
+ {
+  "date": "2026-12-26",
+  "title": "🧠 RSIBench: AI 에이전트가 자기 하네스를 고치면 정말 좋아질까, 일곱 모델 +3.75%p 재계산",
+  "topic": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+  "category": "AI 논문 분석",
+  "source_url": "https://arxiv.org/abs/2612.41450",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/12/rsibench-ai-375p.html"
+  },
+  "sources": [
+   "https://arxiv.org/abs/2612.41450",
+   "https://arxiv.org/html/2612.41450v1",
+   "https://huggingface.co/papers/2612.41450",
+   "https://aiweekly.co/alerts/rsibench-7-agents-rewrite-harnesses-375pp-mean-lift"
+  ],
+  "draft_id": "20261226_071721_3"
  }
 ]
