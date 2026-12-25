@@ -1,0 +1,150 @@
+{
+ "topic": "Codex CLI 0.180.0 (OpenAI Codex changelog, 2026-12-23) / GitHub 릴리스·dev.to·Havoptic",
+ "source_url": "https://learn.chatgpt.com/docs/changelog",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Codex changelog — Codex CLI 0.180.0 (2026-12-23)",
+   "url": "https://learn.chatgpt.com/docs/changelog",
+   "publisher": "OpenAI",
+   "published": "2026-12-23",
+   "official": true
+  },
+  {
+   "id": "S2",
+   "title": "Release rust-v0.180.0 · openai/codex",
+   "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0",
+   "publisher": "OpenAI (GitHub)",
+   "published": "2026-12-23",
+   "official": true
+  },
+  {
+   "id": "S3",
+   "title": "Codex CLI v0.180.0: What Changed in exec, review, and Approvals?",
+   "url": "https://dev.to/arhan_khan/codex-cli-v01800-what-changed-in-exec-review-and-approvals-2hmc",
+   "publisher": "DEV Community (Arhan Khan)",
+   "published": "2026-12-23",
+   "official": false
+  },
+  {
+   "id": "S4",
+   "title": "OpenAI Codex CLI rust-v0.180.0",
+   "url": "https://www.havoptic.com/r/openai-codex-rust-v0.180.0",
+   "publisher": "Havoptic",
+   "published": "2026-12-23",
+   "official": false
+  },
+  {
+   "id": "S5",
+   "title": "Non-interactive mode (Codex docs)",
+   "url": "https://learn.chatgpt.com/codex/noninteractive",
+   "publisher": "OpenAI",
+   "published": "",
+   "official": true
+  },
+  {
+   "id": "S6",
+   "title": "Default to auto review for eligible workspace-write sessions (PR #68884)",
+   "url": "https://github.com/openai/codex/pull/68884",
+   "publisher": "OpenAI (GitHub)",
+   "published": "2026-12-17",
+   "official": true
+  },
+  {
+   "id": "S7",
+   "title": "codex-rs/exec/src/conversation_options.rs (rust-v0.180.0)",
+   "url": "https://github.com/openai/codex/blob/rust-v0.180.0/codex-rs/exec/src/conversation_options.rs",
+   "publisher": "OpenAI (GitHub)",
+   "published": "",
+   "official": true
+  },
+  {
+   "id": "S8",
+   "title": "codex-rs/exec/src/launch_flags.rs (rust-v0.180.0)",
+   "url": "https://github.com/openai/codex/blob/rust-v0.180.0/codex-rs/exec/src/launch_flags.rs",
+   "publisher": "OpenAI (GitHub)",
+   "published": "",
+   "official": true
+  },
+  {
+   "id": "S9",
+   "title": "codex-rs/utils/cli/src/conversation_flag.rs (rust-v0.180.0)",
+   "url": "https://github.com/openai/codex/blob/rust-v0.180.0/codex-rs/utils/cli/src/conversation_flag.rs",
+   "publisher": "OpenAI (GitHub)",
+   "published": "",
+   "official": true
+  },
+  {
+   "id": "S10",
+   "title": "Configuration Reference (Codex docs)",
+   "url": "https://learn.chatgpt.com/docs/config-file/config-reference",
+   "publisher": "OpenAI",
+   "published": "",
+   "official": true
+  },
+  {
+   "id": "S11",
+   "title": "codex-rs/exec/src/approval_warning.rs (rust-v0.180.0)",
+   "url": "https://github.com/openai/codex/blob/rust-v0.180.0/codex-rs/exec/src/approval_warning.rs",
+   "publisher": "OpenAI (GitHub)",
+   "published": "",
+   "official": true
+  }
+ ],
+ "images": [],
+ "images_none_reason": "검증 때 재확인: 변경 기록 0.180.0 항목·GitHub 릴리스 노트·비대화형 모드 문서·dev.to 글 본문에 그림이 없음(로고·아바타·아이콘뿐). 나머지 출처는 소스 코드와 글자뿐인 설정 문서",
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "Codex CLI 0.180.0 업데이트가 내 exec·승인 동작을 바꾸는지, 올리기 전에 무엇을 확인해야 하나?",
+  "limitations": "직접 설치·실행하지 않고 공식 변경 기록·GitHub 릴리스·PR #68884·0.180.0 태그 소스·공식 문서·커뮤니티 글 2건을 읽고 정리. 요약에 없는 PR 은 제목만 확인. 계정별 Guardian 기능 활성화 여부는 미확인. 점검 순서와 '문서 미갱신'은 해석이며 OpenAI 권고가 아님.",
+  "contributions": [
+   {
+    "kind": "source_synthesis",
+    "section": "🛡 자동 승인 리뷰가 기본이 된다는 것",
+    "excerpt": "0.180.0 의 변경 기록·소스와는 다른 내용이라, **문서가 아직 갱신되지 않은 것으로 보입니다**",
+    "source_ids": [
+     "S1",
+     "S6",
+     "S10"
+    ],
+    "added_value": "변경 기록에 없는 '조건을 갖춘'의 뜻을 PR 에서 찾아 풀고, 설정 문서와 어긋나는 점을 짚음"
+   },
+   {
+    "kind": "comparison",
+    "section": "⚙ 플래그 세 개와 로컬 exec 제어, 스크립트에 어떻게 쓰이나",
+    "excerpt": "변경 기록에는 허용값이 없어서 0.180.0 태그의 소스 코드를 확인했습니다",
+    "source_ids": [
+     "S1",
+     "S7",
+     "S8",
+     "S9",
+     "S10"
+    ],
+    "added_value": "플래그 7종의 허용값·사용 범위를 한 표로 비교하고 기존 -c 덮어쓰기의 경고를 안내"
+   },
+   {
+    "kind": "decision_guide",
+    "section": "🧮 우리 환경에서 업데이트 전에 볼 점검 순서",
+    "excerpt": "다음으로 `workspace-write` 세션이 앞의 네 조건에 해당하는지 봅니다",
+    "source_ids": [
+     "S1",
+     "S6"
+    ],
+    "added_value": "네 조건을 기준으로 한 업데이트 전 점검 순서 제안(해석)"
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 55,
+  "confirmed": 55,
+  "removed": [
+   "릴리스 노트에 약 130개의 풀 리퀘스트가 더 있다고 적혀 있다 (실제 목록 166개로 정정)",
+   "'적격'의 조건은 공식 기록·보도 어디에도 정의돼 있지 않다 (PR #68884 에 조건이 있어 교체)",
+   "플래그 허용값·설정 파일과의 관계는 자료에 없다 (0.180.0 소스·설정 문서로 확인해 교체)",
+   "예시 명령이 공식 변경 기록에도 나온다 (dev.to 글에만 있어 정정)",
+   "파일 링크가 어느 채팅에서든 분할 보기로 열린다 (분할 보기의 어느 쪽 채팅에서든 열린다로 정정)",
+   "앱 서버 클라이언트는 별도 경로로 진행 업데이트를 받는다"
+  ],
+  "note": "출처를 모두 다시 열어 대조하고 PR #68884·0.180.0 태그 소스·설정 문서를 추가로 읽어 확인. claims 는 수정 후 원고 기준. 발표일은 변경 기록·GitHub·dev.to·Havoptic 모두 2026-12-23 일치. 실행 검증은 하지 않음 (Opus 검증)"
+ }
+}
