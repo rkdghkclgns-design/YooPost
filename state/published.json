@@ -12069,5 +12069,30 @@
    "https://malwaretips.com/blogs/fake-github-fixes-codex-claude-code-replies-windows-response/"
   ],
   "draft_id": "20261226_073139_5"
+ },
+ {
+  "date": "2026-12-26",
+  "title": "🏛 올트먼의 '연방 AI 기관' 제안: 역량 상한과 안전 사례, 9월 표준안과 무엇이 다른가",
+  "topic": "Sam Altman proposes a new federal agency, says AI safety 'requires the attention of the federal government' (TechCrunch, 2026-12-23)",
+  "category": "AI 인사이트",
+  "source_url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/12/ai-9.html"
+  },
+  "sources": [
+   "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+   "https://www.invenglobal.com/articles/30428/sam-altman-wants-a-federal-agency-that-could-cap-how-smart-ai-gets",
+   "https://cdomagazine.tech/aiml/sam-altman-proposes-federal-ai-agency-to-set-capability-limits",
+   "https://openaiglobalaffairs.substack.com/p/advancing-at-the-pace-of-human-control",
+   "https://openai.com/index/preserving-human-understanding/",
+   "https://openai.com/index/building-standards-next-phase-ai/",
+   "https://www.govexec.com/technology/2026/12/openai-proposes-new-federal-agency-ai-oversight/417812/",
+   "https://news.bgov.com/bloomberg-government-news/altman-discussing-common-limits-with-house-and-senate-members",
+   "https://openai.com/index/people-must-remain-in-control-of-the-future/",
+   "https://openai.com/index/openai-safety-cases-update/",
+   "https://www.latintimes.com/senators-urge-openai-back-ai-regulator-act-603044",
+   "https://benton.org/node/362349"
+  ],
+  "draft_id": "20261226_073854_6"
  }
 ]
