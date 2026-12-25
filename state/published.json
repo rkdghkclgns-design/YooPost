@@ -11955,5 +11955,28 @@
    "https://www.wikitree.co.kr/articles/1182987"
   ],
   "draft_id": "20261225_073939_7"
+ },
+ {
+  "date": "2026-12-26",
+  "title": "🤖 Hy4.1 flash, Hy4 flash에서 바꿀 만한가: 같은 구조·같은 가격에서 달라진 점과 라이선스 조건",
+  "topic": "Hy4.1 flash open weights (Tencent Hy Team, 2026-12-24) — Tencent Hy License 1.0",
+  "category": "AI 언어 모델",
+  "source_url": "https://huggingface.co/tencent/Hy4.1-flash",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/12/hy41-flash-hy4-flash.html"
+  },
+  "sources": [
+   "https://huggingface.co/tencent/Hy4.1-flash",
+   "https://huggingface.co/tencent/Hy4.1-flash/raw/main/LICENSE",
+   "https://huggingface.co/tencent/Hy4-flash",
+   "https://llmgateway.io/models/hy4.1-flash",
+   "https://www.mindstudio.ai/blog/hy41-flash-tencent-hunyuan",
+   "https://fosspost.org/blog/tencent-releases-hy4-1-flash-open-weight-model-with-1m-token-context/",
+   "https://ai.info/news/tencent-hy4-1-flash-open-weights-vision-language-model",
+   "https://openrouter.ai/tencent/hy4.1-flash",
+   "https://huggingface.co/AngelSlim/Hy4.1-flash-GGUF",
+   "https://huggingface.co/Xylolabs/Hy4.1-flash-GGUF"
+  ],
+  "draft_id": "20261226_070434_1"
  }
 ]
