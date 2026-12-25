@@ -1,0 +1,162 @@
+{
+ "topic": "제논 코스닥 신규상장 첫날(2026-12-24) — 공모가 8,000원, 시초가 25,300원, 종가 22,850원, 시가총액·거래량·유통가능 물량 / 보도와 DART 공시 대조",
+ "source_url": "https://www.fnnews.com/news/202612241100259584",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "올해 마지막 IPO 제논, 코스닥 상장 첫날 장중 148% 급등 [종목 NOW]",
+   "url": "https://www.fnnews.com/news/202612241100259584",
+   "publisher": "파이낸셜뉴스",
+   "published": "2026-12-24",
+   "official": false
+  },
+  {
+   "id": "S2",
+   "title": "[제논 IPO] 코스닥 상장 첫날 공모가 상회…장중 216.25% 이상 상승",
+   "url": "https://dealsite.co.kr/articles/175279",
+   "publisher": "딜사이트",
+   "published": "2026-12-24",
+   "official": false
+  },
+  {
+   "id": "S3",
+   "title": "[특징주] 제논, 올해 마지막 IPO 흥행 속 코스닥 상장 첫날 146%대 급등",
+   "url": "https://www.widedaily.com/news/articleView.html?idxno=306846",
+   "publisher": "와이드경제",
+   "published": "2026-12-24",
+   "official": false
+  },
+  {
+   "id": "S4",
+   "title": "[특징주] 제논, 코스닥 상장 첫날 장 초반 130%대 급등",
+   "url": "https://www.etoday.co.kr/news/view/2665007",
+   "publisher": "이투데이",
+   "published": "2026-12-24",
+   "official": false
+  },
+  {
+   "id": "S5",
+   "title": "제논, 코스닥 상장 첫날 장 초반 170% 급등",
+   "url": "https://www.hankyung.com/article/2026122498306",
+   "publisher": "한국경제",
+   "published": "2026-12-24",
+   "official": false
+  },
+  {
+   "id": "S6",
+   "title": "[발행조건확정] 증권신고서(지분증권) — 제논",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211000401",
+   "publisher": "금융감독원 DART",
+   "published": "2026-12-11",
+   "official": true
+  },
+  {
+   "id": "S7",
+   "title": "증권발행실적보고서 — 제논",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217000319",
+   "publisher": "금융감독원 DART",
+   "published": "2026-12-17",
+   "official": true
+  },
+  {
+   "id": "S8",
+   "title": "[마켓H] 제논, 상장 첫날 공모가 2.9배…AI 투자심리 살렸다",
+   "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=898303",
+   "publisher": "한스경제",
+   "published": "2026-12-24",
+   "official": false
+  },
+  {
+   "id": "S9",
+   "title": "[마감시황]코스닥, 상승 출발 뒤 약세 마감…제논 상장 첫날 185.63% 급등",
+   "url": "https://www.seoul.co.kr/news/economy/securities/2026/12/24/20261224500211",
+   "publisher": "서울신문",
+   "published": "2026-12-24",
+   "official": false
+  },
+  {
+   "id": "S10",
+   "title": "성탄절 선물 될까…코스닥 새내기 4곳 증시 데뷔 [주간 IPO]",
+   "url": "https://www.etoday.co.kr/news/view/2662450",
+   "publisher": "이투데이",
+   "published": "2026-12-19",
+   "official": false
+  }
+ ],
+ "images": [
+  {
+   "id": "I1",
+   "image_url": "https://image.fnnews.com/resource/media/image/2026/12/24/202612241100509269_l.jpeg",
+   "page_url": "https://www.fnnews.com/news/202612241100259584",
+   "caption": "제논 코스닥 상장식에서 북을 치는 휴머노이드 로봇 '젠피(GenP)' — 공모 자금의 로봇·피지컬 AI 계획 관련",
+   "credit": "파이낸셜뉴스·제논 제공"
+  }
+ ],
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "제논 상장 첫날 기사마다 다른 가격·시가총액·거래량 숫자를 어떻게 맞춰 읽어야 하는가?",
+  "limitations": "장중 가격은 기사 시각별 값이라 장중 최고가·최저가를 확정하지 않는다. 9시 21분 거래량·거래대금은 와이드경제 한 곳의 보도이며 하루 전체 거래량과 매매 주체별 내역은 확인하지 못했다. 시초가·종가 시가총액, 평균 체결가, 거래량 비율은 직접 계산한 값이다. 의무보유 일정과 자금 계획은 공시 시점 기준이고 주가 전망은 하지 않는다.",
+  "contributions": [
+   {
+    "kind": "calculation",
+    "section": "🧮 시가총액으로 거꾸로 맞춰 보는 상장주식수",
+    "excerpt": "이 역산값은 공시로 확인됩니다. 제논이 12월 17일 DART에 낸 증권발행실적보고서는 공모 후 주식 수를 **13,896,900주**로 적었습니다. 공모 전 1",
+    "source_ids": [
+     "S1",
+     "S3",
+     "S7"
+    ],
+    "added_value": "보도 시가총액으로 역산한 주식 수를 공시의 13,896,900주로 확인하고 시초가·종가 시가총액을 계산"
+   },
+   {
+    "kind": "comparison",
+    "section": "📊 거래량과 거래대금으로 본 첫 21분",
+    "excerpt": "분모를 무엇으로 두느냐가 중요합니다. 전체 주식과 비교하면 절반이 안 되지만, 공시가 밝힌 상장 직후 유통가능 물량 3,726,180주와 비교하면 이미 **약 1",
+    "source_ids": [
+     "S3",
+     "S6",
+     "S7"
+    ],
+    "added_value": "첫 21분 거래량을 전체 주식(약 47.9%)과 유통가능 물량(약 1.79배) 두 분모로 비교"
+   },
+   {
+    "kind": "source_synthesis",
+    "section": "🔐 상장 직후 유통가능 물량과 의무보유 일정",
+    "excerpt": "제가 읽은 첫날 기사들에서 빠진 정보가 의무보유 물량입니다. 12월 11일 [발행조건확정] 증권신고서에 따르면 상장 직후 유통가능 물량은 **3,726,180주(26.81%)",
+    "source_ids": [
+     "S6",
+     "S7"
+    ],
+    "added_value": "첫날 기사에 없는 유통가능 물량·의무보유 일정·기관 확약을 두 공시에서 모아 정리"
+   },
+   {
+    "kind": "decision_guide",
+    "section": "🧭 상장 첫날 기사를 읽을 때 확인할 순서",
+    "excerpt": "다른 신규 상장 기사에도 쓸 수 있도록 이번에 적용한 점검 순서를 정리했습니다. **시각 → 기준 가격 → 주식 수 → 유통가능 물량** 순으로 보면 됩니다.",
+    "source_ids": [
+     "S1",
+     "S3",
+     "S6",
+     "S7",
+     "S8"
+    ],
+    "added_value": "신규 상장 기사에 다시 쓸 수 있는 점검 순서와 확인 위치 제공"
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 112,
+  "confirmed": 112,
+  "removed": [
+   "종가를 확인하지 못했다는 문장(종가 22,850원 확인으로 대체)",
+   "보호예수 구성을 확인하지 못했다는 문장(DART 증권신고서 본문 확인으로 대체)",
+   "DART 문서 본문을 직접 읽지 못했다는 문장",
+   "딜사이트도 보호예수 조건은 기사에 없다고 되어 있습니다",
+   "10:08 상승률 '딜사이트 표기'(기사에 없는 값이라 직접 계산값으로 수정)",
+   "시초가 기준 시가총액 약 3,517억 원(공시 주식 수로 재계산해 약 3,516억 원으로 수정)",
+   "자체 AI 데이터센터로 현재보다 8배 많은 데이터 용량을 감당한다는 계획(공시에서 확인하지 못해 삭제)",
+   "경쟁률 순서와 밴드 위치가 달라 경쟁률만으로 상장 후 흐름을 설명하기 어렵다는 단정"
+  ],
+  "note": "출처 10건을 다시 열어 게재일과 수치를 대조. DART 두 공시는 본문까지 읽어 주식 수·유통가능 물량·의무보유·실적·자금 계획을 확인하고, 계산값은 모두 재계산 (Opus 검증)"
+ }
+}
