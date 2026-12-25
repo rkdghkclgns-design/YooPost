@@ -1,0 +1,198 @@
+{
+ "topic": "SK하이닉스, AI·반도체 펀드에 100억 달러(약 13.4조 원) 출자 결정 (투자판단관련주요경영사항, 2026-12-24)",
+ "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800001",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "SK하이닉스 투자판단관련주요경영사항 (DART 접수번호 20261224800001)",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800001",
+   "publisher": "금융감독원 DART / SK하이닉스",
+   "published": "2026-12-24",
+   "official": true
+  },
+  {
+   "id": "S2",
+   "title": "SK hynix to invest $10 bil. in AI, semiconductor fund",
+   "url": "https://www.koreatimes.co.kr/business/20261224/sk-hynix-to-invest-10-bil-in-ai-semiconductor-fund",
+   "publisher": "The Korea Times (Yonhap)",
+   "published": "2026-12-24",
+   "official": false
+  },
+  {
+   "id": "S3",
+   "title": "SK Hynix says it will invest $10 billion in AI, semiconductors",
+   "url": "https://www.cnbc.com/2026/12/24/sk-hynix-says-it-will-invest-10-billion-in-ai-semiconductors.html",
+   "publisher": "CNBC",
+   "published": "2026-12-24",
+   "official": false
+  },
+  {
+   "id": "S4",
+   "title": "SK Hynix will put $10B into an outside AI and chip fund next year",
+   "url": "https://thenextweb.com/news/sk-hynix-10b-ai-semiconductor-fund-2027",
+   "publisher": "The Next Web",
+   "published": "2026-12-24",
+   "official": false
+  },
+  {
+   "id": "S5",
+   "title": "SK하이닉스, AI·반도체 펀드에 13.4조 출자…자금 운용 다각화",
+   "url": "https://m.etnews.com/20261224000002",
+   "publisher": "전자신문",
+   "published": "2026-12-24",
+   "official": false
+  },
+  {
+   "id": "S6",
+   "title": "SK하이닉스, 내년 AI·반도체 펀드에 13.4조원 출자 … AI 성장에 '베팅'",
+   "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/24/2026122450030.html",
+   "publisher": "뉴데일리경제",
+   "published": "2026-12-24",
+   "official": false
+  },
+  {
+   "id": "S7",
+   "title": "SK하이닉스, AI·반도체 펀드에 13.4조 출자…유망기업 투자",
+   "url": "https://www.etoday.co.kr/news/view/2664898",
+   "publisher": "이투데이",
+   "published": "2026-12-24",
+   "official": false
+  },
+  {
+   "id": "S8",
+   "title": "SK hynix to invest W13tr in AI, semiconductor funds",
+   "url": "https://mbiz.heraldcorp.com/article/10979184",
+   "publisher": "The Herald Business",
+   "published": "2026-12-24",
+   "official": false
+  },
+  {
+   "id": "S9",
+   "title": "SK hynix to Establish U.S. Arm Specialized in AI solutions",
+   "url": "https://eng.sk.com/news/sk-hynix-to-establish-u-s-arm-specialized-in-ai-solutions",
+   "publisher": "SK Group",
+   "published": "2026-01-28",
+   "official": true
+  },
+  {
+   "id": "S10",
+   "title": "SK하이닉스, 2026년 3분기 경영실적 발표",
+   "url": "https://news.skhynix.co.kr/q3-2026-business-results/",
+   "publisher": "SK하이닉스 뉴스룸",
+   "published": "2026-10-28",
+   "official": true
+  },
+  {
+   "id": "S11",
+   "title": "SK hynix to commit $10b to AI and semiconductor investments through global asset managers",
+   "url": "https://mbiz.heraldcorp.com/article/10979256",
+   "publisher": "The Herald Business",
+   "published": "2026-12-24",
+   "official": false
+  },
+  {
+   "id": "S12",
+   "title": "SK하이닉스, 내년 AI·반도체 펀드에 13조4000억원 출자",
+   "url": "https://www.ajunews.com/view/20261224081131313",
+   "publisher": "아주경제",
+   "published": "2026-12-24",
+   "official": false
+  },
+  {
+   "id": "S13",
+   "title": "메모리 호황에 쌓인 현금…SK하이닉스, AI 펀드에 13조 출자하는 이유",
+   "url": "https://www.ajunews.com/view/20261224144633312",
+   "publisher": "아주경제",
+   "published": "2026-12-24",
+   "official": false
+  },
+  {
+   "id": "S14",
+   "title": "AI 설루션 회사, AI Company 설립 관련 설명드립니다",
+   "url": "https://news.skhynix.co.kr/fact-03/",
+   "publisher": "SK하이닉스 뉴스룸",
+   "published": "2026-01-28",
+   "official": true
+  }
+ ],
+ "images": [
+  {
+   "id": "I1",
+   "image_url": "https://skhynix-prd-data.s3.ap-northeast-2.amazonaws.com/wp-content/uploads/2026/10/SK%ED%95%98%EC%9D%B4%EB%8B%89%EC%8A%A4-2026%EB%85%84-3%EB%B6%84%EA%B8%B0-%EA%B2%BD%EC%98%81%EC%8B%A4%EC%A0%81-%EB%B0%9C%ED%91%9C_%EA%B8%B0%ED%83%80_%EC%9D%B8%ED%8F%AC%EA%B7%B8%EB%9E%98%ED%94%BD_PRESS_2026_01_4.jpg",
+   "page_url": "https://news.skhynix.co.kr/q3-2026-business-results/",
+   "caption": "SK하이닉스 2026년 3분기 경영실적 — 영업이익 83.3조 원, 현금성 자산 114.5조 원, 차입금 15.8조 원, 순현금 98.7조 원을 보여 주는 인포그래픽",
+   "credit": "SK하이닉스 뉴스룸"
+  }
+ ],
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "SK하이닉스의 100억 달러 AI·반도체 펀드 출자는 확정된 집행인가 한도인가, 회사 현금에 비해 얼마나 크고 HYAICO와는 무엇이 다른가",
+  "limitations": "DART 공시 본문은 페이지가 비어 직접 읽지 못했고 세부는 보도로 확인함. 비율은 서로 다른 시점·성격의 수치를 나눈 감 잡기용 계산. 직접 실행·실측 없음. 13조/13.4조 차이의 원인은 계산에 따른 추정.",
+  "contributions": [
+   {
+    "kind": "calculation",
+    "section": "🧮 이 돈은 회사 곳간에서 얼마나 큰가",
+    "excerpt": "이 수치로 직접 나눠 본 값입니다. 13.4조 원 ÷ 98.7조 원 ≈ 13.6%, 13.4조 원 ÷ 114.46조 원 ≈ 1",
+    "source_ids": [
+     "S6",
+     "S10"
+    ],
+    "added_value": "13.4조 원을 순현금·현금성 자산·분기 영업이익에 나눠 규모감을 제시하고 분모 기준 차이의 한계를 명시"
+   },
+   {
+    "kind": "comparison",
+    "section": "🔗 HYAICO 100억 달러와는 다른 돈이다",
+    "excerpt": "SK하이닉스는 올해 1월 28일 미국에 AI 솔루션 전문 법인(가칭 AI Co.)",
+    "source_ids": [
+     "S6",
+     "S9",
+     "S13",
+     "S14"
+    ],
+    "added_value": "1월 HYAICO와 이번 펀드의 투자 주체·운용·지역을 같은 항목으로 비교해 같은 100억 달러의 성격 차이를 구분"
+   },
+   {
+    "kind": "decision_guide",
+    "section": "🧰 이 소식을 볼 때 확인할 순서",
+    "excerpt": "투자자·업계 종사자·일반 독자 모두 같은 질문부터 시작하면 됩니다.",
+    "source_ids": [
+     "S2",
+     "S5",
+     "S6",
+     "S11"
+    ],
+    "added_value": "독자 상황별로 확인할 항목과 피할 해석을 정리하고 공시가 비워 둔 항목을 점검표로 제시"
+   },
+   {
+    "kind": "source_synthesis",
+    "section": "🔍 매체별로 어디가 같고 어디가 다른가",
+    "excerpt": "여러 매체를 맞춰 보면 핵심은 같습니다. 100억 달러, 현금, 외부 펀드, 2027년 분기 납입, 변동 가",
+    "source_ids": [
+     "S2",
+     "S3",
+     "S4",
+     "S5",
+     "S6",
+     "S7",
+     "S8",
+     "S11",
+     "S12"
+    ],
+    "added_value": "여덟 매체의 금액 표기와 부가 맥락을 대조하고, 13조 원($9.72B)과 13.4조 원의 차이를 공시 적용 환율 1,337.2원으로 역산해 끝자리 처리 차이로 추정"
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 54,
+  "confirmed": 53,
+  "removed": [
+   "TNW가 메모리 업종은 역사적으로 순환적이라고 해석했다 (기사에 없음)",
+   "현금이 기존 자산으로 쓰기에는 너무 빨리 늘고 있다 (TNW 기사 표현과 다름 → 채권 등 전통 자산 너머로 수정)",
+   "올해 2분기부터 6개 분기 연속 최대 실적 (→ 2025년 2분기부터로 수정)",
+   "KCGI자산운용 목규대 대표 (→ 목대균으로 수정)",
+   "투자 대상 미지정은 CNBC도 같다 (CNBC에서 확인 안 됨 → 전자신문·이투데이로 수정)",
+   "13조 원과 13.4조 원 차이의 원인은 확인되지 않았다 (→ 공시 적용 환율로 계산해 수정)"
+  ],
+  "note": "출처 9개를 다시 열어 대조하고 5개를 추가(공식 3분기 실적·AI Company 설명, 헤럴드 후속, 아주경제 2건). 순현금·현금성 자산·영업이익은 회사 공식 실적 발표로 확인, 비율·환율 재계산. DART 는 머리 정보만 읽혀 세부는 복수 보도로 확인. confirmed 에는 틀려서 고친 뒤 확인한 5건 포함, 완전 삭제 1건. (Opus 검증)"
+ }
+}
