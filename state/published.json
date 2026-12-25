@@ -11978,5 +11978,29 @@
    "https://huggingface.co/Xylolabs/Hy4.1-flash-GGUF"
   ],
   "draft_id": "20261226_070434_1"
+ },
+ {
+  "date": "2026-12-26",
+  "title": "🛠 Codex CLI 0.180.0, exec 플래그 3종과 자동 승인 리뷰 기본값: 업데이트 전에 무엇을 볼까",
+  "topic": "Codex CLI 0.180.0 (OpenAI Codex changelog, 2026-12-23) / GitHub 릴리스·dev.to·Havoptic",
+  "category": "AI 도구",
+  "source_url": "https://learn.chatgpt.com/docs/changelog",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/12/codex-cli-01800-exec-3.html"
+  },
+  "sources": [
+   "https://learn.chatgpt.com/docs/changelog",
+   "https://github.com/openai/codex/releases/tag/rust-v0.180.0",
+   "https://dev.to/arhan_khan/codex-cli-v01800-what-changed-in-exec-review-and-approvals-2hmc",
+   "https://www.havoptic.com/r/openai-codex-rust-v0.180.0",
+   "https://learn.chatgpt.com/codex/noninteractive",
+   "https://github.com/openai/codex/pull/68884",
+   "https://github.com/openai/codex/blob/rust-v0.180.0/codex-rs/exec/src/conversation_options.rs",
+   "https://github.com/openai/codex/blob/rust-v0.180.0/codex-rs/exec/src/launch_flags.rs",
+   "https://github.com/openai/codex/blob/rust-v0.180.0/codex-rs/utils/cli/src/conversation_flag.rs",
+   "https://learn.chatgpt.com/docs/config-file/config-reference",
+   "https://github.com/openai/codex/blob/rust-v0.180.0/codex-rs/exec/src/approval_warning.rs"
+  ],
+  "draft_id": "20261226_071121_2"
  }
 ]
