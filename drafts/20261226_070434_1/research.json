@@ -1,0 +1,163 @@
+{
+ "topic": "Hy4.1 flash open weights (Tencent Hy Team, 2026-12-24) — Tencent Hy License 1.0",
+ "source_url": "https://huggingface.co/tencent/Hy4.1-flash",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "tencent/Hy4.1-flash model card",
+   "url": "https://huggingface.co/tencent/Hy4.1-flash",
+   "publisher": "Tencent Hy Team (Hugging Face)",
+   "published": "2026-12-24",
+   "official": true
+  },
+  {
+   "id": "S2",
+   "title": "Tencent Hy License, Version 1.0 (Hy4.1-flash LICENSE)",
+   "url": "https://huggingface.co/tencent/Hy4.1-flash/raw/main/LICENSE",
+   "publisher": "Tencent Hy Team",
+   "published": "2026-12-24",
+   "official": true
+  },
+  {
+   "id": "S3",
+   "title": "tencent/Hy4-flash model card",
+   "url": "https://huggingface.co/tencent/Hy4-flash",
+   "publisher": "Tencent Hy Team (Hugging Face)",
+   "published": "",
+   "official": true
+  },
+  {
+   "id": "S4",
+   "title": "Hy4.1 Flash — LLM Gateway model page",
+   "url": "https://llmgateway.io/models/hy4.1-flash",
+   "publisher": "LLM Gateway",
+   "published": "2026-12-24",
+   "official": false
+  },
+  {
+   "id": "S5",
+   "title": "Tencent Hy4.1 Flash: Inside the 220B MoE Model With N-Gram Memory",
+   "url": "https://www.mindstudio.ai/blog/hy41-flash-tencent-hunyuan",
+   "publisher": "MindStudio",
+   "published": "2026-12-24",
+   "official": false
+  },
+  {
+   "id": "S6",
+   "title": "Tencent Releases Hy4.1 Flash Open-Weight Model With 1M-Token Context",
+   "url": "https://fosspost.org/blog/tencent-releases-hy4-1-flash-open-weight-model-with-1m-token-context/",
+   "publisher": "The Open Source Post",
+   "published": "2026-12-25",
+   "official": false
+  },
+  {
+   "id": "S7",
+   "title": "Tencent releases Hy4.1 flash with 220B parameters and open weights",
+   "url": "https://ai.info/news/tencent-hy4-1-flash-open-weights-vision-language-model",
+   "publisher": "AI.info",
+   "published": "2026-12-24",
+   "official": false
+  },
+  {
+   "id": "S8",
+   "title": "Tencent: Hy4.1 flash — API Pricing & Providers",
+   "url": "https://openrouter.ai/tencent/hy4.1-flash",
+   "publisher": "OpenRouter",
+   "published": "2026-12-24",
+   "official": false
+  },
+  {
+   "id": "S9",
+   "title": "AngelSlim/Hy4.1-flash-GGUF model card",
+   "url": "https://huggingface.co/AngelSlim/Hy4.1-flash-GGUF",
+   "publisher": "Tencent AngelSlim (Hugging Face)",
+   "published": "",
+   "official": true
+  },
+  {
+   "id": "S10",
+   "title": "Xylolabs/Hy4.1-flash-GGUF model card",
+   "url": "https://huggingface.co/Xylolabs/Hy4.1-flash-GGUF",
+   "publisher": "Xylolabs (Hugging Face)",
+   "published": "2026-12-26",
+   "official": false
+  }
+ ],
+ "images": [
+  {
+   "id": "I1",
+   "image_url": "https://huggingface.co/tencent/Hy4.1-flash/resolve/main/assets/performance-cost-workindex-en.png",
+   "page_url": "https://huggingface.co/tencent/Hy4.1-flash",
+   "caption": "성능·비용 차트: 작업당 비용(로그 눈금)과 내부 WorkIndex 2.0 점수로 본 Hy4.1 flash 위치",
+   "credit": "Tencent Hy Team (Hugging Face 모델 카드)"
+  },
+  {
+   "id": "I2",
+   "image_url": "https://huggingface.co/tencent/Hy4.1-flash/resolve/main/assets/dfly2.png",
+   "page_url": "https://huggingface.co/tencent/Hy4.1-flash",
+   "caption": "DFly2.1 드래프터 구조: 각 드래프트 층이 희소 어텐션 층의 KV 캐시를 재사용하는 방식",
+   "credit": "Tencent Hy Team (Hugging Face 모델 카드)"
+  }
+ ],
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "Hy4 flash를 쓰던 팀이 Hy4.1 flash로 바꿔야 하는가, 그리고 가중치를 직접 서비스하려면 라이선스에서 무엇을 확인해야 하는가?",
+  "limitations": "모델을 직접 실행하지 않았고 모든 성능 수치는 Tencent 모델 카드의 자체 보고다. 차트 값은 그림에서 눈으로 읽은 근삿값이며, 할인가는 2026-12-26 확인 시점 값이다. 라이선스 해석은 법률 자문이 아니다.",
+  "contributions": [
+   {
+    "kind": "comparison",
+    "section": "🔍 Hy4 flash와 무엇이 달라졌나",
+    "excerpt": "두 카드의 구조 표를 나란히 놓으면 **층 수·전문가 수·활성 파라미터가 모두 같습니다**.",
+    "source_ids": [
+     "S1",
+     "S3"
+    ],
+    "added_value": "두 카드의 구조 표와 base 점수표를 줄 단위로 대조해 드래프터 이름 외에는 같음을 보이고, 실제 차이가 사후 학습·드래프터·공개 가중치 구성에 있음을 정리했다."
+   },
+   {
+    "kind": "calculation",
+    "section": "💰 가격과 비용 계산",
+    "excerpt": "입력 1억·출력 2,500만 토큰이면 7 + 7.025 = 약 **14달러**입니다.",
+    "source_ids": [
+     "S4",
+     "S8"
+    ],
+    "added_value": "정가로 소규모·대규모 비용과 캐시 가정 비용을 직접 계산하고, 할인가와 정가를 구분해 예산 기준을 제시했다."
+   },
+   {
+    "kind": "decision_guide",
+    "section": "🧾 라이선스: 누가 별도 계약이 필요한가",
+    "excerpt": "Tencent Hy License 1.0의 핵심은 10조입니다.",
+    "source_ids": [
+     "S2",
+     "S6"
+    ],
+    "added_value": "라이선스 10조 문구를 이용 상황별 적용 여부 표로 바꿔 독자가 자기 경우를 판단하게 했다."
+   },
+   {
+    "kind": "source_synthesis",
+    "section": "📊 성능·비용 차트와 벤치마크 읽기",
+    "excerpt": "눈여겨볼 점은 **토큰 단가가 같아도 작업당 비용은 같지 않다**는 것입니다.",
+    "source_ids": [
+     "S1",
+     "S5",
+     "S6"
+    ],
+    "added_value": "카드의 '가격 동일' 설명과 성능·비용 차트를 함께 읽어 작업당 비용은 늘었음을 짚고, base 표에서 Hy4 Base와의 차이를 계산해 base·instruct 구분의 한계를 밝혔다."
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 101,
+  "confirmed": 95,
+  "removed": [
+   "컴퓨터 조작 개선이 WorkBuddy 환경을 사후 학습에 쓴 결과라는 설명(카드는 지식 업무 개선에만 적용)",
+   "AI.info가 독립 검증이 없다고 지적했다는 문장",
+   "MindStudio가 Engram 계산 비용·DFly2.1 효율이 독립 검증되지 않았다고 짚었다는 문장",
+   "Engram 크기 표기가 63.5B와 63.4B로 엇갈린다는 문장(전체 파라미터와 임베딩 표의 서로 다른 항목)",
+   "OSI 승인 라이선스가 아니라는 단정",
+   "보도마다 '더 싼 일상 업무용 모델' 위치가 같다는 문장"
+  ],
+  "note": "두 모델 카드 README·LICENSE 원문·매체 3곳·LLM Gateway·OpenRouter·GGUF 카드 2곳을 다시 열어 대조, 두 카드의 표는 diff로 비교, 차트·구조 그림은 이미지를 직접 열어 확인, 비용은 재계산. 모델 카드·LICENSE의 날짜는 페이지 본문에 없어 저장소 커밋일(2026-12-24)로 확인 (Opus 검증)"
+ }
+}
