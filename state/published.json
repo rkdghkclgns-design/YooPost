@@ -12044,5 +12044,30 @@
    "https://www.ajunews.com/view/20261224144633312"
   ],
   "draft_id": "20261226_072338_4"
+ },
+ {
+  "date": "2026-12-26",
+  "title": "🔒 Codex·Claude Code 버그 이슈에 달린 가짜 해결책, 파워셸 한 줄을 붙여넣었다면 무엇부터 할까",
+  "topic": "Fake fixes in OpenAI Codex, Claude Code GitHub issues push PowerShell malware (anthropics/claude-code issue #118635, 2026-12-19) / AI Weekly·BreachNews·Migovi·Goremy 보도",
+  "category": "AI 보안",
+  "source_url": "https://github.com/anthropics/claude-code/issues/118635",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/12/codexclaude-code.html"
+  },
+  "sources": [
+   "https://github.com/anthropics/claude-code/issues/118635",
+   "https://aiweekly.co/alerts/github-fixes-on-codex-claude-code-issues-push-powershell-malware",
+   "https://breachnews.com/cyber-attacks/fake-github-fixes-openai-codex-claude-code-powershell-malware/",
+   "https://migovi.com/en/github-issues-phat-tan-ma-doc-powershell/",
+   "https://goremy.ai/blog/articles/fake-github-fixes-codex-claude-code-malware",
+   "https://dfirwire.com/articles/50-fake-github-fixes-deliver-a-powershell-malware-loader-to-developers",
+   "https://www.threatlocker.com/resources/blog/attackers-reply-to-bug-reports-in-github-to-trick-users-into-running-malware.html",
+   "https://shiftdelete.net/en/fake-github-fixes-codex-claude-code-issues-powershell-malware",
+   "https://github.com/openai/codex/issues/69311",
+   "https://github.com/bambulab/BambuStudio/issues/13779",
+   "https://github.com/audacity/audacity/issues/13144",
+   "https://malwaretips.com/blogs/fake-github-fixes-codex-claude-code-replies-windows-response/"
+  ],
+  "draft_id": "20261226_073139_5"
  }
 ]
