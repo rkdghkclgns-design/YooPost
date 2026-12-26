@@ -1,0 +1,144 @@
+{
+ "topic": "Ling-3.3-flash 오픈 가중치 공개 (inclusionAI, MIT) — 3.2-flash 대비 변경점",
+ "source_url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "inclusionAI/Ling-3.3-flash (Hugging Face model card)",
+   "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+   "publisher": "inclusionAI (Ant Group)",
+   "published": "2026-12-25",
+   "official": true
+  },
+  {
+   "id": "S2",
+   "title": "Ant Group's inclusionAI Open-Sources Ling-3.3-flash, a 560B Multimodal MoE Model",
+   "url": "https://pandaily.com/ant-group-inclusionai-ling-3-3-flash-multimodal-moe-open-source",
+   "publisher": "Pandaily",
+   "published": "2026-12-26",
+   "official": false
+  },
+  {
+   "id": "S3",
+   "title": "Ling-3.3-flash Is Open Source: 560B Multimodal MoE, 25B Active and MIT Weights, but Self Hosting Is Not for a Single GPU",
+   "url": "https://dev.to/paullovelace/ling-33-flash-is-open-source-560b-multimodal-moe-25b-active-and-mit-weights-but-self-hosting-is-3ka0",
+   "publisher": "DEV Community",
+   "published": "2026-12-25",
+   "official": false
+  },
+  {
+   "id": "S4",
+   "title": "Ling-3.3-flash Benchmarks & Pricing: Score Hits 41, Output Jumps 56%",
+   "url": "https://i10x.ai/news/ling-3-3-flash-open-weights-benchmarks-pricing-verbosity",
+   "publisher": "i10X News",
+   "published": "2026-12-25",
+   "official": false
+  },
+  {
+   "id": "S5",
+   "title": "Ling 3.3 Flash: Intelligence, Performance & Price Analysis",
+   "url": "https://artificialanalysis.ai/models/ling-3-3-flash",
+   "publisher": "Artificial Analysis",
+   "published": "2026-12-25",
+   "official": false
+  },
+  {
+   "id": "S6",
+   "title": "Pricing (Ant Ling developer docs)",
+   "url": "https://developer.ant-ling.com/en/docs/models/price/",
+   "publisher": "Ant Ling",
+   "published": "2026-12-26",
+   "official": true
+  },
+  {
+   "id": "S7",
+   "title": "inclusionAI/Ling-3.2-flash (Hugging Face model card)",
+   "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash",
+   "publisher": "inclusionAI (Ant Group)",
+   "published": "2026-12-07",
+   "official": true
+  },
+  {
+   "id": "S8",
+   "title": "Ling 3.2 Flash: Intelligence, Performance & Price Analysis",
+   "url": "https://artificialanalysis.ai/models/ling-3-2-flash",
+   "publisher": "Artificial Analysis",
+   "published": "2026-12-05",
+   "official": false
+  }
+ ],
+ "images": [
+  {
+   "id": "I1",
+   "image_url": "https://cdn-uploads.huggingface.co/production/uploads/65d6aba7dee9f442f8ea7ded/N2klVniZjhw4hYyYGe42S.png",
+   "page_url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+   "caption": "Ling-3.3-flash와 경쟁 모델 8종의 벤치마크 비교표 (FrontierCode-AA 2.0·AutomationBench-AA 등)",
+   "credit": "inclusionAI (Hugging Face model card)"
+  },
+  {
+   "id": "I2",
+   "image_url": "https://intranetproxy.alipay.com/skylark/lark/0/2026/png/308395/1798190782380-c6befff7-c0ee-49b1-bfc3-4b1b821a5cff.png",
+   "page_url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+   "caption": "AA Intelligence Index v5.1.1 비교 차트 — Ling-3.2-flash 30점에서 Ling-3.3-flash 41점으로 상승",
+   "credit": "inclusionAI (Hugging Face model card), Artificial Analysis 차트"
+  }
+ ],
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "3.2-flash를 쓰거나 검토하던 팀이 3.3-flash로 옮길 만한가 (성능 향상 대비 출력 단가·출력 토큰·GPU 요건)",
+  "limitations": "모델을 직접 실행·측정하지 않음. 모델 카드 본문에 발표일이 없어 공개일은 AA·보도 기준. 비용은 공식 가격표의 OpenRouter·ZenMux 단가로 계산한 가정값이며, 출력 27% 감소는 AA 평가 과제 평균이라 다른 업무에 그대로 적용할 수 없음. 3.3의 속도·과제당 총비용은 AA에 아직 없음.",
+  "contributions": [
+   {
+    "kind": "source_synthesis",
+    "section": "📰 Ling-3.3-flash 등장 배경: 3.2에서 무엇이 달라졌나",
+    "excerpt": "72개 층 가운데 9개 층의 어텐션이 3.2 카드에는 Gated MLA로, 3.3 카드에는 CSA로 적혀 있습니다.",
+    "source_ids": [
+     "S1",
+     "S4",
+     "S7"
+    ],
+    "added_value": "구조가 같다는 매체 설명을 두 공식 모델 카드와 대조해 어텐션 구성과 1M 컨텍스트 설정이 달라진 점을 짚음"
+   },
+   {
+    "kind": "calculation",
+    "section": "💰 가격 변화 계산: 입력 10M, 출력 2M 토큰이라면",
+    "excerpt": "캐시 적중률이 100%면 입력이 출력의 20배, 90%면 약 29배, 80%면 50배를 넘어야 3.3이 싸집니다.",
+    "source_ids": [
+     "S5",
+     "S6",
+     "S8"
+    ],
+    "added_value": "두 모델에 같은 캐시 적중률을 적용한 비용과 손익분기(입력/출력 비율 r, 적중률 h: r×(0.075h−0.05)>0.5), 출력 토큰 감소를 반영한 비용을 직접 계산"
+   },
+   {
+    "kind": "decision_guide",
+    "section": "🎯 우리 팀에는 맞을까: 상황별 선택 기준",
+    "excerpt": "여기에 같은 과제 몇 개를 3.3으로 돌려 출력 토큰이 실제로 줄어드는지 보면 판단이 훨씬 쉬워집니다.",
+    "source_ids": [
+     "S1",
+     "S5",
+     "S6"
+    ],
+    "added_value": "입력·출력 비율, 환각, 코딩, GPU 보유 상황별 전환 여부와 자기 로그로 확인하는 방법을 제시"
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 83,
+  "confirmed": 72,
+  "removed": [
+   "과제당 토큰 소비량이 (3.2보다) 늘었다 — AA는 267k→195k로 감소",
+   "캐시를 쓰면 3.3이 3.2보다 유리 — 캐시 없는 3.2와 비교한 오류, 같은 적중률로 다시 계산",
+   "AA 점수 41은 모델 카드 차트에만 있고 AA 공개 페이지가 없다 — 현재 AA 페이지 있음",
+   "독립 평가 항목은 FrontierCode-AA 2.0 하나뿐 — AA가 41점과 항목별 점수를 게시",
+   "150B 이상 오픈 가중치 19개 중 2위 (i10x 주장) — AA 페이지 본문에서 순위를 확인하지 못해 삭제",
+   "verbosity 19개 중 14위 — 같은 이유로 삭제",
+   "GDP.pdf는 상대적으로 완만하게 올랐다 — 13.2%p 상승으로 사실과 다름",
+   "바로 서빙 가능한 형태가 3.2 때와 다른 점 — 3.2 카드에도 SGLang·vLLM 안내 있음",
+   "어휘 크기·전문가 수가 서빙 메모리·통신 비용에 영향 — 출처 없음",
+   "vLLM 지원 12월 25일 병합 — 공식 출처로 확인하지 않아 삭제",
+   "모델 구조 다이어그램 이미지 — 실제로는 로고여서 AA 지수 차트로 교체"
+  ],
+  "note": "모델 카드 2종 원문(README·config)·Ant Ling 공식 가격표·AA 페이지 2종·보도 3건을 다시 열어 대조하고 계산식을 재계산함. S1·S7은 카드 본문에 날짜가 없어 published는 저장소 커밋/생성 기록(12-25, 12-07), S5·S8은 AA의 출시일, S6은 최종 갱신일 기준 (Opus 검증)"
+ }
+}
