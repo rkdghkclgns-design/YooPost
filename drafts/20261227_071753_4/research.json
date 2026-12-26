@@ -1,0 +1,133 @@
+{
+ "topic": "Governor Hochul Signs Nation's Strongest Data Center Protections into Law (Responsible Data Center Development Act, S.10642/A.11560)",
+ "source_url": "https://www.governor.ny.gov/news/governor-hochul-signs-nations-strongest-data-center-protections-law",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Governor Hochul Signs Nation's Strongest Data Center Protections into Law",
+   "url": "https://www.governor.ny.gov/news/governor-hochul-signs-nations-strongest-data-center-protections-law",
+   "publisher": "New York State Governor's Office",
+   "published": "2026-12-24",
+   "official": true
+  },
+  {
+   "id": "S2",
+   "title": "NY Gov. Hochul cuts deal to sign data center moratorium bill",
+   "url": "https://wamc.org/news/2026-12-24/ny-gov-hochul-cuts-deal-to-sign-data-center-moratorium-bill",
+   "publisher": "WAMC Northeast Public Radio",
+   "published": "2026-12-24",
+   "official": false
+  },
+  {
+   "id": "S3",
+   "title": "New data center protections signed into law by NY Gov. Hochul",
+   "url": "https://abc7ny.com/story/ny-gov-hochul-signs-new-data-center-protections-law/20193163/",
+   "publisher": "ABC7 New York",
+   "published": "2026-12-24",
+   "official": false
+  },
+  {
+   "id": "S4",
+   "title": "Hochul signs data center law: What it protects, and what it leaves open",
+   "url": "https://www.fingerlakes1.com/2026/12/24/hochul-signs-data-center-law-protections-limitations/",
+   "publisher": "FingerLakes1.com",
+   "published": "2026-12-24",
+   "official": false
+  },
+  {
+   "id": "S5",
+   "title": "First Statewide Moratorium on New Hyperscale Data Centers Launched by Governor Kathy Hochul",
+   "url": "https://www.governor.ny.gov/news/first-statewide-moratorium-new-hyperscale-data-centers-launched-governor-kathy-hochul",
+   "publisher": "New York State Governor's Office",
+   "published": "2026-07-14",
+   "official": true
+  },
+  {
+   "id": "S6",
+   "title": "Bill S10642 / A11560 — Summary, Actions, Text (signed chap.595)",
+   "url": "https://nyassembly.gov/leg/?default_fld=&leg_video=&bn=S10642&term=2025&Summary=Y&Actions=Y&Memo=Y&Text=Y",
+   "publisher": "New York State Assembly",
+   "published": "2026-12-23",
+   "official": true
+  },
+  {
+   "id": "S7",
+   "title": "New York State enacts data center moratorium",
+   "url": "https://www.davispolk.com/insights/client-update/new-york-state-enacts-data-center-moratorium",
+   "publisher": "Davis Polk",
+   "published": "2026-07-23",
+   "official": false
+  },
+  {
+   "id": "S8",
+   "title": "Hochul Signs 'Strongest' Data Center Crackdown In U.S: The Projects At Risk",
+   "url": "https://newsweek.com/hochul-signs-strongest-data-center-crackdown-in-u-s-the-projects-at-risk-12868860",
+   "publisher": "Newsweek",
+   "published": "2026-12-24",
+   "official": false
+  }
+ ],
+ "images": [],
+ "images_none_reason": "법안 원문·12월 발표문은 글자뿐이고, 7월 발표문의 유일한 본문 그림은 제목과 같은 설명이 붙은 대표 사진(640×427)이라 법 내용을 보여 주는 도표·화면이 없음",
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "뉴욕 데이터센터법의 20MW·36MW·50MW 기준선은 각각 어느 문서의 무엇을 가르고, 내 프로젝트 규모는 어디에 걸리는가",
+  "limitations": "합의안의 조문(1월 chapter amendment)과 승인 메모, 행정명령 62호 원문은 직접 읽지 못해 주지사실 발표문·로펌 해설·보도에 의존했다. 합의안의 정확한 종료일과 기금 산정·납부 방식은 공개되지 않았다. 기금 계산과 규모별 표는 해석 예시다.",
+  "contributions": [
+   {
+    "kind": "comparison",
+    "section": "🔀 서명된 조문과 합의안, 숫자가 어떻게 다른가요?",
+    "excerpt": "반대로 공청회 횟수와 기금 하한액은 합의안에서 더 구체적입니다. 한쪽이 모든 면에서 더 강하다고 말하기는 어렵습니다.",
+    "source_ids": [
+     "S1",
+     "S4",
+     "S6"
+    ],
+    "added_value": "서명된 법안 원문과 발표된 합의안의 기준·기간·재생에너지·공청회·부담금을 항목별로 대조"
+   },
+   {
+    "kind": "calculation",
+    "section": "🏘 36MW 이상: 주민 협약과 기금",
+    "excerpt": "위 표는 전력 사용량이 해당 MW와 같다고 가정한 예시입니다. 발표문은 사용량을 어떻게 재는지, 언제 내는지, 매년 내는 돈인지를 밝히지 않았습니다.",
+    "source_ids": [
+     "S1"
+    ],
+    "added_value": "MW당 최소 100만 달러를 36·50·100MW에 곱한 하한 예시와 가정의 한계 표시"
+   },
+   {
+    "kind": "source_synthesis",
+    "section": "🔗 7월 행정명령에서 12월 합의로: 무엇이 더해졌나",
+    "excerpt": "두 문서를 연결해 읽으면, 7월의 예고와 협상 지침이 12월에는 의무와 하한 금액으로 바뀌었습니다.",
+    "source_ids": [
+     "S1",
+     "S5"
+    ],
+    "added_value": "7월·12월 공식 발표문을 항목별로 대조해 예고·지침이 의무·하한액으로 바뀐 점을 정리"
+   },
+   {
+    "kind": "decision_guide",
+    "section": "🧭 규모별로 무엇을 확인할까",
+    "excerpt": "서명된 조문으로는 허가가 1년 멈추지만, 합의안대로 바뀌면 허가 중단 기준에서 벗어납니다. 이 규모를 계획한다면 1월 표결 결과가 특히 중요합니다.",
+    "source_ids": [
+     "S1",
+     "S4",
+     "S6"
+    ],
+    "added_value": "네 규모 구간마다 서명된 조문과 합의안에서 확인할 항목을 나눠 제시"
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 62,
+  "confirmed": 56,
+  "removed": [
+   "서명된 법의 기준이 36MW·70%라는 단정 → 서명된 조문(20MW·1년·5MW 이상 2040년 90%)과 합의안으로 분리해 수정",
+   "7월 발표문에 비용·혜택과 주민 참여가 '명시 없음'이라는 표 → 발표문에 있는 내용으로 교체",
+   "Crypto Briefing의 '50MW에서 36MW로 낮췄다'·서명일 인용 → 출처를 빼고 의회 기록·Davis Polk·WAMC로 대체",
+   "서명일이 불확실하다는 소제목 전체 → 의회 기록상 12-23 서명, 12-24 발표로 확정",
+   "효율 기준·계통 연결 통지·지방 세금 조항이 20MW 이상에 적용된다는 서술 → 발표문에 MW 기준 없음으로 수정",
+   "발표문이 법안 본문과 대조가 필요하다는 식으로 읽힌다는 문장 → 삭제"
+  ],
+  "note": "발표문 2건·법안 원문과 처리 기록·WAMC·ABC7·FingerLakes1·Davis Polk·Newsweek 본문을 다시 열어 주장별로 대조. claims 는 초안과 보완분을 합친 주장 수이고, confirmed 와의 차이 6건은 틀리거나 근거가 없어 고치거나 뺀 것. 출처 published 는 페이지 날짜와 일치하며 S6 은 기록의 서명일 (Opus 검증)"
+ }
+}
