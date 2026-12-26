@@ -12196,5 +12196,24 @@
    "https://www.greynoise.io/blog/ai-orchestrated-campaign-against-papercut-ng-mf"
   ],
   "draft_id": "20261227_072437_5"
+ },
+ {
+  "date": "2026-12-27",
+  "title": "🔒 METR의 Anthropic 에이전트 감시 평가: 861건 중 15%만 막혔다, 이 숫자는 무엇을 말하나",
+  "topic": "Independent Assessment of Anthropic's Agent Control and Monitoring Systems (METR, 2026-12-22)",
+  "category": "AI 인사이트",
+  "source_url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/12/metr-anthropic-861-15.html"
+  },
+  "sources": [
+   "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+   "https://digitaltrends.com/computing/anthropic-preaches-ai-safety-its-own-agents-are-slipping-past-the-guards",
+   "https://www.anthropic.com/dec-2026-alignment-risk-update",
+   "https://thenextweb.com/news/metr-anthropic-report-861-staged-rogue-ai-attacks",
+   "https://www.vktr.com/ai-news/metr-says-anthropics-internal-ai-agents-could-have-evaded-its-own-monitoring/",
+   "https://metr.org/blog/2026-03-25-red-teaming-anthropic-agent-monitoring/"
+  ],
+  "draft_id": "20261227_073105_6"
  }
 ]
