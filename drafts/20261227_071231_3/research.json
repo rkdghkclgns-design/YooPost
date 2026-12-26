@@ -1,0 +1,96 @@
+{
+ "topic": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents",
+ "source_url": "https://arxiv.org/abs/2612.37536",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents (arXiv abstract)",
+   "url": "https://arxiv.org/abs/2612.37536",
+   "publisher": "arXiv / MemoraX AI",
+   "published": "2026-12-22",
+   "official": true
+  },
+  {
+   "id": "S2",
+   "title": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents (technical report PDF)",
+   "url": "https://arxiv.org/pdf/2612.37536",
+   "publisher": "arXiv / MemoraX AI",
+   "published": "2026-12-22",
+   "official": true
+  },
+  {
+   "id": "S3",
+   "title": "Hugging Face Papers: Learning What to Remember",
+   "url": "https://huggingface.co/papers/2612.37536",
+   "publisher": "Hugging Face",
+   "published": "2026-12-24",
+   "official": false
+  },
+  {
+   "id": "S4",
+   "title": "HF Daily Papers 2026-12-24",
+   "url": "https://trendoday.com/hugging-face/papers/2026/12/24",
+   "publisher": "Trendoday",
+   "published": "2026-12-24",
+   "official": false
+  },
+  {
+   "id": "S5",
+   "title": "MemoraX W1: Advanced Memory Writers for Long-Term AI Agents Unveiled",
+   "url": "https://blockchain.news/news/memorax-w1-memory-writers-ai",
+   "publisher": "Blockchain.News",
+   "published": "2026-12-24",
+   "official": false
+  }
+ ],
+ "images": [],
+ "images_none_reason": "공식 인터랙티브 보고서(Hugging Face Space)의 그림은 페이지 안에 data URI로 박혀 있어 내려받을 이미지 주소가 없고, arXiv HTML은 열리지 않으며 PDF 그림도 파일 주소가 없음. 그림 파일은 비공식 논문 미러에만 있어 넣지 않음.",
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "에이전트 장기 기억을 범용 모델 프롬프트 대신 9B급 전용 작성 모델에 맡길 때 품질과 저장 효율을 어떻게 맞바꾸는가",
+  "limitations": "MemBench는 저자들의 비공개 개발용 벤치마크이며 외부 시스템 구성이 서로 달라 작성 모델만의 효과로 단정할 수 없다. 모델 가중치는 보고서와 함께 공개되지 않아 독립 재현이 어렵고, 이 글도 모델을 직접 실행하지 않았다.",
+  "contributions": [
+   {
+    "kind": "calculation",
+    "section": "🧮 효율 계산 — 토큰 52.1% 절감의 값어치",
+    "excerpt": "논문 수치로 직접 뺀 능력군별 차이는 아래와 같습니다. 이 표는 글쓴이가 논문 표의 두 줄을 빼서 만든 계산이며",
+    "source_ids": [
+     "S2"
+    ],
+    "added_value": "논문 표의 Quality·Efficient 두 줄을 능력군별로 뺀 차이를 정리해 하락 폭이 시간 순서·다단계에서 가장 크고 개인화는 오히려 오름을 보임"
+   },
+   {
+    "kind": "decision_guide",
+    "section": "🧭 어떤 팀에 맞나 — 선택 기준",
+    "excerpt": "아래는 논문 수치를 바탕으로 한 해석이며, 논문이 직접 권고한 내용이 아닙니다.",
+    "source_ids": [
+     "S2"
+    ],
+    "added_value": "상황별로 어느 쪽 작성 모델을 먼저 검토할지 근거 수치와 함께 제시"
+   },
+   {
+    "kind": "source_synthesis",
+    "section": "⚠ 한계와 커뮤니티가 던진 질문",
+    "excerpt": "Hugging Face Papers 댓글란에서는 이용자들이 오래되거나 모순된 기억을 어떻게 다루는지",
+    "source_ids": [
+     "S2",
+     "S3"
+    ],
+    "added_value": "논문 한계 절·쓰기 규칙과 커뮤니티 질문을 연결해 정정·세부 손실이라는 미해결 쟁점을 짚음"
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 96,
+  "confirmed": 96,
+  "removed": [
+   "가중치 공개 여부는 확인하지 못했다는 서술(논문에 미공개로 명시되어 수정)",
+   "Hugging Face 페이지에 연결된 GitHub·모델·데이터셋이 없다는 문장",
+   "학습은 세 단계라는 서술(논문은 두 단계, 2단계 안에 강화학습 두 차례)",
+   "ScriptMem을 여러 단계 계획 과제로 부른 표현",
+   "ScriptMem·Travel 차이를 압축 손실로만 해석한 문장",
+   "메모리 작성 모델을 직접 체험해보라는 권유"
+  ],
+  "note": "arXiv 초록·PDF 전문(표 2·3, 5~8장, 자료 공개 절), Hugging Face Papers 본문·댓글, Trendoday, Blockchain.News를 다시 열어 대조하고 능력군별 차이를 재계산함. confirmed는 수정 후 남은 주장 기준 (Opus 검증)"
+ }
+}
