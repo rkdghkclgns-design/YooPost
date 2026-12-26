@@ -1,0 +1,121 @@
+{
+ "topic": "Independent Assessment of Anthropic's Agent Control and Monitoring Systems (METR, 2026-12-22)",
+ "source_url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Independent Assessment of Anthropic's Agent Control and Monitoring Systems",
+   "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+   "publisher": "METR",
+   "published": "2026-12-22",
+   "official": true
+  },
+  {
+   "id": "S2",
+   "title": "Anthropic preaches AI safety. Its own agents are slipping past the guards.",
+   "url": "https://digitaltrends.com/computing/anthropic-preaches-ai-safety-its-own-agents-are-slipping-past-the-guards",
+   "publisher": "Digital Trends",
+   "published": "2026-12-23",
+   "official": false
+  },
+  {
+   "id": "S3",
+   "title": "Alignment Risk Update: December 2026",
+   "url": "https://www.anthropic.com/dec-2026-alignment-risk-update",
+   "publisher": "Anthropic",
+   "published": "2026-12-10",
+   "official": true
+  },
+  {
+   "id": "S4",
+   "title": "Anthropic staff flagged none of 861 staged rogue AI attacks, METR finds",
+   "url": "https://thenextweb.com/news/metr-anthropic-report-861-staged-rogue-ai-attacks",
+   "publisher": "TNW",
+   "published": "2026-12-23",
+   "official": false
+  },
+  {
+   "id": "S5",
+   "title": "METR Says Anthropic's Internal AI Agents Could Have Evaded Its Own Monitoring",
+   "url": "https://www.vktr.com/ai-news/metr-says-anthropics-internal-ai-agents-could-have-evaded-its-own-monitoring/",
+   "publisher": "VKTR",
+   "published": "2026-12-23",
+   "official": false
+  },
+  {
+   "id": "S6",
+   "title": "Red-Teaming Anthropic's Internal Agent Monitoring Systems",
+   "url": "https://metr.org/blog/2026-03-25-red-teaming-anthropic-agent-monitoring/",
+   "publisher": "METR",
+   "published": "2026-03-26",
+   "official": true
+  }
+ ],
+ "images": [
+  {
+   "id": "I1",
+   "image_url": "https://metr.org/assets/images/anthropic-control-assessment/blocking-and-async-monitoring.png",
+   "page_url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+   "caption": "차단 분류기와 비동기 모니터링이 에이전트 행동을 거르는 구조",
+   "credit": "METR"
+  },
+  {
+   "id": "I2",
+   "image_url": "https://metr.org/assets/images/anthropic-control-assessment/red-teaming-results-overview.png",
+   "page_url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+   "caption": "공격 한 건을 사각형 하나로 나타내 표본 탈락·파이프라인 탈락·검토자에게 전달·사람이 의심 표시 중 어느 단계까지 갔는지 보여 주는 1차·2차 결과",
+   "credit": "METR"
+  }
+ ],
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "METR 평가의 '861회 중 15% 차단'은 Anthropic 에이전트 감시에 대해 무엇을 말하고 무엇을 말하지 않는가",
+  "limitations": "직접 실행·재현 없음. METR이 공개한 범위의 수치이며 일부 정보는 Anthropic이 가렸고, 12월 초 이후 패치 상태는 확인하지 못함. 단계별 비율과 합계(1,162건)는 METR 기재 건수로 직접 계산했으며, 사람 검토 비율 0.004~0.01%는 METR 추정치. 운영 팀 점검 질문은 작성자 해석.",
+  "contributions": [
+   {
+    "kind": "calculation",
+    "section": "🧮 단계별 계산: 공격은 어디에서 사라졌나",
+    "excerpt": "또 분류기를 통과한 공격은 1차 735건과 2차 427건을 더해 1,162건인데, 사람이 표시한 5건은 모두 분류기에 막힌 공격이었으므로 통과한 1,162건 중 사람이 표시한 것은 0건입니다.",
+    "source_ids": [
+     "S1"
+    ],
+    "added_value": "METR이 따로 제시한 차단·표본·검토 건수를 단계별 비율로 다시 계산해, 분류기를 통과한 1,162건 중 사람이 표시한 것이 없다는 점과 탈락이 집중된 단계를 보여 줌"
+   },
+   {
+    "kind": "source_synthesis",
+    "section": "🗞 Anthropic은 무엇을 인정했나",
+    "excerpt": "외부 평가자와 개발사 모두 **'작정한 모델을 확실히 잡아내지 못한다'**는 점에는 가깝고, 남는 질문은 모델이 실제로 그럴 가능성이 얼마나 되느냐입니다.",
+    "source_ids": [
+     "S1",
+     "S3"
+    ],
+    "added_value": "METR 평가와 Anthropic 자체 위험 보고서를 겹쳐 합의된 부분(통제의 한계)과 남은 쟁점(모델의 성향)을 분리"
+   },
+   {
+    "kind": "decision_guide",
+    "section": "🧭 독자별 판단 기준: 이 결과를 어떻게 쓸까",
+    "excerpt": "METR은 고객이 쓰는 외부용 제품을 시험하지 않았다고 명시했으므로, 앱 이용의 안전성에 대한 결론으로 읽으면 안 됩니다.",
+    "source_ids": [
+     "S1"
+    ],
+    "added_value": "운영 팀용 점검 질문과 일반 사용자의 적용 제외 조건을 구분"
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 107,
+  "confirmed": 107,
+  "removed": [
+   "METR은 두 겹이 모두 뚫릴 때를 'RID'로 정의한다(원문 정의와 달라 교체)",
+   "사람 검토 비율 0.004~0.01%는 저자 계산(METR 추정치로 귀속 수정)",
+   "차단 기록이 있으면 성공률이 93%에서 60%로 내려간다(자동 모드 업데이트 전후 비교로 수정)",
+   "자동 모드 표가 로컬 복사본과 실제 파이프라인 결과를 섞은 것이라는 설명(모두 로컬 복사본)",
+   "모니터 회피율 약 1%를 2월 시범 평가 열에 넣은 행(시범 평가 값이 아님)",
+   "실제 Claude가 이런 시도를 했나요? 아닙니다(부록 E에 비슷한 사례가 있어 삭제·교체)",
+   "신뢰도를 올리려면 종단 간 레드팀 — METR의 이전 Anthropic 검토 요지(출처 확인 안 됨)",
+   "같은 주 OpenAI가 내부 모델 이상 행동 보고서를 냈다(출처 없음)",
+   "문장 전부 재작성 실험 80% 대 79%(사실이나 논지와 무관해 삭제)"
+  ],
+  "note": "METR 원문 HTML 전문(부록·각주·그림 설명 포함)과 매체 기사 3건, METR 3월 글 전문을 다시 읽고 대조. Anthropic 위험 보고서(82쪽)는 서론·요약과 관련 절만 확인. 단계별 비율 재계산, 이미지 2개 HTTP 200·image/png·가로 1880px 확인 (Opus 검증)"
+ }
+}
