@@ -12138,5 +12138,23 @@
    "https://artificialanalysis.ai/models/ling-3-2-flash"
   ],
   "draft_id": "20261227_070439_1"
+ },
+ {
+  "date": "2026-12-27",
+  "title": "🧠 에이전트 장기 기억, 큰 모델 프롬프트 대신 9B 전용 작성 모델이 답일까: MemoraX W1 논문 읽기",
+  "topic": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents",
+  "category": "AI 논문 분석",
+  "source_url": "https://arxiv.org/abs/2612.37536",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/12/9b-memorax-w1.html"
+  },
+  "sources": [
+   "https://arxiv.org/abs/2612.37536",
+   "https://arxiv.org/pdf/2612.37536",
+   "https://huggingface.co/papers/2612.37536",
+   "https://trendoday.com/hugging-face/papers/2026/12/24",
+   "https://blockchain.news/news/memorax-w1-memory-writers-ai"
+  ],
+  "draft_id": "20261227_071231_3"
  }
 ]
