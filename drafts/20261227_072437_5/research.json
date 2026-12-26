@@ -1,0 +1,120 @@
+{
+ "topic": "Advance notice: PaperCut NG/MF security update scheduled for Tuesday, 29 December 2026 (PaperCut) / The Hacker News: PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
+ "source_url": "https://www.papercut.com/kb/Main/advance-notice-papercut-ng-mf-security-update-scheduled-for-tuesday-29-december-2026/",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Advance notice: PaperCut NG/MF security update scheduled for Tuesday, 29 December 2026",
+   "url": "https://www.papercut.com/kb/Main/advance-notice-papercut-ng-mf-security-update-scheduled-for-tuesday-29-december-2026/",
+   "publisher": "PaperCut Software",
+   "published": "2026-12-24",
+   "official": true
+  },
+  {
+   "id": "S2",
+   "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
+   "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+   "publisher": "The Hacker News",
+   "published": "2026-12-24",
+   "official": false
+  },
+  {
+   "id": "S3",
+   "title": "Active exploitation of zero-day vulnerabilities in NG/MF servers",
+   "url": "https://fieldeffect.com/blog/active-exploitation-of-zero-day-vulnerabilities-in-ngmf-servers",
+   "publisher": "Field Effect",
+   "published": "2026-12-24",
+   "official": false
+  },
+  {
+   "id": "S4",
+   "title": "PaperCut NG/MF Security Bulletin (10 Dec 2026)",
+   "url": "https://papercut.com/kb/Main/security-bulletin-dec-2026",
+   "publisher": "PaperCut Software",
+   "published": "2026-12-10",
+   "official": true
+  },
+  {
+   "id": "S5",
+   "title": "PaperCut Attacker Uses Hundreds of AI Agents to Compromise 440+ Instances",
+   "url": "https://thehackernews.com/2026/09/papercut-attacker-uses-hundreds-of-ai.html",
+   "publisher": "The Hacker News",
+   "published": "2026-09-10",
+   "official": false
+  },
+  {
+   "id": "S6",
+   "title": "Agents Gone Wild: An AI-Orchestrated Global Campaign Against PaperCut NG/MF",
+   "url": "https://www.greynoise.io/blog/ai-orchestrated-campaign-against-papercut-ng-mf",
+   "publisher": "GreyNoise",
+   "published": "2026-09-09",
+   "official": true
+  }
+ ],
+ "images": [
+  {
+   "id": "I1",
+   "image_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEilPXRZNH8jWQM0MAYBAWgRfm-H72AtvbKjS_Fb6GbMKRIFuIYpc6ctddSJT-zqabBxiCOe9o4GKLjeyKD3q_VSxHxspHsnUNaKcL_ijZkU6RNYjUN-gwkd979gvzusIXhh5EhjYALdPoAuYwMDx1oTNnBT_iZR_kLDXwUccgwpwJ2___oc5VIhiG04hJTA/s1600/paper-1.png",
+   "page_url": "https://thehackernews.com/2026/09/papercut-attacker-uses-hundreds-of-ai.html",
+   "caption": "9월 공개 사건의 타임라인 — 공격자가 AI 에이전트로 PaperCut 서버를 대량 침해한 과정(8월 27일~9월 2일, UTC)",
+   "credit": "GreyNoise (The Hacker News 기사에 실린 도표)"
+  }
+ ],
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "PaperCut NG/MF 서버를 운영할 때, 12월 29일 수정 버전이 나오기 전에 인터넷 노출 차단·점검·업그레이드 준비를 어떤 순서로 해야 하는가",
+  "limitations": "공개 문서를 읽고 정리한 것이며 서버 점검·패치 시험·공격 재현은 하지 않았다. CVE·결함 종류·피해 규모·공격자·AI 도구는 미공개다. 26.0.7·25.0.14에 다가올 릴리스의 내용이 모두 들어 있지 않다는 것은 PaperCut FAQ의 답이고, '취약하다'는 표현은 Field Effect의 것이다. 시간 환산과 24~48시간 가정은 이 글의 계산이다.",
+  "contributions": [
+   {
+    "kind": "decision_guide",
+    "section": "🧭 지금 해야 할 일: 서버가 인터넷에서 보이는지부터 가르는 기준",
+    "excerpt": "아래 표는 공지·Field Effect 권고를 독자의 상황별로 다시 배열한 것입니다.",
+    "source_ids": [
+     "S1",
+     "S3"
+    ],
+    "added_value": "공지의 일반 안내를 노출 여부·외부 접속 필요·구버전 등 독자 상황별 우선 조치 표로 재구성"
+   },
+   {
+    "kind": "calculation",
+    "section": "🕐 12월 29일 업데이트까지의 시간표를 계산해 보면",
+    "excerpt": "UTC와 한국 표준시의 시차 9시간을 적용하면 한국 표준시(KST)로는 **2026년 12월 29일 화요일 오전 8시**입니다.",
+    "source_ids": [
+     "S1"
+    ],
+    "added_value": "AEDT·UTC로만 적힌 릴리스 시각을 한국 시각으로 환산하고, 공지의 24~48시간 관찰을 적용한 적용 여유 가정을 한계와 함께 제시"
+   },
+   {
+    "kind": "source_synthesis",
+    "section": "📚 9월 사건과 이어 읽기: 공격자도 방어자도 AI를 씁니다",
+    "excerpt": "The Hacker News는 앞선 사례로 보안 업체 GreyNoise가 2026년 9월 9일 공개한 사건을 들었습니다.",
+    "source_ids": [
+     "S1",
+     "S2",
+     "S5",
+     "S6"
+    ],
+    "added_value": "PaperCut 12월 공지와 9월 GreyNoise 분석를 연결해 공격 측 AI와 발견 측 AI의 차이, 동일 공격자 여부 미확인 상태를 구분"
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 84,
+  "confirmed": 72,
+  "removed": [
+   "PaperCut 공지는 26.0.7·25.0.14 관련 문장을 직접 쓰지 않았다 — FAQ가 두 버전 모두 다시 업그레이드해야 한다고 답함 ('취약' 표현만 Field Effect 귀속)",
+   "결제 게이트웨이 등은 공지가 대안을 적지 않았고 운영 조건에 맞춰 판단 — FAQ는 패치 전까지 내리라고 권고하고 원격 관리는 VPN 안내 (표·FAQ·맺음말)",
+   "서버 재구축·백업 복원은 PaperCut이 아니라 Field Effect의 권고 — PaperCut FAQ에도 있음",
+   "9월 사건은 Codex와 DeepSeek 모델로 구동 — GreyNoise 원문은 Codex는 실행 도구, 모델은 DeepSeek이며 OpenAI 모델이 아니라고 명시",
+   "Field Effect는 12월 28일 UTC로만 적었다 — AEDT 12월 29일도 병기",
+   "AEDT를 호주 동부 표준으로 표기 — 일광 절약 시간",
+   "12월 10일 기준 업그레이드면 충분 — 릴리스 스테이션 설정 변경 2건도 필요",
+   "영향 없는 제품 목록은 현재 관찰된 활동 기준 — PaperCut FAQ는 조건 없이 '아니요'로 답함",
+   "두 번 표적이 된 이유 전체를 브리핑의 설명으로 귀속 — 브리핑은 조직 유형·설치 기반, 경계 제품 설명은 PaperCut의 서술",
+   "24 이하 버전 안내의 근거를 매체로만 표기 — PaperCut FAQ로 정정",
+   "침해 징후에 EDR 경보 명시 — 공지 표현(엔드포인트 보호·WAF·SIEM·IDS/IPS)으로 정정",
+   "9월 분석 발표를 The Hacker News 9월 10일로만 표기 — GreyNoise 원문 9월 9일 추가"
+  ],
+  "note": "출처 5건 원문 전체를 다시 열어 대조하고 GreyNoise 원문(S6)을 추가함. 반복 주장은 하나로 셈. 확인되지 않은 12건은 위 목록대로 정정·삭제. S1~S6 published는 페이지 날짜와 일치하며, S4는 Updates 표의 최초 게시일 12-10 기준(Last updated 12-17은 FAQ 추가에 따른 갱신). KST 환산·24~48시간 여유는 본문에 이 글의 계산·가정으로 표시. 인용 이미지는 직접 열어 확인 (Opus 검증)"
+ }
+}
