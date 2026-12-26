@@ -2,39 +2,19 @@
  "attempts": {
   "20261227:daily:AI 도구": {
    "at": "2026-12-27T08:51:04+09:00",
-   "status": "writing",
+   "status": "failed",
    "count": 2,
-   "note": "최근 3일(12-24 이후) 안에 공식 발표와 타사 매체 보도가 모두 있는 새 도구 소식이 없음 (Things MCP·Claude 위젯·OpenAI 사운드 생성은 12-22~23 발표로 기간 밖)",
+   "note": "Codex 구독 사용량 한도에 도달했습니다. 사용량 초기화 시각을 확인해 주세요 (exit=1)",
    "skip_ids": [
     "20261227_074954_2"
-   ]
+   ],
+   "failure_kind": "usage_limit",
+   "finished_at": "2026-12-27T08:52:35+09:00",
+   "rejected_candidates": [],
+   "next_retry_at": "2026-12-27T12:52:35+09:00"
   }
  },
- "lease": {
-  "owner": "52027446330-1",
-  "at": "2026-12-27T08:51:04+09:00",
-  "expires": "2026-12-27T10:51:04+09:00",
-  "task": {
-   "day": "20261227",
-   "request": "",
-   "kind": "daily",
-   "category": "AI 도구",
-   "topic": "",
-   "reason": "건너뜀: 최근 3일(12-24 이후) 안에 공식 발표와 타사 매체 보도가 모두 있는 새 도구 소식이 없음 (Things MCP·Claude 위젯·OpenAI 사운드 생성은 12-22~23 발표로 기간 밖)",
-   "previous_attempt": {
-    "at": "2026-12-27T07:49:54+09:00",
-    "finished_at": "2026-12-27T07:49:54+09:00",
-    "status": "skipped",
-    "count": 1,
-    "note": "최근 3일(12-24 이후) 안에 공식 발표와 타사 매체 보도가 모두 있는 새 도구 소식이 없음 (Things MCP·Claude 위젯·OpenAI 사운드 생성은 12-22~23 발표로 기간 밖)",
-    "skip_ids": [
-     "20261227_074954_2"
-    ]
-   },
-   "owner": "52027446330-1",
-   "at": "2026-12-27T08:51:04+09:00"
-  }
- },
+ "lease": {},
  "recoveries": [
   {
    "key": "20261006:C0C50SP7VV5-1791248113935869:AI 언어 모델",
@@ -98,6 +78,6 @@
  },
  "service_wait": {
   "failure_kind": "usage_limit",
-  "until": "2026-12-15T01:22:23+09:00"
+  "until": "2026-12-27T12:52:35+09:00"
  }
 }
