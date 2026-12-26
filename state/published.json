@@ -12156,5 +12156,26 @@
    "https://blockchain.news/news/memorax-w1-memory-writers-ai"
   ],
   "draft_id": "20261227_071231_3"
+ },
+ {
+  "date": "2026-12-27",
+  "title": "🏛 뉴욕 데이터센터법 서명, 20MW·36MW·50MW 기준선 중 우리 프로젝트는 어디에 걸릴까",
+  "topic": "Governor Hochul Signs Nation's Strongest Data Center Protections into Law (Responsible Data Center Development Act, S.10642/A.11560)",
+  "category": "AI 뉴스 리뷰",
+  "source_url": "https://www.governor.ny.gov/news/governor-hochul-signs-nations-strongest-data-center-protections-law",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/12/20mw36mw50mw.html"
+  },
+  "sources": [
+   "https://www.governor.ny.gov/news/governor-hochul-signs-nations-strongest-data-center-protections-law",
+   "https://wamc.org/news/2026-12-24/ny-gov-hochul-cuts-deal-to-sign-data-center-moratorium-bill",
+   "https://abc7ny.com/story/ny-gov-hochul-signs-new-data-center-protections-law/20193163/",
+   "https://www.fingerlakes1.com/2026/12/24/hochul-signs-data-center-law-protections-limitations/",
+   "https://www.governor.ny.gov/news/first-statewide-moratorium-new-hyperscale-data-centers-launched-governor-kathy-hochul",
+   "https://nyassembly.gov/leg/?default_fld=&leg_video=&bn=S10642&term=2025&Summary=Y&Actions=Y&Memo=Y&Text=Y",
+   "https://www.davispolk.com/insights/client-update/new-york-state-enacts-data-center-moratorium",
+   "https://newsweek.com/hochul-signs-strongest-data-center-crackdown-in-u-s-the-projects-at-risk-12868860"
+  ],
+  "draft_id": "20261227_071753_4"
  }
 ]
