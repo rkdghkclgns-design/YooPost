@@ -12117,5 +12117,26 @@
    "https://www.etoday.co.kr/news/view/2662450"
   ],
   "draft_id": "20261226_074918_7"
+ },
+ {
+  "date": "2026-12-27",
+  "title": "🤖 Ling-3.3-flash, 3.2에서 옮길 만한가: 지능 지수 41점과 출력 단가 56% 상승 계산",
+  "topic": "Ling-3.3-flash 오픈 가중치 공개 (inclusionAI, MIT) — 3.2-flash 대비 변경점",
+  "category": "AI 언어 모델",
+  "source_url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/12/ling-33-flash-32-41-56.html"
+  },
+  "sources": [
+   "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+   "https://pandaily.com/ant-group-inclusionai-ling-3-3-flash-multimodal-moe-open-source",
+   "https://dev.to/paullovelace/ling-33-flash-is-open-source-560b-multimodal-moe-25b-active-and-mit-weights-but-self-hosting-is-3ka0",
+   "https://i10x.ai/news/ling-3-3-flash-open-weights-benchmarks-pricing-verbosity",
+   "https://artificialanalysis.ai/models/ling-3-3-flash",
+   "https://developer.ant-ling.com/en/docs/models/price/",
+   "https://huggingface.co/inclusionAI/Ling-3.2-flash",
+   "https://artificialanalysis.ai/models/ling-3-2-flash"
+  ],
+  "draft_id": "20261227_070439_1"
  }
 ]
