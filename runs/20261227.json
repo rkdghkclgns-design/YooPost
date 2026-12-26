@@ -1,8 +1,16 @@
 {
  "started": "2026-12-27T07:04:28+09:00",
- "finished": "2026-12-27T07:50:00+09:00",
+ "finished": "",
  "network": "full",
  "activity_at": "2026-12-27T07:37:52+09:00",
  "category": "AI 인사이트",
- "phase": "전송 준비"
+ "phase": "전송 준비",
+ "fallback": {
+  "provider": "codex",
+  "status": "writing",
+  "category": "AI 도구",
+  "taken_over": "2026-12-27T08:51:04+09:00",
+  "first_taken_over": "2026-12-27T08:51:04+09:00",
+  "reason": "실행 종료"
+ }
 }
