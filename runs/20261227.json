@@ -7,9 +7,9 @@
  "phase": "전송 준비",
  "fallback": {
   "provider": "codex",
-  "status": "waiting",
-  "category": "AI 도구",
-  "taken_over": "2026-12-27T17:16:05+09:00",
+  "status": "writing",
+  "category": "AI 공모주 분석",
+  "taken_over": "2026-12-27T21:46:06+09:00",
   "first_taken_over": "2026-12-27T08:51:04+09:00",
   "reason": "실행 종료",
   "last_result": "failed"
