@@ -12215,5 +12215,28 @@
    "https://metr.org/blog/2026-03-25-red-teaming-anthropic-agent-monitoring/"
   ],
   "draft_id": "20261227_073105_6"
+ },
+ {
+  "date": "2026-12-28",
+  "title": "🛠 DeepSeek Harness v0.4.0-rc.1, 세션 검색은 편하지만 지금 올려도 될까",
+  "topic": "DeepSeek Harness v0.4.0-rc.1 release (deepseek-ai/deepseek-harness, 2026-12-26) / Pandaily 보도",
+  "category": "AI 도구",
+  "source_url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.4.0-rc.1",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/12/deepseek-harness-v040-rc1.html"
+  },
+  "sources": [
+   "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.4.0-rc.1",
+   "https://pandaily.com/deepseek-harness-v0-4-0-rc-1-session-search-auxiliary-models",
+   "https://pandaily.com/deepseek-harness-1-54-million-daily-active-users-official-plugin-marketplace",
+   "https://github.com/deepseek-ai/deepseek-harness/releases",
+   "https://github.com/deepseek-ai/deepseek-harness/blob/dsh-v0.4.0-rc.1/docs/upgrade-guide/v0.4.0-alpha.1/compaction-pressure-trigger/guide.md",
+   "https://github.com/deepseek-ai/deepseek-harness/blob/dsh-v0.4.0-rc.1/docs/upgrade-guide/v0.4.0-alpha.1/auxiliary-models/guide.md",
+   "https://github.com/deepseek-ai/deepseek-harness/blob/dsh-v0.4.0-rc.1/docs/upgrade-guide/v0.3.0-rc.3/workflow-ralph-removal/guide.md",
+   "https://github.com/deepseek-ai/deepseek-harness/blob/dsh-v0.4.0-rc.1/docs/upgrade-guide/v0.4.0-alpha.2/ptc-remove-execution-mode/guide.md",
+   "https://github.com/deepseek-ai/deepseek-harness/blob/dsh-v0.4.0-rc.1/docs/user/guide/computer-use.md",
+   "https://github.com/deepseek-ai/deepseek-harness/blob/dsh-v0.4.0-rc.1/docs/upgrade-guide/v0.3.0-rc.4/compaction-basic-retain-keys/guide.md"
+  ],
+  "draft_id": "20261228_070649_2"
  }
 ]
