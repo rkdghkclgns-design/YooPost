@@ -1,0 +1,123 @@
+{
+ "topic": "Amazon in talks to open its store to Meta and OpenAI agents, FT reports (TNW, 2026-12-26) — 아마존·인스팅트 연동(2026-12-21) 이후 협상 보도",
+ "source_url": "https://thenextweb.com/news/amazon-ai-agents-talks-meta-openai-shopping-ft",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Amazon and Instinct partner to make agentic shopping easier",
+   "url": "https://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping",
+   "publisher": "Amazon News",
+   "published": "2026-12-21",
+   "official": true
+  },
+  {
+   "id": "S2",
+   "title": "Amazon in talks to open its store to Meta and OpenAI agents, FT reports",
+   "url": "https://thenextweb.com/news/amazon-ai-agents-talks-meta-openai-shopping-ft",
+   "publisher": "TNW",
+   "published": "2026-12-26",
+   "official": false
+  },
+  {
+   "id": "S3",
+   "title": "Amazon reportedly weighs access for OpenAI, Meta agents",
+   "url": "https://emergent.sh/news/amazon-reportedly-weighs-access-openai-meta-agents",
+   "publisher": "Emergent",
+   "published": "2026-12-25",
+   "official": false
+  },
+  {
+   "id": "S4",
+   "title": "AI agent Instinct now lets you browse Amazon, but you'll need to use Alexa to check out",
+   "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+   "publisher": "TechCrunch",
+   "published": "2026-12-21",
+   "official": false
+  },
+  {
+   "id": "S5",
+   "title": "Amazon allows personal AI agent Instinct to tap its online store for shopping recommendations",
+   "url": "https://fortune.com/2026/12/21/amazon-allows-personal-ai-agent-instinct-to-tap-its-online-store-for-shopping-recommendations",
+   "publisher": "Fortune",
+   "published": "2026-12-21",
+   "official": false
+  },
+  {
+   "id": "S6",
+   "title": "Amazon weighs opening shopping to external AI, talks with OpenAI, Meta after Instinct deal",
+   "url": "https://www.digitaltoday.co.kr/en/view/144001/amazon-weighs-opening-shopping-to-external-ai-talks-with-openai-meta-after-instinct-deal",
+   "publisher": "DigitalToday",
+   "published": "2026-12-26",
+   "official": false
+  },
+  {
+   "id": "S7",
+   "title": "Amazon.com Announces Fourth Quarter Results",
+   "url": "https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Fourth-Quarter-Results/default.aspx",
+   "publisher": "Amazon IR",
+   "published": "2026-02-05",
+   "official": true
+  }
+ ],
+ "images": [
+  {
+   "id": "I1",
+   "image_url": "https://assets.aboutamazon.com/dims4/default/ba652d7/2147483647/strip/true/crop/2000x1125+0+0/resize/1320x743!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2F1c%2F69%2F3d4e376f4bb1a863f5a21b482737%2Finstinct-oakley-frogskins.jpg",
+   "page_url": "https://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping",
+   "caption": "아마존·인스팅트 연동 화면: iMessage 대화에서 상품 추천 후 아마존 상품 페이지로 연결되는 흐름",
+   "credit": "Amazon"
+  }
+ ],
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "아마존이 외부 쇼핑 에이전트에 문을 연다면 지금 확인된 것은 어디까지이고, 판매자·에이전트 개발자·소비자는 무엇을 봐야 하는가?",
+  "limitations": "FT 원문은 열람하지 못해 협상 내용은 TNW·Emergent·DigitalToday의 전달에 의존한다. 직접 실행·실측 없음. 9.6%는 아마존 2025년 분기 광고 매출 합계를 연간 순매출로 나눈 자체 계산이고, 2026년 광고 약 830억 달러는 예상치와 어림 비율을 곱한 값이며, 뮤즈 5억 달러는 1인 1회 주문이라는 임의 가정이다.",
+  "contributions": [
+   {
+    "kind": "calculation",
+    "section": "📊 숫자로 읽기: 광고 비중과 뮤즈 규모",
+    "excerpt": "이를 같은 해 순매출 7,169억 달러로 나누면 **약 9.6%** 입니다. 반면 TNW가 전한 8,300억 달러는 **올해(2026년) 예상 매출**이어서",
+    "source_ids": [
+     "S2",
+     "S5",
+     "S7"
+    ],
+    "added_value": "연도가 표시되지 않은 686억 달러를 공식 실적으로 2025년 값임을 확인하고, 같은 해 매출 기준 비중(약 9.6%)을 계산해 연도가 어긋난 비교를 피하게 함"
+   },
+   {
+    "kind": "source_synthesis",
+    "section": "⏱ 타임라인으로 잇기: 9월 차단에서 12월 협상 보도까지",
+    "excerpt": "이 순서를 이으면 해석할 수 있는 지점이 하나 있습니다. 아마존은 **뮤즈 차단 → 협의 재개 → 인스팅트 허용(결제는 아마존 안)",
+    "source_ids": [
+     "S1",
+     "S2",
+     "S3",
+     "S5"
+    ],
+    "added_value": "서로 다른 4개 출처의 날짜를 하나의 흐름으로 이어 이번 보도의 위치를 보여 줌"
+   },
+   {
+    "kind": "decision_guide",
+    "section": "🧭 입장별 판단 기준",
+    "excerpt": "합의 내용이 공개되기 전이므로 확정 조언이 아니라 점검 순서로 읽어 주세요.",
+    "source_ids": [
+     "S1",
+     "S2",
+     "S3"
+    ],
+    "added_value": "판매자·개발자·소비자별로 지금 확인할 것과 보류할 것을 구분"
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 59,
+  "confirmed": 59,
+  "removed": [
+   "광고 686억 ÷ 예상 매출 8,300억 ≈ 8.3% (2025년 실적과 2026년 예상치를 섞은 계산 → 같은 연도 기준 9.6%로 교체)",
+   "Emergent가 2차 보도임을 스스로 밝혔다는 문장",
+   "결제 주도권이 협상의 핵심 쟁점으로 보도됐다는 표현",
+   "TNW가 네덜란드 매체라는 설명"
+  ],
+  "note": "출처 5곳을 모두 다시 열어 주장·발표일을 대조하고 DigitalToday·Amazon IR로 추가 확인 (Opus 검증). FT 원문은 읽지 못해 협상 내용은 보도 전달로 표기. 계산은 직접 재계산. 인용 이미지 HTTP 200·1320x743 확인. 수치는 수정 후 최종 원고의 주장 기준."
+ }
+}
