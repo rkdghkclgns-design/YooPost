@@ -1,0 +1,98 @@
+{
+ "topic": "The Geography of Compute (Cleanview, 2026-12) / AI's power grab is rewiring the US grid (Reuters Maguire 칼럼, 2026-12-23)",
+ "source_url": "https://www.cleanview.co/reports/geography-of-compute",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "The Geography of Compute — Cleanview Research",
+   "url": "https://www.cleanview.co/reports/geography-of-compute",
+   "publisher": "Cleanview",
+   "published": "2026-12-23",
+   "official": true
+  },
+  {
+   "id": "S2",
+   "title": "US data centers — Cleanview data center tracker",
+   "url": "https://cleanview.co/data-centers",
+   "publisher": "Cleanview",
+   "published": "2026-12-27",
+   "official": true
+  },
+  {
+   "id": "S3",
+   "title": "ROI-AI's power grab is rewiring the US grid: Maguire (Reuters 칼럼 재게재)",
+   "url": "https://www.devdiscourse.com/article/international/4025071-roi-ais-power-grab-is-rewiring-the-us-grid-maguire",
+   "publisher": "Devdiscourse",
+   "published": "2026-12-23",
+   "official": false
+  },
+  {
+   "id": "S4",
+   "title": "AI's power grab is rewiring the US grid as demand surges",
+   "url": "https://www.thestar.com.my/business/insight/2026/12/25/ais-power-grab-is-rewiring-the-us-grid-as-demand-surges",
+   "publisher": "The Star (Reuters 칼럼 재게재)",
+   "published": "2026-12-25",
+   "official": false
+  }
+ ],
+ "images": [
+  {
+   "id": "I1",
+   "image_url": "https://storage.googleapis.com/cleanview-satellite-images/high-res/435/176_2026-04-13.webp",
+   "page_url": "https://cleanview.co/data-centers",
+   "caption": "텍사스주 섀클퍼드 카운티 스타게이트 프런티어 데이터센터 공사 현장 위성사진 (2026년 4월) — Cleanview가 '공사 중' 여부를 확인하는 데 쓰는 자료",
+   "credit": "Airbus, Cleanview 페이지 게재"
+  }
+ ],
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "미국 데이터센터 계획 488GW 중 믿을 수 있는 숫자는 어디까지이고 공사 중 64GW는 무엇을 뜻하는가",
+  "limitations": "Cleanview 26쪽 PDF 본문·유료 데이터·방법론은 열람하지 못했고 이름이 확인되는 데이터 출처는 Cleanview 한 곳뿐이며, 비율 계산은 공개 요약 숫자끼리의 단순 나눗셈이다. 직접 실행·실측 없음.",
+  "contributions": [
+   {
+    "kind": "calculation",
+    "section": "🧮 숫자를 비율로 바꿔 읽기: 건설 중 64GW는 가동 중의 몇 %일까",
+    "excerpt": "즉 **지금 짓고 있는 용량이 이미 돌아가는 용량의 약 93%**에 해당합니다. 공사가 모두 끝나면",
+    "source_ids": [
+     "S1",
+     "S2",
+     "S3"
+    ],
+    "added_value": "원문의 세 용량을 나눠 건설/가동 93%·계획/건설 7.6배·PJM 역산 63GW를 계산하고 계산값과 원문 제시값을 구분함"
+   },
+   {
+    "kind": "source_synthesis",
+    "section": "📍 어디에 짓나: 신흥 시장 57%, 텍사스는 버지니아의 두 배",
+    "excerpt": "82GW의 계획 용량이 14GW의 공사 용량보다 약 5.9배(82÷14) 크다는 점",
+    "source_ids": [
+     "S1",
+     "S3"
+    ],
+    "added_value": "Cleanview 보고서의 주별 수치와 로이터 칼럼의 전력망별 수치를 연결해 단위 차이를 설명하고 계획 대비 공사 비율을 도출함"
+   },
+   {
+    "kind": "decision_guide",
+    "section": "🧭 독자별 판단 기준: 이 숫자를 어디에 쓸 수 있을까",
+    "excerpt": "공개 요약은 **방향을 가늠하는 지도**이지 투자나 계약의 근거가 아닙니다.",
+    "source_ids": [
+     "S1",
+     "S3"
+    ],
+    "added_value": "독자 상황별로 먼저 볼 숫자와 해석 주의를 표로 정리하고 확인 순서를 제시함"
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 59,
+  "confirmed": 53,
+  "removed": [
+   "1GW는 대형 원전 1기 안팎이라는 비유(출처 없음)",
+   "계획 용량은 허가·전력 계약·자금 조달이 끝나지 않은 사업이 대부분(출처 없음)",
+   "나머지 57%는 AI 연구소·신흥 클라우드·기타 개발사 몫(칼럼에 구성 없음)",
+   "보고서와 칼럼이 같은 날 나왔다(보고서 발표일은 '2026년 12월'로만 표기)",
+   "입지 논의가 AI 성능 경쟁만큼 중요해졌다는 칼럼의 시각(칼럼에 없음)",
+   "IEA·BNEF 전망과 기준이 다르다(미확인)"
+  ],
+  "note": "S1~S4 원문을 다시 열어 대조하고 비율 계산을 검산함 (Opus 검증). confirmed는 수정·삭제 후 본문에 남은 주장 기준. S1 발표일은 페이지에 'December 2026'로만 있어 published 2026-12-23은 페이지의 자료 기준일이며 정확한 발표일은 미확인. S3·S4는 같은 로이터 칼럼의 재게재본으로 독립 확인이 아님. PDF 본문은 열람하지 않음."
+ }
+}
