@@ -1,0 +1,100 @@
+{
+ "topic": "The 2KB Token: Attending Directly to a Shared Cross-Layer KV Cache (arXiv 2612.40502, 2026-12-24) / Hugging Face Papers·aiweekly 보도",
+ "source_url": "https://arxiv.org/abs/2612.40502",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "The 2KB Token: Attending Directly to a Shared Cross-Layer KV Cache (arXiv abstract)",
+   "url": "https://arxiv.org/abs/2612.40502",
+   "publisher": "arXiv",
+   "published": "2026-12-24",
+   "official": true
+  },
+  {
+   "id": "S2",
+   "title": "The 2KB Token: Attending Directly to a Shared Cross-Layer KV Cache (arXiv HTML 전문)",
+   "url": "https://arxiv.org/html/2612.40502",
+   "publisher": "arXiv",
+   "published": "2026-12-24",
+   "official": true
+  },
+  {
+   "id": "S3",
+   "title": "The 2KB Token — Hugging Face Papers",
+   "url": "https://huggingface.co/papers/2612.40502",
+   "publisher": "Hugging Face",
+   "published": "2026-12-25",
+   "official": false
+  },
+  {
+   "id": "S4",
+   "title": "'2KB Token' Paper Compresses KV Cache 64-72x Across All Layers, Lifts Decoding Throughput Up to 5.25x",
+   "url": "https://aiweekly.co/alerts/2kb-token-paper-compresses-kv-cache-64-72x-across-all-layers-lifts-decoding",
+   "publisher": "aiweekly",
+   "published": "2026-12-25",
+   "official": false
+  }
+ ],
+ "images": [],
+ "images_none_reason": "arXiv HTML 전문의 그림 1·2는 이미지 파일이 아니라 인라인 SVG이고, Hugging Face 페이지에는 대표 애니메이션(썸네일)만, aiweekly 페이지에는 본문 그림이 없어 인용할 이미지 파일이 없음",
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "토큰당 2KB로 KV 캐시를 줄인다는 주장에서 64~72배, 5.25배 같은 헤드라인 숫자는 어떤 조건의 값이며, 어떤 서비스에 이득인가?",
+  "limitations": "코드를 직접 실행하지 않았고 모든 성능 수치는 저자 단독 arXiv v1의 자체 보고다. v1에서 32B 이상 모델·128k 문맥 정확도는 미검증이며, 공개 저장소의 이후 결과는 다루지 않았다. 코덱 포함 압축률·요청당 속도·손익분기는 논문 수치를 이용한 이 글의 계산이다.",
+  "contributions": [
+   {
+    "kind": "calculation",
+    "section": "🧮 헤드라인 숫자 검산: 64~72배, 5.25배, 24GB GPU 계산",
+    "excerpt": "453.8MB ÷ 145.5KB ≈ **3,100토큰**부터 이득이 납니다",
+    "source_ids": [
+     "S2"
+    ],
+    "added_value": "코덱까지 넣은 실제 압축률(1개 8.8배·64개 51배)과 손익분기 토큰 수를 직접 계산하고 논문 값과 대조"
+   },
+   {
+    "kind": "comparison",
+    "section": "🧮 헤드라인 숫자 검산: 64~72배, 5.25배, 24GB GPU 계산",
+    "excerpt": "5.25배는 Llama-3.1-8B에서 bf16이 배치 1밖에 못 돌 때의 처리량",
+    "source_ids": [
+     "S2"
+    ],
+    "added_value": "같은 배치 속도 향상(1.05~1.13배)과 배치 확대 효과(5.25배)를 구분하고 요청당 속도(약 2.1 tok/s)를 계산해 오해 방지"
+   },
+   {
+    "kind": "source_synthesis",
+    "section": "🔬 세 출처 교차 읽기: arXiv·Hugging Face·aiweekly",
+    "excerpt": "메모리 용량 이득은 크고(21~32배 큰 배치), 같은 배치의 속도 이득은 작으며",
+    "source_ids": [
+     "S2",
+     "S3",
+     "S4"
+    ],
+    "added_value": "aiweekly 요약·Hugging Face 초록·arXiv 본문을 대조해 어떤 조건이 어디에만 적혀 있는지 정리"
+   },
+   {
+    "kind": "decision_guide",
+    "section": "🧭 우리 서비스에 맞을까: 상황별 선택 기준",
+    "excerpt": "긴 문맥(수천 토큰 이상) × 여러 요청 동시 처리**를 24GB급 GPU에서 하는 경우",
+    "source_ids": [
+     "S1",
+     "S2"
+    ],
+    "added_value": "문맥 길이·동시성·모델 크기별 적합도와 제외 조건 제시"
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 100,
+  "confirmed": 93,
+  "removed": [
+   "공개 코드 저장소가 확인되지 않는다·지금은 재현할 수 없다 (사실과 달라 삭제 — 논문 첫 장에 저장소 주소 있음)",
+   "Hugging Face 요약이 1.05~1.13배·자체 보고·동료 심사 전이라는 단서를 붙였다",
+   "Hugging Face 페이지에 업보트·댓글이 보이지 않는다",
+   "Hugging Face 요약이 방법을 KVBits라고 부른다",
+   "LongBench 과제당 400개 프롬프트 (실제 과제당 50개·총 400개)",
+   "24GB GPU에 32k 시퀀스가 약 네 개 들어간다 (실제 3개까지, 4개에서 메모리 부족)",
+   "모델 가중치보다 캐시가 먼저 메모리를 채운다"
+  ],
+  "note": "최종 원고의 주장 93개 확인, 작성본의 틀린·확인 불가 주장 7개는 삭제·수정. arXiv 초록·HTML 전문의 표 1~6과 본문, Hugging Face 논문 페이지, aiweekly 페이지 전체를 다시 열어 대조하고 계산식은 재계산함. 출처 발표일도 페이지와 대조(Hugging Face는 'Published on Dec 24 · Submitted on Dec 25' 중 등록일). GitHub 저장소는 라이선스가 Claude 사용을 제외해 수치·그림을 쓰지 않음 (Opus 검증)"
+ }
+}
