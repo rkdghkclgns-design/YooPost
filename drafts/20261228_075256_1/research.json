@@ -1,0 +1,122 @@
+{
+ "topic": "LLM-jp-4.2 Release: llm-jp-4.2-8b-thinking (NII LLMC, 2026-12-25)",
+ "source_url": "https://llmc.nii.ac.jp/topics/llm-jp-4-2-8b/",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "大規模言語モデル「LLM-jp-4.2」シリーズの8Bモデルを公開",
+   "url": "https://llmc.nii.ac.jp/topics/llm-jp-4-2-8b/",
+   "publisher": "국립정보학연구소 LLM 연구개발센터",
+   "published": "2026-12-25",
+   "official": true
+  },
+  {
+   "id": "S2",
+   "title": "LLM-jp-4.2 モデルの公開 (LLM-jp 기술 블로그)",
+   "url": "https://llmc.nii.ac.jp/llm-jp/blog/llm-jp-4-2-8b/",
+   "publisher": "국립정보학연구소 LLM 연구개발센터",
+   "published": "2026-12-25",
+   "official": true
+  },
+  {
+   "id": "S3",
+   "title": "LLM-jp-4.2 8B benchmark (XenoSpectrum)",
+   "url": "https://xenospectrum.com/llm-jp-4-2-8b-benchmark/",
+   "publisher": "XenoSpectrum",
+   "published": "2026-12-25",
+   "official": false
+  },
+  {
+   "id": "S4",
+   "title": "llm-jp-4.2-8b-thinking 모델 카드",
+   "url": "https://huggingface.co/llm-jp/llm-jp-4.2-8b-thinking",
+   "publisher": "LLM-jp (Hugging Face)",
+   "published": "",
+   "official": true
+  },
+  {
+   "id": "S5",
+   "title": "LLM-jp eval-hub 평가 결과",
+   "url": "https://llm-jp.github.io/eval-hub/",
+   "publisher": "LLM-jp",
+   "published": "",
+   "official": true
+  },
+  {
+   "id": "S6",
+   "title": "LLM-jp-4 Series Cookbook",
+   "url": "https://github.com/llm-jp/llm-jp-4-cookbook",
+   "publisher": "LLM-jp (GitHub)",
+   "published": "",
+   "official": true
+  }
+ ],
+ "images": [
+  {
+   "id": "I1",
+   "image_url": "https://llmc.nii.ac.jp/wp-content/uploads/2026/12/image-5c0f805a-1024x377.png",
+   "page_url": "https://llmc.nii.ac.jp/llm-jp/blog/llm-jp-4-2-8b/",
+   "caption": "LLM-jp-4.2 8B 사후학습 파이프라인: SFT·DPO, 분야별 강화학습, 태스크 산술 병합과 MOPD 증류",
+   "credit": "NII LLMC 기술 블로그"
+  },
+  {
+   "id": "I2",
+   "image_url": "https://llmc.nii.ac.jp/wp-content/uploads/2026/12/image-af07c8c0-1024x517.png",
+   "page_url": "https://llmc.nii.ac.jp/llm-jp/blog/llm-jp-4-2-8b/",
+   "caption": "10B 미만 8개 모델의 종합·지식·추론·코딩·지시 따르기·에이전트 분야별 점수 비교표",
+   "credit": "NII LLMC 기술 블로그"
+  }
+ ],
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "사전학습이 같은 LLM-jp-4.2 8B는 사후학습만으로 얼마나 올랐고, 어떤 상황의 로컬 모델로 고를 만한가",
+  "limitations": "직접 실행·측정하지 않았고 모든 점수는 LLMC 자체 평가다. 모델마다 추론 설정이 다르며, 사후학습 단계별 표는 공개 평가와 설정이 다른 내부 비교값이다. 양자화판 점수는 공개되지 않았다.",
+  "contributions": [
+   {
+    "kind": "comparison",
+    "section": "🔍 분야별 강점과 약점 비교",
+    "excerpt": "M-IFEval JA는 85.4로 Qwen3.5-9B(68.6), granite(80.1)보다 높습니다.",
+    "source_ids": [
+     "S3",
+     "S4",
+     "S5"
+    ],
+    "added_value": "종합 점수가 비슷한 모델들의 분야별·세부 벤치마크 강약을 같은 표에 놓고 일본어 지식 평균을 계산해 선택 기준을 제시"
+   },
+   {
+    "kind": "calculation",
+    "section": "💻 직접 써 보려면: 크기와 메모리 계산",
+    "excerpt": "원본 약 17.2GB를 약 86억 파라미터로 나누면 파라미터당 약 2바이트로",
+    "source_ids": [
+     "S1",
+     "S4"
+    ],
+    "added_value": "파일 크기와 파라미터 수로 정밀도와 양자화판 비율(59%, 32%)을 계산"
+   },
+   {
+    "kind": "decision_guide",
+    "section": "⚠ 한계점과 선택 기준",
+    "excerpt": "범용 최강을 노리는 모델은 아닙니다. 저는 직접 모델을 실행해 본 것이 아니므로",
+    "source_ids": [
+     "S2",
+     "S3",
+     "S4"
+    ],
+    "added_value": "상황별 후보·주의·보류 기준을 표로 정리"
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 91,
+  "confirmed": 85,
+  "removed": [
+   "LabMemo 12월 26일 보도 문장과 이를 근거로 한 인용(robots.txt 가 Claude 접근을 금지해 출처 제외, 같은 사실은 모델 카드로 대체)",
+   "일본어 지식에서 두드러진다는 평가(Qwen3.5-9B 67.9 와 0.8점 차이라 완화)",
+   "GPQA·AIME 모두 granite-4.2-8b 에 뒤진다는 문장(GPQA 는 68.7 대 67.3 으로 앞섬)",
+   "LiveCodeBench 가 교사보다 낮은 이유가 병합 과정 손실이라는 문장(블로그는 증류 데이터 중 3%인 점을 후보로 제시)",
+   "채팅 템플릿 변경이 컨텍스트 절약용이라는 추정(실제 이유는 도구 반복 호출 성능과 학습·추론 조건 일치)",
+   "RTX 6000 Ada '한 장' 표현(쿡북에 장수 표기 없음)"
+  ],
+  "note": "공식 발표문·기술 블로그·모델 카드·쿡북 원문과 eval-hub 원본 점수 데이터, XenoSpectrum 기사를 다시 열어 문장·표 행 단위로 대조하고 계산값을 재계산. 확인되지 않거나 틀린 6건은 삭제·수정. S4~S6 은 페이지에 발표일 표기가 없어 published 를 비움 (Opus 검증)"
+ }
+}
