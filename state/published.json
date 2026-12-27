@@ -12238,5 +12238,22 @@
    "https://github.com/deepseek-ai/deepseek-harness/blob/dsh-v0.4.0-rc.1/docs/upgrade-guide/v0.3.0-rc.4/compaction-basic-retain-keys/guide.md"
   ],
   "draft_id": "20261228_070649_2"
+ },
+ {
+  "date": "2026-12-28",
+  "title": "🧠 The 2KB Token: 토큰당 KV 캐시 2KB, '5.25배'는 어떤 비교에서 나온 숫자일까",
+  "topic": "The 2KB Token: Attending Directly to a Shared Cross-Layer KV Cache (arXiv 2612.40502, 2026-12-24) / Hugging Face Papers·aiweekly 보도",
+  "category": "AI 논문 분석",
+  "source_url": "https://arxiv.org/abs/2612.40502",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/12/2kb-token-kv-2kb-525.html"
+  },
+  "sources": [
+   "https://arxiv.org/abs/2612.40502",
+   "https://arxiv.org/html/2612.40502",
+   "https://huggingface.co/papers/2612.40502",
+   "https://aiweekly.co/alerts/2kb-token-paper-compresses-kv-cache-64-72x-across-all-layers-lifts-decoding"
+  ],
+  "draft_id": "20261228_071533_3"
  }
 ]
