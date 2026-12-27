@@ -12295,5 +12295,22 @@
    "https://github.com/nestybox/sysbox-runc/security/advisories/GHSA-29f3-v999-h2q5"
   ],
   "draft_id": "20261228_073053_5"
+ },
+ {
+  "date": "2026-12-28",
+  "title": "🗺 미국 데이터센터 공사 중 64GW, 가동 69GW의 93%: Cleanview 보고서 숫자를 어디까지 믿을까",
+  "topic": "The Geography of Compute (Cleanview, 2026-12) / AI's power grab is rewiring the US grid (Reuters Maguire 칼럼, 2026-12-23)",
+  "category": "AI 인사이트",
+  "source_url": "https://www.cleanview.co/reports/geography-of-compute",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/12/64gw-69gw-93-cleanview.html"
+  },
+  "sources": [
+   "https://www.cleanview.co/reports/geography-of-compute",
+   "https://cleanview.co/data-centers",
+   "https://www.devdiscourse.com/article/international/4025071-roi-ais-power-grab-is-rewiring-the-us-grid-maguire",
+   "https://www.thestar.com.my/business/insight/2026/12/25/ais-power-grab-is-rewiring-the-us-grid-as-demand-surges"
+  ],
+  "draft_id": "20261228_073758_6"
  }
 ]
