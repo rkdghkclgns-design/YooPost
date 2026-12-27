@@ -12331,5 +12331,24 @@
    "https://www.wikitree.co.kr/articles/1185001"
   ],
   "draft_id": "20261228_074511_7"
+ },
+ {
+  "date": "2026-12-28",
+  "title": "🇯🇵 LLM-jp-4.2 8B Thinking, 사후학습만으로 55→67점: 일본어 로컬 모델로 고를 만한가",
+  "topic": "LLM-jp-4.2 Release: llm-jp-4.2-8b-thinking (NII LLMC, 2026-12-25)",
+  "category": "AI 언어 모델",
+  "source_url": "https://llmc.nii.ac.jp/topics/llm-jp-4-2-8b/",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/12/llm-jp-42-8b-thinking-5567.html"
+  },
+  "sources": [
+   "https://llmc.nii.ac.jp/topics/llm-jp-4-2-8b/",
+   "https://llmc.nii.ac.jp/llm-jp/blog/llm-jp-4-2-8b/",
+   "https://xenospectrum.com/llm-jp-4-2-8b-benchmark/",
+   "https://huggingface.co/llm-jp/llm-jp-4.2-8b-thinking",
+   "https://llm-jp.github.io/eval-hub/",
+   "https://github.com/llm-jp/llm-jp-4-cookbook"
+  ],
+  "draft_id": "20261228_075256_1"
  }
 ]
