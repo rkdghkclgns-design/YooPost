@@ -1,0 +1,127 @@
+{
+ "topic": "One Daytona account gave researchers root on servers running AI agents (SyncJack, CodeAnt AI·Sysbox CVE-2026-138002)",
+ "source_url": "https://thenextweb.com/news/daytona-sandbox-exploit-syncjack-sysbox-root-codeant",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "SyncJack: Daytona Sysbox container escape (CodeAnt AI security research)",
+   "url": "https://codeant.ai/security-research/syncjack-daytona-sysbox-container-escape",
+   "publisher": "CodeAnt AI",
+   "published": "2026-12-20",
+   "official": true
+  },
+  {
+   "id": "S2",
+   "title": "CVE-2026-138002: Sysbox special-volume synchronization path traversal and symlink following",
+   "url": "https://cveawg.mitre.org/api/cve/CVE-2026-138002",
+   "publisher": "CVE Program (MITRE)",
+   "published": "2026-12-03",
+   "official": true
+  },
+  {
+   "id": "S3",
+   "title": "One Daytona account gave researchers root on servers running AI agents",
+   "url": "https://thenextweb.com/news/daytona-sandbox-exploit-syncjack-sysbox-root-codeant",
+   "publisher": "The Next Web",
+   "published": "2026-12-21",
+   "official": false
+  },
+  {
+   "id": "S4",
+   "title": "Sysbox vulnerabilities gave CodeAnt AI researchers root access to Daytona's AI agent cloud",
+   "url": "https://siliconangle.com/2026/12/21/sysbox-vulnerabilities-gave-codeant-ai-researchers-root-access-to-daytonas-ai-agent-cloud/",
+   "publisher": "SiliconANGLE",
+   "published": "2026-12-21",
+   "official": false
+  },
+  {
+   "id": "S5",
+   "title": "CodeAnt AI chains Sysbox flaws to gain root on Daytona runners",
+   "url": "https://letsdatascience.com/news/codeant-ai-chains-sysbox-flaws-to-gain-root-on-daytona-runne-66a70771",
+   "publisher": "LetsDataScience",
+   "published": "2026-12-21",
+   "official": false
+  },
+  {
+   "id": "S6",
+   "title": "GHSA-x9jv-fw95-9w3q: sysbox-mgr security advisory",
+   "url": "https://github.com/nestybox/sysbox-mgr/security/advisories/GHSA-x9jv-fw95-9w3q",
+   "publisher": "Nestybox (GitHub)",
+   "published": "2026-11-15",
+   "official": true
+  },
+  {
+   "id": "S7",
+   "title": "GHSA-29f3-v999-h2q5: sysbox-runc security advisory",
+   "url": "https://github.com/nestybox/sysbox-runc/security/advisories/GHSA-29f3-v999-h2q5",
+   "publisher": "Nestybox (GitHub)",
+   "published": "2026-11-15",
+   "official": true
+  }
+ ],
+ "images": [
+  {
+   "id": "I1",
+   "image_url": "https://framerusercontent.com/images/2B75O2jK1lDuReuoAvRQ4U2siI.gif?width=1280&height=720",
+   "page_url": "https://codeant.ai/security-research/syncjack-daytona-sysbox-container-escape",
+   "caption": "SyncJack의 두 결함과 영향 범위를 5장면으로 나눈 도해 — 종료 때 심볼릭 링크로 복사 방향이 바뀌고, 경로 이탈로 러너 토큰이 노출되는 흐름 (CodeAnt 도해)",
+   "credit": "CodeAnt AI"
+  }
+ ],
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "Daytona SyncJack 보도를 본 개발·운영 팀은 어떤 비밀과 버전을 어떤 순서로 점검해야 하나?",
+  "limitations": "직접 재현·실행하지 않았고 CodeAnt 자체 보고에 의존한다. Daytona·Docker의 별도 공식 성명은 읽지 못했다. CodeAnt 페이지 표기 발행일은 2026-12-20(매체 보도 12-21).",
+  "contributions": [
+   {
+    "kind": "comparison",
+    "section": "🔍 두 결함의 성격 비교",
+    "excerpt": "CVE 레코드는 **CVSS 4.0 기준 7.1(High)**로, 특수 볼륨 동기화(special-volume synchronization)가 켜져 있어야 악용된다는 조건도 적습니다.",
+    "source_ids": [
+     "S1",
+     "S2",
+     "S6",
+     "S7"
+    ],
+    "added_value": "두 결함을 식별자·약점 분류·결과·수정 버전 기준으로 같은 조건에서 비교하고, 별도 CVE가 없는 권고도 같은 버전 기준으로 확인할 수 있음을 짚음"
+   },
+   {
+    "kind": "decision_guide",
+    "section": "🧪 상황별 점검 순서 (판단 가이드)",
+    "excerpt": "아래 **판단표**는 CodeAnt의 권고와 CVE 레코드의 버전 정보를 독자의 상황별로 다시 묶은 것입니다.",
+    "source_ids": [
+     "S1",
+     "S2"
+    ],
+    "added_value": "독자의 상황(Daytona 사용자·Sysbox 운영자·Docker Desktop 사용자 등)별로 우선 조치와 근거를 나눈 판단표"
+   },
+   {
+    "kind": "source_synthesis",
+    "section": "📰 왜 AI 에이전트 인프라의 문제로 읽어야 하나",
+    "excerpt": "이번 사례는 두 가지를 보여 줍니다. 하나는 샌드박스 **밑바닥 런타임의 결함**",
+    "source_ids": [
+     "S1",
+     "S3",
+     "S4"
+    ],
+    "added_value": "CodeAnt 원문과 두 매체를 연결해 런타임 결함·공유 자격 증명이라는 두 구조적 교훈을 도출(해석임을 명시)"
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 83,
+  "confirmed": 83,
+  "removed": [
+   "Daytona가 영향받은 샌드박스(5대)를 모두 CodeAnt 계정으로 추적(원문은 2대만 — 수정)",
+   "두 결함 모두 sysbox-mgr에 있다(하나는 sysbox-runc 권고 — 수정)",
+   "CVE 번호만으로 스캐너를 맞추면 GHSA-29f3 결함을 놓칠 수 있다(CVE 레코드 설명이 이미지 지정 경로도 포함하고 수정 버전이 같음 — 교체)",
+   "임시 옵션 둘을 모두 적용하면 두 결함이 막힌다는 취지(두 옵션 모두 심볼릭 링크 결함만 막음 — 수정)",
+   "LetsDataScience가 도달 범위를 독립 검증하지 않았다고 밝혔다(기사에 그런 문장 없음 — 삭제)",
+   "사전 합의된 범위인지 공개 자료로 판단할 수 없다(TNW에 공개 프로그램·미통보 설명 있음 — 교체)",
+   "보도마다 숫자가 조금 다르게 정리될 수 있다(근거 없음 — 삭제)",
+   "맺음말 'Sysbox가 0.7.2 이상이면 해당'(조건이 반대 — 수정)",
+   "이미지 I2 '도달 범위 도해'(실제로는 공격 실행 결과 화면 — 삭제)"
+  ],
+  "note": "CodeAnt 원문 전문, CVE 레코드 JSON, TNW·SiliconANGLE 기사 전문을 다시 읽고 대조. LetsDataScience와 Sysbox 보안 권고 2건·0.7.2 릴리스는 요약 추출 방식으로 확인. CodeAnt 페이지의 표시 발행일과 time 태그는 2026-12-20이고, 12-26은 페이지 최적화 시각(framer-page-optimized-at)으로 발행일이 아님. TNW는 연구 글이 12-21 공개됐다고 적음. Daytona 침투 수치는 CodeAnt 자체 보고로만 확인됨(독립 재현 없음). 주장 수는 비슷한 반복을 묶어 센 값. 이미지 1개 HTTP 200·GIF 1280x720 확인 (Opus 검증)"
+ }
+}
