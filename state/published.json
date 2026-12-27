@@ -12255,5 +12255,25 @@
    "https://aiweekly.co/alerts/2kb-token-paper-compresses-kv-cache-64-72x-across-all-layers-lifts-decoding"
   ],
   "draft_id": "20261228_071533_3"
+ },
+ {
+  "date": "2026-12-28",
+  "title": "🛒 아마존이 메타·오픈AI 에이전트에도 문을 열까: 인스팅트 연동과 협상 보도에서 확인된 것과 아닌 것",
+  "topic": "Amazon in talks to open its store to Meta and OpenAI agents, FT reports (TNW, 2026-12-26) — 아마존·인스팅트 연동(2026-12-21) 이후 협상 보도",
+  "category": "AI 뉴스 리뷰",
+  "source_url": "https://thenextweb.com/news/amazon-ai-agents-talks-meta-openai-shopping-ft",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/12/ai_01302993540.html"
+  },
+  "sources": [
+   "https://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping",
+   "https://thenextweb.com/news/amazon-ai-agents-talks-meta-openai-shopping-ft",
+   "https://emergent.sh/news/amazon-reportedly-weighs-access-openai-meta-agents",
+   "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+   "https://fortune.com/2026/12/21/amazon-allows-personal-ai-agent-instinct-to-tap-its-online-store-for-shopping-recommendations",
+   "https://www.digitaltoday.co.kr/en/view/144001/amazon-weighs-opening-shopping-to-external-ai-talks-with-openai-meta-after-instinct-deal",
+   "https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Fourth-Quarter-Results/default.aspx"
+  ],
+  "draft_id": "20261228_072216_4"
  }
 ]
