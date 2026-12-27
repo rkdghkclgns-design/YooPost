@@ -1,0 +1,148 @@
+{
+ "topic": "DeepSeek Harness v0.4.0-rc.1 release (deepseek-ai/deepseek-harness, 2026-12-26) / Pandaily 보도",
+ "source_url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.4.0-rc.1",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "DeepSeek Harness v0.4.0-rc.1 (dsh-v0.4.0-rc.1) release notes",
+   "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.4.0-rc.1",
+   "publisher": "DeepSeek (GitHub)",
+   "published": "2026-12-26",
+   "official": true
+  },
+  {
+   "id": "S2",
+   "title": "DeepSeek Harness Releases v0.4.0-rc.1 With Session Full-Text Search and Per-Task Auxiliary Models",
+   "url": "https://pandaily.com/deepseek-harness-v0-4-0-rc-1-session-search-auxiliary-models",
+   "publisher": "Pandaily",
+   "published": "2026-12-27",
+   "official": false
+  },
+  {
+   "id": "S3",
+   "title": "DeepSeek Harness Reaches 1.54 Million Daily Users and Plans an Official Plugin Marketplace",
+   "url": "https://pandaily.com/deepseek-harness-1-54-million-daily-active-users-official-plugin-marketplace",
+   "publisher": "Pandaily",
+   "published": "2026-11-06",
+   "official": false
+  },
+  {
+   "id": "S4",
+   "title": "deepseek-ai/deepseek-harness releases (릴리스 목록)",
+   "url": "https://github.com/deepseek-ai/deepseek-harness/releases",
+   "publisher": "DeepSeek (GitHub)",
+   "published": "2026-12-26",
+   "official": true
+  },
+  {
+   "id": "S5",
+   "title": "Upgrade guide: compaction-basic computes its pressure trigger without the output cap",
+   "url": "https://github.com/deepseek-ai/deepseek-harness/blob/dsh-v0.4.0-rc.1/docs/upgrade-guide/v0.4.0-alpha.1/compaction-pressure-trigger/guide.md",
+   "publisher": "DeepSeek (GitHub)",
+   "published": "",
+   "official": true
+  },
+  {
+   "id": "S6",
+   "title": "Upgrade guide: Move auxiliary requests to auxiliary-model",
+   "url": "https://github.com/deepseek-ai/deepseek-harness/blob/dsh-v0.4.0-rc.1/docs/upgrade-guide/v0.4.0-alpha.1/auxiliary-models/guide.md",
+   "publisher": "DeepSeek (GitHub)",
+   "published": "",
+   "official": true
+  },
+  {
+   "id": "S7",
+   "title": "Upgrade guide: Workflow and Ralph tool removal",
+   "url": "https://github.com/deepseek-ai/deepseek-harness/blob/dsh-v0.4.0-rc.1/docs/upgrade-guide/v0.3.0-rc.3/workflow-ralph-removal/guide.md",
+   "publisher": "DeepSeek (GitHub)",
+   "published": "",
+   "official": true
+  },
+  {
+   "id": "S8",
+   "title": "Upgrade guide: Node PTC runtime mode convergence",
+   "url": "https://github.com/deepseek-ai/deepseek-harness/blob/dsh-v0.4.0-rc.1/docs/upgrade-guide/v0.4.0-alpha.2/ptc-remove-execution-mode/guide.md",
+   "publisher": "DeepSeek (GitHub)",
+   "published": "",
+   "official": true
+  },
+  {
+   "id": "S9",
+   "title": "Computer use (공식 사용자 안내서)",
+   "url": "https://github.com/deepseek-ai/deepseek-harness/blob/dsh-v0.4.0-rc.1/docs/user/guide/computer-use.md",
+   "publisher": "DeepSeek (GitHub)",
+   "published": "",
+   "official": true
+  },
+  {
+   "id": "S10",
+   "title": "Upgrade guide: compaction-basic quotes recent dialogue and drops compactionRetries",
+   "url": "https://github.com/deepseek-ai/deepseek-harness/blob/dsh-v0.4.0-rc.1/docs/upgrade-guide/v0.3.0-rc.4/compaction-basic-retain-keys/guide.md",
+   "publisher": "DeepSeek (GitHub)",
+   "published": "",
+   "official": true
+  }
+ ],
+ "images": [
+  {
+   "id": "I1",
+   "page_url": "https://github.com/deepseek-ai/deepseek-harness/blob/dsh-v0.4.0-rc.1/docs/user/guide/computer-use.md",
+   "image_url": "https://raw.githubusercontent.com/deepseek-ai/deepseek-harness/dsh-v0.4.0-rc.1/docs/user/guide/computer-use-app-approval.png",
+   "caption": "Computer Use 앱 접근 승인 창: 앱 이름 확인, 선택 기억, 허용 순서를 보여 주는 공식 안내 그림",
+   "credit": "DeepSeek (GitHub, MIT License)"
+  }
+ ],
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "DeepSeek Harness v0.4.0-rc.1은 v0.3.0-rc.5와 무엇이 달라졌고, 내 환경에서 지금 올려도 되는가?",
+  "limitations": "직접 설치·실행하지 않고 공식 릴리스 노트, 저장소의 업그레이드 가이드·안내서, Pandaily 보도를 읽었다. 압축 계산은 기본 DeepSeek 경로에만 해당하며 비용 효과·정식판 일정은 확인되지 않았다. 판단 기준은 해석이다.",
+  "contributions": [
+   {
+    "kind": "decision_guide",
+    "section": "🧪 우리 상황에서는 올려도 될까: 판단 기준",
+    "excerpt": "공통 원칙은 간단합니다. **되돌릴 수 있는 환경에서 먼저 올리고**, 기존 설정 파일을 백업한 뒤, 가이드에 적힌 항목을 하나씩 대조하는 것입니다.",
+    "source_ids": [
+     "S1",
+     "S4",
+     "S7"
+    ],
+    "added_value": "릴리스 노트 항목을 사용자 상황별 올림·보류 기준과 근거로 재배치"
+   },
+   {
+    "kind": "source_synthesis",
+    "section": "🔗 두 출처를 이어 읽으면 보이는 것",
+    "excerpt": "그래서 기사만 읽으면 '기능이 늘었다'로 끝나기 쉽고, 노트까지 읽어야 **설정을 손봐야 할 수 있다**는 점이 보입니다.",
+    "source_ids": [
+     "S1",
+     "S2",
+     "S3"
+    ],
+    "added_value": "공식 노트와 보도의 강조점 차이, 11월 계획과 이번 변경의 연결을 해석으로 분리 표시"
+   },
+   {
+    "kind": "calculation",
+    "section": "🧮 압축 시작점, 얼마나 늦어지나",
+    "excerpt": "식으로 풀면 이전 값은 1,048,576 − 256,000 − 65,536 = 727,040이고, 새 값은 1,048,576 × 0.9를 내림한 943,718입니다. 차이는 **216,678토큰, 약 30%** 늘어난 셈입니다.",
+    "source_ids": [
+     "S5"
+    ],
+    "added_value": "가이드의 식과 수치로 압축 시작점 차이와 증가율을 계산하고 적용 범위와 한계를 표시"
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 73,
+  "confirmed": 73,
+  "removed": [
+   "버그 수정 약 25건 (→ 20여 건으로 수정)",
+   "압축 시작 시점에 관한 숫자 기준은 노트에 없어서 단정하지 않는다 (→ 업그레이드 가이드의 727,040→943,718토큰으로 교체)",
+   "워크플로·Ralph 대체 도구는 명시 없음 (→ 가이드의 하위 에이전트 도구 안내로 교체)",
+   "PTC 다른 실행 모드는 지원 중단 예정 (→ 설정 키 제거·기본값 아닌 값 거절로 수정)",
+   "사흘 사이에 프리릴리스 네 개 (→ 나흘간 다섯 개, 그중 0.4.0 계열 네 개로 수정)",
+   "한 모델로 모든 부수 작업을 처리하던 방식에서 바뀐 셈 (확인 안 됨, 삭제)",
+   "다음 정식 전환도 짧은 간격일 수 있다 (근거 없음, 삭제)",
+   "실제 영향 범위는 DeepSeek도 공개하지 않았다 (확인 안 됨, 삭제)"
+  ],
+  "note": "Opus 검증: 릴리스 노트·릴리스 목록·Pandaily 기사 2건을 다시 열고, 공개 저장소의 rc.1·rc.5 태그를 내려받아 업그레이드 가이드 원문·설정 코드 기본값과 대조. claims·confirmed 는 최종 원고에 남은 사실 주장 기준. 릴리스 노트는 WebFetch 요약으로 읽음. S5~S10 문서는 페이지에 날짜가 없어 published 를 비움. 직접 실행은 하지 않음."
+ }
+}
