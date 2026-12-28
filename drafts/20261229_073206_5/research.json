@@ -1,0 +1,108 @@
+{
+ "topic": "AdalFlow PyPI supply chain attack: nine malicious releases 1.1.5–1.1.13 (StepSecurity, 2026-12-24) / The Hacker News 2026-12-28",
+ "source_url": "https://www.stepsecurity.io/blog/adalflow-pypi-supply-chain-attack",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "AdalFlow Compromised on PyPI: Versions 1.1.5 to 1.1.13 Ship a Credential Stealer That Runs on Import",
+   "url": "https://www.stepsecurity.io/blog/adalflow-pypi-supply-chain-attack",
+   "publisher": "StepSecurity",
+   "published": "2026-12-24",
+   "official": true
+  },
+  {
+   "id": "S2",
+   "title": "URGENT: AdalFlow 1.1.5–1.1.12 on PyPI compromised… (Issue #532)",
+   "url": "https://github.com/SylphAI-Inc/AdalFlow/issues/532",
+   "publisher": "GitHub (SylphAI-Inc/AdalFlow)",
+   "published": "2026-12-24",
+   "official": true
+  },
+  {
+   "id": "S3",
+   "title": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
+   "url": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
+   "publisher": "The Hacker News",
+   "published": "2026-12-28",
+   "official": false
+  },
+  {
+   "id": "S4",
+   "title": "PyPI quarantines AdalFlow, blocking even its older releases",
+   "url": "https://runtimewire.com/article/pypi-quarantines-adalflow-blocking-even-its-older-releases",
+   "publisher": "Runtime Wire",
+   "published": "2026-12-24",
+   "official": false
+  },
+  {
+   "id": "S5",
+   "title": "adalflow · PyPI",
+   "url": "https://pypi.org/project/adalflow/",
+   "publisher": "PyPI",
+   "published": "2026-12-24",
+   "official": true
+  },
+  {
+   "id": "S6",
+   "title": "AdalFlow Compromise: Pinning 1.1.4 Fails, and the Git Tag Installs 1.1.1",
+   "url": "https://blog.barrack.ai/adalflow-pypi-quarantine-pin-1-1-4-fails/",
+   "publisher": "Barrack.ai",
+   "published": "2026-12-25",
+   "official": false
+  }
+ ],
+ "images": [],
+ "images_none_reason": "공식 출처 StepSecurity 글 본문의 그림은 AI로 만든 머리글 장식 한 장뿐이고 원고 내용을 보여 주는 도표·화면이 없어 인용하지 않음. 나머지 출처는 글자 위주.",
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "AdalFlow 악성 릴리스 사건에서 내 환경이 해당되는지, 무엇을 어떤 순서로 정리해야 하며 정상 1.1.4 고정이 왜 막히는지",
+  "limitations": "악성코드를 직접 실행·재현하지 않았고 모든 사실은 읽은 출처에 근거함. 시간 계산과 상황별 표는 필자의 정리. Harden-Runner 결과는 StepSecurity의 자사 제품 실험으로 독립 검증이 아님. 1.1.4 대안은 Barrack.ai 한 곳의 시험에 근거함. 침입 경로·피해 규모는 미확인.",
+  "contributions": [
+   {
+    "kind": "calculation",
+    "section": "⏱ 두 시간 안에 아홉 번: 게시 타임라인",
+    "excerpt": "필자가 단순 계산하면 여덟 번의 간격 평균은 약 13.5분입니다. 이는 출처 시각을 이용한 필자의 계산이며, 실제 간격은 불규칙합니다",
+    "source_ids": [
+     "S1",
+     "S4",
+     "S6"
+    ],
+    "added_value": "게시 시각 두 개에서 108분과 평균 간격, 격리까지의 시간을 계산해 공격 속도를 가늠하게 함"
+   },
+   {
+    "kind": "source_synthesis",
+    "section": "🔒 격리됐는데 1.1.4로 고정하면 왜 실패할까",
+    "excerpt": "Runtime Wire도 캐시가 빈 CI라면 락파일이 1.1.4로 고정돼 있어도 설치가 실패할 수 있다고 전했습니다",
+    "source_ids": [
+     "S1",
+     "S4",
+     "S5",
+     "S6"
+    ],
+    "added_value": "1.1.4 고정 권고(S1)와 프로젝트 전체 격리(S4·S5)·pip 실패(S6)를 연결해 권고가 현재 작동하지 않는 이유를 설명"
+   },
+   {
+    "kind": "decision_guide",
+    "section": "🧭 내 환경은 해당될까: 상황별 판단 기준",
+    "excerpt": "아래 기준은 StepSecurity의 지표와 권고를 상황별로 다시 배열한 필자의 정리입니다",
+    "source_ids": [
+     "S1",
+     "S6"
+    ],
+    "added_value": "버전 범위·설치 시각·import 여부·root 실행 여부로 상황을 나누고, 상황마다 출처에 적힌 확인·조치만 연결한 표 제공"
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 77,
+  "confirmed": 68,
+  "removed": [
+   "LLM 앱 팀은 AdalFlow 같은 라이브러리를 CI에 자동 설치하는 경우가 많다 (출처 없음)",
+   "The Hacker News가 같은 날 Mistral AI Vibe 샌드박스 침입과 LiteLLM 마스터 키 탈취 건도 함께 다뤘다 (읽은 기사에서 확인 안 됨)",
+   "프로젝트 쪽 공식 설명은 나오지 않은 상태 (확인 범위를 넘는 단정)",
+   "CI 러너에 배포 키가 몰려 있어 개발 PC보다 먼저 확인할 만하다 (출처 없는 조치)",
+   "설치만 한 호스트를 격리 대상으로 두라 (출처 없는 조치)"
+  ],
+  "note": "출처 6곳을 다시 열어 대조. 주장 77개(원고 68 + 검증 중 추가 9) 중 68개 확인, 5개 삭제, 4개 정정: ① 이슈 23:41 갱신은 1.1.13을 '아직 검증 못 함'으로 적음 ② 지속성 파일이 '모든 플랫폼'이라는 표현 삭제 ③ 저장소 루트 URL 설치 시 adalflow 1.1.1도 함께 설치됨 ④ Harden-Runner 실험에서 몇 초 만은 서버 연결이고 지속성 설치는 같은 작업 안. 108분·평균 13.5분·23:57 UTC·2시간 9분 검산 일치, 21:48 UTC 는 StepSecurity·Barrack.ai 일치. GitHub 이슈는 WebFetch 요약으로, Runtime Wire 는 공개된 앞부분만 확인. 악성 코드의 은닉 표지·헤더·중지 변수명은 본문에서 뺌 (Opus 검증)"
+ }
+}
