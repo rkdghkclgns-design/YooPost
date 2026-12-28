@@ -12437,5 +12437,24 @@
    "https://www.ddaily.co.kr/page/view/2026122811314143482"
   ],
   "draft_id": "20261229_072312_4"
+ },
+ {
+  "date": "2026-12-29",
+  "title": "🔒 AdalFlow PyPI 9개 버전 악성화, 삭제해도 남는 스틸러: 내 환경은 해당되고 1.1.4 고정은 왜 안 될까",
+  "topic": "AdalFlow PyPI supply chain attack: nine malicious releases 1.1.5–1.1.13 (StepSecurity, 2026-12-24) / The Hacker News 2026-12-28",
+  "category": "AI 보안",
+  "source_url": "https://www.stepsecurity.io/blog/adalflow-pypi-supply-chain-attack",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/12/adalflow-pypi-9-114.html"
+  },
+  "sources": [
+   "https://www.stepsecurity.io/blog/adalflow-pypi-supply-chain-attack",
+   "https://github.com/SylphAI-Inc/AdalFlow/issues/532",
+   "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
+   "https://runtimewire.com/article/pypi-quarantines-adalflow-blocking-even-its-older-releases",
+   "https://pypi.org/project/adalflow/",
+   "https://blog.barrack.ai/adalflow-pypi-quarantine-pin-1-1-4-fails/"
+  ],
+  "draft_id": "20261229_073206_5"
  }
 ]
