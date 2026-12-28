@@ -12350,5 +12350,27 @@
    "https://github.com/llm-jp/llm-jp-4-cookbook"
   ],
   "draft_id": "20261228_075256_1"
+ },
+ {
+  "date": "2026-12-29",
+  "title": "🔐 Gemini Carbon·Neon 암호 해독 안전장치: 무엇이 막히고 우리 팀은 어디에 걸리나",
+  "topic": "Dedicated cryptanalysis safeguards for Gemini (Google DeepMind, 2026-12-27) / Digital Trends·24/7 Wall St. 보도",
+  "category": "AI 언어 모델",
+  "source_url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/12/gemini-carbonneon.html"
+  },
+  "sources": [
+   "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+   "https://www.digitaltrends.com/computing/google-banned-its-ai-from-cracking-codes/",
+   "https://247wallst.com/investing/2026/12/28/after-openai-and-anthropic-google-locks-gemini-out-of-code-breaking/",
+   "https://openai.com/index/joint-statement-recent-advances-cryptography",
+   "https://unite.ai/anthropic-bans-claude-use-for-developing-cryptographic-attacks",
+   "https://openai.com/policies/usage-policies/",
+   "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+   "https://blog.google/innovation-and-ai/technology/safety-security/post-quantum-cryptography-statement/",
+   "https://gizmodo.com/cryptography-group-calls-for-fair-and-non-discriminatory-ai-access-2000855048"
+  ],
+  "draft_id": "20261229_070437_1"
  }
 ]
