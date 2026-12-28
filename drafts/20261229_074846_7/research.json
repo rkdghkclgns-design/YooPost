@@ -1,0 +1,142 @@
+{
+ "topic": "다비오 코스닥 상장 후 공시 — 2026-12-23 주식등의대량보유상황보고서(최대주주 박주흠) 및 상장 전후 보도",
+ "source_url": "https://dart.fss.or.kr/report/viewer.do?rcpNo=20261223000791&dcmNo=11720654&eleId=1&offset=807&length=9416&dtd=dart4.xsd",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "다비오 주식등의대량보유상황보고서(일반) — 박주흠 (DART)",
+   "url": "https://dart.fss.or.kr/report/viewer.do?rcpNo=20261223000791&dcmNo=11720654&eleId=1&offset=807&length=9416&dtd=dart4.xsd",
+   "publisher": "금융감독원 DART",
+   "published": "2026-12-23",
+   "official": true
+  },
+  {
+   "id": "S2",
+   "title": "다비오 주식등의대량보유상황보고서(약식) — 아이비케이캐피탈 (DART)",
+   "url": "https://dart.fss.or.kr/report/viewer.do?rcpNo=20261223000713&dcmNo=11720298&eleId=1&offset=797&length=7819&dtd=dart4.xsd",
+   "publisher": "금융감독원 DART",
+   "published": "2026-12-23",
+   "official": true
+  },
+  {
+   "id": "S3",
+   "title": "다비오 주식등의대량보유상황보고서(약식) — 오픈워터 인베스트먼트 (DART)",
+   "url": "https://dart.fss.or.kr/report/viewer.do?rcpNo=20261228000348&dcmNo=11723780&eleId=1&offset=802&length=7539&dtd=dart4.xsd",
+   "publisher": "금융감독원 DART",
+   "published": "2026-12-28",
+   "official": true
+  },
+  {
+   "id": "S4",
+   "title": "다비오 주가 19% 급락…기관 96만주 순매도, 3개월 내 보호예수 295만주 풀린다",
+   "url": "https://www.topstarnews.net/news/articleView.html?idxno=16306897",
+   "publisher": "톱스타뉴스",
+   "published": "2026-12-22",
+   "official": false
+  },
+  {
+   "id": "S5",
+   "title": "다비오 [발행조건확정] 증권신고서(지분증권) — 상장 이후 유통물량 (DART)",
+   "url": "https://dart.fss.or.kr/report/viewer.do?rcpNo=20261208000291&dcmNo=11694326&eleId=1&offset=653&length=923579&dtd=dart4.xsd",
+   "publisher": "금융감독원 DART",
+   "published": "2026-12-08",
+   "official": true
+  },
+  {
+   "id": "S6",
+   "title": "[ET특징주] 다비오, 코스닥 입성 첫날 172% 급등",
+   "url": "https://etnews.com/20261218000270",
+   "publisher": "전자신문",
+   "published": "2026-12-18",
+   "official": false
+  },
+  {
+   "id": "S7",
+   "title": "코스닥 새내기株 다비오, 상장 첫날 80%대 상승",
+   "url": "https://supple.kr/news/cmxs8esdunlxdsz9u77tjsh8q",
+   "publisher": "서플",
+   "published": "2026-12-18",
+   "official": false
+  },
+  {
+   "id": "S8",
+   "title": "박주흠 보고서 제2부 대량보유내역 — 보유비율 산식·특별관계자별 수량 (DART)",
+   "url": "https://dart.fss.or.kr/report/viewer.do?rcpNo=20261223000791&dcmNo=11720654&eleId=11&offset=50896&length=54922&dtd=dart4.xsd",
+   "publisher": "금융감독원 DART",
+   "published": "2026-12-23",
+   "official": true
+  },
+  {
+   "id": "S9",
+   "title": "아이비케이캐피탈 보고서 제3부 대량변동 내역 — 장내매도 수량 (DART)",
+   "url": "https://dart.fss.or.kr/report/viewer.do?rcpNo=20261223000713&dcmNo=11720298&eleId=14&offset=54818&length=13267&dtd=dart4.xsd",
+   "publisher": "금융감독원 DART",
+   "published": "2026-12-23",
+   "official": true
+  },
+  {
+   "id": "S10",
+   "title": "오픈워터인베스트먼트 보고서 제3부 대량변동 내역 — 장내매도 수량 (DART)",
+   "url": "https://dart.fss.or.kr/report/viewer.do?rcpNo=20261228000348&dcmNo=11723780&eleId=14&offset=92200&length=42777&dtd=dart4.xsd",
+   "publisher": "금융감독원 DART",
+   "published": "2026-12-28",
+   "official": true
+  }
+ ],
+ "images": [],
+ "images_none_reason": "출처가 DART 공시(표·글자)와 뉴스 기사(상장기념식 사진)이며, 내용과 관련된 본문 도표·그림이 없음",
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "다비오 상장 직후 대량보유 공시 3건에서 최대주주 22.65%는 무엇을 센 비율이고, 투자조합들은 첫날 얼마를 팔았는가?",
+  "limitations": "공시와 기사를 읽고 직접 계산했으며 거래·실측은 하지 않았다. 매도 이유, 12월 28일 이후 매매, 한국거래소 원자료의 종가·투자자별 통계는 확인하지 못했다. 임원·주요주주 소유상황보고서는 다루지 않았다. 전문투자자는 변동일을 보고의무발생일로 묶어 적을 수 있다.",
+  "contributions": [
+   {
+    "kind": "calculation",
+    "section": "🔍 최대주주 22.65%의 분모는 무엇인가",
+    "excerpt": "1,943,940주 가운데 181,500주는 아직 행사하지 않은 주식매수선택권(스톡옵션)이고, 이런 잠재 주식은 분자뿐 아니라 분모에도 더합니다.",
+    "source_ids": [
+     "S1",
+     "S8"
+    ],
+    "added_value": "발행주식 수로 나눈 23.14%와 공시 22.65%가 다른 이유를 산식으로 재현하고 20.98%·19.52%와 구분"
+   },
+   {
+    "kind": "comparison",
+    "section": "🧾 첫날 장내매도 수량은 세부변동내역에 있다",
+    "excerpt": "빼면 보고서의 보유 수량 883,745주와 정확히 맞습니다. 처분단가는 펀드별로 15,130원에서 18,028원 사이입니다.",
+    "source_ids": [
+     "S2",
+     "S3",
+     "S9",
+     "S10"
+    ],
+    "added_value": "두 투자자 측의 상장 시점 보유·매도·잔여를 같은 항목으로 놓고 펀드 10곳의 매도 수량을 합산해 비중 비교"
+   },
+   {
+    "kind": "source_synthesis",
+    "section": "🧮 상장 직후 유통 가능 물량 직접 계산",
+    "excerpt": "공모 주식이 100만 주에서 85만 주로 줄면서 37.77%로 바뀐 것이므로, 비율이 엇갈리면",
+    "source_ids": [
+     "S4",
+     "S5",
+     "S7"
+    ],
+    "added_value": "매체마다 다른 유통 비율(37.73%·38.88%)의 출처를 증권신고서 정정 전후 문구와 연결해 설명"
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 81,
+  "confirmed": 81,
+  "removed": [
+   "두 건(IBK캐피탈·오픈워터)의 매도 수량은 보고서 본문에서 확인되지 않았습니다 (틀림 → 세부변동내역의 172,550주·합계 425,861주로 정정)",
+   "22.65%의 분모를 확인하지 못했다 (틀림 → 스톡옵션 181,500주 포함 산식으로 정정)",
+   "2026-12-14 공모가 확정 후 일반청약 5.22대 1 (날짜 틀림 → 확정 12-08, 청약 12-09~10)",
+   "뉴스투데이의 예상 시가총액 약 840억 원 (출처 목록에 없어 삭제)",
+   "일부 정보 사이트의 첫날 종가 28,250원 (출처 없음, 28,000원이 다른 수치와 일치해 삭제)",
+   "임원·주요주주 소유상황 보고서 12월 23일 9건·28일 1건 (재확인하지 않아 삭제)",
+   "종가 기준 약 2,352억 원 시가총액 계산, 아주경제 22일 시세, 수요예측 세부 표 (중복·불필요로 삭제)"
+  ],
+  "note": "DART 보고서 3건의 요약·제1~3부와 12-08 증권신고서, 기사 3건을 다시 열어 대조하고 비율·합계·역산을 모두 재계산. 주장 수는 최종 원고 기준. (Opus 검증)"
+ }
+}
