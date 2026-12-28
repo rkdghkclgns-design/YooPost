@@ -12395,5 +12395,24 @@
    "https://www.macrumors.com/2026/03/30/apple-pulls-vibe-coding-app/"
   ],
   "draft_id": "20261229_071046_2"
+ },
+ {
+  "date": "2026-12-29",
+  "title": "🕹 3DGameAgentBench: 마지막 요청만 통과한 코딩 에이전트, 이전 요구까지 지켰을까",
+  "topic": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
+  "category": "AI 논문 분석",
+  "source_url": "https://arxiv.org/abs/2612.41291",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/12/3dgameagentbench.html"
+  },
+  "sources": [
+   "https://arxiv.org/abs/2612.41291",
+   "https://arxiv.org/html/2612.41291",
+   "https://huggingface.co/papers/2612.41291",
+   "https://aiweekly.co/alerts/3dgameagentbench-grades-coding-agents-on-multi-turn-3d-game-edits",
+   "https://blockchain.news/news/3dgameagentbench-coding-agents-game-development",
+   "https://github.com/suyoumo/3DGameAgentBench"
+  ],
+  "draft_id": "20261229_071706_3"
  }
 ]
