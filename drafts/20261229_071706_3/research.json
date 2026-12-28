@@ -1,0 +1,137 @@
+{
+ "topic": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
+ "source_url": "https://arxiv.org/abs/2612.41291",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
+   "url": "https://arxiv.org/abs/2612.41291",
+   "publisher": "arXiv",
+   "published": "2026-12-24",
+   "official": true
+  },
+  {
+   "id": "S2",
+   "title": "3DGameAgentBench (arXiv HTML 전문 v1)",
+   "url": "https://arxiv.org/html/2612.41291",
+   "publisher": "arXiv",
+   "published": "2026-12-24",
+   "official": true
+  },
+  {
+   "id": "S3",
+   "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements (Daily Papers)",
+   "url": "https://huggingface.co/papers/2612.41291",
+   "publisher": "Hugging Face Papers",
+   "published": "2026-12-25",
+   "official": false
+  },
+  {
+   "id": "S4",
+   "title": "3DGameAgentBench grades coding agents on multi-turn 3D-game edits",
+   "url": "https://aiweekly.co/alerts/3dgameagentbench-grades-coding-agents-on-multi-turn-3d-game-edits",
+   "publisher": "AI News Weekly",
+   "published": "2026-12-25",
+   "official": false
+  },
+  {
+   "id": "S5",
+   "title": "3DGameAgentBench Evaluates Coding Agents in Dynamic Game Development",
+   "url": "https://blockchain.news/news/3dgameagentbench-coding-agents-game-development",
+   "publisher": "Blockchain.News",
+   "published": "2026-12-25",
+   "official": false
+  },
+  {
+   "id": "S6",
+   "title": "3DGameAgentBench GitHub 저장소 (README·LICENSE)",
+   "url": "https://github.com/suyoumo/3DGameAgentBench",
+   "publisher": "GitHub (3DGameAgentBench 팀)",
+   "published": "",
+   "official": true
+  }
+ ],
+ "images": [
+  {
+   "id": "I1",
+   "image_url": "https://arxiv.org/html/2612.41291v1/x4.png",
+   "page_url": "https://arxiv.org/html/2612.41291",
+   "caption": "25개 구성 점수표: 65개 게임의 장르 분포와 구성별 Overall Module Score",
+   "credit": "Xiao et al., 3DGameAgentBench (arXiv 2612.41291)"
+  },
+  {
+   "id": "I2",
+   "image_url": "https://arxiv.org/html/2612.41291v1/eval_pipeline.png",
+   "page_url": "https://arxiv.org/html/2612.41291",
+   "caption": "벤치마크 설계: 브라우저 테스트 파이프라인과 이전 요구 테스트 예시",
+   "credit": "Xiao et al., 3DGameAgentBench (arXiv 2612.41291)"
+  },
+  {
+   "id": "I3",
+   "image_url": "https://arxiv.org/html/2612.41291v1/rq2_case_study.png",
+   "page_url": "https://arxiv.org/html/2612.41291",
+   "caption": "53개 중 25개: 이전 요구 테스트를 통과한 빌드와 실패한 빌드를 비교한 사례",
+   "credit": "Xiao et al., 3DGameAgentBench (arXiv 2612.41291)"
+  }
+ ],
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "코딩 에이전트가 마지막 요청 테스트를 모두 통과했다면, 앞서 합의한 요구까지 지켰다고 믿어도 되는가?",
+  "limitations": "벤치마크를 직접 실행하지 않았고 논문·저장소 안내문·보도 숫자를 읽고 재계산함. 판정은 모델 기반이며 53개 표본은 10개 게임에 몰려 있고(한 게임이 23개) 규칙 변경 증거가 좁음. 전체 벤치마크 데이터의 배포 위치 미확인.",
+  "contributions": [
+   {
+    "kind": "calculation",
+    "section": "🕳 53개 중 25개: 마지막 턴 통과의 함정",
+    "excerpt": "다시 말해 마지막 턴에서 실패가 안 보였다는 이유로 넘어가면, 이 표본에서는 열 개 중 네 개꼴로 이전 요구의 실패를 놓치게 됩니다.",
+    "source_ids": [
+     "S1",
+     "S2"
+    ],
+    "added_value": "53/1,525·25/53·126/290 비율을 계산하고, 한 게임 쏠림을 뺀 12/30(40%)도 함께 제시"
+   },
+   {
+    "kind": "comparison",
+    "section": "📊 25개 구성 점수표: 마지막 턴과 이전 턴은 왜 다른가",
+    "excerpt": "같은 하네스 안의 비교도 가능합니다. Codex 를 쓴 상위 세 구성은 이전−마지막 차이가 22~29점대로 좁고",
+    "source_ids": [
+     "S2"
+    ],
+    "added_value": "이전 턴−마지막 턴 점수 차를 구성별로 계산해 비교하고 하네스·모델 혼재라는 해석 한계를 명시"
+   },
+   {
+    "kind": "decision_guide",
+    "section": "🛠 우리 팀 평가에 적용하기: 상황별 선택 기준",
+    "excerpt": "이 표의 마지막 열은 논문 결과를 팀 작업에 옮긴 제안일 뿐, 효과를 실험으로 검증한 것이 아닙니다.",
+    "source_ids": [
+     "S1",
+     "S2"
+    ],
+    "added_value": "독자 상황별로 논문 숫자를 점검 방법에 연결하고 검증 안 된 제안임을 밝힘"
+   },
+   {
+    "kind": "source_synthesis",
+    "section": "🔁 순위 뒤바뀜: 0.52점 차이를 어떻게 읽을까",
+    "excerpt": "그런데 이 0.52점은 단단한 차이가 아닙니다. 논문은 게임을 다시 뽑아 보는 짝지은 재표집",
+    "source_ids": [
+     "S2",
+     "S4"
+    ],
+    "added_value": "본문의 순위 뒤바뀜 결과와 부록의 95% 재표집 구간·분할 상관을 연결해 해석"
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 152,
+  "confirmed": 152,
+  "removed": [
+   "저자는 약 70~90여 명 규모, 외 91명 (→ 93명으로 수정)",
+   "사람 선호와의 일치 2,009/2,056 약 97.7% (두 순위끼리의 일치 수치였음 → 1,563/2,056 약 76.0%)",
+   "논문은 훈련 데이터 오염 문제를 따로 다루지 않았습니다",
+   "동일 가중 기준으로 1단계 참여자가 81.5%",
+   "중간 점검 한 번으로는 이후 실패가 있는 궤적의 39~46%만 잡힌다 (→ 84/196, 42.9%)",
+   "새 요청을 소화하는 일이 이미 만든 것을 유지하는 일보다 어려워 보인다",
+   "라이선스와 데이터 공개 범위는 확인되지 않았다 (→ 저장소에서 확인)"
+  ],
+  "note": "arXiv 초록·HTML v1 전문, Hugging Face Papers, AI Weekly, Blockchain.News, 프로젝트 페이지, GitHub README·LICENSE 를 다시 열어 대조하고 비율·점수 차를 재계산. 인용 그림 3개는 직접 열어 확인. claims·confirmed 는 수정 후 원고 기준(점수표는 행마다 순위·점수 3개·계산값을 각각 1건으로, 반복 언급은 한 번만 셈) (Opus 검증)"
+ }
+}
