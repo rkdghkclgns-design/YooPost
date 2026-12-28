@@ -1,0 +1,168 @@
+{
+ "topic": "BBVA will bar customers from giving AI agents their bank passwords (The Next Web, 2026-12-25) / Europa Press 2026-12-21, Xataka·The Paypers 2026-12-22 — BBVA·HSBC·Wells Fargo 외부 AI 에이전트 정책 비교",
+ "source_url": "https://thenextweb.com/news/bbva-ai-agents-bank-passwords-contract-clause",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "BBVA will bar customers from giving AI agents their bank passwords",
+   "url": "https://thenextweb.com/news/bbva-ai-agents-bank-passwords-contract-clause",
+   "publisher": "The Next Web",
+   "published": "2026-12-25",
+   "official": false
+  },
+  {
+   "id": "S2",
+   "title": "BBVA quiere dejar las cosas claras desde el principio: si tu agente de IA se equivoca, es tu responsabilidad",
+   "url": "https://xataka.com/robotica-e-ia/bbva-quiere-dejar-cosas-claras-principio-tu-agente-ia-se-equivoca-tu-responsabilidad",
+   "publisher": "Xataka",
+   "published": "2026-12-22",
+   "official": false
+  },
+  {
+   "id": "S3",
+   "title": "BBVA, Wells Fargo, and HSBC set terms for third-party AI agent access",
+   "url": "https://thepaypers.com/fintech/news/bbva-wells-fargo-and-hsbc-set-terms-for-third-party-ai-agent-access",
+   "publisher": "The Paypers",
+   "published": "2026-12-22",
+   "official": false
+  },
+  {
+   "id": "S4",
+   "title": "BBVA se blinda con una cláusula en sus contratos frente al mal uso de agentes de IA por sus clientes",
+   "url": "https://valenciaplaza.com/valenciaplaza/empresas1/bbva-se-blinda-con-una-clausula-en-sus-contratos-frente-al-mal-uso-de-agentes-de-ia-por-sus-clientes",
+   "publisher": "Valencia Plaza (Europa Press)",
+   "published": "2026-12-21",
+   "official": false
+  },
+  {
+   "id": "S5",
+   "title": "Keep your online banking safe – do not share login details with third-party agents",
+   "url": "https://www.hsbc.com/news-and-views/news/media-releases/2026/keep-your-online-banking-safe-do-not-share-login-details-with-third-party-agents",
+   "publisher": "HSBC",
+   "published": "2026-12-16",
+   "official": true
+  },
+  {
+   "id": "S6",
+   "title": "We Are Updating Our Online Access Agreement (Sections 15, 17(c), 20(c))",
+   "url": "https://www.wellsfargo.com/mobile-online-banking/updates/",
+   "publisher": "Wells Fargo",
+   "published": "",
+   "official": true
+  },
+  {
+   "id": "S7",
+   "title": "California eyes banks' new AI agent liability clauses",
+   "url": "https://finimize.com/content/california-eyes-banks-new-ai-agent-liability-clauses",
+   "publisher": "Finimize",
+   "published": "2026-12-07",
+   "official": false
+  },
+  {
+   "id": "S8",
+   "title": "HSBC prevents AI agents from accessing customer accounts",
+   "url": "https://www.theguardian.com/business/2026/dec/17/hsbc-prevents-ai-agents-from-accessing-customer-accounts",
+   "publisher": "The Guardian",
+   "published": "2026-12-17",
+   "official": false
+  },
+  {
+   "id": "S9",
+   "title": "Using personal AI agents",
+   "url": "https://www.fca.org.uk/consumers/using-personal-ai-agents",
+   "publisher": "Financial Conduct Authority",
+   "published": "2026-11-24",
+   "official": true
+  },
+  {
+   "id": "S10",
+   "title": "Introducing Personal Finance in Claude",
+   "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
+   "publisher": "Anthropic",
+   "published": "2026-11-05",
+   "official": true
+  },
+  {
+   "id": "S11",
+   "title": "12 CFR § 1005.6 - Liability of consumer for unauthorized transfers",
+   "url": "https://www.law.cornell.edu/cfr/text/12/1005.6",
+   "publisher": "Cornell Legal Information Institute",
+   "published": "",
+   "official": false
+  },
+  {
+   "id": "S12",
+   "title": "Meet Muse: Your Personal AI Agent, Now in the EU",
+   "url": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/",
+   "publisher": "Meta",
+   "published": "2026-12-07",
+   "official": true
+  }
+ ],
+ "images": [
+  {
+   "id": "I1",
+   "image_url": "https://assets.claude.com/bc5343b7f36d1704f728e53c69f672ae05c576e1.png",
+   "page_url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
+   "caption": "로그인을 넘기지 않는 읽기 전용 연동 예 — Claude Personal Finance가 연결 계좌의 한 달 지출을 분류해 답한 화면(Anthropic 예시)",
+   "credit": "Anthropic"
+  }
+ ],
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "내 AI 에이전트에게 은행 로그인을 맡겨도 되는가 — 은행 3곳의 공개 문구는 어떻게 다른가",
+  "limitations": "직접 실행·실사용 검증 없음. BBVA 조항 원문은 확인하지 못하고 Europa Press 등 매체 인용에 의존. Wells Fargo는 약관 전문이 아닌 공식 요약 기준. 영국 개별 은행 문구와 법원 판단은 미확인.",
+  "contributions": [
+   {
+    "kind": "comparison",
+    "section": "📊 세 은행 비교: 차단·고객 책임·비밀번호 금지",
+    "excerpt": "표의 세 칸은 **같은 조건의 비교가 아닙니다**. HSBC는 고객 안내문, Wells Fargo는 이미 발효된 약관의 요약, BBVA",
+    "source_ids": [
+     "S1",
+     "S2",
+     "S3",
+     "S5",
+     "S6"
+    ],
+    "added_value": "출처 성격이 다른 세 은행 문구를 차단·계약상 책임 분담·비밀번호 금지로 분류하고 비교 조건의 차이를 명시"
+   },
+   {
+    "kind": "source_synthesis",
+    "section": "⚖️ 왜 책임 문구가 쟁점이 되나: 법과 감독의 빈칸",
+    "excerpt": "두 나라의 보도를 이어 읽으면 공통된 구조가 보입니다. 첫째, 은행은 **계약으로 먼저** 책임선을 긋고 있습니다. 둘째, 감독기관과 ",
+    "source_ids": [
+     "S1",
+     "S7",
+     "S11"
+    ],
+    "added_value": "스페인(50유로 한도·법원 미정리)과 미국(캘리포니아 당국 검토·Regulation E 50/500달러 단계별 한도)을 연결해 약관이 법 해석보다 앞서가는 구조를 해석"
+   },
+   {
+    "kind": "decision_guide",
+    "section": "✅ 내 상황에 맞는 판단 기준",
+    "excerpt": "아래 기준은 위 보도에서 확인된 은행 문구를 바탕으로 한 **판단 가이드**이며, 법률 자문이 아닙니다. 가장 먼저 볼 것은 내 은행이",
+    "source_ids": [
+     "S1",
+     "S5",
+     "S6",
+     "S9"
+    ],
+    "added_value": "은행 유형별로 독자가 확인·회피할 행동과 점검표 제시"
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 58,
+  "confirmed": 58,
+  "removed": [
+   "HSBC가 일회용 비밀번호·Secure Key 코드를 '어떤 경우에도 요구하지 않는다'(원문은 제3자와 공유하라고 요청하지 않는다는 뜻 — 수정)",
+   "Meta가 12월 7일 '스페인에서' Muse 출시(공식 발표는 EU 출시 — 수정)",
+   "Xataka의 'HSBC는 막고 BBVA는 허용하되 책임을 넘긴다' 직접 인용(원문에 없는 문장 — 풀어 씀)",
+   "Regulation E가 손실을 대체로 500달러로 제한(50/500달러 단계와 60일 규칙으로 수정)",
+   "BBVA 소식이 12월 22일 처음 보도(Europa Press 12월 21일로 수정)",
+   "비밀번호를 넘기는 것은 '어느 은행에서도' 권장되지 않는다(BBVA·HSBC·FCA로 한정)",
+   "HSBC 고객 규모 때문에 한 번의 사고 범위가 크다는 추론, HSBC 안내를 '홍보성'으로 부른 표현, Merca2 인용(Xataka를 옮긴 기사라 출처에서 뺌)"
+  ],
+  "note": "Opus 검증 (claude-opus-5-6). 출처 12곳을 다시 열어 문장별로 대조. 고객 4,100만 명·FCA 경고는 Guardian 기사와 FCA 원문에서 직접 확인. 스페인 50유로 한도·중대한 과실 예외·은행 입증 책임은 Real Decreto-ley 19/2018 제44·46조(BOE)로도 교차 확인. 영국 4개 은행 제한·Wurster 발언·Amazon 소송은 Xataka 인용 보도 기준, Stamos·Bradfield·BBVA 7월 결제는 TNW 기준(BBVA 결제는 bbva.com 2026-07-02 발표로도 확인). 게시일 대조: S6 Wells Fargo·S11 Cornell은 페이지에 게시일이 없어 비움(S6의 2026-11-24는 발효일). BBVA 첫 보도는 2026-12-21 Europa Press이며 대표 원문은 2026-12-25 TNW 정리 기사. 이미지 1개 HTTP 200 image/png(776x467) 확인. BBVA 계약 원문은 미확인."
+ }
+}
