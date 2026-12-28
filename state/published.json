@@ -12456,5 +12456,30 @@
    "https://blog.barrack.ai/adalflow-pypi-quarantine-pin-1-1-4-fails/"
   ],
   "draft_id": "20261229_073206_5"
+ },
+ {
+  "date": "2026-12-29",
+  "title": "🏦 BBVA·HSBC·Wells Fargo, AI 에이전트에 은행 로그인을 맡겨도 될까: 세 은행의 선택 비교",
+  "topic": "BBVA will bar customers from giving AI agents their bank passwords (The Next Web, 2026-12-25) / Europa Press 2026-12-21, Xataka·The Paypers 2026-12-22 — BBVA·HSBC·Wells Fargo 외부 AI 에이전트 정책 비교",
+  "category": "AI 인사이트",
+  "source_url": "https://thenextweb.com/news/bbva-ai-agents-bank-passwords-contract-clause",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/12/bbvahsbcwells-fargo-ai.html"
+  },
+  "sources": [
+   "https://thenextweb.com/news/bbva-ai-agents-bank-passwords-contract-clause",
+   "https://xataka.com/robotica-e-ia/bbva-quiere-dejar-cosas-claras-principio-tu-agente-ia-se-equivoca-tu-responsabilidad",
+   "https://thepaypers.com/fintech/news/bbva-wells-fargo-and-hsbc-set-terms-for-third-party-ai-agent-access",
+   "https://valenciaplaza.com/valenciaplaza/empresas1/bbva-se-blinda-con-una-clausula-en-sus-contratos-frente-al-mal-uso-de-agentes-de-ia-por-sus-clientes",
+   "https://www.hsbc.com/news-and-views/news/media-releases/2026/keep-your-online-banking-safe-do-not-share-login-details-with-third-party-agents",
+   "https://www.wellsfargo.com/mobile-online-banking/updates/",
+   "https://finimize.com/content/california-eyes-banks-new-ai-agent-liability-clauses",
+   "https://www.theguardian.com/business/2026/dec/17/hsbc-prevents-ai-agents-from-accessing-customer-accounts",
+   "https://www.fca.org.uk/consumers/using-personal-ai-agents",
+   "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
+   "https://www.law.cornell.edu/cfr/text/12/1005.6",
+   "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/"
+  ],
+  "draft_id": "20261229_073802_6"
  }
 ]
