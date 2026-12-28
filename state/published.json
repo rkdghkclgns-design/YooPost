@@ -12372,5 +12372,28 @@
    "https://gizmodo.com/cryptography-group-calls-for-fair-and-non-discriminatory-ai-access-2000855048"
   ],
   "draft_id": "20261229_070437_1"
+ },
+ {
+  "date": "2026-12-29",
+  "title": "📱 Codex Cloud, Xcode 없이 iPhone 앱을 미리본다: 어디까지 되고 무엇이 아직 Mac의 몫인가",
+  "topic": "Codex Cloud iPhone·iPad app preview without Xcode — Using Codex Cloud (OpenAI Help Center)",
+  "category": "AI 도구",
+  "source_url": "https://help.openai.com/en/articles/20001545-using-codex-cloud",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/12/codex-cloud-xcode-iphone-mac.html"
+  },
+  "sources": [
+   "https://help.openai.com/en/articles/20001545-using-codex-cloud",
+   "https://www.testingcatalog.com/openai-adds-iphone-and-ipad-app-previews-to-codex-cloud/",
+   "https://thenextweb.com/news/openai-codex-cloud-iphone-apps-without-xcode",
+   "https://www.digitaltrends.com/computing/openai-codex-build-iphone-apps-on-iphone/",
+   "https://community.openai.com/t/icymi-codex-cloud-gets-a-browser-and-desktop/1423525",
+   "https://community.openai.com/t/meet-the-all-new-codex-cloud/1402399",
+   "https://learn.chatgpt.com/docs/cloud",
+   "https://learn.chatgpt.com/docs/pricing",
+   "https://thenextweb.com/news/antigravity-mobile-app-android-ios-europe",
+   "https://www.macrumors.com/2026/03/30/apple-pulls-vibe-coding-app/"
+  ],
+  "draft_id": "20261229_071046_2"
  }
 ]
