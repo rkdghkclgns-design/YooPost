@@ -12414,5 +12414,28 @@
    "https://github.com/suyoumo/3DGameAgentBench"
   ],
   "draft_id": "20261229_071706_3"
+ },
+ {
+  "date": "2026-12-29",
+  "title": "🔐 개인정보위 에이전틱 AI 안내서, '승인 버튼'만 달면 책임이 끝날까",
+  "topic": "에이전트에 일 맡겨도 내 개인정보는 안전하게 개인정보위, 「에이전틱 AI 개인정보 처리 안내서」 발간 (개인정보보호위원회, 2026-12-28) / The Next Web·Unite.AI 보도",
+  "category": "AI 뉴스 리뷰",
+  "source_url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795550",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/12/ai_01095152689.html"
+  },
+  "sources": [
+   "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12762",
+   "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795550",
+   "https://thenextweb.com/news/south-korea-ai-agents-privacy-guide-user-approval",
+   "https://www.unite.ai/south-koreas-pipc-issues-privacy-guidance-for-agentic-ai/",
+   "https://newsis.com/view/NISX20261207_0003898871",
+   "https://news.mtn.co.kr/news-detail/2026092316363993251",
+   "https://www.korea.kr/common/download.do?fileId=198619343&tblKey=GMN",
+   "https://news.sbs.co.kr/english/article.do?news_id=N1008912693",
+   "https://www.newsis.com/view/NISX20261228_0003925701",
+   "https://www.ddaily.co.kr/page/view/2026122811314143482"
+  ],
+  "draft_id": "20261229_072312_4"
  }
 ]
