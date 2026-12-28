@@ -1,0 +1,120 @@
+{
+ "topic": "Dedicated cryptanalysis safeguards for Gemini (Google DeepMind, 2026-12-27) / Digital Trends·24/7 Wall St. 보도",
+ "source_url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Dedicated cryptanalysis safeguards for Gemini",
+   "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+   "publisher": "Google DeepMind",
+   "published": "2026-12-27",
+   "official": true
+  },
+  {
+   "id": "S2",
+   "title": "Google banned its AI from cracking codes",
+   "url": "https://www.digitaltrends.com/computing/google-banned-its-ai-from-cracking-codes/",
+   "publisher": "Digital Trends",
+   "published": "2026-12-27",
+   "official": false
+  },
+  {
+   "id": "S3",
+   "title": "After OpenAI and Anthropic, Google locks Gemini out of code-breaking",
+   "url": "https://247wallst.com/investing/2026/12/28/after-openai-and-anthropic-google-locks-gemini-out-of-code-breaking/",
+   "publisher": "24/7 Wall St.",
+   "published": "2026-12-28",
+   "official": false
+  },
+  {
+   "id": "S4",
+   "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+   "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+   "publisher": "OpenAI",
+   "published": "2026-12-05",
+   "official": true
+  },
+  {
+   "id": "S5",
+   "title": "Anthropic bans Claude use for developing cryptographic attacks",
+   "url": "https://unite.ai/anthropic-bans-claude-use-for-developing-cryptographic-attacks",
+   "publisher": "Unite.AI",
+   "published": "2026-12-08",
+   "official": false
+  },
+  {
+   "id": "S6",
+   "title": "Usage policies",
+   "url": "https://openai.com/policies/usage-policies/",
+   "publisher": "OpenAI",
+   "published": "2026-12-17",
+   "official": true
+  },
+  {
+   "id": "S7",
+   "title": "Updates to our Usage Policy and cyber safeguards for cryptanalysis",
+   "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+   "publisher": "Anthropic",
+   "published": "2026-12-08",
+   "official": true
+  },
+  {
+   "id": "S8",
+   "title": "Supporting the U.S. government's guidance on post-quantum cryptography",
+   "url": "https://blog.google/innovation-and-ai/technology/safety-security/post-quantum-cryptography-statement/",
+   "publisher": "Google",
+   "published": "2026-12-03",
+   "official": true
+  },
+  {
+   "id": "S9",
+   "title": "Cryptography Group Calls for 'Fair and Non-Discriminatory' AI Access",
+   "url": "https://gizmodo.com/cryptography-group-calls-for-fair-and-non-discriminatory-ai-access-2000855048",
+   "publisher": "Gizmodo",
+   "published": "2026-12-21",
+   "official": false
+  }
+ ],
+ "images": [],
+ "images_none_reason": "공식 글 본문에 그림이 없고(탐색·푸터 아이콘뿐) 글자 중심 발표라 인용할 본문 그림이 없음",
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "구글이 Gemini에 건 암호 해독 안전장치는 무엇을 막고, 우리 팀의 암호 관련 업무는 어디에 걸리는가?",
+  "limitations": "Gemini를 직접 실행해 막히는 요청을 시험하지 않았다. 필터 감지 방식·제재·오탐 신고 절차·암호 문구의 정책 반영 시점은 공개되지 않았다. 회사별 영향 규모는 측정 조건이 달라 우열을 비교할 수 없다. IACR 성명은 원문이 아니라 Gizmodo 보도로 확인했다. 판단표는 공개 설명에 근거한 해석이다.",
+  "contributions": [
+   {
+    "kind": "comparison",
+    "section": "🔍 Anthropic·OpenAI의 제한과 나란히 보기",
+    "excerpt": "Anthropic은 영향 범위를 'Opus 세션의 0.006% 미만'으로 예상했지만, 구글은 '아주 구체적인 요청 소수'라고만 표현했고 수치를 내놓지 않았습니다.",
+    "source_ids": [
+     "S1",
+     "S6",
+     "S7"
+    ],
+    "added_value": "세 회사의 공식 글·정책을 같은 항목(적용 대상·막는 일·영향 규모·예외·정책 문구)으로 비교하고, 분모가 달라 우열을 단정할 수 없음을 명시"
+   },
+   {
+    "kind": "decision_guide",
+    "section": "🧭 우리 팀은 어디에 걸리나: 상황별 판단표",
+    "excerpt": "그래서 지금 막힌 요청은 정책 문서보다 구글 블로그 글의 세 가지 금지 유형과 대조하는 편이 빠릅니다.",
+    "source_ids": [
+     "S1",
+     "S2",
+     "S3"
+    ],
+    "added_value": "허용·금지 설명을 팀 업무(PQC 이식·보안 리뷰·암호 연구·증명 검증)별 영향 가능성과 첫 조치로 바꾼 해석"
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 50,
+  "confirmed": 46,
+  "removed": [
+   "12월 19일 Matthew Green의 점검에서 Carbon이 암호 해독 질문 52개 중 44개에 답함 (원자료를 열지 못하고 24/7 Wall St. 에서만 직접 확인됨)",
+   "1월 5일 전에 막힌 요청은 문서에서 근거를 찾을 수 없다 (구글은 기존 금지를 '더 분명히' 한다고 설명)",
+   "1월 5일 개정안에 암호 항목이 명시될 예정 (구글 글에 시점이 없음)",
+   "12월 27일~1월 5일 사이 '열 하루 남짓' (계산 오류)"
+  ],
+  "note": "출처 9곳을 다시 열어 대조하고 발표일 확인. OpenAI 12-17 은 이용 정책 원문, 구글 2029년은 구글 블로그, IACR 12-21 은 Gizmodo 로 교차 확인. 정정: 12-27~1-5 간격 계산 오류 삭제, 정책 반영 시점·안전장치 이유 서술 수정, 비교표에 OpenAI 추가 (Opus 검증)"
+ }
+}
