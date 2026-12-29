@@ -1,0 +1,152 @@
+{
+ "topic": "Claude Desktop 'Umber Finch' device-check module removed after teardown (SteamDB, 2026-12-28)",
+ "source_url": "https://steamdb.com/en/ai/claude-desktop-umber-finch-device-check",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "What Does Claude Actually See? (claude-risk-control-report)",
+   "url": "https://github.com/LiteLoaderCC/claude-risk-control-report",
+   "publisher": "LiteLoaderCC (unofficial research)",
+   "published": "2026-12-26",
+   "official": false
+  },
+  {
+   "id": "S2",
+   "title": "Anthropic removes Umber Finch, the device check Claude Desktop users were not told about",
+   "url": "https://steamdb.com/en/ai/claude-desktop-umber-finch-device-check",
+   "publisher": "SteamDB",
+   "published": "2026-12-28",
+   "official": false
+  },
+  {
+   "id": "S3",
+   "title": "Users Find 'Spyware' in Claude Desktop. Anthropic Calls It a Test",
+   "url": "https://decrypt.co/385700/claude-desktop-spyware-keystrokes-scan-pc-anthropic",
+   "publisher": "Decrypt",
+   "published": "2026-12-28",
+   "official": false
+  },
+  {
+   "id": "S4",
+   "title": "People are accusing Claude of spying on their computers as Anthropic removes test code to catch resellers",
+   "url": "https://www.xda-developers.com/people-are-accusing-claude-of-spying-on-their-computers-as-anthropic-removes-test-code-to-catch-resellers/",
+   "publisher": "XDA Developers",
+   "published": "2026-12-28",
+   "official": false
+  },
+  {
+   "id": "S5",
+   "title": "Claude Desktop device check test",
+   "url": "https://xenospectrum.com/en/claude-desktop-device-check-test/",
+   "publisher": "XenoSpectrum",
+   "published": "2026-12-28",
+   "official": false
+  },
+  {
+   "id": "S6",
+   "title": "Anthropic Privacy Policy",
+   "url": "https://www.anthropic.com/legal/privacy",
+   "publisher": "Anthropic",
+   "published": "2026-12-10",
+   "official": true
+  },
+  {
+   "id": "S7",
+   "title": "Claude Desktop Changelog",
+   "url": "https://claude.com/docs/cowork/claude-desktop-changelog",
+   "publisher": "Anthropic",
+   "published": "2026-12-29",
+   "official": true
+  },
+  {
+   "id": "S8",
+   "title": "LiteLoaderCC README (20.3155.2 removal notice)",
+   "url": "https://github.com/LiteLoaderCC/LiteloaderCC",
+   "publisher": "LiteLoaderCC (unofficial)",
+   "published": "2026-12-28",
+   "official": false
+  }
+ ],
+ "images": [
+  {
+   "id": "I1",
+   "image_url": "https://steamdb.com/assets/editorial/claude-desktop-umber-finch-device-check/hero.webp",
+   "page_url": "https://steamdb.com/en/ai/claude-desktop-umber-finch-device-check",
+   "caption": "Addy Osmani의 X 답변 화면 — 일부 Claude Desktop 계정 대상 테스트였고 껐다는 설명 (2026-12-27)",
+   "credit": "SteamDB / X (Addy Osmani)"
+  },
+  {
+   "id": "I2",
+   "image_url": "https://steamdb.com/assets/editorial/claude-desktop-umber-finch-device-check/policy.webp",
+   "page_url": "https://steamdb.com/en/ai/claude-desktop-umber-finch-device-check",
+   "caption": "Anthropic 개인정보처리방침의 Device and Connection Information 문단 (강조 표시는 SteamDB)",
+   "credit": "SteamDB / Anthropic"
+  }
+ ],
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "Claude Desktop 의 숨은 기기 점검은 무엇을 수집할 수 있었고, 실제로 무엇이 전송됐으며, 내 앱 버전은 해당하는가?",
+  "limitations": "직접 앱을 실행하거나 모듈을 분석하지 않았고 외부 분석·보도·방침·공식 변경 기록만 대조했다. X 게시물 원문은 읽지 못했다(SteamDB 화면 캡처와 보도 인용). 20.10192.0(12월 29일)의 파일 유무는 확인하지 못했다. 상황별 판단 기준은 해석이다.",
+  "contributions": [
+   {
+    "kind": "comparison",
+    "section": "🧩 모듈이 무엇을 볼 수 있었나: 수집 가능 항목 vs 실제 전송 항목",
+    "excerpt": "136개는 \"오프라인에서 만들어진 보고서\"이고 26개는 \"한 번의 세션에서 서버가 요구한 항목\"",
+    "source_ids": [
+     "S1",
+     "S2",
+     "S3"
+    ],
+    "added_value": "오프라인 136개 필드와 실제 세션 요청 26개의 의미를 분리해 '136개를 수집했다'와 '26개만 보냈다' 양쪽의 과장을 막는다."
+   },
+   {
+    "kind": "comparison",
+    "section": "📋 내 앱 버전은 해당하나: 빌드별 비교",
+    "excerpt": "20.3155.1은 19.39161.8보다 번호가 크지만 파일이 들어 있습니다. 앱은 더 높은 버전으로만 올라가므로",
+    "source_ids": [
+     "S2",
+     "S5",
+     "S7"
+    ],
+    "added_value": "빌드별 존재 여부와 Linux에 대한 매체별 엇갈림을 정리해 내 버전이 해당하는지, 어디까지 올려야 하는지 판단하게 한다."
+   },
+   {
+    "kind": "source_synthesis",
+    "section": "📜 개인정보처리방침과 공개된 내용의 간극",
+    "excerpt": "보안 설정, 하드웨어 키, 키 입력 횟수처럼 이번에 거론된 항목이 방침에 이름으로 나오지 않고",
+    "source_ids": [
+     "S2",
+     "S5",
+     "S6",
+     "S7"
+    ],
+    "added_value": "방침의 포괄 문구, 외부 분석 항목, 공식 변경 기록을 대조해 무엇이 고지됐고 무엇이 빠졌는지 보인다."
+   },
+   {
+    "kind": "decision_guide",
+    "section": "🧭 쓰는 사람을 위한 판단 기준",
+    "excerpt": "LiteLoaderCC는 지금은 빠졌지만 이후 버전에 다른 형태로 돌아올 수 있다고 경고했고",
+    "source_ids": [
+     "S1",
+     "S2",
+     "S4",
+     "S8"
+    ],
+    "added_value": "사용 상황별로 업데이트·보류 판단 기준을 제시(해석임을 표시)."
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 75,
+  "confirmed": 69,
+  "removed": [
+   "Windows 20.5529.0에도 들어 있다는 제보가 있다 (출처에서 확인되지 않음)",
+   "파일 크기 변화(53KB→256KB)를 기능 확대와 연결한 해설 문장",
+   "Lydia Hallie의 12월 17일 정지 증가 발언과 이번 점검을 나란히 둔 문단 (연결 근거 없음)",
+   "claude.com 변경 기록 최신 항목이 12월 22일이라는 문장 (실제 최신 12월 29일)",
+   "SteamDB·LiteLoaderCC 모두 Claude Code를 언급하지 않았다는 문장 (LiteLoaderCC는 CLI를 따로 분석함)",
+   "로그가 순환돼 흔적 점검이 어렵다는 경고 문단 (출처에서 확인되지 않음)"
+  ],
+  "note": "SteamDB·Decrypt 원문 HTML, LiteLoaderCC 저장소 2곳(커밋 날짜·README·증거 파일), Claude Desktop 공식 변경 기록 원문을 다시 열어 대조하고 XDA·XenoSpectrum·개인정보처리방침은 WebFetch로 재확인. 엇갈린 분석 공개일은 저장소 첫 커밋(12월 26일), Linux 포함 여부는 XenoSpectrum의 패키지 확인과 LiteLoaderCC 안내문으로 정리 (Opus 검증)"
+ }
+}
