@@ -1,0 +1,149 @@
+{
+ "topic": "Trump says he won't sign AI chip export bill (Export Controls Modernization Act of 2026) but will let it move forward (NBC News, 2026-12-27)",
+ "source_url": "https://www.nbcnews.com/politics/white-house/trump-wont-sign-ai-chip-export-bill-unanimously-passed-cong-rcna616142",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Trump won't sign AI chip export bill unanimously passed by Congress",
+   "url": "https://www.nbcnews.com/politics/white-house/trump-wont-sign-ai-chip-export-bill-unanimously-passed-cong-rcna616142",
+   "publisher": "NBC News",
+   "published": "2026-12-27",
+   "official": false
+  },
+  {
+   "id": "S2",
+   "title": "Trump warns Republicans that chip export bill would make attack on Taiwan 'inevitable'",
+   "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+   "publisher": "TechCrunch",
+   "published": "2026-12-27",
+   "official": false
+  },
+  {
+   "id": "S3",
+   "title": "S. 6088 (ENR) - Export Controls Modernization Act of 2026",
+   "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm",
+   "publisher": "U.S. Government Publishing Office",
+   "published": "2026-12-22",
+   "official": true
+  },
+  {
+   "id": "S4",
+   "title": "Trump Pushes Back Against China Semiconductor Export Control Bill, Claims 'Chinese Attack on Taiwan Is Inevitable'",
+   "url": "https://view.asiae.co.kr/en/article/2026122806140934509",
+   "publisher": "The Asia Business Daily",
+   "published": "2026-12-28",
+   "official": false
+  },
+  {
+   "id": "S5",
+   "title": "China weighs broader rare earth export curbs in showdown over U.S. chip bill, sources say: Reuters exclusive",
+   "url": "https://bnnbloomberg.ca/business/international/2026/12/23/china-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say-reuters-exclusive/",
+   "publisher": "Reuters (BNN Bloomberg)",
+   "published": "2026-12-23",
+   "official": false
+  },
+  {
+   "id": "S6",
+   "title": "Trump says he won't sign chip export control bill but will let it become law",
+   "url": "https://abcnews.com/Politics/trump-sign-chip-export-control-bill-become-law/story?id=139199507",
+   "publisher": "ABC News",
+   "published": "2026-12-27",
+   "official": false
+  },
+  {
+   "id": "S7",
+   "title": "Cotton Bill to Tighten Chip Export Controls Passes Senate",
+   "url": "https://www.cotton.senate.gov/news/press-releases/cotton-bill-to-tighten-chip-export-controls-passes-senate/",
+   "publisher": "Sen. Tom Cotton",
+   "published": "2026-12-20",
+   "official": true
+  },
+  {
+   "id": "S8",
+   "title": "China vows 'resolute countermeasures' if Trump signs bill curbing its access to US AI chips",
+   "url": "https://www.jpost.com/business-and-innovation/article-919360",
+   "publisher": "The Jerusalem Post",
+   "published": "2026-12-25",
+   "official": false
+  },
+  {
+   "id": "S9",
+   "title": "The Constitution of the United States: A Transcription",
+   "url": "https://www.archives.gov/founding-docs/constitution-transcript",
+   "publisher": "U.S. National Archives",
+   "published": "2015-11-04",
+   "official": true
+  },
+  {
+   "id": "S10",
+   "title": "In U-Turn, Trump Says He Will Not Sign Chip Export Control Bill",
+   "url": "https://gizmodo.com/in-u-turn-trump-says-he-will-not-sign-chip-export-control-bill-2000856846",
+   "publisher": "Gizmodo",
+   "published": "2026-12-27",
+   "official": false
+  }
+ ],
+ "images": [],
+ "images_none_reason": "공식 출처(법안 최종본·헌법 전문·상원의원 보도자료)는 글자 문서라 내용과 관련된 본문 그림이 없고, 언론 기사의 사진은 통신사 보도 사진이라 쓰지 않음",
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "대통령이 서명하지 않아도 왜 법이 되고, 법이 되면 무엇이 언제부터 바뀌나",
+  "limitations": "Axios 원문·대통령 소셜미디어 원글·congress.gov 는 직접 읽지 못해 매체 인용에 의존. 시한과 마감일은 보도된 전달일·조문 일수에 따른 단순 계산으로 법률 해석이 아님. 2027년 1월 1일 성립은 가정. 직접 실행·실측 없음.",
+  "contributions": [
+   {
+    "kind": "calculation",
+    "section": "🧮 시한이 매체마다 다른 이유: 10일을 직접 세어 보면",
+    "excerpt": "그 날짜로 세면 1월 2일이 됩니다. 두 날짜의 차이는 전달일을 다르게 본 데서 나온 것으로 풀이됩니다.",
+    "source_ids": [
+     "S1",
+     "S9",
+     "S10"
+    ],
+    "added_value": "헌법의 '일요일 제외 10일'을 전달일별로 직접 세어 매체 간 하루 차이를 설명"
+   },
+   {
+    "kind": "source_synthesis",
+    "section": "⏱ 법이 된 뒤의 시간표: 바로 바뀌는 것과 기다려야 하는 것",
+    "excerpt": "'1월 1일에 모든 것이 바뀐다'는 이해는 정확하지 않습니다. 아래 표는 조문의 일수를",
+    "source_ids": [
+     "S1",
+     "S3"
+    ],
+    "added_value": "보도된 성립 시점과 최종본의 조항별 기한을 연결해 날짜 시간표로 환산"
+   },
+   {
+    "kind": "comparison",
+    "section": "🗣 24일과 27일 발언, 무엇이 바뀌고 무엇이 그대로인가",
+    "excerpt": "바뀐 것은 서명 여부이고, 거부권을 쓰지 않는다는 결론은 그대로입니다.",
+    "source_ids": [
+     "S1",
+     "S6"
+    ],
+    "added_value": "두 발언을 서명·거부권·법 성립 결과로 나눠 같은 기준으로 비교"
+   },
+   {
+    "kind": "decision_guide",
+    "section": "🧭 내 상황에서는 무엇부터 확인할까요",
+    "excerpt": "고객의 본사·최종 모회사가 우려국인지 연산량 기준을 담은 규정(60일)",
+    "source_ids": [
+     "S3"
+    ],
+    "added_value": "조문의 적용 대상과 기한을 독자 상황별 확인 순서로 정리"
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 73,
+  "confirmed": 73,
+  "removed": [
+   "12월 23일 시점에 네덜란드·일본·유럽 정부의 공식 반응이 보도되지 않았다는 문장과 '반응이 시간이 지나며 나온 것'이라는 해석(출처에 없고 로이터 12-23 보도와 어긋남)",
+   "메시지 전문은 공개되지 않았다는 문장(Axios가 전문을 입수했다는 보도와 어긋남)",
+   "24일 발언이 매체마다 다르게 요약됐을 가능성이라는 추정(NBC 인터뷰에 두 발언이 모두 있어 수정)",
+   "'올해 말'과 '1월 1일'은 같은 마감이라는 추정(헌법 10일 규정 계산으로 대체)",
+   "S.6088과 Export Controls Modernization Act가 같은 법인지 확인하지 못했다는 문장(최종본으로 같은 법안임을 확인해 수정)",
+   "세부 시행 시점이 자료에 없다는 문장(최종본 기한으로 대체)",
+   "AI가 작성한 Unite.AI 기사 2건에만 의존한 문장"
+  ],
+  "note": "출처 10개를 다시 열어 문장별 대조. 법 조항은 정부출판국 S.6088 최종본(ENR)으로, 희토류는 로이터 전재 기사로, 시한은 헌법 원문과 날짜 계산으로 확인. 발표일은 페이지·메타데이터 날짜와 대조 (Opus 검증)"
+ }
+}
