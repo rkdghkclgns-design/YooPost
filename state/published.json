@@ -12576,5 +12576,29 @@
    "https://www.rescana.com/post/bytedance-ui-tars-desktop-cve-2026-81735-mcp-servers-unauthenticated-command-execution-restrict-access-now"
   ],
   "draft_id": "20261230_072754_5"
+ },
+ {
+  "date": "2026-12-30",
+  "title": "🏛 2027년 1월 1일 미국 AI 규정 4곳 시행, 일리노이·뉴욕·콜로라도 중 우리 팀은 어디에 걸리나",
+  "topic": "New AI guardrails and pet-custody disputes top a list of new laws taking effect in US states (AP, 2026-12-28) — 2027-01-01 시행 일리노이·뉴욕·콜로라도 AI 규정",
+  "category": "AI 인사이트",
+  "source_url": "https://www.wral.com/news/ap/fa720-new-ai-guardrails-and-pet-custody-disputes-top-a-list-of-new-laws-taking-effect-in-us-states/",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/12/2027-1-1-ai-4.html"
+  },
+  "sources": [
+   "https://www.wral.com/news/ap/fa720-new-ai-guardrails-and-pet-custody-disputes-top-a-list-of-new-laws-taking-effect-in-us-states/",
+   "https://www.aiaffairs.com/government/four-us-states-ai-laws-january-2027/",
+   "https://leg.colorado.gov/bills/SB26-189",
+   "https://nyassembly.gov/leg/?Text=Y&bn=S08828&term=2025",
+   "https://www.skadden.com/insights/publications/2026/07/illinois-enacts-ai-safety-law-becoming-first-state",
+   "https://www.dfs.ny.gov/digit/Frontier-Developers",
+   "https://www.lw.com/en/insights/illinois-joins-growing-state-level-effort-to-regulate-frontier-ai-with-new-safety-measures-act",
+   "https://dwt.com/blogs/artificial-intelligence-law-advisor/2026/07/illinois-frontier-ai-safety-law",
+   "https://www.mofo.com/resources/insights/260715-illinois-raises-the-bar-on-frontier-ai-what-developers-need-to-know",
+   "https://ogletree.com/insights-resources/blog-posts/colorado-ai-rules-take-effect-january-14-2027-amid-ag-concerns/",
+   "https://www.akerman.com/en/perspectives/colorado-adopts-automated-decision-making-technology-rules-is-your-business-covered.html"
+  ],
+  "draft_id": "20261230_073325_6"
  }
 ]
