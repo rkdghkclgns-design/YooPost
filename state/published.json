@@ -12517,5 +12517,24 @@
    "https://github.com/LiteLoaderCC/LiteloaderCC"
   ],
   "draft_id": "20261230_070604_2"
+ },
+ {
+  "date": "2026-12-30",
+  "title": "🤖 Gamma-Zero γ₀, 휴머노이드 실제 G1 75%의 속사정: 40회 시험과 미지 과제 점수를 같이 읽기",
+  "topic": "Gamma-Zero (γ0): A Coarse-to-Fine World-Action Model for Humanoid Loco-Manipulation (arXiv 2612.44265, 2026-12-28) / Hugging Face Papers·AI Weekly 보도",
+  "category": "AI 논문 분석",
+  "source_url": "https://arxiv.org/abs/2612.44265",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/12/gamma-zero-g1-75-40.html"
+  },
+  "sources": [
+   "https://arxiv.org/abs/2612.44265",
+   "https://huggingface.co/papers/2612.44265",
+   "https://aiweekly.co/alerts/gamma-robotics-65b-hits-75-on-real-unitree-g1-chores",
+   "https://arxiv.org/html/2612.44265v1",
+   "https://huggingface.co/GammaRobotics/Gamma-Zero",
+   "https://raw.githubusercontent.com/Gamma-Robot/Gamma-Zero/main/README.md"
+  ],
+  "draft_id": "20261230_071343_3"
  }
 ]
