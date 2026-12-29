@@ -18,7 +18,12 @@
      "reason": "요청 카테고리와 결과가 맞지 않습니다"
     }
    ],
-   "next_retry_at": "2026-12-30T09:41:35+09:00"
+   "next_retry_at": "2026-12-30T09:41:35+09:00",
+   "last_notified": {
+    "result": "failed",
+    "kind": "result_invalid",
+    "note": "요청 카테고리와 결과가 맞지 않습니다"
+   }
   }
  },
  "lease": {},
