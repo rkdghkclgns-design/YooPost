@@ -12559,5 +12559,22 @@
    "https://gizmodo.com/in-u-turn-trump-says-he-will-not-sign-chip-export-control-bill-2000856846"
   ],
   "draft_id": "20261230_071927_4"
+ },
+ {
+  "date": "2026-12-30",
+  "title": "🔒 UI-TARS MCP 서버 CVSS 10.0, 수정은 GitHub에만: 우리 팀은 무엇부터 점검할까",
+  "topic": "TARS Wars: Exploited CVSS 10 Vulnerability in ByteDance's AI Agent Exposes Hundreds of Thousands (Pluto Security, 2026-12-28) / The Hacker News 2026-12-29",
+  "category": "AI 보안",
+  "source_url": "https://pluto.security/blog/cvss-10-in-bytedance/",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/12/ui-tars-mcp-cvss-100-github.html"
+  },
+  "sources": [
+   "https://pluto.security/blog/cvss-10-in-bytedance/",
+   "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
+   "https://www.vulncheck.com/advisories/ui-tars-desktop-agent-infra-mcp-servers-bind-every-interface-without-authentication-exposing-arbitrary-command-execution",
+   "https://www.rescana.com/post/bytedance-ui-tars-desktop-cve-2026-81735-mcp-servers-unauthenticated-command-execution-restrict-access-now"
+  ],
+  "draft_id": "20261230_072754_5"
  }
 ]
