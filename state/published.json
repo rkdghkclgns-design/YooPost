@@ -12496,5 +12496,26 @@
    "https://supple.kr/news/cmxs8esdunlxdsz9u77tjsh8q"
   ],
   "draft_id": "20261229_074846_7"
+ },
+ {
+  "date": "2026-12-30",
+  "title": "🔍 Claude Desktop 숨은 기기 점검 'Umber Finch': 무엇을 볼 수 있었고 내 앱 버전은 해당할까",
+  "topic": "Claude Desktop 'Umber Finch' device-check module removed after teardown (SteamDB, 2026-12-28)",
+  "category": "AI 도구",
+  "source_url": "https://steamdb.com/en/ai/claude-desktop-umber-finch-device-check",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/12/claude-desktop-umber-finch.html"
+  },
+  "sources": [
+   "https://github.com/LiteLoaderCC/claude-risk-control-report",
+   "https://steamdb.com/en/ai/claude-desktop-umber-finch-device-check",
+   "https://decrypt.co/385700/claude-desktop-spyware-keystrokes-scan-pc-anthropic",
+   "https://www.xda-developers.com/people-are-accusing-claude-of-spying-on-their-computers-as-anthropic-removes-test-code-to-catch-resellers/",
+   "https://xenospectrum.com/en/claude-desktop-device-check-test/",
+   "https://www.anthropic.com/legal/privacy",
+   "https://claude.com/docs/cowork/claude-desktop-changelog",
+   "https://github.com/LiteLoaderCC/LiteloaderCC"
+  ],
+  "draft_id": "20261230_070604_2"
  }
 ]
