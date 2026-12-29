@@ -1,0 +1,111 @@
+{
+ "topic": "TARS Wars: Exploited CVSS 10 Vulnerability in ByteDance's AI Agent Exposes Hundreds of Thousands (Pluto Security, 2026-12-28) / The Hacker News 2026-12-29",
+ "source_url": "https://pluto.security/blog/cvss-10-in-bytedance/",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "TARS Wars: Exploited CVSS 10 Vulnerability in ByteDance's AI Agent Exposes Hundreds of Thousands",
+   "url": "https://pluto.security/blog/cvss-10-in-bytedance/",
+   "publisher": "Pluto Security",
+   "published": "2026-12-28",
+   "official": true
+  },
+  {
+   "id": "S2",
+   "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
+   "publisher": "The Hacker News",
+   "published": "2026-12-29",
+   "official": false
+  },
+  {
+   "id": "S3",
+   "title": "UI-TARS-desktop @agent-infra MCP Servers Bind Every Interface Without Authentication (CVE-2026-81735)",
+   "url": "https://www.vulncheck.com/advisories/ui-tars-desktop-agent-infra-mcp-servers-bind-every-interface-without-authentication-exposing-arbitrary-command-execution",
+   "publisher": "VulnCheck",
+   "published": "2026-08-27",
+   "official": true
+  },
+  {
+   "id": "S4",
+   "title": "ByteDance UI-TARS-desktop CVE-2026-81735 MCP Servers Unauthenticated Command Execution",
+   "url": "https://www.rescana.com/post/bytedance-ui-tars-desktop-cve-2026-81735-mcp-servers-unauthenticated-command-execution-restrict-access-now",
+   "publisher": "Rescana",
+   "published": "2026-12-26",
+   "official": false
+  }
+ ],
+ "images": [
+  {
+   "id": "I1",
+   "image_url": "https://pluto.security/wp-content/uploads/2026/12/ui-tars-fixed-on-github-not-on-npm.png",
+   "page_url": "https://pluto.security/blog/cvss-10-in-bytedance/",
+   "caption": "신고에서 오늘까지: GitHub에서는 2026-07-01 기본값이 로컬호스트로 돌아왔지만 npm에서는 2025-06-24 이후 전체 인터페이스 그대로",
+   "credit": "Pluto Security"
+  },
+  {
+   "id": "I2",
+   "image_url": "https://pluto.security/wp-content/uploads/2026/12/ui-tars-one-request-to-shell.png",
+   "page_url": "https://pluto.security/blog/cvss-10-in-bytedance/",
+   "caption": "두 결함의 성격과 노출 조건: 인증 없는 요청이 mcp-http-server를 거쳐 run_command로 이어지는 구조 다이어그램",
+   "credit": "Pluto Security"
+  },
+  {
+   "id": "I3",
+   "image_url": "https://pluto.security/wp-content/uploads/2026/12/ui-tars-dns-rebinding.png",
+   "page_url": "https://pluto.security/blog/cvss-10-in-bytedance/",
+   "caption": "두 결함의 성격과 노출 조건: 로컬호스트 서버도 DNS 리바인딩으로 닿을 수 있음을 보여 주는 개념도와 브라우저별 차단 결과",
+   "credit": "Pluto Security"
+  }
+ ],
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "UI-TARS MCP 서버 취약점 보도를 보고, 내 환경이 위험한지 어떤 순서로 확인하고 어떤 조건에서 멈춰야 하는가?",
+  "limitations": "직접 서버를 실행하거나 취약점을 재현하지 않았고, 공개된 보고서·보도만 대조했다. ByteDance 공식 입장·피해 규모는 확인하지 못했다. 일수·평균 계산은 단순 산술이며 내려받기 수는 중복·자동화 설치를 구분하지 못한다.",
+  "contributions": [
+   {
+    "kind": "calculation",
+    "section": "📅 신고에서 오늘까지: 날짜로 보는 공백",
+    "excerpt": "직접 계산해 보면, 수정이 GitHub에 병합된 2026-07-01부터 오늘(2026-12-30)까지는",
+    "source_ids": [
+     "S1",
+     "S2"
+    ],
+    "added_value": "출처의 연표 날짜로 수정 공백 일수를 계산하고 다운로드 수의 일평균을 가정과 함께 제시"
+   },
+   {
+    "kind": "source_synthesis",
+    "section": "🔗 보도가 엇갈리는 부분 읽기",
+    "excerpt": "Rescana가 글을 쓸 때 VulnCheck 권고 페이지에는 KEV 등재 문구가 없었지만, 이번에 다시 열어 본 같은 페이지에는 VulnCheck KEV에 들어 있다고 적혀 있습니다",
+    "source_ids": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ],
+    "added_value": "VulnCheck KEV와 CISA KEV·SSVC 서술을 확인 시점까지 대조해 '악용 중' 표현의 근거를 구분"
+   },
+   {
+    "kind": "decision_guide",
+    "section": "⚖ 상황별 선택 기준: 쓰지 말아야 할 때와 써도 될 때",
+    "excerpt": "아래 표는 출처의 권고를 상황별로 다시 묶은 해석이며, 위험 평가를 대신하지 않습니다",
+    "source_ids": [
+     "S1",
+     "S3",
+     "S4"
+    ],
+    "added_value": "전송 방식·노출 범위별 대응 기준표"
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 64,
+  "confirmed": 64,
+  "removed": [
+   "'한 민간 목록이 악용을 기록했고 정부 목록에는 아직 없다'가 정확한 요약이라는 문장 (카나리 관측 근거·확인 시점을 넣어 교체)",
+   "The Hacker News도 ByteDance가 두 신고에 응답하지 않았다고 전했다는 서술 (해당 기사에 없음, Pluto Security 설명으로 한정)",
+   "내려받기 수가 미러를 걸러내지 않은 값이라는 단정 (출처에 없음)"
+  ],
+  "note": "출처 4개를 모두 다시 열어(HTTP 200) 원문과 대조. 게시일 4건 일치. npm 레지스트리에서 최신 버전 1.2.29·1.2.29·1.2.4와 의존 버전을, npm 다운로드 API에서 11,481·12,721건을 직접 확인. 일수 182·205·121일과 평균 200.0건/일 재계산. 인용 이미지 3개는 내려받아 PNG(가로 1920px)로 확인. claims·confirmed는 수정 후 최종 원고 기준 (Opus 검증)"
+ }
+}
