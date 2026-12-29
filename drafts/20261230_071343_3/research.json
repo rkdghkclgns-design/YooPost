@@ -1,0 +1,128 @@
+{
+ "topic": "Gamma-Zero (γ0): A Coarse-to-Fine World-Action Model for Humanoid Loco-Manipulation (arXiv 2612.44265, 2026-12-28) / Hugging Face Papers·AI Weekly 보도",
+ "source_url": "https://arxiv.org/abs/2612.44265",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Gamma-Zero (γ0): A Coarse-to-Fine World-Action Model for Humanoid Loco-Manipulation",
+   "url": "https://arxiv.org/abs/2612.44265",
+   "publisher": "arXiv",
+   "published": "2026-12-28",
+   "official": true
+  },
+  {
+   "id": "S2",
+   "title": "A Coarse-to-Fine World-Action Model for Humanoid Loco-Manipulation (Gamma-Zero, γ0) — Hugging Face Papers",
+   "url": "https://huggingface.co/papers/2612.44265",
+   "publisher": "Hugging Face",
+   "published": "2026-12-28",
+   "official": false
+  },
+  {
+   "id": "S3",
+   "title": "Gamma Robotics' 6.5B γ₀ hits 75% on real Unitree G1 chores",
+   "url": "https://aiweekly.co/alerts/gamma-robotics-65b-hits-75-on-real-unitree-g1-chores",
+   "publisher": "AI Weekly",
+   "published": "2026-12-29",
+   "official": false
+  },
+  {
+   "id": "S4",
+   "title": "Gamma-Zero (γ0) arXiv HTML 전문 (v1)",
+   "url": "https://arxiv.org/html/2612.44265v1",
+   "publisher": "arXiv",
+   "published": "2026-12-28",
+   "official": true
+  },
+  {
+   "id": "S5",
+   "title": "GammaRobotics/Gamma-Zero 모델 카드",
+   "url": "https://huggingface.co/GammaRobotics/Gamma-Zero",
+   "publisher": "Hugging Face (Gamma Robotics)",
+   "published": "2026-12-28",
+   "official": true
+  },
+  {
+   "id": "S6",
+   "title": "Gamma-Zero 공식 저장소 README",
+   "url": "https://raw.githubusercontent.com/Gamma-Robot/Gamma-Zero/main/README.md",
+   "publisher": "GitHub (Gamma-Robot)",
+   "published": "2026-12-28",
+   "official": true
+  }
+ ],
+ "images": [
+  {
+   "id": "I1",
+   "image_url": "https://arxiv.org/html/2612.44265v1/gamma0_method_overview.png",
+   "page_url": "https://arxiv.org/html/2612.44265v1",
+   "caption": "세 단계(System 2·1·0) 구조와 상호작용 매개 어텐션 개요 (논문 Figure 2)",
+   "credit": "Gamma-Zero 저자 (arXiv 2612.44265)"
+  },
+  {
+   "id": "I2",
+   "image_url": "https://arxiv.org/html/2612.44265v1/gamma0_real_robot_tasks.png",
+   "page_url": "https://arxiv.org/html/2612.44265v1",
+   "caption": "실제 Unitree G1 40회 시험의 가정 과제 롤아웃 (논문 Figure 5)",
+   "credit": "Gamma-Zero 저자 (arXiv 2612.44265)"
+  }
+ ],
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "로봇 논문의 실제 로봇 성공률 75%는 시험 횟수·미지 조건 점수·어블레이션과 함께 읽으면 어디까지 믿을 수 있나?",
+  "limitations": "논문 표의 수치를 재계산·비교한 해석이며 공개 코드를 직접 실행·재현한 결과가 아니다. 벤치마크마다 비교 대상이 달라 벤치마크를 가로지르는 순위는 매기지 않았다.",
+  "contributions": [
+   {
+    "kind": "calculation",
+    "section": "🤖 실제 Unitree G1 40회 시험: 숫자를 쪼개 보기",
+    "excerpt": "과제당 10회이므로 한 번의 성공이 과제 점수 10%포인트, 전체 점수로는 2.5%포인트입니다.",
+    "source_ids": [
+     "S1",
+     "S4"
+    ],
+    "added_value": "40회 시험에서 1회가 전체 점수 2.5%포인트임을 계산해 75% 대 52.5%(9회 차이)의 크기를 해석"
+   },
+   {
+    "kind": "comparison",
+    "section": "📊 시뮬레이션 벤치마크: 앞서지만 격차는 작다",
+    "excerpt": "전체 점수의 우위는 **본 과제(seen)에서 얻은 4.9포인트**가 이끌었고, **처음 보는 과제에서는 오히려 1.7포인트 뒤처집니다.**",
+    "source_ids": [
+     "S1",
+     "S4"
+    ],
+    "added_value": "본 과제·미지 과제·미지 장면을 나누고 과제 수로 가중해 헤드라인 우위가 일반화 우위가 아님을 보임"
+   },
+   {
+    "kind": "calculation",
+    "section": "📚 학습 데이터와 연산량: 사람 영상이 대부분",
+    "excerpt": "계산해 보면 전신 동작 데이터는 전체 11,030시간 중 1,030시간으로 **약 9.3%**(1,030÷11,030)입니다.",
+    "source_ids": [
+     "S4"
+    ],
+    "added_value": "데이터 시간표에서 전신 데이터 비중을 계산"
+   },
+   {
+    "kind": "source_synthesis",
+    "section": "🧪 어떤 팀이 참고하고, 어떤 팀은 기다려야 하나",
+    "excerpt": "즉 외부에서 다시 확인하기 쉬운 숫자는 시뮬레이션 점수이고, 헤드라인인 75%는 논문의 보고에 기대야 합니다.",
+    "source_ids": [
+     "S4",
+     "S5",
+     "S6"
+    ],
+    "added_value": "논문의 실제 로봇 수치와 저장소·모델 카드의 공개 범위를 연결해 외부에서 재확인 가능한 숫자를 구분"
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 133,
+  "confirmed": 129,
+  "removed": [
+   "프로젝트 페이지·코드 저장소 링크가 없다는 문장(요약·데이터·판단표·FAQ·맺음말) — 논문에 링크가 있어 공개 범위 설명으로 교체",
+   "자체 수집 데이터가 '비공개'라는 단정 — 공개 안내가 없다는 표현으로 교체",
+   "AI Weekly가 40회 표본·신뢰구간 부재를 짚었다는 문장 — 기사에 없음",
+   "AI Weekly가 스스로 추측이라고 밝혔다는 문장 — 기사에 없음"
+  ],
+  "note": "arXiv HTML 전문(표 1~4·결론까지)·초록, Hugging Face Papers, AI Weekly, 모델 카드, 저장소 README를 다시 열어 대조하고 계산값을 재계산. 집계 단위: 사실을 담은 문장과 표의 행(반복 포함), claims는 빼거나 교체한 4건 포함 (Opus 검증)"
+ }
+}
