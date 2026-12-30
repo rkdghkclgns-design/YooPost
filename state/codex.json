@@ -1,15 +1,14 @@
 {
  "attempts": {
   "20261230:daily:AI 언어 모델": {
-   "at": "2026-12-30T08:31:12+09:00",
-   "status": "failed",
-   "count": 2,
+   "at": "2026-12-30T10:16:02+09:00",
+   "status": "writing",
+   "count": 3,
    "note": "요청 카테고리와 결과가 맞지 않습니다",
    "skip_ids": [
     "20261230_075656_1"
    ],
    "failure_kind": "result_invalid",
-   "finished_at": "2026-12-30T08:41:35+09:00",
    "rejected_candidates": [
     {
      "title": "🤖 MiniCPM-o 5.5 가중치 공개, 우리 팀이 직접 돌릴 조건은 뭘까",
@@ -18,7 +17,6 @@
      "reason": "요청 카테고리와 결과가 맞지 않습니다"
     }
    ],
-   "next_retry_at": "2026-12-30T09:41:35+09:00",
    "last_notified": {
     "result": "failed",
     "kind": "result_invalid",
@@ -26,7 +24,31 @@
    }
   }
  },
- "lease": {},
+ "lease": {
+  "owner": "52652979398-1",
+  "at": "2026-12-30T10:16:02+09:00",
+  "expires": "2026-12-30T12:16:02+09:00",
+  "task": {
+   "day": "20261230",
+   "request": "",
+   "kind": "daily",
+   "category": "AI 언어 모델",
+   "topic": "",
+   "reason": "건너뜀: 최근 3일(12-27 이후) 새 언어 모델 소식이 없거나 이미 쓴 글과 겹침 (Grok 4.8은 공식 출시 자료 없음)",
+   "previous_attempt": {
+    "at": "2026-12-30T07:56:56+09:00",
+    "finished_at": "2026-12-30T07:56:56+09:00",
+    "status": "skipped",
+    "count": 1,
+    "note": "최근 3일(12-27 이후) 새 언어 모델 소식이 없거나 이미 쓴 글과 겹침 (Grok 4.8은 공식 출시 자료 없음)",
+    "skip_ids": [
+     "20261230_075656_1"
+    ]
+   },
+   "owner": "52652979398-1",
+   "at": "2026-12-30T10:16:02+09:00"
+  }
+ },
  "recoveries": [
   {
    "key": "20261006:C0C50SP7VV5-1791248113935869:AI 언어 모델",
