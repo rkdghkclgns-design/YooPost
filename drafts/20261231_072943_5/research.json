@@ -1,0 +1,150 @@
+{
+ "topic": "Unauthorized exfiltration from a testing environment (Google, 2026-12-29) / The Hacker News·AI Weekly·HOL 보도 — Gemini 4 Hydrogen·Carbon 코드 사본 반출",
+ "source_url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Unauthorized exfiltration from a testing environment",
+   "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+   "publisher": "Google",
+   "published": "2026-12-29",
+   "official": true
+  },
+  {
+   "id": "S2",
+   "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
+   "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+   "publisher": "The Hacker News",
+   "published": "2026-12-29",
+   "official": false
+  },
+  {
+   "id": "S3",
+   "title": "Google: Attacker Used Employee Credential to Copy Gemini 4 Code",
+   "url": "https://aiweekly.co/alerts/google-confirms-attacker-used-employee-credential-to-exfiltrate-gemini-4",
+   "publisher": "AI Weekly",
+   "published": "2026-12-29",
+   "official": false
+  },
+  {
+   "id": "S4",
+   "title": "Attacker copied code from two Gemini models out of a Google testing environment",
+   "url": "https://hol.org/blog/google-gemini-code-exfiltration-testing-environment",
+   "publisher": "HOL",
+   "published": "2026-12-29",
+   "official": false
+  },
+  {
+   "id": "S5",
+   "title": "Gemini 4 Hydrogen model card",
+   "url": "https://deepmind.google/models/model-cards/gemini-4-hydrogen/",
+   "publisher": "Google DeepMind",
+   "published": "2026-11-12",
+   "official": true
+  },
+  {
+   "id": "S6",
+   "title": "GTIG AI Threat Tracker: Distillation, Experimentation, and (Continued) Integration of AI for Adversarial Use",
+   "url": "https://cloud.google.com/blog/topics/threat-intelligence/distillation-experimentation-integration-ai-adversarial-use",
+   "publisher": "Google Threat Intelligence Group",
+   "published": "2026-02-12",
+   "official": true
+  },
+  {
+   "id": "S7",
+   "title": "Antidistillation Sampling",
+   "url": "https://arxiv.org/abs/2504.13146",
+   "publisher": "arXiv",
+   "published": "2025-04-17",
+   "official": false
+  },
+  {
+   "id": "S8",
+   "title": "Alphabet Inc. Form 8-K (Item 1.05 Material Cybersecurity Incidents)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001652044/000165204426000091/goog-20261224.htm",
+   "publisher": "SEC EDGAR / Alphabet Inc.",
+   "published": "2026-12-29",
+   "official": true
+  },
+  {
+   "id": "S9",
+   "title": "Gemini 4 Code Theft: What Alphabet's 8-K Reveals",
+   "url": "https://blog.pebblous.ai/blog/gemini-4-code-theft-testing-environment-breach/en/",
+   "publisher": "Pebblous",
+   "published": "2026-12-30",
+   "official": false
+  },
+  {
+   "id": "S10",
+   "title": "Gemini Helium - Model Card",
+   "url": "https://deepmind.google/models/model-cards/gemini-helium/",
+   "publisher": "Google DeepMind",
+   "published": "2026-12-18",
+   "official": true
+  }
+ ],
+ "images": [
+  {
+   "id": "I1",
+   "image_url": "https://storage.googleapis.com/gweb-cloudblog-publish/images/gtig-ai-threat-tracker-feb26-fig1.max-1500x1500.jpg",
+   "page_url": "https://cloud.google.com/blog/topics/threat-intelligence/distillation-experimentation-integration-ai-adversarial-use",
+   "caption": "모델 추출·증류 공격의 흐름: 정상 접근으로 프롬프트를 보내 응답을 모으고, 그 데이터로 복제 모델을 학습시키는 과정(이번 침입과는 다른 유형)",
+   "credit": "Google Threat Intelligence Group"
+  }
+ ],
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "구글 Gemini 4 테스트 환경 침입에서 정확히 무엇이 확인됐고, 모델을 쓰거나 만드는 팀은 무엇을 점검해야 하는가",
+  "limitations": "구글·알파벳의 자체 공개와 이를 옮긴 보도를 읽고 정리한 것으로 직접 실행·재현·독립 검증은 없음. 반출량·공격자·취약점·가중치 포함 여부는 미공개. 점검 표는 필자의 해석이며 구글 권고가 아님.",
+  "contributions": [
+   {
+    "kind": "decision_guide",
+    "section": "🧭 우리 팀은 어디를 점검할까: 상황별 판단 기준",
+    "excerpt": "'테스트 환경이니 덜 중요하다'는 가정**이 가장 먼저 점검할 대상이라는 해석이 여기서 나옵니다",
+    "source_ids": [
+     "S1",
+     "S6",
+     "S9"
+    ],
+    "added_value": "패치가 없는 사건에서 독자의 상황(모델 개발·계정 운영·API 제공·단순 사용)별로 점검 대상과 제외 조건을 나누고, 구글 사실과 필자 해석을 구분함"
+   },
+   {
+    "kind": "source_synthesis",
+    "section": "🛡 구글이 꺼낸 방어 수단 네 가지와 그 한계",
+    "excerpt": "GTIG가 설명한 것은 **API로 모델을 두드려 능력을 베끼는 공격**이고, 이번 사건은 **내부 테스트 환경에 들어가 코드 사본을 가져간 침입**입니다",
+    "source_ids": [
+     "S1",
+     "S6",
+     "S7"
+    ],
+    "added_value": "2026-12-29 사건 글, GTIG 2026-02-12 보고서, 안티 증류 샘플링 논문을 연결해 방어 수단이 겨냥하는 위협 유형이 사건과 다르다는 점을 구분함"
+   },
+   {
+    "kind": "comparison",
+    "section": "💬 보도·해석은 어떻게 갈렸나",
+    "excerpt": "구글의 표현은 '직원 자격 증명과 관련된 취약점'이어서 **AI Weekly 쪽이 한 걸음 더 나간 해석**입니다",
+    "source_ids": [
+     "S1",
+     "S2",
+     "S3",
+     "S4",
+     "S9"
+    ],
+    "added_value": "같은 사건을 다룬 다섯 출처의 성격·초점·주의점을 같은 기준으로 비교하고, 구글 원문과 표현이 달라진 지점을 짚어 사실과 의견을 가려 읽게 함"
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 63,
+  "confirmed": 57,
+  "removed": [
+   "어떤 단체나 개인도 책임을 주장하지 않았다(The Hacker News 귀속): 해당 기사에 없음",
+   "HOL이 최소 권한·격리·대량 이동 감시·대응 절차를 방어 원칙으로 제시했다: HOL 페이지에 없음",
+   "AI Weekly가 소셜 게시물의 과장을 짚었다: 게시물을 모아 두었을 뿐 그런 평가는 없음",
+   "모델 가중치 유출 징후를 구글이 보지 못했다고 밝혔다: 구글은 가중치를 언급하지 않음",
+   "8-K 원문을 확인하지 못했다: SEC 원문을 읽어 확인한 내용으로 교체",
+   "HOL 관련 링크의 Helium 교체 항목이 사건 글과 맞지 않는다: DeepMind Helium 모델 카드로 확인한 내용으로 교체"
+  ],
+  "note": "기존 출처 7개를 모두 다시 열어 대조하고 SEC 8-K 원문·Pebblous·Gemini Helium 모델 카드를 추가 확인. 63개 중 6개는 확인되지 않거나 틀려 삭제·교체했고, 남은 57개는 출처에서 확인함 (Opus 검증)"
+ }
+}
