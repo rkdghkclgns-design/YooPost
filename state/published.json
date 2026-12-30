@@ -12660,5 +12660,23 @@
    "https://github.com/anomalyco/opencode/releases"
   ],
   "draft_id": "20261231_071147_2"
+ },
+ {
+  "date": "2026-12-31",
+  "title": "🧠 에이전트가 모델 가중치를 직접 고치면 무엇이 달라지나: 48개 편집 세션의 결과",
+  "topic": "When Agents Can Rewrite Model Weights",
+  "category": "AI 논문 분석",
+  "source_url": "https://arxiv.org/abs/2612.44245",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/12/48.html"
+  },
+  "sources": [
+   "https://arxiv.org/abs/2612.44245",
+   "https://arxiv.org/html/2612.44245v2",
+   "https://huggingface.co/papers/2612.44245",
+   "https://huggingface.co/papers/date/2026-12-30",
+   "https://www.oreilly.com/radar/weight-space-programming-can-ai-agents-improve-without-training/"
+  ],
+  "draft_id": "20261231_071739_3"
  }
 ]
