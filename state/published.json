@@ -12641,5 +12641,24 @@
    "https://huggingface.co/openbmb/MiniCPM-o-5_5/blob/main/config.json"
   ],
   "draft_id": "20261231_070432_1"
+ },
+ {
+  "date": "2026-12-31",
+  "title": "🛠 OpenCode 2.7.0, webfetch 제거와 opencode_api 권한: 우리 에이전트 설정은 업그레이드 전에 무엇을 볼까",
+  "topic": "OpenCode v2.7.0 release notes (anomalyco/opencode, 2026-12-29)",
+  "category": "AI 도구",
+  "source_url": "https://github.com/anomalyco/opencode/releases/tag/v2.7.0",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/12/opencode-270-webfetch-opencodeapi.html"
+  },
+  "sources": [
+   "https://github.com/anomalyco/opencode/releases/tag/v2.7.0",
+   "https://opencode.ai/changelog/v2.7.0",
+   "https://dev.to/paullovelace/opencode-270-lets-scripts-call-its-own-api-new-permission-replaces-shell-rules-but-locked-down-4m9p",
+   "https://vinish.dev/opencode-2-7-code-mode-api-fetch",
+   "https://github.com/anomalyco/opencode/issues/77161",
+   "https://github.com/anomalyco/opencode/releases"
+  ],
+  "draft_id": "20261231_071147_2"
  }
 ]
