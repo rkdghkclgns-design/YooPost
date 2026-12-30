@@ -1,0 +1,99 @@
+{
+ "topic": "When Agents Can Rewrite Model Weights",
+ "source_url": "https://arxiv.org/abs/2612.44245",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "When Agents Can Rewrite Model Weights (arXiv abstract)",
+   "url": "https://arxiv.org/abs/2612.44245",
+   "publisher": "arXiv",
+   "published": "2026-12-28",
+   "official": true
+  },
+  {
+   "id": "S2",
+   "title": "When Agents Can Rewrite Model Weights (arXiv HTML v2)",
+   "url": "https://arxiv.org/html/2612.44245v2",
+   "publisher": "arXiv",
+   "published": "2026-12-29",
+   "official": true
+  },
+  {
+   "id": "S3",
+   "title": "When Agents Can Rewrite Model Weights - Hugging Face Papers",
+   "url": "https://huggingface.co/papers/2612.44245",
+   "publisher": "Hugging Face",
+   "published": "2026-12-28",
+   "official": false
+  },
+  {
+   "id": "S4",
+   "title": "Daily Papers (Dec 30) - Hugging Face",
+   "url": "https://huggingface.co/papers/date/2026-12-30",
+   "publisher": "Hugging Face",
+   "published": "2026-12-30",
+   "official": false
+  },
+  {
+   "id": "S5",
+   "title": "Weight space programming: can AI agents improve without training?",
+   "url": "https://www.oreilly.com/radar/weight-space-programming-can-ai-agents-improve-without-training/",
+   "publisher": "O'Reilly Radar",
+   "published": "2026-12-16",
+   "official": false
+  }
+ ],
+ "images": [
+  {
+   "id": "I1",
+   "image_url": "https://arxiv.org/html/2612.44245v2/overview_editors.png",
+   "page_url": "https://arxiv.org/html/2612.44245v2",
+   "caption": "논문 그림 2: 실험에서 보인 세 가지 가중치 편집(행동 제어·체크포인트 복구·구조와 입력 확장)과 저자들이 제안하는 다중 에이전트 학습 구상",
+   "credit": "Sun et al., arXiv 2612.44245 (CC BY-SA 4.0)"
+  }
+ ],
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "에이전트가 모델 가중치를 직접 편집하면 얻는 이득은 새 능력인가 기존 행동의 제어인가, 그리고 우리 상황에서 쓸 만한가",
+  "limitations": "논문과 공개 페이지만 읽고 정리했으며 코드 실행·재현은 하지 않았다. 편집자 세션이 적고 Qwen3.5 한 계열만 다룬 논문의 한계를 따른다. 오라일리 글은 이 논문을 직접 다루지 않은 배경 자료다.",
+  "contributions": [
+   {
+    "kind": "decision_guide",
+    "section": "🧭 우리 팀에 적용할까: 상황별 선택 기준",
+    "excerpt": "새로 얻은 풀이를 지키는 것이 중요할 때 후보. 전체 정확도가 우선이면 롤백과 비교",
+    "source_ids": [
+     "S1",
+     "S2"
+    ],
+    "added_value": "논문 결과를 규칙 주입·체크포인트 복구·추론 향상·전이 네 상황별 선택 기준으로 재구성"
+   },
+   {
+    "kind": "source_synthesis",
+    "section": "🧭 우리 팀에 적용할까: 상황별 선택 기준",
+    "excerpt": "원본 모델의 기준선부터 다시 잰 이번 논문의 접근과 방향이 겹치지만, 두 자료는 서로 다른 실험이며 수치를 직접 비교할 수 없습니다",
+    "source_ids": [
+     "S2",
+     "S5"
+    ],
+    "added_value": "논문과 오라일리 글을 '이득의 출처를 먼저 분리하라'는 공통 기준으로 연결하되 수치 비교는 막음"
+   },
+   {
+    "kind": "comparison",
+    "section": "🛠 체크포인트 복구와 기능 확장 결과",
+    "excerpt": "그러나 OpenDecisions 전이에서는 GPT-6.3이 45.6%로 기본 모델 37.3%보다 높았지만",
+    "source_ids": [
+     "S2"
+    ],
+    "added_value": "같은 과제에서 편집자 세대별 점수를 표로 나란히 놓아 세대 효과를 비교"
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 95,
+  "confirmed": 94,
+  "removed": [
+   "Hugging Face Papers 페이지에는 2026-12-29 06:09 GMT 게시로 올라 있고 (페이지 표기는 Published on Dec 28 · Submitted on Dec 30)"
+  ],
+  "note": "arXiv HTML v2 원문 전문(본문·표 1~5·8·한계·부록 A)을 내려받아 수치를 직접 대조, arXiv 초록의 제출·개정일과 Hugging Face 목록 확인, O'Reilly 글은 WebFetch 로 다시 확인. 틀리거나 과장된 표현은 원문대로 수정 (Opus 검증)"
+ }
+}
