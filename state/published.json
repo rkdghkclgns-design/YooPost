@@ -12620,5 +12620,26 @@
    "https://www.easylaw.go.kr/CSA/template/hwp/csm/1701/2-1-2-12/parsed/content.view.html"
   ],
   "draft_id": "20261230_074221_7"
+ },
+ {
+  "date": "2026-12-31",
+  "title": "🎙 MiniCPM-o 5.5 가중치 공개: 말하는 도중 도구까지 쓰는 35B-A3B 모델, 직접 돌릴 만한 팀은 누구일까",
+  "topic": "MiniCPM-o 5.5 open-sourced: native full-duplex omni-modal agent model, 35B-A3B MoE, Apache-2.0 (OpenBMB GitHub, 2026-12-29) / ts2.tech·DEV Community·Pandaily 보도",
+  "category": "AI 언어 모델",
+  "source_url": "https://github.com/OpenBMB/MiniCPM-o",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/12/minicpm-o-55-35b-a3b.html"
+  },
+  "sources": [
+   "https://github.com/OpenBMB/MiniCPM-o",
+   "https://huggingface.co/openbmb/MiniCPM-o-5_5",
+   "https://ts2.tech/en/openbmb-releases-minicpm-o-5-5-model-weights-for-self-hosted-voice-and-video/",
+   "https://dev.to/balrajola/openbmb-open-sources-minicpm-o-55-a-35b-a3b-full-duplex-omni-modal-agent-model-under-apache-20-28fc",
+   "https://pandaily.com/modelbest-minicpm-o-5-5-native-full-duplex-omnimodal-agent",
+   "https://xiaohu.ai/en/article/minicpm-o-5-5/",
+   "https://github.com/OpenBMB/MiniCPM-o/blob/main/docs/minicpm_o5dot5/vllm.md",
+   "https://huggingface.co/openbmb/MiniCPM-o-5_5/blob/main/config.json"
+  ],
+  "draft_id": "20261231_070432_1"
  }
 ]
