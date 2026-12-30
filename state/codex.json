@@ -19,8 +19,8 @@
    ],
    "last_notified": {
     "result": "failed",
-    "kind": "result_invalid",
-    "note": "요청 카테고리와 결과가 맞지 않습니다"
+    "kind": "usage_limit",
+    "note": "Codex 구독 사용량 한도에 도달했습니다. 사용량 초기화 시각을 확인해 주세요 (exit=1)"
    },
    "finished_at": "2026-12-30T10:17:33+09:00",
    "next_retry_at": "2026-12-30T14:17:33+09:00"
