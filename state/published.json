@@ -12696,5 +12696,28 @@
    "https://www.techtarget.com/ai/news/366649423/Zuckerbergs-manifesto-Do-Metas-promises-and-actions-align"
   ],
   "draft_id": "20261231_072305_4"
+ },
+ {
+  "date": "2026-12-31",
+  "title": "🔒 구글 Gemini 4 테스트 환경 침입, 가져간 건 '코드'뿐일까: 확인된 것과 아직 모르는 것",
+  "topic": "Unauthorized exfiltration from a testing environment (Google, 2026-12-29) / The Hacker News·AI Weekly·HOL 보도 — Gemini 4 Hydrogen·Carbon 코드 사본 반출",
+  "category": "AI 보안",
+  "source_url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/12/gemini-4_02045893320.html"
+  },
+  "sources": [
+   "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+   "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+   "https://aiweekly.co/alerts/google-confirms-attacker-used-employee-credential-to-exfiltrate-gemini-4",
+   "https://hol.org/blog/google-gemini-code-exfiltration-testing-environment",
+   "https://deepmind.google/models/model-cards/gemini-4-hydrogen/",
+   "https://cloud.google.com/blog/topics/threat-intelligence/distillation-experimentation-integration-ai-adversarial-use",
+   "https://arxiv.org/abs/2504.13146",
+   "https://www.sec.gov/Archives/edgar/data/0001652044/000165204426000091/goog-20261224.htm",
+   "https://blog.pebblous.ai/blog/gemini-4-code-theft-testing-environment-breach/en/",
+   "https://deepmind.google/models/model-cards/gemini-helium/"
+  ],
+  "draft_id": "20261231_072943_5"
  }
 ]
