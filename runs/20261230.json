@@ -7,12 +7,12 @@
  "phase": "전송 준비",
  "fallback": {
   "provider": "codex",
-  "status": "writing",
+  "status": "waiting",
   "category": "AI 언어 모델",
   "taken_over": "2026-12-30T10:16:02+09:00",
   "first_taken_over": "2026-12-30T08:31:12+09:00",
   "reason": "실행 종료",
   "last_result": "failed"
  },
- "note": "요청 카테고리와 결과가 맞지 않습니다"
+ "note": "Codex 구독 사용량 한도에 도달했습니다. 사용량 초기화 시각을 확인해 주세요 (exit=1)"
 }
