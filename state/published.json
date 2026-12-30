@@ -12719,5 +12719,27 @@
    "https://deepmind.google/models/model-cards/gemini-helium/"
   ],
   "draft_id": "20261231_072943_5"
+ },
+ {
+  "date": "2026-12-31",
+  "title": "🏛 중국 AI법 초안 81개 조항, 통과 전에 확인할 것과 아직 모르는 것",
+  "topic": "China's top legislature mulls draft AI law (Xinhua, 2026-12-28) — 81조 6개 장 인공지능법 초안 1독회 제출 / TNW·글로벌타임스·아나돌루 보도",
+  "category": "AI 인사이트",
+  "source_url": "https://en.people.cn/n3/2026/1228/c90000-20533589.html",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2026/12/ai-81.html"
+  },
+  "sources": [
+   "https://en.people.cn/n3/2026/1228/c90000-20533589.html",
+   "https://global.chinadaily.com.cn/a/202612/28/WS6b31c8a6e4b03ebf851a4b4b.html",
+   "https://global.chinadaily.com.cn/a/202612/28/WS6b31ec00e4b03ebf851a4bc2.html",
+   "https://global.chinadaily.com.cn/a/202612/28/WS6b327c70e4b03ebf851a4d8f.html",
+   "https://www.globaltimes.cn/page/202612/1377019.shtml",
+   "https://thenextweb.com/news/china-ai-law-draft-first-reading-key-ai",
+   "https://aa.com.tr/en/economy/china-unveils-landmark-draft-law-on-artificial-intelligence/4173228",
+   "https://npcobserver.com/2026/12/23/china-npc-ai-criminal-procedure-finance-pricing-teaher-highway-law/",
+   "https://www.news.cn/20261228/f895464153e04f6c82c9b9446caace8a/c.html"
+  ],
+  "draft_id": "20261231_073601_6"
  }
 ]
