@@ -1,0 +1,147 @@
+{
+ "topic": "China's top legislature mulls draft AI law (Xinhua, 2026-12-28) — 81조 6개 장 인공지능법 초안 1독회 제출 / TNW·글로벌타임스·아나돌루 보도",
+ "source_url": "https://en.people.cn/n3/2026/1228/c90000-20533589.html",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "China's top legislature mulls draft AI law (Xinhua)",
+   "url": "https://en.people.cn/n3/2026/1228/c90000-20533589.html",
+   "publisher": "People's Daily Online / Xinhua",
+   "published": "2026-12-28",
+   "official": true
+  },
+  {
+   "id": "S2",
+   "title": "China's top legislature mulls draft AI law (Xinhua)",
+   "url": "https://global.chinadaily.com.cn/a/202612/28/WS6b31c8a6e4b03ebf851a4b4b.html",
+   "publisher": "China Daily (Xinhua)",
+   "published": "2026-12-28",
+   "official": true
+  },
+  {
+   "id": "S3",
+   "title": "China's draft AI law aims for people-centered development and global cooperation",
+   "url": "https://global.chinadaily.com.cn/a/202612/28/WS6b31ec00e4b03ebf851a4bc2.html",
+   "publisher": "China Daily",
+   "published": "2026-12-28",
+   "official": true
+  },
+  {
+   "id": "S4",
+   "title": "Draft law sets out AI growth provisions",
+   "url": "https://global.chinadaily.com.cn/a/202612/28/WS6b327c70e4b03ebf851a4d8f.html",
+   "publisher": "China Daily",
+   "published": "2026-12-28",
+   "official": true
+  },
+  {
+   "id": "S5",
+   "title": "China's draft AI Law submitted to NPC Standing Committee for 1st reading, outlining framework for AI development, governance",
+   "url": "https://www.globaltimes.cn/page/202612/1377019.shtml",
+   "publisher": "Global Times",
+   "published": "2026-12-28",
+   "official": false
+  },
+  {
+   "id": "S6",
+   "title": "China's first AI law reaches lawmakers with special rules for 'key AI'",
+   "url": "https://thenextweb.com/news/china-ai-law-draft-first-reading-key-ai",
+   "publisher": "The Next Web",
+   "published": "2026-12-28",
+   "official": false
+  },
+  {
+   "id": "S7",
+   "title": "China unveils landmark draft law on artificial intelligence",
+   "url": "https://aa.com.tr/en/economy/china-unveils-landmark-draft-law-on-artificial-intelligence/4173228",
+   "publisher": "Anadolu Agency",
+   "published": "2026-12-28",
+   "official": false
+  },
+  {
+   "id": "S8",
+   "title": "NPCSC Session Watch: AI, Criminal Procedure, Price Wars, Expressway Tolls, Teachers & Financial Regulation",
+   "url": "https://npcobserver.com/2026/12/23/china-npc-ai-criminal-procedure-finance-pricing-teaher-highway-law/",
+   "publisher": "NPC Observer",
+   "published": "2026-12-23",
+   "official": false
+  },
+  {
+   "id": "S9",
+   "title": "人工智能法草案提请全国人大常委会会议初次审议",
+   "url": "https://www.news.cn/20261228/f895464153e04f6c82c9b9446caace8a/c.html",
+   "publisher": "新华网 (Xinhua)",
+   "published": "2026-12-28",
+   "official": true
+  }
+ ],
+ "images": [],
+ "images_none_reason": "공식 출처(신화통신·차이나데일리·인민일보) 기사 본문에 도표·스크린샷이 없고 사진·공유 카드뿐이며, 조문 도표가 공개되지 않았습니다.",
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "중국이 12월 28일 제출한 AI법 초안에서 확인된 것과 아직 모르는 것은 무엇이며, 지금 팀이 무엇을 준비해야 하는가",
+  "limitations": "조문 원문(중국어)은 공개되지 않아 읽지 못했고 신화통신 요약(중국어·영어)과 이를 옮긴 보도에 의존한다. 직접 실행·실측 없음. 일정 계산은 NPC Observer의 예상(공식 일정 아님)을 가정한 단순 날짜 산술이다.",
+  "contributions": [
+   {
+    "kind": "comparison",
+    "section": "🧭 기존 규칙과 무엇이 다른가: 비교 관점",
+    "excerpt": "로 읽힙니다. NPC Observer의 웨이창하오·후타이거는 이번 법안이 기존 규제 요건 일부를",
+    "source_ids": [
+     "S4",
+     "S5",
+     "S6",
+     "S8",
+     "S9"
+    ],
+    "added_value": "TNW·NPC Observer의 개별 규칙 목록과 연도를 신화통신의 초안 요약과 나란히 놓아 규율 단위·방식·조정 체계를 비교하고, 비교 조건이 달라 우열은 단정하지 않음을 밝힘"
+   },
+   {
+    "kind": "calculation",
+    "section": "🗓 통과까지 얼마나 걸릴까: 일정 계산",
+    "excerpt": "2026년 12월 28일부터 2027년 12월 28일까지는 365일이고 2027년 12월 31일까지는",
+    "source_ids": [
+     "S6",
+     "S8"
+    ],
+    "added_value": "NPC Observer의 2027년 말 통과 예상을 제출일부터 368일이라는 날짜로 환산하고 가정과 한계를 명시"
+   },
+   {
+    "kind": "source_synthesis",
+    "section": "🔎 같은 요약이 반복될 때 보도를 읽는 법",
+    "excerpt": "'81개 조항'은 여러 기사에 나오지만 내용이 신화통신 요약과 겹치므로 한 번 확인한 것으로 칩니다",
+    "source_ids": [
+     "S1",
+     "S2",
+     "S5",
+     "S6",
+     "S8",
+     "S9"
+    ],
+    "added_value": "기사별로 더한 정보(신화통신 요약·전문가 해석·미공개 항목·전망)를 구분해 독립 확인 여부와 전망의 주체를 가려 줌"
+   },
+   {
+    "kind": "decision_guide",
+    "section": "✅ 우리 팀은 지금 무엇을 할까: 판단 기준",
+    "excerpt": "그렇다면 준비할 일은 '조문이 나왔을 때 빨리 읽을 수 있는 상태'를 만드는 것입니다",
+    "source_ids": [
+     "S6",
+     "S5"
+    ],
+    "added_value": "운영·사용·무관 세 상황별로 지금 할 일과 기다릴 일을 나누고 초안 공개 시 확인할 네 항목을 제시"
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 57,
+  "confirmed": 51,
+  "removed": [
+   "전인대 상무위원회는 '우리의 국회 상임위원회에 가까운 입법 기관' (부정확한 비유)",
+   "두 전문가의 근거는 조문이 아니라 신화통신 요약 (기사에 근거 없음)",
+   "이 초안이 WAICO 첫 총회 직후에 나왔다고 글로벌타임스가 설명 (원문은 국제협력 강조가 활동 시작과 맞물린다는 내용)",
+   "'표결 어려움'과 '2027년 말 통과 예상'은 TNW에만 있는 정보 (NPC Observer 원문에 전망이 있음)",
+   "이 글의 모든 날짜는 2026-12-28 기사 날짜를 따름 (다른 날짜의 출처가 있음)",
+   "TNW는 '미국 매체' (페이지에 암스테르담 표기 — 국적 표현 삭제)"
+  ],
+  "note": "S1~S9 페이지를 다시 열어 본문과 발표일을 대조. 반복을 뺀 주장 57건 중 최종 원고의 51건을 확인하고 6건은 삭제하거나 출처에 맞게 고쳐 씀. NPC Observer 원문과 신화통신 중국어 기사를 추가해 일정 전망·다섯 항목 구성을 직접 확인. 368일·365일·장당 13.5개 조항은 재계산. 조문 전문은 미공개로 확인 못 함 (Opus 검증)"
+ }
+}
