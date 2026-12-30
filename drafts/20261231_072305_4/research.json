@@ -1,0 +1,104 @@
+{
+ "topic": "Meta chief AI officer Alexandr Wang apologizes after leaked recording (TechCrunch, 2026-12-29) / Fox Business·Decrypt 보도",
+ "source_url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+   "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+   "publisher": "TechCrunch",
+   "published": "2026-12-29",
+   "official": false
+  },
+  {
+   "id": "S2",
+   "title": "Meta AI chief apologizes for 'dumb and wrong' language after leaked audio surfaces",
+   "url": "https://www.foxbusiness.com/technology/meta-ai-chief-apologizes-dumb-wrong-language-after-leaked-audio-surfaces",
+   "publisher": "Fox Business",
+   "published": "2026-12-29",
+   "official": false
+  },
+  {
+   "id": "S3",
+   "title": "Meta's AI Chief Apologizes After Leaked Audio Reveals What He Thinks of Human Workers",
+   "url": "https://decrypt.co/385846/meta-ai-chief-apologizes-leaked-audio-reveals",
+   "publisher": "Decrypt",
+   "published": "2026-12-30",
+   "official": false
+  },
+  {
+   "id": "S4",
+   "title": "The Future is for Everyone",
+   "url": "https://www.meta.com/thefutureisforeveryone/",
+   "publisher": "Meta",
+   "published": "2026-08-10",
+   "official": true
+  },
+  {
+   "id": "S5",
+   "title": "Zuckerberg says AI should empower people, not replace them, in new Meta vision",
+   "url": "https://www.foxbusiness.com/technology/meta-ai-vision-empower-people-mark-zuckerberg",
+   "publisher": "Fox Business",
+   "published": "2026-07-23",
+   "official": false
+  },
+  {
+   "id": "S6",
+   "title": "Zuckerberg's manifesto: Do Meta's promises and actions align?",
+   "url": "https://www.techtarget.com/ai/news/366649423/Zuckerbergs-manifesto-Do-Metas-promises-and-actions-align",
+   "publisher": "TechTarget",
+   "published": "2026-08-20",
+   "official": false
+  }
+ ],
+ "images": [],
+ "images_none_reason": "공식 출처(Meta 선언문 페이지)는 글자뿐인 문서이고, 보도 사진은 통신사·사진 에이전시 저작권 이미지라 본문 인용용으로 쓰지 않음.",
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "알렉산드르 왕 유출 녹음 논란에서 확인된 사실은 무엇이고, Meta의 공식 AI 선언문과 어떻게 다르며, 이런 보도를 어떻게 읽어야 하는가",
+  "limitations": "NYT 원문·녹음 전체와 X 게시물은 열지 못했고, 매체 재전달 범위만 근거로 함. 비교는 공식 문서와 비공개 발언 보도 요약의 차이 정리이며 우열 판단이 아님.",
+  "contributions": [
+   {
+    "kind": "comparison",
+    "section": "📊 Meta 공식 선언문과 나란히 놓고 보기",
+    "excerpt": "there is no rule that AI must increase automation faster than it increases individuals' capabilities or demand for new skills",
+    "source_ids": [
+     "S1",
+     "S4"
+    ],
+    "added_value": "공식 선언문 문장과 보도된 발언을 쟁점별로 같은 틀에서 대조하고 장르 차이로 우열을 단정하지 않음"
+   },
+   {
+    "kind": "source_synthesis",
+    "section": "🔍 매체마다 다르게 전하는 부분",
+    "excerpt": "「녹음이 불법이었다」는 부분은 Fox Business가 그린오크스의 **주장**으로 전한 것이며",
+    "source_ids": [
+     "S1",
+     "S2",
+     "S3"
+    ],
+    "added_value": "세 매체 보도에서 공통 확인 사항, 한 곳에서만 나온 내용, 당사자 주장 단계의 내용을 구분"
+   },
+   {
+    "kind": "decision_guide",
+    "section": "🧭 유출 녹음 보도를 읽는 기준",
+    "excerpt": "첫째, 원본을 직접 확인할 수 있는지 봅니다. 이번에는 NYT 녹음 전체가 아니라 발췌와 재인용만 접했으므로",
+    "source_ids": [
+     "S1",
+     "S2",
+     "S3"
+    ],
+    "added_value": "독자 상황별로 읽기 기준과 피해야 할 해석을 제시"
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 46,
+  "confirmed": 44,
+  "removed": [
+   "상세 인용문은 Decrypt에서 두드러진다 (Fox Business 인용이 더 많아 사실과 다름)",
+   "당사자 설명과 NYT 해석이 엇갈린다 (NYT 원문 미확인)"
+  ],
+  "note": "출처 6건을 모두 다시 열어 발언·날짜·직함·인용문을 대조하고 게재일 확인 (Opus 검증). 선언문 인용문 1건, 요청받았다는 설명의 출처(X 게시물), 동적 경매 대상(추가 연산만) 등을 원문대로 수정. NYT 원문은 미확인이라 매체가 전한 범위의 보도·주장으로만 서술."
+ }
+}
