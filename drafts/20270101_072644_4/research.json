@@ -1,0 +1,120 @@
+{
+ "topic": "Entrust Acquires PlainID to Build the Enterprise Trust Layer for Agentic AI",
+ "source_url": "https://www.plainid.com/news/entrust-acquires-plainid-to-build-the-agentic-trust-layer/",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Entrust Acquires PlainID to Build the Enterprise Trust Layer for Agentic AI (PlainID News)",
+   "url": "https://www.plainid.com/news/entrust-acquires-plainid-to-build-the-agentic-trust-layer/",
+   "publisher": "PlainID",
+   "published": "2026-12-29",
+   "official": true
+  },
+  {
+   "id": "S2",
+   "title": "2026: The Year Authorization Moved to Runtime (PlainID Blog)",
+   "url": "https://www.plainid.com/blog/2026-year-in-review-runtime-authorization/",
+   "publisher": "PlainID",
+   "published": "2026-12-30",
+   "official": true
+  },
+  {
+   "id": "S3",
+   "title": "Entrust acquires Israeli cybersecurity startup PlainID for an estimated $250 million (CTech by Calcalist)",
+   "url": "https://www.calcalistech.com/ctechnews/article/rk00igvbmxl",
+   "publisher": "Calcalist CTech",
+   "published": "2026-12-29",
+   "official": false
+  },
+  {
+   "id": "S4",
+   "title": "Entrust Buys PlainID to Put Real-Time Limits on Enterprise AI Agents (Unite.AI)",
+   "url": "https://unite.ai/entrust-buys-plainid-to-put-real-time-limits-on-enterprise-ai-agents",
+   "publisher": "Unite.AI",
+   "published": "2026-12-29",
+   "official": false
+  },
+  {
+   "id": "S5",
+   "title": "Runtime Authorization Platform — Logical Architecture (PlainID)",
+   "url": "https://www.plainid.com/plainid-platform/",
+   "publisher": "PlainID",
+   "published": "2024-01-16",
+   "official": true
+  },
+  {
+   "id": "S6",
+   "title": "PlainID Is Now Part of Entrust (PlainID)",
+   "url": "https://www.plainid.com/now-part-of-entrust/",
+   "publisher": "PlainID",
+   "published": "",
+   "official": true
+  },
+  {
+   "id": "S7",
+   "title": "Entrust launches Agentic AI Trust Accelerator to move AI agents into production (SiliconANGLE)",
+   "url": "https://siliconangle.com/2026/07/14/entrust-launches-agentic-ai-trust-accelerator-move-ai-agents-production/",
+   "publisher": "SiliconANGLE",
+   "published": "2026-07-14",
+   "official": false
+  }
+ ],
+ "images": [
+  {
+   "id": "I1",
+   "image_url": "https://cdn.sanity.io/images/fpo6lttm/production/e2bbd268dcce728ae0745ddc3ff673fc5a9227e9-4479x2457.png",
+   "page_url": "https://www.plainid.com/plainid-platform/",
+   "caption": "PlainID 기술 구조도: 관리 계층의 정책을 PDP·PIP가 판단하고 앱·에이전트·MCP 서버 앞 Authorizer가 집행하는 흐름",
+   "credit": "PlainID"
+  }
+ ],
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "Entrust의 PlainID 인수에서 AI 에이전트 '권한 통제'는 신원 확인과 무엇이 다르며, 우리 조직은 무엇을 점검해야 하나?",
+  "limitations": "Entrust 공식 뉴스룸·Business Wire 페이지는 403으로 읽지 못해 같은 공지를 게시한 PlainID 사이트로 확인했다. 제품을 직접 실행하거나 성능을 실측하지 않았고 인수가는 추정치다. Unite.AI 기사는 AI가 작성하고 편집팀이 검토한 기사라고 표시돼 있어 핵심 사실은 PlainID 공지로 다시 확인했다. 결산 글의 연간 300억 건과 공지의 '하루 수십억 건'은 집계 기준이 설명되지 않는다.",
+  "contributions": [
+   {
+    "kind": "calculation",
+    "section": "📊 숫자로 읽기: PlainID는 어떤 회사였나",
+    "excerpt": "Calcalist의 추정 인수가 2억 5천만 달러를 누적 투자 약 1억 달러로 나누면 **약 2.5배**입니다",
+    "source_ids": [
+     "S3"
+    ],
+    "added_value": "추정 인수가·누적 투자액·인원으로 규모 비율을 계산하고 추정치 기반이라는 한계를 명시"
+   },
+   {
+    "kind": "source_synthesis",
+    "section": "📈 PlainID의 2026년 회고가 보여 주는 에이전트 흐름",
+    "excerpt": "인수 공지는 판단 지연을 '1밀리초 미만'이라 했고, 결산 글은 결정 시간 중앙값을 4ms라 적었습니다",
+    "source_ids": [
+     "S1",
+     "S2"
+    ],
+    "added_value": "인수 공지와 결산 글의 지연·처리량 수치를 대조해 측정·집계 기준이 불명확함을 지적하고 단정 비교를 피함"
+   },
+   {
+    "kind": "decision_guide",
+    "section": "🛡️ 우리 회사는 무엇을 점검해야 하나요?",
+    "excerpt": "이번 소식에서 독자가 가져갈 실무 판단 기준은 인수 자체보다 **'우리 에이전트는 지금 어떤 권한으로 움직이는가'**라는 질문입니다",
+    "source_ids": [
+     "S1",
+     "S3",
+     "S4"
+    ],
+    "added_value": "상황별 점검 질문과 기다려야 할 것을 나눈 의사결정 표·목록 제공"
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 71,
+  "confirmed": 71,
+  "removed": [
+   "에이전트용 결정 '비중'이 338% 증가 (원문은 에이전트용 결정이 338% 증가 — 수정)",
+   "사람 직원은 로그인 한 번으로 업무 범위가 정해지지만 에이전트는 초당 수많은 행동을 한다 (2곳, 근거 없음)",
+   "자문사 명단은 거래가 정식 절차를 거쳤다는 정보",
+   "통계가 제3자 검증을 거치지 않았다 (단정 → 검증 여부 미기재로 수정)",
+   "Zero Access·킬 스위치·의도 인식은 PlainID의 계획 (→ 보안 책임자 관심사에 대한 CEO 전망으로 수정)"
+  ],
+  "note": "S1~S4 원문을 다시 열어 71개 주장을 대조하고 S5~S7을 추가 확인. 발표일은 페이지 표기·메타데이터와 일치(S6은 날짜 표기 없음). 계산값 2.5배·75%·250만 달러·8,200만 건·7.1% 재계산. removed 항목은 삭제 또는 원문에 맞게 수정한 뒤의 수치 (Opus 검증)"
+ }
+}
