@@ -1,0 +1,117 @@
+{
+ "topic": "래블업, 국내 최초 프롬 스크래치 방식 디퓨전 언어 모델 '미르' 공개 (Lablup press release, 2026-12-30) / AI타임스·디지털투데이·AI.info 보도",
+ "source_url": "https://www.lablup.com/ko/press/2026-12-lablup-mir-diffusion-language-model",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "래블업, 국내 최초 프롬 스크래치 방식 디퓨전 언어 모델 '미르' 공개",
+   "url": "https://www.lablup.com/ko/press/2026-12-lablup-mir-diffusion-language-model",
+   "publisher": "래블업",
+   "published": "2026-12-30",
+   "official": true
+  },
+  {
+   "id": "S2",
+   "title": "래블업, 독자 개발한 디퓨전 언어 모델 '미르' 공개",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218991",
+   "publisher": "AI타임스",
+   "published": "2026-12-30",
+   "official": false
+  },
+  {
+   "id": "S3",
+   "title": "Ravelup unveils in-house diffusion language model Mir to boost GPU efficiency",
+   "url": "https://www.digitaltoday.co.kr/en/view/145025/ravelup-unveils-in-house-diffusion-language-model-mir-to-boost-gpu-efficiency",
+   "publisher": "디지털투데이",
+   "published": "2026-12-30",
+   "official": false
+  },
+  {
+   "id": "S4",
+   "title": "Lablup releases mir diffusion model in two research previews",
+   "url": "https://ai.info/news/lablup-mir-diffusion-language-model-research-previews",
+   "publisher": "AI.info",
+   "published": "2026-12-31",
+   "official": false
+  },
+  {
+   "id": "S5",
+   "title": "lablup/MIR-11B-preview — 모델 카드",
+   "url": "https://huggingface.co/lablup/MIR-11B-preview",
+   "publisher": "Lablup Inc. (Hugging Face)",
+   "published": "",
+   "official": true
+  },
+  {
+   "id": "S6",
+   "title": "래블업의 언어모델 '미르'를 소개합니다",
+   "url": "https://www.lablup.com/ko/mir",
+   "publisher": "래블업",
+   "published": "",
+   "official": true
+  },
+  {
+   "id": "S7",
+   "title": "lablup/MIR-11B-base-preview — 모델 카드",
+   "url": "https://huggingface.co/lablup/MIR-11B-base-preview",
+   "publisher": "Lablup Inc. (Hugging Face)",
+   "published": "",
+   "official": true
+  }
+ ],
+ "images": [],
+ "images_none_reason": "보도자료·디지털투데이 그림은 mir 로고, AI타임스 그림은 래블업 제공 대표 사진, AI.info 그림은 AI 생성 이미지라 내용을 보여 주는 도표가 아니다. Hugging Face 모델 카드는 표와 글자뿐이고 제품 페이지의 속도 차트는 HTML 로 그려져 이미지 파일이 없다.",
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "mir의 3.4배 속도 이득은 어떤 조건의 숫자이고, 우리 팀이 도입을 검토할 만한가?",
+  "limitations": "직접 실행하지 않았고 모든 속도·성능 수치는 래블업 자체 측정값이다. 독립 측정은 확인하지 못했으며, 모델 카드 안에서 권장 문맥 길이가 64K와 16K로 엇갈린다.",
+  "contributions": [
+   {
+    "kind": "comparison",
+    "section": "⚡ 3.4배 속도: 무엇과 무엇을 비교한 숫자일까",
+    "excerpt": "핵심은 비교 대상이 **다른 회사의 모델이 아니라 같은 mir의 순차 생성 모드**라는 점입니다",
+    "source_ids": [
+     "S1",
+     "S5",
+     "S6"
+    ],
+    "added_value": "3.4배·1.8배·5.9배·1.2배의 디코딩 방식과 비교 기준을 분리해 오독을 막음"
+   },
+   {
+    "kind": "calculation",
+    "section": "🧮 학습 규모 계산: 2,880억 토큰은 큰 걸까",
+    "excerpt": "**매개변수 하나당 약 24.2개 토큰**입니다(288÷11.9≈24.2)",
+    "source_ids": [
+     "S1",
+     "S5"
+    ],
+    "added_value": "출처 수치로 토큰/매개변수 비와 한국어 비중을 계산하고 근사임을 명시"
+   },
+   {
+    "kind": "decision_guide",
+    "section": "🧭 우리 팀에는 맞을까: 상황별 판단 기준",
+    "excerpt": "아래는 출처의 조건을 바탕으로 한 제 해석이며, 같은 조건에서 직접 측정한 결과가 아닙니다",
+    "source_ids": [
+     "S1",
+     "S5",
+     "S6"
+    ],
+    "added_value": "상황별 적합·제외 기준 제시"
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 99,
+  "confirmed": 99,
+  "removed": [
+   "코드와 대화의 배율이 다른 이유를 출처가 직접 설명하지 않는다 (모델 카드가 설명함)",
+   "컨텍스트 길이와 상세 아키텍처는 확인하지 못함 (모델 카드·제품 페이지에 있음)",
+   "노트북에서 되는지는 확인되지 않았다 (제품 페이지에 mlxcel 경로·M5 Max 측정값 있음)",
+   "B200 64장은 프롬 스크래치 학습이 가능한 최소선을 보여 준다 (근거 없음)",
+   "AI타임스 기사는 보도자료 분류 기사다 (페이지 분류는 AI기술)",
+   "해외 사례(구글·Inception Labs)는 디지털투데이가 더한 배경이다 (보도자료에도 있음)",
+   "사전학습이 코드 중심인 점과 코드 속도 이득이 같은 방향을 가리킨다 (근거 없는 추론)"
+  ],
+  "note": "보도자료·AI타임스·디지털투데이·AI.info 를 다시 열고, 공개 열람되는 모델 카드 2종과 제품 페이지 원문을 추가로 읽어 대조·계산 검산함. AI.info 전언은 모델 카드 원문 근거로 교체. claims 는 수정 후 원고의 주장 수, removed 는 빼거나 바로잡은 문장. 모델 카드·제품 페이지에는 발표일 표기가 없어 published 를 비움 (Opus 검증)"
+ }
+}
