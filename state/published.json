@@ -12817,5 +12817,25 @@
    "https://www.the-stock.kr/news/articleView.html?idxno=33970"
   ],
   "draft_id": "20270101_074812_7"
+ },
+ {
+  "date": "2027-01-01",
+  "title": "🧠 래블업 mir 공개: 같은 GPU로 더 많은 요청, 디퓨전 언어 모델의 3.4배는 누구에게 맞을까",
+  "topic": "래블업, 국내 최초 프롬 스크래치 방식 디퓨전 언어 모델 '미르' 공개 (Lablup press release, 2026-12-30) / AI타임스·디지털투데이·AI.info 보도",
+  "category": "AI 언어 모델",
+  "source_url": "https://www.lablup.com/ko/press/2026-12-lablup-mir-diffusion-language-model",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2027/01/mir-gpu-34.html"
+  },
+  "sources": [
+   "https://www.lablup.com/ko/press/2026-12-lablup-mir-diffusion-language-model",
+   "https://www.aitimes.com/news/articleView.html?idxno=218991",
+   "https://www.digitaltoday.co.kr/en/view/145025/ravelup-unveils-in-house-diffusion-language-model-mir-to-boost-gpu-efficiency",
+   "https://ai.info/news/lablup-mir-diffusion-language-model-research-previews",
+   "https://huggingface.co/lablup/MIR-11B-preview",
+   "https://www.lablup.com/ko/mir",
+   "https://huggingface.co/lablup/MIR-11B-base-preview"
+  ],
+  "draft_id": "20270101_075748_1"
  }
 ]
