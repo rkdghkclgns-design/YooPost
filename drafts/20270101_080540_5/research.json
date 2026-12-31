@@ -1,0 +1,161 @@
+{
+ "topic": "glibc local privilege escalation (CVE-2026-136270) — Wakefield AI agents exploit work / SiliconANGLE 보도",
+ "source_url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "glibc local privilege escalation (CVE-2026-136270)",
+   "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+   "publisher": "Wakefield",
+   "published": "2026-12-29",
+   "official": true,
+   "published_note": "페이지 표기는 'Updated December 29, 2026', 구조화 데이터 datePublished 도 2026-12-29. 취약점 권고 자체는 2026-12-08 공개"
+  },
+  {
+   "id": "S2",
+   "title": "26-year-old GNU C Library bug can give local users root on most major Linux distributions",
+   "url": "https://siliconangle.com/2026/12/29/26-year-old-gnu-c-library-bug-can-give-local-users-root-on-most-major-linux-distributions/",
+   "publisher": "SiliconANGLE",
+   "published": "2026-12-29",
+   "official": false
+  },
+  {
+   "id": "S3",
+   "title": "The GNU C Library security advisories update for 2026-12-08 (GLIBC-SA-2026-0033)",
+   "url": "https://www.openwall.com/lists/oss-security/2026/12/08/8",
+   "publisher": "glibc 보안팀 (oss-security)",
+   "published": "2026-12-08",
+   "official": true
+  },
+  {
+   "id": "S4",
+   "title": "EPSS score for CVE-2026-136270",
+   "url": "https://api.first.org/data/v1/epss?cve=CVE-2026-136270",
+   "publisher": "FIRST",
+   "published": "2026-12-31",
+   "official": true,
+   "published_note": "EPSS 점수 산출일"
+  },
+  {
+   "id": "S5",
+   "title": "CVE-2026-136270 | Ubuntu",
+   "url": "https://ubuntu.com/security/CVE-2026-136270",
+   "publisher": "Canonical",
+   "published": "2026-12-08",
+   "official": true,
+   "published_note": "Last updated 2026-12-16"
+  },
+  {
+   "id": "S6",
+   "title": "CVE-2026-136270 — Debian Security Tracker",
+   "url": "https://security-tracker.debian.org/tracker/CVE-2026-136270",
+   "publisher": "Debian",
+   "published": "",
+   "official": true,
+   "published_note": "페이지에 날짜 표기 없음 (2027-01-01 KST 조회)"
+  },
+  {
+   "id": "S7",
+   "title": "CVE-2026-136270 — Red Hat Security Data",
+   "url": "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-136270.json",
+   "publisher": "Red Hat",
+   "published": "2026-12-08",
+   "official": true
+  },
+  {
+   "id": "S8",
+   "title": "CVE-2026-136270 Common Vulnerabilities and Exposures | SUSE",
+   "url": "https://www.suse.com/security/cve/CVE-2026-136270.html",
+   "publisher": "SUSE",
+   "published": "2026-12-09",
+   "official": true,
+   "published_note": "CVE page created 2026-12-09, last modified 2026-12-31"
+  },
+  {
+   "id": "S9",
+   "title": "CVE-2026-136270 — Amazon Linux Security Center",
+   "url": "https://alas.aws.amazon.com/cve/html/CVE-2026-136270.html",
+   "publisher": "AWS",
+   "published": "2026-12-08",
+   "official": true
+  },
+  {
+   "id": "S10",
+   "title": "glibc OUTPUT_CHARSET injects printf directives into setuid programs",
+   "url": "https://corgea.com/research/cve-2026-136270-glibc-output-charset-setuid-format-string-december-2026",
+   "publisher": "Corgea",
+   "published": "2026-12-08",
+   "official": false,
+   "published_note": "2026-12-31 업데이트 포함"
+  }
+ ],
+ "images": [
+  {
+   "id": "I1",
+   "image_url": "https://wakefield.co/research/glibc-lpe/r03.webp",
+   "page_url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+   "caption": "glibc 2.44의 unsecvars.h — setuid 프로그램에서 지우는 환경 변수 목록 (OUTPUT_CHARSET이 빠져 있음)",
+   "credit": "Wakefield"
+  },
+  {
+   "id": "I2",
+   "image_url": "https://wakefield.co/research/glibc-lpe/r08.webp",
+   "page_url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+   "caption": "2026-12-08 glibc 수정 커밋 360590d3 — OUTPUT_CHARSET을 제거 목록에 추가하고 gettext가 무시하게 한 변경",
+   "credit": "Wakefield"
+  }
+ ],
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "CVE-2026-136270에서 AI 에이전트는 실제로 무엇을 했고, 우리 리눅스 환경은 무엇부터 점검해야 하나",
+  "limitations": "직접 재현·실행하지 않고 공개 자료를 대조했다. 에이전트와 사람의 분담은 원문에 없고, 실제 악용 사례는 확인한 자료에 없다. 패치 상태는 2027-01-01 KST 확인 기준이다.",
+  "contributions": [
+   {
+    "kind": "source_synthesis",
+    "section": "🤖 AI 에이전트는 어디까지 했나",
+    "excerpt": "세 자료를 겹쳐 읽으면 **'에이전트가 단서가 된 테스트를 돌리고 익스플로잇을 작성했다'**까지는 말할 수 있습니다.",
+    "source_ids": [
+     "S1",
+     "S2",
+     "S3"
+    ],
+    "added_value": "연구 글·권고·보도의 AI 역할 서술을 대조해 말할 수 있는 범위와 근거가 없는 부분을 구분"
+   },
+   {
+    "kind": "decision_guide",
+    "section": "🧭 우리 환경은 해당되나: 상황별 판단 기준",
+    "excerpt": "아래 표는 Wakefield가 시험한 환경과 '영향 없음'으로 적은 환경을 근거로 정리한 **판단 기준**입니다.",
+    "source_ids": [
+     "S1",
+     "S9",
+     "S10"
+    ],
+    "added_value": "이번 기법의 적용 여부와 패치 필요 여부를 나눠 환경별 우선순위를 한 표로 정리"
+   },
+   {
+    "kind": "calculation",
+    "section": "📊 성공 확률: 실패해도 다시 시도할 수 있다",
+    "excerpt": "RHEL 9 VM 수치를 직접 나눠 보면 30분(1,800초) ÷ 1,500회로 **한 번에 약 1.2초**입니다.",
+    "source_ids": [
+     "S1"
+    ],
+    "added_value": "가장 느린 사례의 시도당 시간을 계산해 확률이 방어 수단이 되기 어려운 이유를 설명"
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 71,
+  "confirmed": 63,
+  "removed": [
+   "RHEL 9에서 평균 30분이 걸리는 것은 환경 구성 비용 때문으로 추정된다는 문장(근거 없음 → 1,800초÷1,500회 계산으로 대체)",
+   "'에이전트가 취약점을 발견했다는 서술은 1차 자료에서 확인되지 않는다'·Time News와 시간 표현이 어긋난다는 서술(Wakefield 원문·Time News 재확인 결과 사실과 다름)",
+   "Citrix NetScaler AI 에이전트 공격 언급(이 글 출처에 없음)",
+   "공격에 필요한 사람의 시간이 거의 들지 않는다는 문장",
+   "데모에 약 16KB 패딩이 생략됐다는 문장(악용 상세)",
+   "Debian testing 패치 대기 중(현재 수정됨)",
+   "SUSE 16 수정 진행·EPSS 0.27%의 Time News 근거(SUSE·FIRST 1차 자료로 교체)",
+   "Alpine에 glibc를 따로 설치한 경우의 안내(Daily Security Review 한 곳)"
+  ],
+  "note": "Wakefield 원문, glibc 권고(oss-security), Ubuntu·Debian·Red Hat·SUSE·Amazon 보안 페이지, FIRST EPSS API, SiliconANGLE, Corgea 를 다시 열어 대조. claims = 최종 원고에서 확인된 주장 + 뺀/교체한 주장 (Opus 검증)"
+ }
+}
