@@ -1,0 +1,134 @@
+{
+ "topic": "15 Predictions for AI in 2027 (Mustafa Suleyman, Microsoft AI CEO, X, 2026-12-29)",
+ "source_url": "https://x.com/mustafasuleyman/status/2137942334503370810",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Mustafa Suleyman, 「15 Predictions for AI in 2027」 (X 게시물·아티클)",
+   "url": "https://x.com/mustafasuleyman/status/2137942334503370810",
+   "publisher": "Mustafa Suleyman (Microsoft AI CEO, X)",
+   "published": "2026-12-29",
+   "official": true
+  },
+  {
+   "id": "S2",
+   "title": "\"Deeply shaken\": Microsoft AI CEO Mustafa Suleyman says AI will outsmart any human by end of 2027",
+   "url": "https://www.invenglobal.com/articles/30618/deeply-shaken-microsoft-ai-ceo-mustafa-suleyman-says-ai-will-outsmart-any-human-by-end-of-2027",
+   "publisher": "Inven Global",
+   "published": "2026-12-29",
+   "official": false
+  },
+  {
+   "id": "S3",
+   "title": "Microsoft AI chief predicts AI will surpass human intelligence by end of 2027",
+   "url": "https://aa.com.tr/en/world/microsoft-ai-chief-predicts-ai-will-surpass-human-intelligence-by-end-of-2027/4174972",
+   "publisher": "Anadolu Agency",
+   "published": "2026-12-29",
+   "official": false
+  },
+  {
+   "id": "S4",
+   "title": "Teknoloji devinin tepesinden 15 maddelik 2027 kehaneti: Korkutan yapay zeka uyarısı",
+   "url": "https://www.cnnturk.com/dunya/teknoloji-devinin-tepesinden-15-maddelik-2027-kehaneti-korkutan-yapay-zeka-uyarisi-3516363",
+   "publisher": "CNN Türk",
+   "published": "2026-12-29",
+   "official": false
+  },
+  {
+   "id": "S5",
+   "title": "Mustafa Suleyman 15 predictions for AI in 2027 — compute, RSI, open weights (explainx.ai)",
+   "url": "https://explainx.ai/blog/mustafa-suleyman-15-predictions-ai-2027-compute-rsi-open-weights-december-2026",
+   "publisher": "explainx.ai",
+   "published": "2026-12-30",
+   "official": false
+  },
+  {
+   "id": "S6",
+   "title": "Frontier intelligence, without the frontier price tag — MAI 2026 year in review",
+   "url": "https://microsoft.ai/news/mai-2026-year-in-review/",
+   "publisher": "Microsoft AI",
+   "published": "2026-12-30",
+   "official": true
+  },
+  {
+   "id": "S7",
+   "title": "Microsoft AI CEO Says Humans Are 'Boiling the Frog' and Models Could Match Us by Autumn 2027",
+   "url": "https://www.ibtimes.co.uk/microsoft-ai-chief-predicts-human-level-skills-2027-1839568",
+   "publisher": "IBTimes UK",
+   "published": "2026-12-18",
+   "official": false
+  },
+  {
+   "id": "S8",
+   "title": "Building medical superintelligence",
+   "url": "https://microsoft.ai/news/building-medical-superintelligence/",
+   "publisher": "Microsoft AI",
+   "published": "2026-10-22",
+   "official": true
+  }
+ ],
+ "images": [],
+ "images_none_reason": "대표 원문은 X 게시물(링크)이고 Microsoft AI 결산 페이지 본문 그림은 예측 내용과 직접 관련된 도표가 아니어서 넣지 않음",
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "술레이만의 2027년 AI 예측 15가지 중 무엇을 연말에 가릴 수 있고, 숫자는 어떤 조건에서 읽어야 하는가?",
+  "limitations": "에세이 전문은 x.com 직접 접속이 아니라 공개 게시물 중계(fxtwitter API)로 읽고 매체 보도와 대조했다. FT 인터뷰와 Science 논문 원문은 읽지 않았다. 직접 실행·실측은 없다. 1GW당 100억 달러와 연구소당 평균은 이 글의 단순 계산이고, 3/8/4 분류는 이 글의 판단이다.",
+  "contributions": [
+   {
+    "kind": "calculation",
+    "section": "🧮 숫자 읽기: 100배, 3~4GW, 25% 대 5%",
+    "excerpt": "두 숫자를 나누면 1GW당 연 약 100억 달러입니다(300억÷3, 400억÷4). 반면 합계로 읽으면 한 곳당 평균 약 1~1.3GW, 100억~133억 달러가 되어",
+    "source_ids": [
+     "S1",
+     "S2",
+     "S5"
+    ],
+    "added_value": "개별·합계 표기가 없는 원문 수치를 두 해석으로 나눠 단위 비용과 연구소당 규모가 어떻게 달라지는지 계산"
+   },
+   {
+    "kind": "decision_guide",
+    "section": "🔍 15개 예측을 '확인 가능성'으로 나누기",
+    "excerpt": "첫째는 일어났는지, 몇 대인지로 가릴 수 있는 것입니다. 둘째는 기준을 먼저 정해야 가릴 수 있는 것",
+    "source_ids": [
+     "S1",
+     "S5"
+    ],
+    "added_value": "15개 전부를 3·8·4개로 분류하고 채점 전에 정할 기준을 제시"
+   },
+   {
+    "kind": "comparison",
+    "section": "🧭 '2027년 8월'은 새 말이 아니다: 앞선 발언과의 비교",
+    "excerpt": "세 발언은 시기가 비슷해 보여도 재는 대상이 다릅니다. 게다가 그는 '과업은 직무가 아니다'라며",
+    "source_ids": [
+     "S1",
+     "S7"
+    ],
+    "added_value": "2월·12월 18일·12월 29일 발언을 과업·능력 기준으로 비교해 채점 오류를 막음"
+   },
+   {
+    "kind": "source_synthesis",
+    "section": "🏢 Microsoft AI의 연말 결산과 나란히 읽기",
+    "excerpt": "최상위 경쟁은 컴퓨트로, 일상 업무용 경쟁은 가격으로 갈린다고 읽을 수 있습니다.",
+    "source_ids": [
+     "S1",
+     "S6"
+    ],
+    "added_value": "에세이와 자사 결산의 강조점 차이를 해석임을 밝히고 모델 선택 질문으로 연결"
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 93,
+  "confirmed": 86,
+  "removed": [
+   "에세이 전문을 열어 보지 못했다(전문을 읽어 대조했으므로 삭제)",
+   "Inven Global은 '각 연구소가' 3~4GW라고 적었다(기사에 없음)",
+   "Inven Global은 대부분 항목에 에세이 외 근거나 외부 전문가 반응이 없다고 지적했다(기사에 없음)",
+   "AA는 8개, CNN Türk는 11개 정도를 소개했다(실제 집계와 다름)",
+   "가장 먼저 여러 매체가 받아 적은 전망이라는 표현(확인 불가)",
+   "일시정지 합의에는 판정 기준이 없다(합의 여부로 가릴 수 있어 재분류)",
+   "MAI 수치에 제3자 검증은 없다(확인 불가, '회사가 직접 밝힌 수치'로 바꿈)"
+  ],
+  "note": "S1 전문은 x.com WebFetch 402로 fxtwitter API(api.fxtwitter.com, 같은 게시물 ID)에서 15개 항목을 읽고 S2~S5 보도와 대조. S2~S8은 페이지를 다시 열어 본문과 발행일 메타를 확인, 모두 일치. claims는 최종 원고 주장 86개와 삭제·수정한 초안 주장 7개의 합계 (Opus 검증)"
+ }
+}
