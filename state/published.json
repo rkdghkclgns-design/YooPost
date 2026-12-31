@@ -12759,5 +12759,25 @@
    "https://www.havoptic.com/tools/devin"
   ],
   "draft_id": "20270101_071033_2"
+ },
+ {
+  "date": "2027-01-01",
+  "title": "🔐 Entrust의 PlainID 인수, AI 에이전트 '권한 통제'는 신원 확인과 무엇이 다른가",
+  "topic": "Entrust Acquires PlainID to Build the Enterprise Trust Layer for Agentic AI",
+  "category": "AI 뉴스 리뷰",
+  "source_url": "https://www.plainid.com/news/entrust-acquires-plainid-to-build-the-agentic-trust-layer/",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2027/01/entrust-plainid-ai.html"
+  },
+  "sources": [
+   "https://www.plainid.com/news/entrust-acquires-plainid-to-build-the-agentic-trust-layer/",
+   "https://www.plainid.com/blog/2026-year-in-review-runtime-authorization/",
+   "https://www.calcalistech.com/ctechnews/article/rk00igvbmxl",
+   "https://unite.ai/entrust-buys-plainid-to-put-real-time-limits-on-enterprise-ai-agents",
+   "https://www.plainid.com/plainid-platform/",
+   "https://www.plainid.com/now-part-of-entrust/",
+   "https://siliconangle.com/2026/07/14/entrust-launches-agentic-ai-trust-accelerator-move-ai-agents-production/"
+  ],
+  "draft_id": "20270101_072644_4"
  }
 ]
