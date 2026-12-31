@@ -1,0 +1,91 @@
+{
+ "topic": "Devin release notes 2026-12-30 — Streamer mode, Devin Review line history, Red Teaming bulk retest (Devin Docs) / Havoptic 보도",
+ "source_url": "https://docs.devin.ai/release-notes/2026",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "2026 - Devin Docs (Release notes, December 30·28·25·23, 2026 entries)",
+   "url": "https://docs.devin.ai/release-notes/2026",
+   "publisher": "Cognition (Devin Docs)",
+   "published": "2026-12-30",
+   "official": true
+  },
+  {
+   "id": "S2",
+   "title": "Devin 2026.12.30 — Havoptic",
+   "url": "https://www.havoptic.com/r/devin-2026-12-30",
+   "publisher": "Havoptic",
+   "published": "2026-12-30",
+   "official": false
+  },
+  {
+   "id": "S3",
+   "title": "Devin Security Red Teaming - Devin Docs",
+   "url": "https://docs.devin.ai/security/red-teaming",
+   "publisher": "Cognition (Devin Docs)",
+   "published": "",
+   "official": true
+  },
+  {
+   "id": "S4",
+   "title": "Devin Review - Devin Docs",
+   "url": "https://docs.devin.ai/work-with-devin/devin-review",
+   "publisher": "Cognition (Devin Docs)",
+   "published": "",
+   "official": true
+  },
+  {
+   "id": "S5",
+   "title": "Devin releases — Havoptic",
+   "url": "https://www.havoptic.com/tools/devin",
+   "publisher": "Havoptic",
+   "published": "2026-12-30",
+   "official": false
+  }
+ ],
+ "images": [],
+ "images_none_reason": "출처로 쓴 12월 릴리스 노트 항목과 레드팀·Devin Review 문서 본문에 정지 이미지가 없음(릴리스 노트의 그림은 3월 등 과거 항목의 것이라 무관, Devin Review 문서에는 동영상만 있음)",
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "Devin 2026.12.30 업데이트에서 내 팀(리뷰·보안 점검·화면 공유 사용자)이 먼저 확인할 변경은 무엇인가?",
+  "limitations": "직접 Devin을 실행하지 않았고 공식 릴리스 노트·문서와 외부 릴리스 추적 매체만 읽음. 정확도·소요 시간·요금제는 12월 30일 노트에 나오지 않음. 문서 페이지(S3·S4)에는 날짜 표기가 없음.",
+  "contributions": [
+   {
+    "kind": "source_synthesis",
+    "section": "🔒 레드팀 테스트: 저장소 상한 해제와 한 번에 50건 재검증",
+    "excerpt": "수정 재검증은 각 발견의 기록된 재현 절차와 같은 약점의 가까운 변형을 라이브 대상에 다시 실행합니다.",
+    "source_ids": [
+     "S1",
+     "S3"
+    ],
+    "added_value": "12월 30일 노트의 50건 일괄 재검증을 레드팀 문서의 재검증 정의와 이어, 재검증이 새 문제를 찾지 않는다는 한계를 짚음"
+   },
+   {
+    "kind": "comparison",
+    "section": "🎙 스트리머 모드: 12월 23일 설정에서 12월 30일 변화까지",
+    "excerpt": "12월 23일 노트의 '자동'은 방송 소프트웨어를 감지하는 환경에서 **자동으로 켜진다**고 했지만, 12월 30일 노트는 **켜기 전에 묻는다**고 적습니다.",
+    "source_ids": [
+     "S1"
+    ],
+    "added_value": "12월 23일과 30일 노트를 같은 표로 대조해 새로 바뀐 점과 켜지는 방식의 차이(자동 켜짐 → 먼저 묻기)를 분리"
+   },
+   {
+    "kind": "decision_guide",
+    "section": "🧭 우리 팀에 필요한 변화인가: 역할별 판단 기준",
+    "excerpt": "Devin Review나 레드팀 테스트를 쓰지 않는 팀에게 이번 노트는 스트리머 모드와 알림 위치 정도만 닿습니다.",
+    "source_ids": [
+     "S1",
+     "S3",
+     "S4"
+    ],
+    "added_value": "역할별로 먼저 볼 항목과 제외 조건을 정리해 노트 전체를 읽지 않고도 해당 변경을 고르게 함"
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 69,
+  "confirmed": 69,
+  "removed": [],
+  "note": "공식 릴리스 노트(12월 18~30일)·레드팀·Devin Review 문서 원문과 Havoptic 2개 페이지를 다시 열어 주장별로 대조. 부정확한 표현은 삭제 대신 수정: '열이틀 치'→7개 날짜 항목, 12월 25일 상한 해제 범위, 흐름 표에 빠진 12월 21·23일 추가, '수치 비공개' 단정→'노트에 없음', 문서에 표시가 없는 자동 승인자 '베타' 표기 제거. 스트리머 모드 '자동' 동작 차이, 자동 승인자 기본 한도, 재검증 권한은 원문 확인 후 보완. S2·S5 날짜는 페이지 표기와 일치, S3·S4는 날짜 표기 없음 (Opus 검증)"
+ }
+}
