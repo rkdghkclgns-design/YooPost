@@ -12741,5 +12741,23 @@
    "https://www.news.cn/20261228/f895464153e04f6c82c9b9446caace8a/c.html"
   ],
   "draft_id": "20261231_073601_6"
+ },
+ {
+  "date": "2027-01-01",
+  "title": "🛠 Devin 2026.12.30 업데이트: 레드팀 저장소 상한 해제와 50건 일괄 재검증, 우리 팀에 닿는 변경은",
+  "topic": "Devin release notes 2026-12-30 — Streamer mode, Devin Review line history, Red Teaming bulk retest (Devin Docs) / Havoptic 보도",
+  "category": "AI 도구",
+  "source_url": "https://docs.devin.ai/release-notes/2026",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2027/01/devin-20261230-50.html"
+  },
+  "sources": [
+   "https://docs.devin.ai/release-notes/2026",
+   "https://www.havoptic.com/r/devin-2026-12-30",
+   "https://docs.devin.ai/security/red-teaming",
+   "https://docs.devin.ai/work-with-devin/devin-review",
+   "https://www.havoptic.com/tools/devin"
+  ],
+  "draft_id": "20270101_071033_2"
  }
 ]
