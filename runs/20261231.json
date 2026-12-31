@@ -7,7 +7,7 @@
  "phase": "사실 검증",
  "fallback": {
   "provider": "codex",
-  "status": "writing",
+  "status": "waiting",
   "category": "AI 공모주 분석",
   "taken_over": "2026-12-31T17:31:13+09:00",
   "first_taken_over": "2026-12-31T09:06:07+09:00",
