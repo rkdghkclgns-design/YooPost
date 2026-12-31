@@ -12837,5 +12837,28 @@
    "https://huggingface.co/lablup/MIR-11B-base-preview"
   ],
   "draft_id": "20270101_075748_1"
+ },
+ {
+  "date": "2027-01-01",
+  "title": "🔒 glibc 26년 묵은 root 권한 상승(CVE-2026-136270), AI 에이전트가 익스플로잇을 썼다: 우리 서버는 무엇부터 볼까",
+  "topic": "glibc local privilege escalation (CVE-2026-136270) — Wakefield AI agents exploit work / SiliconANGLE 보도",
+  "category": "AI 보안",
+  "source_url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2027/01/glibc-26-root-cve-2026-136270-ai.html"
+  },
+  "sources": [
+   "https://wakefield.co/research/glibc-local-privilege-escalation",
+   "https://siliconangle.com/2026/12/29/26-year-old-gnu-c-library-bug-can-give-local-users-root-on-most-major-linux-distributions/",
+   "https://www.openwall.com/lists/oss-security/2026/12/08/8",
+   "https://api.first.org/data/v1/epss?cve=CVE-2026-136270",
+   "https://ubuntu.com/security/CVE-2026-136270",
+   "https://security-tracker.debian.org/tracker/CVE-2026-136270",
+   "https://access.redhat.com/hydra/rest/securitydata/cve/CVE-2026-136270.json",
+   "https://www.suse.com/security/cve/CVE-2026-136270.html",
+   "https://alas.aws.amazon.com/cve/html/CVE-2026-136270.html",
+   "https://corgea.com/research/cve-2026-136270-glibc-output-charset-setuid-format-string-december-2026"
+  ],
+  "draft_id": "20270101_080540_5"
  }
 ]
