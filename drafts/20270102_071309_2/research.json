@@ -1,0 +1,130 @@
+{
+ "topic": "ChatGPT·Codex 데스크톱 앱, 분석·학습 옵트아웃 상태에서도 Git diff 업로드 — openai/codex 이슈 #71902 (2026-12-31) / The Decoder·Mooth 보도",
+ "source_url": "https://github.com/openai/codex/issues/71902",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "OpenAI's desktop app kept sending local code to its servers despite privacy opt-outs",
+   "url": "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/",
+   "publisher": "The Decoder",
+   "published": "2027-01-01",
+   "official": false
+  },
+  {
+   "id": "S2",
+   "title": "ChatGPT Desktop uploads local code despite training and analytics opt-outs",
+   "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+   "publisher": "Mooth (Clark Holton)",
+   "published": "2026-12-31",
+   "official": false
+  },
+  {
+   "id": "S3",
+   "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled, including credential-shaped content (openai/codex #71902)",
+   "url": "https://github.com/openai/codex/issues/71902",
+   "publisher": "GitHub (openai/codex, 이슈 작성자 jimmykane)",
+   "published": "2026-12-31",
+   "official": false
+  },
+  {
+   "id": "S4",
+   "title": "Advanced Configuration — Observability and telemetry: Metrics",
+   "url": "https://learn.chatgpt.com/docs/config-file/config-advanced",
+   "publisher": "OpenAI",
+   "published": "",
+   "official": true
+  },
+  {
+   "id": "S5",
+   "title": "Codex sent my git diff to OpenAI with analytics turned off: am I affected, and what do I do?",
+   "url": "https://stillcuriouscat.com/codex-sends-git-diff-analytics/",
+   "publisher": "stillcuriouscat",
+   "published": "2027-01-01",
+   "official": false
+  },
+  {
+   "id": "S6",
+   "title": "OpenAI Confirms Codex Sent Code With Analytics Off",
+   "url": "https://blog.gridinsoft.com/codex-sent-code-analytics-off/",
+   "publisher": "Gridinsoft",
+   "published": "2026-12-31",
+   "official": false
+  },
+  {
+   "id": "S7",
+   "title": "openai/codex — codex-rs/core/config.schema.json",
+   "url": "https://raw.githubusercontent.com/openai/codex/main/codex-rs/core/config.schema.json",
+   "publisher": "OpenAI (GitHub)",
+   "published": "",
+   "official": true
+  }
+ ],
+ "images": [
+  {
+   "id": "I1",
+   "image_url": "https://mooth.ai/site-assets/_next/image?url=%2Fsite-assets%2F_next%2Fstatic%2Fmedia%2Fpoc-live-capture.42bjvs2l22c19.webp&w=1200&q=75",
+   "page_url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+   "caption": "인사말 한 번에 codex_turn_diff_event가 HTTP 200으로 전송되는 가로채기 캡처",
+   "credit": "Mooth (Clark Holton)"
+  },
+  {
+   "id": "I2",
+   "image_url": "https://mooth.ai/site-assets/_next/image?url=%2Fsite-assets%2F_next%2Fstatic%2Fmedia%2Fbypass-architecture.0n599fd4mfnct.webp&w=1200&q=75",
+   "page_url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+   "caption": "Rust 런타임은 옵트아웃을 따르지만 Electron 셸은 두 개인정보 확인을 건너뛰는 구조도",
+   "credit": "Mooth (Clark Holton)"
+  }
+ ],
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "내가 쓰는 ChatGPT·Codex 데스크톱 앱은 분석 옵트아웃 우회 건에 해당하는가, 해당한다면 무엇을 점검해야 하는가",
+  "limitations": "앱을 직접 실행하거나 트래픽을 확인하지 않았고 공개 분석·이슈·보도·공식 문서를 대조했다. OpenAI 담당자의 X 게시물 원문은 열지 못해 보도·인용으로만 전한다. 서버 데이터의 실제 삭제 완료, 이용자별 전송 여부는 미확인. 계정 유형별 영향 분류는 Holton 단독, VS Code 확장은 stillcuriouscat 단독 시험이다. 공식 문서와 설정 스키마에는 날짜가 없다.",
+  "contributions": [
+   {
+    "kind": "comparison",
+    "section": "🔬 두 보고서를 같은 조건으로 나란히 읽기",
+    "excerpt": "두 시험은 운영체제와 방법이 달라서 숫자를 직접 비교해 우열을 가릴 수는 없습니다.",
+    "source_ids": [
+     "S2",
+     "S3"
+    ],
+    "added_value": "같은 버전·이벤트가 서로 다른 OS에서 독립 재현됐는지를 조건표로 나란히 놓고, 직접 비교할 수 없는 항목을 구분함"
+   },
+   {
+    "kind": "source_synthesis",
+    "section": "⚙ 공식 문서의 옵트아웃 설명과 관찰된 동작 연결해 보기",
+    "excerpt": "공식 문서(설정이 끄는 대상) + 연구자 분석(확인하지 않는 경로) + OpenAI 담당자 설명(확인을 빠뜨린 별도 경로)이",
+    "source_ids": [
+     "S1",
+     "S2",
+     "S3",
+     "S4",
+     "S7"
+    ],
+    "added_value": "공식 문서의 옵트아웃 범위, 연구자 코드 분석, OpenAI 담당자 발언을 연결해 '설정을 확인하지 않는 별도 경로'라는 하나의 해석으로 묶음"
+   },
+   {
+    "kind": "decision_guide",
+    "section": "🛠 내 환경은 해당할까: 상황별 판단표",
+    "excerpt": "Holton의 분석은 영향을 받는 계정과 받지 않는 경로를 구분해 적었습니다. 아래 표는 그 구분을 독자의 사용 상황에 맞게 다시 정리한 것입니다.",
+    "source_ids": [
+     "S1",
+     "S2",
+     "S5"
+    ],
+    "added_value": "계정·사용 방식별로 영향 여부, 근거가 단독인지 교차 확인됐는지, 첫 점검 항목을 함께 정리해 독자가 자기 상황을 고르도록 함"
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 68,
+  "confirmed": 64,
+  "removed": [
+   "1,977바이트짜리 .env.local (Mooth 원문 표에서는 1,977 B가 첫 차례 업로드 크기)",
+   "Git 저장소 밖에서 업로드되지 않음을 '두 시험 관찰'로 적은 표기 (이슈 본문에는 해당 시험이 없어 The Decoder·stillcuriouscat 근거로 교체)",
+   "Enterprise ZDR·CLI·API 키 사용자는 별도 조치가 없다는 단정",
+   "이슈 스레드에 OpenAI 답변이 없다는 단정 (접힌 댓글 미확인)"
+  ],
+  "note": "The Decoder·Mooth·GitHub 이슈·공식 문서를 다시 열어 주장별 대조하고 stillcuriouscat·Gridinsoft·공식 설정 스키마로 추가 확인. 데이터 삭제 발언, VS Code 확장, 서버 쪽 스위치 내용을 보완. Sottiaux 발언은 X 원문을 열지 못해 모두 전언으로 표시. 인용 이미지 2개는 직접 열어 확인 (Opus 검증)"
+ }
+}
