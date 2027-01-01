@@ -1,0 +1,118 @@
+{
+ "topic": "ProjectDiscovery Supply Chain Incident (Nuclei Templates v10.5.6 and nuclei-action@v3) (SafeDep, 2027-01-01) / The Hacker News·StepSecurity 보도",
+ "source_url": "https://safedep.io/blog/projectdiscovery-supply-chain-attack-nuclei-templates",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "nuclei-templates v10.5.7 릴리스 (새 키로 서명)",
+   "url": "https://github.com/projectdiscovery/nuclei-templates/releases/tag/v10.5.7",
+   "publisher": "ProjectDiscovery (GitHub)",
+   "published": "2027-01-01",
+   "official": true
+  },
+  {
+   "id": "S2",
+   "title": "ProjectDiscovery's Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
+   "url": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
+   "publisher": "The Hacker News",
+   "published": "2027-01-01",
+   "official": false
+  },
+  {
+   "id": "S3",
+   "title": "ProjectDiscovery Supply Chain Incident: What Nuclei Templates v10.5.6 and nuclei-action@v3 Exposed",
+   "url": "https://safedep.io/blog/projectdiscovery-supply-chain-attack-nuclei-templates",
+   "publisher": "SafeDep",
+   "published": "2027-01-01",
+   "official": false
+  },
+  {
+   "id": "S4",
+   "title": "ProjectDiscovery CI Compromise: Leaked Token, Backdoored GitHub Actions and Signed Probe Templates",
+   "url": "https://www.stepsecurity.io/blog/projectdiscovery-ci-credential-exposure-ongoing",
+   "publisher": "StepSecurity",
+   "published": "2027-01-01",
+   "official": false
+  },
+  {
+   "id": "S5",
+   "title": "Releases · projectdiscovery/nuclei-templates",
+   "url": "https://github.com/projectdiscovery/nuclei-templates/releases",
+   "publisher": "ProjectDiscovery (GitHub)",
+   "published": "2027-01-01",
+   "official": true
+  },
+  {
+   "id": "S6",
+   "title": "nuclei v3.12.0 릴리스 (템플릿 서명 키 교체 안내)",
+   "url": "https://github.com/projectdiscovery/nuclei/releases/tag/v3.12.0",
+   "publisher": "ProjectDiscovery (GitHub)",
+   "published": "2027-01-01",
+   "official": true
+  },
+  {
+   "id": "S7",
+   "title": "nuclei-action issue #126 (ProjectDiscovery 구성원 댓글)",
+   "url": "https://github.com/projectdiscovery/nuclei-action/issues/126",
+   "publisher": "GitHub",
+   "published": "2027-01-01",
+   "official": false
+  }
+ ],
+ "images": [
+  {
+   "id": "I1",
+   "image_url": "https://safedep.io/_next/static/immutable/media/projectdiscovery-supply-chain-attack-1-release.3aapzannaetlu.png",
+   "page_url": "https://safedep.io/blog/projectdiscovery-supply-chain-attack-nuclei-templates",
+   "caption": "무슨 일이 있었나: pdteamx 계정이 올린 nuclei-templates v10.5.6 릴리스 화면 (현재 삭제됨)",
+   "credit": "SafeDep"
+  },
+  {
+   "id": "I2",
+   "image_url": "https://cdn.prod.website-files.com/673b71f0790aabf30bd30bf8/6b3750e2093bf3e95ce9aca7_6b37508c9c326fde06c653e4_pd-incident-main-pushes.png",
+   "page_url": "https://www.stepsecurity.io/blog/projectdiscovery-ci-credential-exposure-ongoing",
+   "caption": "사고 고리: main 브랜치에 탐침 템플릿이 푸시되고 자동 서명된 활동 기록",
+   "credit": "StepSecurity"
+  }
+ ],
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "ProjectDiscovery 사고에서 내 Nuclei 사용 환경과 CI 파이프라인은 노출 창에 들어가며 무엇부터 해야 하나",
+  "limitations": "직접 Nuclei·Actions를 실행하지 않았고 공개 분석과 릴리스 페이지만 읽었다. 회사의 X 게시물 원문은 열지 못해 전언으로 표시했고 공식 사후 분석은 확인하지 못했다. 시각은 출처 기록을 그대로 썼다.",
+  "contributions": [
+   {
+    "kind": "calculation",
+    "section": "🧮 노출 시간 계산: 창이 몇 분이었고 누가 걸리나",
+    "excerpt": "릴리스 태그만 쓰는 사용자는 88분 창에, Actions를 쓰는 사용자는 47분 또는 52분 창에 들어갑니다.",
+    "source_ids": [
+     "S3",
+     "S4"
+    ],
+    "added_value": "SafeDep의 UTC 시각을 뺀 노출 창 길이(88분·2시간 25분·47분·약 52분)와, StepSecurity가 더 이르게 잡은 조치 구간(nuclei-action 05:25, main 04:14 → 2시간 41분)을 병기"
+   },
+   {
+    "kind": "decision_guide",
+    "section": "🧭 상황별 판단 기준: 나는 무엇부터 할까",
+    "excerpt": "반대로 v10.5.6이 동기화되지 않았고 해당 시간대에 Actions도 돌지 않았다면",
+    "source_ids": [
+     "S3",
+     "S4",
+     "S1",
+     "S6"
+    ],
+    "added_value": "두 업체 권고와 공식 복구 안내(Nuclei v3.12.0)를 사용 형태별 표로 재구성하고 제외 조건과 조치 순서를 제시"
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 79,
+  "confirmed": 75,
+  "removed": [
+   "사람이 의도하지 않은 변경이 올라갔다",
+   "권한 없는(무단) 변경이라는 단정",
+   "05:25/05:57 을 두 업체 기록의 차이로 읽히게 한 문장",
+   "두 분석 글이 공통으로 안내한 명령이라는 설명"
+  ],
+  "note": "SafeDep·StepSecurity·The Hacker News 본문 전체와 GitHub 릴리스(v10.5.7, v3.12.0)·이슈 #126 을 다시 열어 대조하고 시간 계산을 다시 함. 미확인 4건은 고치거나 뺌. GitHub 릴리스 게시일은 페이지에 연도 없이 '01 Jan' 으로 보임 — v3.12.0 안내 본문의 'January 1, 2027' 로 연도 판단. 회사 X 게시물 원문은 미확인(전언 표시). (Opus 검증)"
+ }
+}
