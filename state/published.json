@@ -12860,5 +12860,25 @@
    "https://corgea.com/research/cve-2026-136270-glibc-output-charset-setuid-format-string-december-2026"
   ],
   "draft_id": "20270101_080540_5"
+ },
+ {
+  "date": "2027-01-02",
+  "title": "🔒 ChatGPT·Codex 데스크톱 앱이 분석 옵트아웃을 무시하고 Git diff를 보냈다: 내 저장소는 해당할까",
+  "topic": "ChatGPT·Codex 데스크톱 앱, 분석·학습 옵트아웃 상태에서도 Git diff 업로드 — openai/codex 이슈 #71902 (2026-12-31) / The Decoder·Mooth 보도",
+  "category": "AI 도구",
+  "source_url": "https://github.com/openai/codex/issues/71902",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2027/01/chatgptcodex-git-diff.html"
+  },
+  "sources": [
+   "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/",
+   "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+   "https://github.com/openai/codex/issues/71902",
+   "https://learn.chatgpt.com/docs/config-file/config-advanced",
+   "https://stillcuriouscat.com/codex-sends-git-diff-analytics/",
+   "https://blog.gridinsoft.com/codex-sent-code-analytics-off/",
+   "https://raw.githubusercontent.com/openai/codex/main/codex-rs/core/config.schema.json"
+  ],
+  "draft_id": "20270102_071309_2"
  }
 ]
