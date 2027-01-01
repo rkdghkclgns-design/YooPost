@@ -1,0 +1,232 @@
+{
+ "topic": "Qwen-Audio-4 (Live·TTS·ASR) — Alibaba Cloud Model Studio 신규 모델, 2026-12-30",
+ "source_url": "https://help.aliyun.com/en/model-studio/newly-released-models",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Model releases and updates (신규 출시 모델 목록)",
+   "url": "https://help.aliyun.com/en/model-studio/newly-released-models",
+   "publisher": "Alibaba Cloud Model Studio",
+   "published": "2026-12-30",
+   "official": true
+  },
+  {
+   "id": "S2",
+   "title": "qwen-audio-4-live",
+   "url": "https://help.aliyun.com/en/model-studio/qwen-audio-4-live",
+   "publisher": "Alibaba Cloud Model Studio",
+   "published": "",
+   "official": true
+  },
+  {
+   "id": "S3",
+   "title": "Alibaba launches Qwen-Audio-4 models trained partly on its own AI chips",
+   "url": "https://technode.com/2026/12/30/alibaba-launches-qwen-audio-4-models-trained-partly-on-its-own-ai-chips/",
+   "publisher": "TechNode",
+   "published": "2026-12-30",
+   "official": false
+  },
+  {
+   "id": "S4",
+   "title": "Alibaba's Qwen-Audio-4-TTS tops both Artificial Analysis English speech leaderboards",
+   "url": "https://cryptobriefing.com/alibaba-qwen-audio-4-tts-tops-english-leaderboards/",
+   "publisher": "Crypto Briefing",
+   "published": "2026-12-30",
+   "official": false
+  },
+  {
+   "id": "S5",
+   "title": "阿里语音新模型Qwen-Audio-4三连发，识别及合成语言数超百种",
+   "url": "https://www.pingwest.com/w/321337",
+   "publisher": "PingWest",
+   "published": "2026-12-30",
+   "official": false
+  },
+  {
+   "id": "S6",
+   "title": "阿里发布新一代语音模型Qwen-Audio-4,语音合成登顶全球第一",
+   "url": "https://qbitai.com/2026/12/520085.html",
+   "publisher": "QbitAI(量子位)",
+   "published": "2026-12-30",
+   "official": false
+  },
+  {
+   "id": "S7",
+   "title": "Alibaba Qwen-Audio-4: Three Speech Models Launched at Once; TTS Tops Two Leaderboards, Some Post-Training Uses Self-Developed Zhenwu 810",
+   "url": "https://www.aibase.com/news/43187",
+   "publisher": "AIbase",
+   "published": "2026-12-30",
+   "official": false
+  },
+  {
+   "id": "S8",
+   "title": "qwen-audio-4-asr",
+   "url": "https://help.aliyun.com/en/model-studio/qwen-audio-4-asr",
+   "publisher": "Alibaba Cloud Model Studio",
+   "published": "",
+   "official": true
+  },
+  {
+   "id": "S9",
+   "title": "qwen-audio-4-tts Model Info",
+   "url": "https://help.aliyun.com/en/model-studio/qwen-audio-4-tts",
+   "publisher": "Alibaba Cloud Model Studio",
+   "published": "",
+   "official": true
+  },
+  {
+   "id": "S10",
+   "title": "Model pricing (모델 요금표)",
+   "url": "https://help.aliyun.com/en/model-studio/model-pricing",
+   "publisher": "Alibaba Cloud Model Studio",
+   "published": "",
+   "official": true
+  },
+  {
+   "id": "S11",
+   "title": "Qwen-Audio-Live 사용 가이드",
+   "url": "https://help.aliyun.com/en/model-studio/qwen-audio-live",
+   "publisher": "Alibaba Cloud Model Studio",
+   "published": "",
+   "official": true
+  },
+  {
+   "id": "S12",
+   "title": "Qwen-Audio-TTS voice list (음성·언어 목록)",
+   "url": "https://help.aliyun.com/en/model-studio/qwen-audio-tts-voice-list",
+   "publisher": "Alibaba Cloud Model Studio",
+   "published": "",
+   "official": true
+  },
+  {
+   "id": "S13",
+   "title": "Speech recognition (음성 인식 안내)",
+   "url": "https://help.aliyun.com/en/model-studio/asr-model/",
+   "publisher": "Alibaba Cloud Model Studio",
+   "published": "",
+   "official": true
+  },
+  {
+   "id": "S14",
+   "title": "qwen-audio-4-asr-streaming Model Info",
+   "url": "https://help.aliyun.com/en/model-studio/qwen-audio-4-asr-streaming",
+   "publisher": "Alibaba Cloud Model Studio",
+   "published": "",
+   "official": true
+  },
+  {
+   "id": "S15",
+   "title": "Rate limits (호출 한도)",
+   "url": "https://help.aliyun.com/en/model-studio/rate-limit",
+   "publisher": "Alibaba Cloud Model Studio",
+   "published": "",
+   "official": true
+  },
+  {
+   "id": "S16",
+   "title": "Text to Speech Leaderboard (Provider Voice)",
+   "url": "https://artificialanalysis.ai/text-to-speech/leaderboard",
+   "publisher": "Artificial Analysis",
+   "published": "",
+   "official": false
+  },
+  {
+   "id": "S17",
+   "title": "Controlled Voice Leaderboard",
+   "url": "https://artificialanalysis.ai/text-to-speech/leaderboard/controlled-voice",
+   "publisher": "Artificial Analysis",
+   "published": "",
+   "official": false
+  },
+  {
+   "id": "S18",
+   "title": "Alibaba's Qwen-Audio-4 Tops Global Text-to-Speech Leaderboard at a Fraction of Rivals' Cost",
+   "url": "https://alphasignal.ai/news/alibaba-s-qwen-audio-4-tops-global-text-to-speech-leaderboard-at-a-fraction-of",
+   "publisher": "AlphaSignal",
+   "published": "2026-12-30",
+   "official": false
+  }
+ ],
+ "images": [
+  {
+   "id": "I1",
+   "image_url": "https://g-adoc.alcasset.com/media/maas_docs/sfm-cn/en/images/6a4b3c2d1e0f900f.png",
+   "page_url": "https://help.aliyun.com/en/model-studio/qwen-audio-live",
+   "caption": "Live 구조: 사용자와 전면 음성 모델이 대화를 이어 가는 동안 Client 모드나 Responses 모드로 작업을 위임하는 흐름",
+   "credit": "Alibaba Cloud Model Studio"
+  },
+  {
+   "id": "I2",
+   "image_url": "https://g-adoc.alcasset.com/media/maas_docs/sfm-cn/en/images/6a4b3c2d1e0f8bcb.png",
+   "page_url": "https://help.aliyun.com/en/model-studio/qwen-audio-live",
+   "caption": "Live 연결 구조: 앱 서버는 WebSocket, 사용자 기기는 AOQ 또는 WebRTC 로 Qwen-Audio-4-Live 에 연결",
+   "credit": "Alibaba Cloud Model Studio"
+  }
+ ],
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "Qwen-Audio-4 의 Live·TTS·ASR 중 내 서비스에는 무엇을 먼저 검토해야 하며, 보도된 수치는 공식 문서와 맞는가?",
+  "limitations": "모델을 직접 호출·시험하지 않았다. 오류율·FDB 수치는 알리바바 제공 글과 보도에 근거한 제조사 측 주장이다. 만다린 3위는 보도 두 곳으로만 확인했다. 비용 계산은 공식 단가의 단순 곱셈이며 후면 모델 토큰 요금은 빠져 있다.",
+  "contributions": [
+   {
+    "kind": "comparison",
+    "section": "📊 수치는 누가 말한 것인가: 출처별 비교",
+    "excerpt": "아래 표는 이번 소식의 주요 내용을 공식 문서와 보도로 나눠 맞춰 본 것입니다.",
+    "source_ids": [
+     "S1",
+     "S3",
+     "S4",
+     "S5",
+     "S6",
+     "S10",
+     "S12",
+     "S13",
+     "S14",
+     "S16",
+     "S18"
+    ],
+    "added_value": "공식 문서와 보도를 항목별로 맞춰 일치하는 요금·언어와 어긋나는 리전·화자 분리 조건을 구분"
+   },
+   {
+    "kind": "calculation",
+    "section": "💰 공식 단가로 계산한 비용",
+    "excerpt": "0.18위안 × 60분 = 10.8위안이고, 30일이면 324위안입니다.",
+    "source_ids": [
+     "S10",
+     "S3"
+    ],
+    "added_value": "공식 초당 단가로 베이징·싱가포르 월 비용을 계산하고 계산에서 빠진 비용을 명시"
+   },
+   {
+    "kind": "decision_guide",
+    "section": "🧭 누구에게 맞는가: 상황별 선택 기준",
+    "excerpt": "한국어는 TTS·ASR 지원 목록에 있지만 한국어 점수는 제가 읽은 자료에 없었으므로",
+    "source_ids": [
+     "S2",
+     "S9",
+     "S11",
+     "S12",
+     "S13",
+     "S14",
+     "S15"
+    ],
+    "added_value": "녹음 길이·초대 조건·동시 연결 한도까지 반영한 상황별 모델 선택표"
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 83,
+  "confirmed": 83,
+  "removed": [
+   "공식 문서에 가격·지원 언어 목록·호출 한도가 없다는 문장들 (공식 요금표·언어 목록·호출 한도 페이지에 있어 교체)",
+   "공식 문서상 한국어 지원 여부를 알 수 없다는 문장 (TTS·ASR 목록에 한국어 확인)",
+   "회의 녹음 파일 전사에 qwen-audio-4-asr 권장 (공식 안내는 5분 이하 녹음용 — 긴 녹음은 3.1 filetrans 로 수정)",
+   "스트리밍 모델이 화자 분리를 조건 없이 지원한다는 문장 (초대 사용자 한정으로 수정)",
+   "Elo 점수가 공개되지 않았다는 안내 (Artificial Analysis 페이지의 점수로 교체)",
+   "TechNode 환산을 적용한 월 48.6달러 계산",
+   "59개 모델·30개 공급사 참가 수치",
+   "국산 컴퓨팅 플랫폼 이전 가능성을 초기 검증했다는 문장"
+  ],
+  "note": "기존 출처 9곳을 모두 다시 열어 대조하고 공식 요금표·사용 가이드·언어 목록·호출 한도·Artificial Analysis 리더보드를 추가로 직접 확인 (Opus 검증). 페이지 본문에 날짜가 없는 문서는 published 를 비움. TTS 영어 1위는 리더보드에서 직접, 만다린 3위는 보도 2곳으로 확인. 계산은 재계산. 인용 이미지 2개 HTTP 200·가로 1560px 확인. 제조사 측 수치는 보도 내용과의 일치를 확인한 것이며 성능 자체를 검증한 것은 아님. 수치는 수정 후 최종 원고의 주장 기준."
+ }
+}
