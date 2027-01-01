@@ -12964,5 +12964,30 @@
    "https://docs.grok.com/developers/grok-5-beta"
   ],
   "draft_id": "20270102_075403_1"
+ },
+ {
+  "date": "2027-01-02",
+  "title": "💸 AWS 신규 GPU 예약은 협상 할인에서 빠졌다: 루빈 UltraServer 주당 35만 달러를 직접 계산해 본다",
+  "topic": "AWS has a new way to hike prices, and GPUs may just be the beginning (The Register, Corey Quinn, 2026-12-29) — AWS 할인 제외 목록에 신규 Capacity Blocks·Flexible Training Plans 추가",
+  "category": "AI 인사이트",
+  "source_url": "https://www.theregister.com/columnists/2026/12/29/aws-has-a-new-way-to-hike-prices-and-gpus-may-just-be-the-beginning/5318535",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2027/01/aws-gpu-ultraserver-35.html"
+  },
+  "sources": [
+   "https://www.theregister.com/columnists/2026/12/29/aws-has-a-new-way-to-hike-prices-and-gpus-may-just-be-the-beginning/5318535",
+   "https://thenextweb.com/news/aws-discounts-new-ai-chip-bookings-capacity-blocks",
+   "https://zdnet.co.kr/view/?no=20261230092805",
+   "https://aws.amazon.com/ec2/capacityblocks/pricing/",
+   "https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/capacity-blocks-pricing-billing.md",
+   "https://ineligibleserviceslist.s3.amazonaws.com/s3.amazonaws.com/Ineligible+Services.pdf",
+   "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-p7-verarubin-rubin-available/",
+   "https://www.sec.gov/Archives/edgar/data/1793663/000119312526076504/ck0001793663-ex4_03.htm",
+   "https://hub.miracosta.edu/boarddocs/09152022/AmazonWeb.pdf",
+   "https://aws.amazon.com/service-terms/",
+   "https://aws.amazon.com/blogs/aws/announcing-amazon-ec2-capacity-blocks-for-ml-to-reserve-gpu-capacity-for-your-machine-learning-workloads/",
+   "https://aws.amazon.com/blogs/aws/meet-your-training-timelines-and-budgets-with-new-amazon-sagemaker-hyperpod-flexible-training-plans/"
+  ],
+  "draft_id": "20270102_080100_6"
  }
 ]
