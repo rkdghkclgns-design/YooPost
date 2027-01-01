@@ -1,0 +1,166 @@
+{
+ "topic": "AWS has a new way to hike prices, and GPUs may just be the beginning (The Register, Corey Quinn, 2026-12-29) — AWS 할인 제외 목록에 신규 Capacity Blocks·Flexible Training Plans 추가",
+ "source_url": "https://www.theregister.com/columnists/2026/12/29/aws-has-a-new-way-to-hike-prices-and-gpus-may-just-be-the-beginning/5318535",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "AWS has a new way to hike prices, and GPUs may just be the beginning",
+   "url": "https://www.theregister.com/columnists/2026/12/29/aws-has-a-new-way-to-hike-prices-and-gpus-may-just-be-the-beginning/5318535",
+   "publisher": "The Register (Corey Quinn)",
+   "published": "2026-12-29",
+   "official": false
+  },
+  {
+   "id": "S2",
+   "title": "AWS ends discounts on new AI chip bookings, The Register reports",
+   "url": "https://thenextweb.com/news/aws-discounts-new-ai-chip-bookings-capacity-blocks",
+   "publisher": "The Next Web",
+   "published": "2026-12-29",
+   "official": false
+  },
+  {
+   "id": "S3",
+   "title": "AWS, 최신 AI 연산 자원 예약 상품 할인 대상서 제외 (ZDNet Korea)",
+   "url": "https://zdnet.co.kr/view/?no=20261230092805",
+   "publisher": "ZDNet Korea",
+   "published": "2026-12-30",
+   "official": false
+  },
+  {
+   "id": "S4",
+   "title": "Amazon EC2 Capacity Blocks for ML Pricing",
+   "url": "https://aws.amazon.com/ec2/capacityblocks/pricing/",
+   "publisher": "Amazon Web Services",
+   "official": true
+  },
+  {
+   "id": "S5",
+   "title": "Capacity Blocks pricing and billing",
+   "url": "https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/capacity-blocks-pricing-billing.md",
+   "publisher": "Amazon Web Services",
+   "official": true
+  },
+  {
+   "id": "S6",
+   "title": "Ineligible Services (Last Updated on 12/28/2026)",
+   "url": "https://ineligibleserviceslist.s3.amazonaws.com/s3.amazonaws.com/Ineligible+Services.pdf",
+   "publisher": "Amazon Web Services",
+   "published": "2026-12-28",
+   "official": true
+  },
+  {
+   "id": "S7",
+   "title": "Amazon EC2 P7-VeraRubin UltraServers and P7-Rubin instances are now generally available",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-p7-verarubin-rubin-available/",
+   "publisher": "Amazon Web Services",
+   "published": "2026-12-01",
+   "official": true
+  },
+  {
+   "id": "S8",
+   "title": "AWS Private Pricing Addendum (VTEX, Exhibit 4.03)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1793663/000119312526076504/ck0001793663-ex4_03.htm",
+   "publisher": "VTEX / U.S. SEC EDGAR",
+   "official": true
+  },
+  {
+   "id": "S9",
+   "title": "AWS 공공 부문 계약서 (MiraCosta College, 2022)",
+   "url": "https://hub.miracosta.edu/boarddocs/09152022/AmazonWeb.pdf",
+   "publisher": "MiraCosta College",
+   "official": true
+  },
+  {
+   "id": "S10",
+   "title": "AWS Service Terms (5.5.2 EC2 Capacity Blocks for ML)",
+   "url": "https://aws.amazon.com/service-terms/",
+   "publisher": "Amazon Web Services",
+   "official": true
+  },
+  {
+   "id": "S11",
+   "title": "Announcing Amazon EC2 Capacity Blocks for ML",
+   "url": "https://aws.amazon.com/blogs/aws/announcing-amazon-ec2-capacity-blocks-for-ml-to-reserve-gpu-capacity-for-your-machine-learning-workloads/",
+   "publisher": "Amazon Web Services",
+   "published": "2023-10-31",
+   "official": true
+  },
+  {
+   "id": "S12",
+   "title": "Amazon SageMaker HyperPod flexible training plans",
+   "url": "https://aws.amazon.com/blogs/aws/meet-your-training-timelines-and-budgets-with-new-amazon-sagemaker-hyperpod-flexible-training-plans/",
+   "publisher": "Amazon Web Services",
+   "published": "2024-12-04",
+   "official": true
+  }
+ ],
+ "images": [
+  {
+   "id": "I1",
+   "image_url": "https://d2908q01vomqb2.cloudfront.net/da4b9237bacccdf19c0760cab7aec4a8359010b0/2023/10/29/2023-ec2-capacity-blocks-3.jpg",
+   "page_url": "https://aws.amazon.com/blogs/aws/announcing-amazon-ec2-capacity-blocks-for-ml-to-reserve-gpu-capacity-for-your-machine-learning-workloads/",
+   "caption": "EC2 콘솔의 Capacity Blocks for ML 예약 화면 (2023년 10월 출시 당시, P5 예시)",
+   "credit": "Amazon Web Services"
+  },
+  {
+   "id": "I2",
+   "image_url": "https://d2908q01vomqb2.cloudfront.net/da4b9237bacccdf19c0760cab7aec4a8359010b0/2024/12/02/2024-sagemaker-hyperpod-training-plans-2-find-plans-1.png",
+   "page_url": "https://aws.amazon.com/blogs/aws/meet-your-training-timelines-and-budgets-with-new-amazon-sagemaker-hyperpod-flexible-training-plans/",
+   "caption": "SageMaker Flexible Training Plans 오퍼링 검색 화면 (2024년 12월 출시 당시)",
+   "credit": "Amazon Web Services"
+  }
+ ],
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "AWS 신규 GPU 예약이 협상 할인에서 빠지면 우리 비용은 얼마나 달라지고 계약서에서 무엇을 확인해야 하나",
+  "limitations": "이번 변경에 대한 AWS 공식 입장과 제외 목록의 수정 전 판본은 확인하지 못했다. 10%·15%·20% 할인 계산은 가정이며 실제 계약은 비공개다. 직접 실행·청구 확인은 하지 않았다.",
+  "contributions": [
+   {
+    "kind": "calculation",
+    "section": "🧮 주당 35만 달러 시스템에서 할인이 빠지면: 직접 계산해 보기",
+    "excerpt": "독자가 자기 숫자로 바꿔 볼 때는 **(예약 시간 × 시간당 요금) × 계약 할인율**만 계산하면 됩니다.",
+    "source_ids": [
+     "S1",
+     "S2",
+     "S4"
+    ],
+    "added_value": "기사의 단일 15% 예시를 10·15·20% 표와 하루 블록 계산식으로 확장해 독자가 자기 계약에 대입하도록 함"
+   },
+   {
+    "kind": "source_synthesis",
+    "section": "🆚 할인 제외, 요금 인상, 예약 할인 미적용은 서로 다른 일입니다",
+    "excerpt": "이번 변화는 여기에 **'협상한 개별 할인도 신규 오퍼링에는 붙지 않을 수 있다'**는 층을 더합니다.",
+    "source_ids": [
+     "S2",
+     "S5",
+     "S6",
+     "S10"
+    ],
+    "added_value": "AWS 문서의 기존 할인 미적용, TNW 의 요금 인상 보도, 이번 제외 조치를 서로 다른 층으로 구분"
+   },
+   {
+    "kind": "decision_guide",
+    "section": "✅ 계약 담당자를 위한 점검 순서",
+    "excerpt": "법률 자문이 아니라, 계약서를 다시 읽을 때 무엇을 찾아볼지 정리한 체크리스트입니다.",
+    "source_ids": [
+     "S1",
+     "S2",
+     "S6",
+     "S8"
+    ],
+    "added_value": "계약 상황별로 확인 항목과 해석이 갈리는 지점을 표로 정리"
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 52,
+  "confirmed": 52,
+  "removed": [
+   "제외 목록 PDF 를 직접 열어 보지 못했다는 문장(실제로 열어 확인해 교체)",
+   "과거 제외 항목은 상업적 이유가 분명했다는 퀸 설명(원문에서 확인 안 됨)",
+   "신규 칩은 할인 없이도 예약이 찬다는 작성자 가설",
+   "AWS 가 공개적으로 알린 적이 없다고 TNW 가 전했다는 문장(TNW 원문 뜻에 맞게 수정)"
+  ],
+  "note": "The Register·TNW·ZDNet Korea 본문과 발표일 메타 태그, AWS 제외 목록 PDF·요금표·문서·약관·P7 출시 공지, SEC 제출 VTEX 계약과 2022년 공공 계약 원문을 다시 열어 대조하고 168시간·24시간·4주·10/15/20%·27일·P6-B200 인상률을 검산 (Opus 검증)"
+ }
+}
