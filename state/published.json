@@ -12880,5 +12880,28 @@
    "https://raw.githubusercontent.com/openai/codex/main/codex-rs/core/config.schema.json"
   ],
   "draft_id": "20270102_071309_2"
+ },
+ {
+  "date": "2027-01-02",
+  "title": "🧮 OpenAI '산술 텐서 곡선' 39편, 리만 가설 증명 주장에서 확인된 것과 아닌 것",
+  "topic": "OpenAI openai/math Family 389 'The arithmetic tensor curve' (Papers I–XXIX + 보조 10편, 2026-12-31) — Grand Riemann Hypothesis claim",
+  "category": "AI 논문 분석",
+  "source_url": "https://raw.githubusercontent.com/openai/math/main/history.md",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2027/01/openai-39.html"
+  },
+  "sources": [
+   "https://github.com/openai/math",
+   "https://raw.githubusercontent.com/openai/math/main/history.md",
+   "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+   "https://aiweekly.co/alerts/oxfords-maynard-ai-is-doing-proper-theory-building-in-math",
+   "https://www.unite.ai/openai-posts-29-part-tensor-series-claiming-grand-riemann-proof/",
+   "https://arxiv.org/abs/2612.39031",
+   "https://techcrunch.com/2026/11/20/ai-claimed-a-solution-to-the-167-year-old-riemann-hypothesis-and-a-human-did-too/",
+   "https://raw.githubusercontent.com/openai/math/main/lean/docs/389.md",
+   "https://raw.githubusercontent.com/openai/math/main/preprints/The-arithmetic-tensor-curve-December-30-2026/guide/README.md",
+   "https://winbuzzer.com/2026/12/14/openais-extended-riemann-proof-passes-independent-software-checks-xcxwbn/"
+  ],
+  "draft_id": "20270102_072135_3"
  }
 ]
