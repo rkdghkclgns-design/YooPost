@@ -2,39 +2,19 @@
  "attempts": {
   "20270101:daily:AI 논문 분석": {
    "at": "2027-01-01T09:01:04+09:00",
-   "status": "writing",
+   "status": "failed",
    "count": 2,
-   "note": "최근 7일 안 논문 중 다른 회사 매체가 다룬 것을 찾지 못함 (GWM-Elysium-v1 은 외부 매체 출처 부족으로 check 거절, The Decoder 보도 논문은 arXiv 제출일이 기간 밖)",
+   "note": "Codex 구독 사용량 한도에 도달했습니다. 사용량 초기화 시각을 확인해 주세요 (exit=1)",
    "skip_ids": [
     "20270101_080535_3"
-   ]
+   ],
+   "failure_kind": "usage_limit",
+   "finished_at": "2027-01-01T09:07:08+09:00",
+   "rejected_candidates": [],
+   "next_retry_at": "2027-01-01T13:07:08+09:00"
   }
  },
- "lease": {
-  "owner": "53059044836-1",
-  "at": "2027-01-01T09:01:04+09:00",
-  "expires": "2027-01-01T11:01:04+09:00",
-  "task": {
-   "day": "20270101",
-   "request": "",
-   "kind": "daily",
-   "category": "AI 논문 분석",
-   "topic": "",
-   "reason": "건너뜀: 최근 7일 안 논문 중 다른 회사 매체가 다룬 것을 찾지 못함 (GWM-Elysium-v1 은 외부 매체 출처 부족으로 check 거절, The Decoder 보도 논문은 arXiv 제출일이 기간 밖)",
-   "previous_attempt": {
-    "at": "2027-01-01T08:05:35+09:00",
-    "finished_at": "2027-01-01T08:05:35+09:00",
-    "status": "skipped",
-    "count": 1,
-    "note": "최근 7일 안 논문 중 다른 회사 매체가 다룬 것을 찾지 못함 (GWM-Elysium-v1 은 외부 매체 출처 부족으로 check 거절, The Decoder 보도 논문은 arXiv 제출일이 기간 밖)",
-    "skip_ids": [
-     "20270101_080535_3"
-    ]
-   },
-   "owner": "53059044836-1",
-   "at": "2027-01-01T09:01:04+09:00"
-  }
- },
+ "lease": {},
  "recoveries": [
   {
    "key": "20261006:C0C50SP7VV5-1791248113935869:AI 언어 모델",
@@ -98,6 +78,6 @@
  },
  "service_wait": {
   "failure_kind": "usage_limit",
-  "until": "2027-01-01T01:47:30+09:00"
+  "until": "2027-01-01T13:07:08+09:00"
  }
 }
