@@ -12946,5 +12946,23 @@
    "https://github.com/projectdiscovery/nuclei-action/issues/126"
   ],
   "draft_id": "20270102_074412_5"
+ },
+ {
+  "date": "2027-01-02",
+  "title": "🤖 Grok 5 베타 공개: 1.8조 루프형 모델, 우리 팀이 신청할 만한가",
+  "topic": "SpaceXSI Grok 5 (beta) — 2026-12-31 공식 발표",
+  "category": "AI 언어 모델",
+  "source_url": "https://spacexsi.com/news/grok-5",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2027/01/grok-5-18.html"
+  },
+  "sources": [
+   "https://spacexsi.com/news/grok-5",
+   "https://www.datacamp.com/blog/grok-5",
+   "https://www.anothercodingblog.com/p/spacex-launches-18t-grok-5-in-beta",
+   "https://oodaloop.com/briefs/technology/spacexsi-introduces-grok-5-in-beta-targeting-coding-engineering-and-knowledge-work/",
+   "https://docs.grok.com/developers/grok-5-beta"
+  ],
+  "draft_id": "20270102_075403_1"
  }
 ]
