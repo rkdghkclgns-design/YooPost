@@ -1,8 +1,16 @@
 {
  "started": "2027-01-01T07:04:20+09:00",
- "finished": "2027-01-01T08:12:48+09:00",
+ "finished": "",
  "network": "full",
  "activity_at": "2027-01-01T08:12:23+09:00",
  "category": "AI 보안",
- "phase": "전송 준비"
+ "phase": "전송 준비",
+ "fallback": {
+  "provider": "codex",
+  "status": "writing",
+  "category": "AI 논문 분석",
+  "taken_over": "2027-01-01T09:01:04+09:00",
+  "first_taken_over": "2027-01-01T09:01:04+09:00",
+  "reason": "실행 종료"
+ }
 }
