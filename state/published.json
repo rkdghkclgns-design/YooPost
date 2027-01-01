@@ -12926,5 +12926,25 @@
    "https://avweb.com/aviation-news/faa-expands-ai-assisted-traffic-management/"
   ],
   "draft_id": "20270102_073015_4"
+ },
+ {
+  "date": "2027-01-02",
+  "title": "🔒 Nuclei 템플릿 v10.5.6·nuclei-action 사고, 내 파이프라인은 어디까지 확인해야 하나",
+  "topic": "ProjectDiscovery Supply Chain Incident (Nuclei Templates v10.5.6 and nuclei-action@v3) (SafeDep, 2027-01-01) / The Hacker News·StepSecurity 보도",
+  "category": "AI 보안",
+  "source_url": "https://safedep.io/blog/projectdiscovery-supply-chain-attack-nuclei-templates",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2027/01/nuclei-v1056nuclei-action.html"
+  },
+  "sources": [
+   "https://github.com/projectdiscovery/nuclei-templates/releases/tag/v10.5.7",
+   "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
+   "https://safedep.io/blog/projectdiscovery-supply-chain-attack-nuclei-templates",
+   "https://www.stepsecurity.io/blog/projectdiscovery-ci-credential-exposure-ongoing",
+   "https://github.com/projectdiscovery/nuclei-templates/releases",
+   "https://github.com/projectdiscovery/nuclei/releases/tag/v3.12.0",
+   "https://github.com/projectdiscovery/nuclei-action/issues/126"
+  ],
+  "draft_id": "20270102_074412_5"
  }
 ]
