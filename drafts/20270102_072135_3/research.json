@@ -1,0 +1,153 @@
+{
+ "topic": "OpenAI openai/math Family 389 'The arithmetic tensor curve' (Papers I–XXIX + 보조 10편, 2026-12-31) — Grand Riemann Hypothesis claim",
+ "source_url": "https://raw.githubusercontent.com/openai/math/main/history.md",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "openai/math — README (AI-generated math manuscripts)",
+   "url": "https://github.com/openai/math",
+   "publisher": "OpenAI (GitHub)",
+   "published": "2026-12-31",
+   "official": true
+  },
+  {
+   "id": "S2",
+   "title": "openai/math history.md — 2026-12-31 entries (Family 389 'The arithmetic tensor curve')",
+   "url": "https://raw.githubusercontent.com/openai/math/main/history.md",
+   "publisher": "OpenAI (GitHub)",
+   "published": "2026-12-31",
+   "official": true
+  },
+  {
+   "id": "S3",
+   "title": "AI is coming up with math that even experts find strange",
+   "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+   "publisher": "TechCrunch",
+   "published": "2026-12-31",
+   "official": false
+  },
+  {
+   "id": "S4",
+   "title": "Oxford's Maynard: AI Is Doing 'Proper Theory-Building' in Math",
+   "url": "https://aiweekly.co/alerts/oxfords-maynard-ai-is-doing-proper-theory-building-in-math",
+   "publisher": "AI Weekly",
+   "published": "2027-01-01",
+   "official": false
+  },
+  {
+   "id": "S5",
+   "title": "OpenAI Posts 29-Part Tensor Series Claiming Grand Riemann Proof",
+   "url": "https://www.unite.ai/openai-posts-29-part-tensor-series-claiming-grand-riemann-proof/",
+   "publisher": "Unite.AI",
+   "published": "2027-01-01",
+   "official": false
+  },
+  {
+   "id": "S6",
+   "title": "The Integers We Thought We Knew: Arithmetic Tensor Geometry through the Proofs of Alpöge and OpenAI (Tokuhiro Eto)",
+   "url": "https://arxiv.org/abs/2612.39031",
+   "publisher": "arXiv",
+   "published": "2026-12-23",
+   "official": false
+  },
+  {
+   "id": "S7",
+   "title": "AI claimed a solution to the 167-year-old Riemann Hypothesis — and a human did, too",
+   "url": "https://techcrunch.com/2026/11/20/ai-claimed-a-solution-to-the-167-year-old-riemann-hypothesis-and-a-human-did-too/",
+   "publisher": "TechCrunch",
+   "published": "2026-11-20",
+   "official": false
+  },
+  {
+   "id": "S8",
+   "title": "openai/math — lean/docs/389.md (Lean formalization scope, The arithmetic tensor curve)",
+   "url": "https://raw.githubusercontent.com/openai/math/main/lean/docs/389.md",
+   "publisher": "OpenAI (GitHub)",
+   "published": "2026-12-31",
+   "official": true
+  },
+  {
+   "id": "S9",
+   "title": "The arithmetic tensor curve — A guide to Papers I–XXIX (table of papers)",
+   "url": "https://raw.githubusercontent.com/openai/math/main/preprints/The-arithmetic-tensor-curve-December-30-2026/guide/README.md",
+   "publisher": "OpenAI (GitHub)",
+   "published": "2026-12-30",
+   "official": true
+  },
+  {
+   "id": "S10",
+   "title": "OpenAI's Extended Riemann Proof Passes Independent Software Checks",
+   "url": "https://winbuzzer.com/2026/12/14/openais-extended-riemann-proof-passes-independent-software-checks-xcxwbn/",
+   "publisher": "WinBuzzer",
+   "published": "2026-12-14",
+   "official": false
+  }
+ ],
+ "images": [],
+ "images_none_reason": "웹 출처 본문(GitHub 문서·변경 기록, 기사, arXiv 초록)에 원고 내용을 보여 주는 도표·스크린샷이 없음. 안내서와 논문의 그림은 PDF 안에만 있어 본문 이미지 주소가 없음.",
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "'OpenAI가 리만 가설을 증명했다'는 말에서 무엇이 공개됐고 무엇이 확인됐으며 무엇이 미확인인가",
+  "limitations": "39편 본문 전체와 뉴욕타임스 기사는 읽지 못했고 Lean 코드는 실행하지 않음. 증명의 옳고 그름은 판정하지 않음. 외부 검사 보도가 없다는 것은 2027-01-02 검색 기준이며 부재의 증명이 아님. TechCrunch가 말한 증명이 12월 12일 결과라는 것은 날짜를 맞춘 추론.",
+  "contributions": [
+   {
+    "kind": "calculation",
+    "section": "🧮 숫자로 본 규모: 39편 중 11편",
+    "excerpt": "한 달 남짓 추가된 논문의 약 40%가 이 한 시리즈에 몰려 있고, 그중 Lean 문서에 이름이 오른 것은 편수로 약 28%입니다.",
+    "source_ids": [
+     "S2",
+     "S8",
+     "S9"
+    ],
+    "added_value": "변경 기록의 논문 수와 목록표의 쪽수를 합산해 39/98, 39/821, 11/39, 3,953/19,125를 식과 함께 계산하고 해석 한계를 명시"
+   },
+   {
+    "kind": "source_synthesis",
+    "section": "🖥 Lean 형식화는 어디까지 됐나",
+    "excerpt": "Fontaine–Mazur가 대표적입니다. 변경 기록은 무게 0과 1의 경우를 응용으로 들지만, 검사용 명제는",
+    "source_ids": [
+     "S2",
+     "S8"
+    ],
+    "added_value": "변경 기록의 주장과 Lean 문서의 명제 범위를 항목별로 대조해 차이를 드러냄"
+   },
+   {
+    "kind": "comparison",
+    "section": "⚖ 네 가지 주장을 같은 기준으로 나란히 보기",
+    "excerpt": "외부 수학자가 Lean 코드를 실행해 봤다는 보도는 Alpöge의 11월 결과와 OpenAI의 12월 12일 결과에 있고",
+    "source_ids": [
+     "S7",
+     "S8",
+     "S10"
+    ],
+    "added_value": "네 결과를 대상·공개 형태·형식화·외부 확인이라는 같은 기준으로 비교"
+   },
+   {
+    "kind": "decision_guide",
+    "section": "🛠 이런 발표를 읽을 때의 판단 기준",
+    "excerpt": "이 현실적입니다. 아래 표처럼 다섯 층으로 나누면 이번 시리즈의 위치가 보입니다.",
+    "source_ids": [
+     "S2",
+     "S6",
+     "S8",
+     "S9"
+    ],
+    "added_value": "비전공자가 증명 발표를 읽는 다섯 층 기준을 만들고 이번 사례에 적용"
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 90,
+  "confirmed": 83,
+  "removed": [
+   "시리즈가 29편이며 39로 적은 보도는 틀렸다는 경고 상자(실제는 번호 29편+보조 10편=39편)",
+   "12월 31일 시리즈의 형식화 여부는 확인하지 못했다(Lean 문서에 11편·대리만 가설 포함)",
+   "기계 검증이 확인됐다고 보도된 쪽은 Alpöge 쪽뿐(OpenAI 12월 12일 결과도 외부 검사 보도 있음)",
+   "13개 패밀리 약 88편 중 33%, 전체의 3.5%(보조 논문 누락 — 98편·40%·4.8%로 정정)",
+   "821×0.42≈345편 환산(42%는 핵심 결과 기준이라 편수 환산 근거 없음)",
+   "TechCrunch 기사를 통해 이 소식이 널리 퍼졌다(기사에 12월 31일 시리즈 언급 없음)",
+   "Masullo의 대리만 가설 증명(기사 표기는 General Riemann hypothesis)"
+  ],
+  "note": "GitHub README·history.md·Lean 문서·형식화 목록·안내서 PDF·arXiv 초록과 PDF를 직접 내려받아 대조하고 편수·쪽수를 스크립트로 재집계, 매체 기사는 다시 열어 확인. 패밀리 384의 1편은 변경 기록에서 확인(추정 아님). README와 Lean 문서에는 날짜 표기가 없어 변경 기록의 12월 31일 갱신일을 published 로 적음. (Opus 검증)"
+ }
+}
