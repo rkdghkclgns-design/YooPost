@@ -1,0 +1,113 @@
+{
+ "topic": "SpaceXSI Grok 5 (beta) — 2026-12-31 공식 발표",
+ "source_url": "https://spacexsi.com/news/grok-5",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Grok 5 (beta)",
+   "url": "https://spacexsi.com/news/grok-5",
+   "publisher": "SpaceXSI",
+   "published": "2026-12-31",
+   "official": true
+  },
+  {
+   "id": "S2",
+   "title": "Grok 5: Benchmarks, Pricing, and How to Get Beta Access",
+   "url": "https://www.datacamp.com/blog/grok-5",
+   "publisher": "DataCamp",
+   "published": "2027-01-01",
+   "official": false
+  },
+  {
+   "id": "S3",
+   "title": "SpaceX launches 1.8T Grok 5 in beta",
+   "url": "https://www.anothercodingblog.com/p/spacex-launches-18t-grok-5-in-beta",
+   "publisher": "Another Coding Blog",
+   "published": "2027-01-01",
+   "official": false
+  },
+  {
+   "id": "S4",
+   "title": "SpaceXSI Introduces Grok 5 in Beta, Targeting Coding, Engineering, and Knowledge Work",
+   "url": "https://oodaloop.com/briefs/technology/spacexsi-introduces-grok-5-in-beta-targeting-coding-engineering-and-knowledge-work/",
+   "publisher": "OODAloop",
+   "published": "2027-01-01",
+   "official": false
+  },
+  {
+   "id": "S5",
+   "title": "Grok 5 Beta | SpaceXSI Docs",
+   "url": "https://docs.grok.com/developers/grok-5-beta",
+   "publisher": "SpaceXSI Docs",
+   "published": "2026-12-31",
+   "official": true
+  }
+ ],
+ "images": [
+  {
+   "id": "I2",
+   "image_url": "https://media.datacamp.com/cms/grok-5-02.png?w=802",
+   "page_url": "https://www.datacamp.com/blog/grok-5",
+   "caption": "Grok 5 추론 강도별 지수 점수와 작업당 비용 차트",
+   "credit": "DataCamp"
+  }
+ ],
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "Grok 5 베타는 스펙·비용·한계를 볼 때 우리 팀이 지금 신청해 볼 만한가?",
+  "limitations": "모델을 직접 실행하지 않았고 벤치마크는 회사 발표 또는 2차 정리이며 원 리더보드는 확인하지 못했다. 학습 연산량 어림은 6ND 밀집 가정의 해석으로, MoE·루프 구조의 활성 파라미터와 반복 횟수가 공개되지 않아 실제 연산량과 다를 수 있다.",
+  "contributions": [
+   {
+    "kind": "calculation",
+    "section": "🧪 자체 벤치마크는 어디까지 믿을까",
+    "excerpt": "1.8조 × 100조 × 6 = 약 1.08×10^27 FLOP입니다.",
+    "source_ids": [
+     "S1"
+    ],
+    "added_value": "공식 학습 규모 수치로 GPU당 필요한 평균 연산 속도를 어림하고 가정과 한계를 표시"
+   },
+   {
+    "kind": "decision_guide",
+    "section": "🎯 어떤 팀이 베타를 신청할 만한가",
+    "excerpt": "이 표는 공개된 수치로 만든 판단 기준일 뿐이며, 실제 업무 데이터로 직접 평가하기 전에는 결론이 될 수 없습니다.",
+    "source_ids": [
+     "S1",
+     "S2"
+    ],
+    "added_value": "상황별 신청·보류 기준과 제외 조건을 표로 제시"
+   },
+   {
+    "kind": "comparison",
+    "section": "📊 경쟁 모델과 Grok 5 비교",
+    "excerpt": "출처마다 측정 조건이 달라 우열을 단정하지 않고 '어느 출처의 어떤 수치인가'를 함께 적었습니다.",
+    "source_ids": [
+     "S1",
+     "S2"
+    ],
+    "added_value": "출처·지표별로 경쟁 모델 수치를 나란히 정리"
+   },
+   {
+    "kind": "source_synthesis",
+    "section": "🔍 출처끼리 엇갈리는 부분 읽기",
+    "excerpt": "수치가 일치해도 독립 검증으로 볼 수는 없고 서로 다른 부분은 공식 문서로 확인해야 합니다.",
+    "source_ids": [
+     "S1",
+     "S2",
+     "S3",
+     "S4",
+     "S5"
+    ],
+    "added_value": "컨텍스트·GPU 기종·비용 기준이 출처마다 다른 부분을 공식 문서와 대조해 읽는 법 제시"
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 75,
+  "confirmed": 73,
+  "removed": [
+   "AnotherCodingBlog 의 500K 컨텍스트는 576K 의 반올림 표기라는 추정",
+   "Grok 4.7 이 '안정적'이어서 프로덕션에 낫다는 문장 (출처의 실제 이유로 교체)"
+  ],
+  "note": "공식 발표·공식 개발자 문서 원문과 AnotherCodingBlog 원문, DataCamp·OODAloop 페이지(WebFetch)를 다시 열어 대조. 출처를 잘못 적거나 '미확인'으로 둔 항목은 공식 비교표·문서로 바로잡음(고친 뒤 확인된 주장도 confirmed 에 포함). 6ND·요청 비용 계산 검산. 원 리더보드는 미확인 (Opus 검증)"
+ }
+}
