@@ -12903,5 +12903,28 @@
    "https://winbuzzer.com/2026/12/14/openais-extended-riemann-proof-passes-independent-software-checks-xcxwbn/"
   ],
   "draft_id": "20270102_072135_3"
+ },
+ {
+  "date": "2027-01-02",
+  "title": "🛩 FAA, AI 항공교통 기업 ASI 지분 최대 10% 워런트 확보: 확정된 것과 비어 있는 것",
+  "topic": "FAA finalizes warrant for up to 10% stake in AI startup Air Space Intelligence (CNBC, 2026-12-31) / AvWeb·Chip Dispatch 보도",
+  "category": "AI 뉴스 리뷰",
+  "source_url": "https://www.cnbc.com/2026/12/31/faa-air-space-intelligence-deal-equity-stake.html",
+  "urls": {
+   "blogger": "https://aibaekgwasajeon.blogspot.com/2027/01/faa-ai-asi-10.html"
+  },
+  "sources": [
+   "https://www.cnbc.com/2026/12/31/faa-air-space-intelligence-deal-equity-stake.html",
+   "https://avweb.com/aviation-news/faa-secures-option-stake-ai-air-traffic/",
+   "https://chipdispatch.com/articles/faa-holds-warrant-for-10-of-asi-the-startup-behind-smart",
+   "https://www.semafor.com/article/10/16/2026/faa-equity-talks-raise-questions-about-the-agencys-legal-authority",
+   "https://democrats-transportation.house.gov/news/press-releases/ranking-members-larsen-carson-house-democrats-to-faa-smart-rollout-must-be-safe-and-transparent",
+   "https://api.usaspending.gov/api/v2/awards/CONT_AWD_693KA726C00064_6920_-NONE-_-NONE-/",
+   "https://api.usaspending.gov/api/v2/awards/CONT_IDV_W9128Z26DA023_9700/",
+   "https://www.prnewswire.com/news-releases/asi-selected-by-faa-to-modernize-the-national-airspace-system-302806855.html",
+   "https://thenextweb.com/news/asi-325m-series-c-3bn-valuation-air-space-intelligence",
+   "https://avweb.com/aviation-news/faa-expands-ai-assisted-traffic-management/"
+  ],
+  "draft_id": "20270102_073015_4"
  }
 ]
