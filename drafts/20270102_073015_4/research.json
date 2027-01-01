@@ -1,0 +1,150 @@
+{
+ "topic": "FAA finalizes warrant for up to 10% stake in AI startup Air Space Intelligence (CNBC, 2026-12-31) / AvWeb·Chip Dispatch 보도",
+ "source_url": "https://www.cnbc.com/2026/12/31/faa-air-space-intelligence-deal-equity-stake.html",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "FAA strikes deal for potential stake in AI firm Air Space Intelligence",
+   "url": "https://www.cnbc.com/2026/12/31/faa-air-space-intelligence-deal-equity-stake.html",
+   "publisher": "CNBC",
+   "published": "2026-12-31",
+   "official": false
+  },
+  {
+   "id": "S2",
+   "title": "FAA Secures Option To Acquire Stake in Air Traffic AI Firm",
+   "url": "https://avweb.com/aviation-news/faa-secures-option-stake-ai-air-traffic/",
+   "publisher": "AvWeb",
+   "published": "2027-01-01",
+   "official": false
+  },
+  {
+   "id": "S3",
+   "title": "FAA Secures 10% Warrant in Air Space Intelligence Startup",
+   "url": "https://chipdispatch.com/articles/faa-holds-warrant-for-10-of-asi-the-startup-behind-smart",
+   "publisher": "Chip Dispatch",
+   "published": "2026-12-31",
+   "official": false
+  },
+  {
+   "id": "S4",
+   "title": "FAA equity talks raise questions about the agency's legal authority",
+   "url": "https://www.semafor.com/article/10/16/2026/faa-equity-talks-raise-questions-about-the-agencys-legal-authority",
+   "publisher": "Semafor",
+   "published": "2026-10-16",
+   "official": false
+  },
+  {
+   "id": "S5",
+   "title": "Ranking Members Larsen, Carson, House Democrats to FAA: SMART Rollout Must Be Safe and Transparent",
+   "url": "https://democrats-transportation.house.gov/news/press-releases/ranking-members-larsen-carson-house-democrats-to-faa-smart-rollout-must-be-safe-and-transparent",
+   "publisher": "미국 하원 교통·인프라위원회 민주당",
+   "published": "2026-11-24",
+   "official": true
+  },
+  {
+   "id": "S6",
+   "title": "USAspending 계약 기록 693KA726C00064 (FAA–ASI, FMDS)",
+   "url": "https://api.usaspending.gov/api/v2/awards/CONT_AWD_693KA726C00064_6920_-NONE-_-NONE-/",
+   "publisher": "USAspending.gov (미국 재무부)",
+   "published": "2026-12-23",
+   "official": true
+  },
+  {
+   "id": "S7",
+   "title": "USAspending 계약 기록 W9128Z26DA023 (미 육군–ASI)",
+   "url": "https://api.usaspending.gov/api/v2/awards/CONT_IDV_W9128Z26DA023_9700/",
+   "publisher": "USAspending.gov (미국 재무부)",
+   "published": "2026-09-30",
+   "official": true
+  },
+  {
+   "id": "S8",
+   "title": "ASI Selected by FAA to Modernize the National Airspace System",
+   "url": "https://www.prnewswire.com/news-releases/asi-selected-by-faa-to-modernize-the-national-airspace-system-302806855.html",
+   "publisher": "Air Space Intelligence (PR Newswire)",
+   "published": "2026-06-22",
+   "official": true
+  },
+  {
+   "id": "S9",
+   "title": "ASI hits a $3bn valuation as its AI moves from air traffic to the grid",
+   "url": "https://thenextweb.com/news/asi-325m-series-c-3bn-valuation-air-space-intelligence",
+   "publisher": "The Next Web",
+   "published": "2026-10-20",
+   "official": false
+  },
+  {
+   "id": "S10",
+   "title": "FAA Expands AI-Assisted Traffic Management Nationwide",
+   "url": "https://avweb.com/aviation-news/faa-expands-ai-assisted-traffic-management/",
+   "publisher": "AvWeb",
+   "published": "2026-11-12",
+   "official": false
+  }
+ ],
+ "images": [
+  {
+   "id": "I1",
+   "image_url": "https://mmx.prnewswire.com/media/2998570/Air_Space_Intelligence_software_will_modernize_the_National_Airspace_System.jpg?w=1200",
+   "page_url": "https://www.prnewswire.com/news-releases/asi-selected-by-faa-to-modernize-the-national-airspace-system-302806855.html",
+   "caption": "ASI의 항공교통관리 소프트웨어 화면 — 6월 FAA 계약 발표 때 공개한 이미지",
+   "credit": "Air Space Intelligence"
+  }
+ ],
+ "editorial": {
+  "standard_version": 1,
+  "reader_question": "FAA가 AI 항공교통 스타트업 ASI 지분 최대 10% 워런트를 확보한 것은 무엇이 확정이고 무엇이 아직 비어 있으며, 공개된 숫자로 어디까지 계산할 수 있나?",
+  "limitations": "FAA 공식 발표 페이지와 WSJ·로이터 원 보도는 열람하지 못해 워런트 조건은 CNBC·AvWeb·칩 디스패치 보도 범위에서만 확인함. 계약 금액은 USAspending 기록(2026-12-23 수정)으로 확인. 계약서·SMART를 직접 확인·실행하지 않았고 계산은 공개 숫자의 단순 추정.",
+  "contributions": [
+   {
+    "kind": "calculation",
+    "section": "🧮 숫자로 따져 보기: 10%는 얼마이고 SMART 효과는 얼마인가요?",
+    "excerpt": "FAA가 이 계약에 지금까지 확정한 금액은 약 4,187만 달러로, 최대 금액 8억 7,595만 달러의 **약 4.8%**입니다.",
+    "source_ids": [
+     "S6",
+     "S2",
+     "S9",
+     "S10"
+    ],
+    "added_value": "계약 상한과 실제 확정 금액의 차이, 10% 명목 평가액과 FAA 지출의 차이, 11월·12월 SMART 성과 수치의 범위 차이를 계산 조건과 함께 분리해 제시"
+   },
+   {
+    "kind": "source_synthesis",
+    "section": "🔗 세 출처를 나란히 놓고 읽기: 어디가 일치하고 어디가 다른가요?",
+    "excerpt": "세 곳 모두 **지분 최대 10%의 옵션**이며 아직 매수한 것이 아니라는 점에서 일치합니다.",
+    "source_ids": [
+     "S1",
+     "S2",
+     "S3",
+     "S9"
+    ],
+    "added_value": "CNBC·AvWeb·칩 디스패치의 공통 사실과 서로 다른 출처의 숫자를 이어 붙일 때의 한계를 표로 대조"
+   },
+   {
+    "kind": "decision_guide",
+    "section": "🧭 독자별로 무엇을 지켜보면 좋을까요?",
+    "excerpt": "경쟁 절차로 선정한 공급사와 별도로 지분 옵션을 맺는 구조가 이해충돌이나 공급사 종속 문제를 어떻게 다루는지",
+    "source_ids": [
+     "S1",
+     "S2",
+     "S4",
+     "S6"
+    ],
+    "added_value": "정책·조달·항공·투자 동향 독자별 확인 항목과 후속 공개 조건을 정리"
+   }
+  ]
+ },
+ "factcheck": {
+  "claims": 60,
+  "confirmed": 60,
+  "removed": [
+   "10% 명목 평가액 ÷ 계약금액 = 약 34% (성격이 다른 숫자의 비율이라 삭제, 확정 금액 비율 4.8%로 대체)",
+   "육군 계약을 10월에 따냈다 (연방 기록상 9월 29일 서명 — 수정)",
+   "기업가치·시리즈 C·육군 계약은 칩 디스패치 단독 출처라는 문장 (다른 출처로 확인되어 삭제)",
+   "세 매체가 서로 독립적으로 같은 사실을 확인했다는 취지의 문장 (칩 디스패치는 2차 정리 — 수정)",
+   "FAA 성명 인용 '이익을 얻을 기회' (원문은 benefit — '혜택'으로 수정)"
+  ],
+  "note": "출처를 다시 열어 주장별 대조 (Opus 검증). FAA·교통부 페이지는 403이라 워런트 발표의 공식 원문은 확인하지 못함. 공식 출처 S5~S8은 계약 금액·의회 서한·ASI 발표의 근거이며 워런트 자체의 근거가 아님. S6·S7의 published는 기록의 최종 수정일."
+ }
+}
