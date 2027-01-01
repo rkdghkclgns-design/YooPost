@@ -7,7 +7,7 @@
  "phase": "전송 준비",
  "fallback": {
   "provider": "codex",
-  "status": "writing",
+  "status": "waiting",
   "category": "AI 논문 분석",
   "taken_over": "2027-01-01T17:21:05+09:00",
   "first_taken_over": "2027-01-01T09:01:04+09:00",
